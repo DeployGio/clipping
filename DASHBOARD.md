@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 12/12/2026 20:49_
+_Aggiornata: 12/12/2026 21:26_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 12/12/2026 20:49_
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
 | Video al giorno | 1 — orari: 18:30 |
 | Voce | edge (21m00Tcm4TlvDq8ikWAM) |
-| Argomenti in coda | 25 |
+| Argomenti in coda | 24 |
 
 ## Connessioni
 
@@ -133,6 +133,12 @@ Gli Aztechi non avevano ancora una capitale... e Oxford già faceva lezione. Mes
 - Chiusura che fa pensare o rimanda all'inizio, poi la CTA.
 - Stile "story time": il narratore racconta come a un amico un segreto incredibile, con enfasi, domande e pause.
 - Alterna i formati e i sotto-temi: mai due video consecutivi sullo stesso sotto-tema.
+- Primi 2 secondi decisivi (è lì che si decide "guardato" o "scorso via"): la prima frase e il primo visual dicono SUBITO di cosa parla il video e promettono la risposta. Niente introduzioni.
+- Il payoff non va rimandato troppo: la svolta arriva entro i due terzi del video, poi si chiude in fretta.
+- Lo schermo cambia ogni 2-3 secondi (due visual per scena) e ogni visual mostra proprio ciò che la voce dice in quel momento.
+- Durata: la più corta che racconta bene la storia. Meglio 38 secondi densi che 55 lenti.
+- L'ultima frase prima della CTA riprende le parole dell'aggancio, così chi riguarda il video sente un cerchio che si chiude.
+- Pubblico sempre uguale (curiosi di storia): niente argomenti fuori nicchia, così l'algoritmo trova le persone giuste.
 
 ### Ultima analisi settimanale
 
@@ -140,16 +146,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. Nintendo nel 1889 vendeva carte da gioco Hanafuda dipinte a mano _( storia di una scoperta )_
-2. L'animale nazionale della Scozia è l'unicorno, scelto nel XV secolo _( fatto singolo )_
-3. Gli antichi Romani usavano l'urina per sbiancare i denti, e Vespasiano la tassava _( mito da sfatare )_
-4. La guerra più breve della storia: Gran Bretagna contro Zanzibar nel 1896, durata 38 minuti _( fatto singolo )_
-5. Nel 1952 Einstein rifiutò la presidenza di Israele _( storia di una scoperta )_
-6. Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo _( mito da sfatare )_
-7. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
-8. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
-9. Nell'antica Roma l'urina si comprava e si tassava _( fatto singolo )_
-10. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
+1. L'animale nazionale della Scozia è l'unicorno, scelto nel XV secolo _( fatto singolo )_
+2. Gli antichi Romani usavano l'urina per sbiancare i denti, e Vespasiano la tassava _( mito da sfatare )_
+3. La guerra più breve della storia: Gran Bretagna contro Zanzibar nel 1896, durata 38 minuti _( fatto singolo )_
+4. Nel 1952 Einstein rifiutò la presidenza di Israele _( storia di una scoperta )_
+5. Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo _( mito da sfatare )_
+6. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
+7. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
+8. Nell'antica Roma l'urina si comprava e si tassava _( fatto singolo )_
+9. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
+10. Napoleone non era basso _( mito da sfatare )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
