@@ -656,6 +656,8 @@ def from_script(v: dict) -> dict:
                                  if a and a != q))
         return {"tipo": "dipinto", "cerca": q, "alternative": alt, "didascalia": v.get("didascalia", ""),
                 "riserva": riserva}
+    if t == "video":
+        return {"tipo": "video", "cerca": v.get("cerca", ""), "riserva": riserva}
     if t == "mappa":
         return {"tipo": "mappa", "lon": l1.get("lon", 0), "lat": l1.get("lat", 0), "etichetta": l1.get("nome", "")}
     if t == "rotta":
@@ -677,11 +679,11 @@ def from_script(v: dict) -> dict:
     return {"tipo": "titolo", "righe": [r.upper() for r in righe[:2]] or [sotto.upper()], "sotto": sotto if righe else ""}
 
 
-def _stock(scene: dict, path: Path, dur: float) -> Path | None:
-    """Clip stock Pixabay per la scena (riserva quando manca un'immagine d'epoca)."""
+def _stock(scene: dict, path: Path, dur: float, queries: list[str] | None = None) -> Path | None:
+    """Clip stock Pixabay per la scena (tipo "video", o riserva quando manca un'immagine d'epoca)."""
     try:
         from . import footage
-        for q in [scene.get("ricerca_video", "")] + list(scene.get("ricerche_alternative", [])):
+        for q in (queries or []) + [scene.get("ricerca_video", "")] + list(scene.get("ricerche_alternative", [])):
             for v in footage._search("pixabay", q)[:3] if q else []:
                 f = footage._best_file(v)
                 if f and v.get("duration", 0) >= dur:
@@ -704,7 +706,11 @@ def build_segments(scenes: list[dict], out: Path) -> tuple[list[dict], list[str]
         for j, raw in enumerate(visuals):
             v = from_script(raw) if "luogo1" in raw else raw
             p = out / f"anim_{i:02d}_{j}.mp4"
-            res = make(v, p, part + 0.1, seed=i * 10 + j)
+            if v.get("tipo") == "video":
+                clip = _stock(s, p, part, [v.get("cerca", "")])
+                res = (clip, "Video: Pixabay") if clip else make(v.get("riserva") or {"tipo": "titolo", "righe": ["…"]}, p, part + 0.1, i)
+            else:
+                res = make(v, p, part + 0.1, seed=i * 10 + j)
             if v.get("tipo") == "dipinto" and (not res or "Commons" not in res[1]):
                 issues.append({"tipo": "dipinto", "query": v.get("cerca", ""), "scena": s["testo"][:80]})
             if not res or (v.get("tipo") == "dipinto" and "Commons" not in res[1]):

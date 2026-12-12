@@ -14,7 +14,7 @@ _PLACE = {"type": "object", "properties": {"nome": {"type": "string"}, "lon": {"
                                            "lat": {"type": "number"}},
           "required": ["nome", "lon", "lat"], "additionalProperties": False}
 
-VISUAL_TYPES = ["titolo", "mappa", "rotta", "orologio", "contatore", "telegramma", "corona",
+VISUAL_TYPES = ["video", "titolo", "mappa", "rotta", "orologio", "contatore", "telegramma", "corona",
                 "dipinto", "navi", "fuoco", "bandiera"]
 
 VISUAL = {
@@ -147,6 +147,9 @@ luogo con nome "" e coordinate 0):
   precisa (nome della persona + anno, nome dell'evento, "painting"/"engraving"/"photograph"),
   "didascalia" = chi/cosa si vede (max 30 caratteri). Usalo per persone e luoghi reali.
   "righe" = 2 parole di riserva se l'immagine non esiste.
+- "video": ripresa video vera (stock Pixabay) per atmosfera e azione: mare in tempesta, fiamme, cavalli,
+  rovine, candele, deserto, battaglia ricostruita... "cerca" = 2-3 parole IN INGLESE, soggetto concreto
+  che esiste davvero nei video stock, senza nomi propri né persone famose.
 - "mappa": zoom su un luogo. "luogo1" con nome in MAIUSCOLO e coordinate reali.
 - "rotta": linea da "luogo1" a "luogo2" (viaggi, spedizioni, lettere, migrazioni).
 - "titolo": 1-2 "righe" grandi (max 14 caratteri ciascuna) + "sotto" (data, luogo o spiegazione).
@@ -157,7 +160,10 @@ luogo con nome "" e coordinate 0):
 - "corona": potere, re, trono, eredità: "righe"[0] = titolo, "sotto" = nome.
 - "navi": flotta che spara (battaglie navali). "fuoco": edificio in fiamme. "bandiera": bandiera
   che viene abbattuta ("sotto" = titolo).
-Usa "dipinto" in almeno 4 visual (le immagini vere tengono lo spettatore), "titolo" al massimo 3 volte,
+IL VIDEO DEVE INTRATTENERE, non sembrare una presentazione di scritte: almeno 4 "dipinto" e almeno 3 "video"
+(immagini e riprese vere), il resto animazioni (mappa, rotta, contatore, corona, orologio, navi, fuoco, bandiera).
+Visual fatti solo di testo ("titolo" + "telegramma") al massimo 3 in tutto il video. Alterna sempre
+immagine vera -> animazione -> immagine vera.
 mai due scritte uguali o quasi uguali, mai la stessa mappa o lo stesso luogo due volte. Varia i tipi (almeno 5 tipi diversi nel video), alterna immagini d'epoca e animazioni,
 non ripetere lo stesso tipo due volte di fila. Il primo visual deve colpire subito (aggancio).
 Scritte brevissime: lo spettatore le legge in 2 secondi.
