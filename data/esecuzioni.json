@@ -121,5 +121,69 @@
    "chiamate": 10,
    "costo_usd": 1.3969
   }
+ },
+ {
+  "inizio": "2026-12-12T19:31:06.452026+00:00",
+  "argomento": "L'Università di Oxford insegnava già nel 1096, prima che gli Aztechi fondassero Tenochtitlan nel 1325",
+  "formato": "confronto di scale",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 165.4,
+   "voce": 8.2,
+   "sottotitoli": 26.8,
+   "clip": 28.8,
+   "montaggio": 226.6
+  },
+  "esito": "generato (non caricato)",
+  "titolo": "Oxford è più antica della capitale degli Aztechi",
+  "descrizione": "A Oxford si insegnava già nel 1096, più di due secoli prima della fondazione di Tenochtitlan. E nel frattempo alcuni suoi studenti, in fuga dopo un'impiccagione, avevano già fondato Cambridge. #shorts #storia #oxford",
+  "tag": [
+   "oxford",
+   "università di oxford",
+   "cambridge",
+   "aztechi",
+   "tenochtitlan",
+   "storia medievale",
+   "curiosità storiche",
+   "medioevo",
+   "enrico II",
+   "storia",
+   "shorts storia"
+  ],
+  "testo": "Oxford è più antica della capitale degli Aztechi. Di oltre due secoli. Inghilterra, anno millenovantasei. A Oxford qualcuno insegna già. Non è ancora un'università vera... solo maestri e studenti. Ma nel millecentosessantasette, il re Enrico Secondo vieta agli inglesi di studiare a Parigi. Così restano a casa... e Oxford cresce in fretta. Nel milleduecentonove, in città muore una donna. Le autorità cittadine impiccano due o tre studenti. Molti maestri e studenti scappano. Si rifugiano in un'altra città... e lì fondano Cambridge. E dall'altra parte dell'oceano? Gli Aztechi non hanno ancora fondato la loro capitale, Tenochtitlan. Lo faranno, secondo la tradizione, nel milletrecentoventicinque. Centosedici anni dopo. Quando nasce Tenochtitlan, Oxford insegna da oltre due secoli... e ha già fatto nascere Cambridge. Seguimi per una curiosità al giorno.",
+  "ricerche_clip": [
+   "oxford university",
+   "old parchment candle",
+   "wax seal document",
+   "rope noose",
+   "cambridge college",
+   "aztec ruins",
+   "oxford skyline dusk"
+  ],
+  "correzioni_fatti": [
+   "Frase 1: 'Oxford è più antica' è un confronto ambiguo: Oxford non ha data di fondazione precisa, quindi va chiarito che si parla dell'insegnamento dal 1096, non dell'università già esistente. Più avanti la frase 2 lo chiarisce, ma l'aggancio resta un po' forzato.",
+   "Frase 2: 'qualcuno insegna già' è corretto, ma 'non è ancora un'università vera' è un'aggiunta interpretativa. È ragionevole (corporazione solo nel 1231), però non è detta esplicitamente nei fatti.",
+   "Frase 3: 'vieta agli inglesi' semplifica. Nei fatti il divieto riguarda gli studenti inglesi e manca il motivo, cioè la lite con Thomas Becket: si perde un dettaglio che darebbe sapore alla storia.",
+   "Frase 4: il nesso causale è vago. 'Muore una donna' e 'impiccano studenti' senza spiegare il legame lascia confuso chi ascolta una volta sola: chi l'ha uccisa? Perché gli studenti?",
+   "Frase 5: 'molti maestri e studenti' non corrisponde ai fatti, che parlano di 'parte degli studenti'; i maestri sono un'aggiunta. Anche 'si rifugiano in un'altra città' è vago: meglio nominare Cambridge subito.",
+   "Frase 6: il salto dal 1209 agli Aztechi è brusco. Il calcolo 1325-1209=116 è corretto, ma il confronto passa da 'Oxford fondata' a 'Cambridge fondata' e la logica si sposta. Manca anche la menzione dell'ipotesi 1345, accettabile ma non segnalata.",
+   "Frase 7: 'oltre due secoli' è corretto (1096-1325=229 anni). Il finale chiude il cerchio, ma la CTA è generica.",
+   "Troppe date pronunciate per esteso (millenovantasei, millecentosessantasette, milleduecentonove, milletrecentoventicinque): al primo ascolto si fanno fatica a seguire.",
+   "Il filo logico è doppio (crescita di Oxford e paragone con gli Aztechi): la storia di Cambridge è interessante ma divaga rispetto alla promessa dell'aggancio."
+  ],
+  "durata_video_s": 67.4,
+  "numero_clip": 14,
+  "anteprima": "data/anteprime/20261212-1931-l-universit-di-oxford-insegnava-gi-nel-1096-prima-.jpg",
+  "video_id": null,
+  "pubblicazione": null,
+  "durata_totale_s": 461.3,
+  "claude": {
+   "input": 88021,
+   "output": 17829,
+   "ricerche_web": 5,
+   "chiamate": 7,
+   "costo_usd": 0.7587
+  }
  }
 ]
