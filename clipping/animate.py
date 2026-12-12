@@ -289,6 +289,22 @@ def commons_image(query: str, max_year: int = 1950) -> tuple[Image.Image, str] |
     return None
 
 
+def painting_card(path: Path, dur: float, img: Image.Image, didascalia: str = "", seed: int = 0) -> Path:
+    """Variante: la foto d'epoca salta fuori come una cartolina su uno sfondo sfocato che si muove."""
+    bg0 = ImageOps.fit(img, (int(W * 1.2), int(H * 1.2))).filter(ImageFilter.GaussianBlur(30))
+    bg0 = Image.blend(bg0, Image.new("RGB", bg0.size, BG), 0.55)
+    w = _Writer(path)
+    n = int(dur * FPS)
+    for f in range(n):
+        p = f / max(n - 1, 1)
+        ox, oy = int(W * 0.1 * p), int(H * 0.05 * p)
+        frame = bg0.crop((ox, oy, ox + W, oy + H))
+        frame = _card(frame, img, W / 2, 560, 900 + int(40 * p), f / (FPS * 0.5), didascalia)
+        w.add(_vignette(frame, 0.4))
+    w.close()
+    return path
+
+
 def painting(path: Path, dur: float, img: Image.Image, didascalia: str = "", seed: int = 0) -> Path:
     """Immagine d'epoca con zoom lento: sfondo sfocato + immagine intera, tono seppia leggero."""
     rnd = random.Random(seed)
@@ -611,10 +627,17 @@ def make(visual: dict, path: Path, dur: float, seed: int = 0) -> tuple[Path, str
             return title(path, dur, visual["righe"], visual.get("sotto", ""), seed), ""
         if tipo == "orologio":
             return clock(path, dur, visual.get("da", "09:00"), visual.get("a", "09:40"), visual.get("titolo", "")), ""
-        if tipo == "mappa":
-            return map_zoom(path, dur, visual["lon"], visual["lat"], visual.get("etichetta", ""),
-                            visual.get("ampiezza_iniziale", 70.0), visual.get("ampiezza_finale", 4.0)), \
-                "Mappa: Natural Earth (pubblico dominio)"
+        if tipo in ("mappa", "mappa_immagine"):
+            photo, cred = None, "Mappa: Natural Earth (pubblico dominio)"
+            if tipo == "mappa_immagine" and visual.get("cerca"):
+                for q in [visual["cerca"]] + visual.get("alternative", []):
+                    found = commons_image(q)
+                    if found:
+                        photo, cred = found[0], cred + f" · Immagine: Wikimedia Commons, {found[1]}"
+                        break
+            return map_pro(path, dur, visual["lon"], visual["lat"], visual.get("etichetta", ""), photo,
+                           visual.get("didascalia", ""), visual.get("ampiezza_iniziale", 60.0),
+                           visual.get("ampiezza_finale", 9.0)), cred
         if tipo == "navi":
             return ships(path, dur, seed), ""
         if tipo == "fuoco":
@@ -628,12 +651,13 @@ def make(visual: dict, path: Path, dur: float, seed: int = 0) -> tuple[Path, str
         if tipo == "corona":
             return crown(path, dur, visual.get("titolo", ""), visual.get("sotto", "")), ""
         if tipo == "rotta":
-            return route(path, dur, visual["da"], visual["a"]), "Mappa: Natural Earth (pubblico dominio)"
+            return route_pro(path, dur, visual["da"], visual["a"]), "Mappa: Natural Earth (pubblico dominio)"
         if tipo == "dipinto":
             for q in [visual["cerca"]] + visual.get("alternative", []):
                 found = commons_image(q)
                 if found:
-                    return painting(path, dur, found[0], visual.get("didascalia", ""), seed), \
+                    fn = painting_card if random.Random(seed).random() < 0.45 else painting
+                    return fn(path, dur, found[0], visual.get("didascalia", ""), seed), \
                         f"Immagine: Wikimedia Commons, {found[1]}"
             if visual.get("riserva"):
                 return make(visual["riserva"], path, dur, seed)
@@ -660,6 +684,11 @@ def from_script(v: dict) -> dict:
         return {"tipo": "video", "cerca": v.get("cerca", ""), "riserva": riserva}
     if t == "mappa":
         return {"tipo": "mappa", "lon": l1.get("lon", 0), "lat": l1.get("lat", 0), "etichetta": l1.get("nome", "")}
+    if t == "mappa_immagine":
+        q = v.get("cerca", "")
+        return {"tipo": "mappa_immagine", "lon": l1.get("lon", 0), "lat": l1.get("lat", 0),
+                "etichetta": l1.get("nome", ""), "cerca": q, "alternative": [" ".join(q.split()[:2])],
+                "didascalia": v.get("didascalia", "")}
     if t == "rotta":
         return {"tipo": "rotta", "da": {"lon": l1.get("lon", 0), "lat": l1.get("lat", 0), "etichetta": l1.get("nome", "")},
                 "a": {"lon": l2.get("lon", 0), "lat": l2.get("lat", 0), "etichetta": l2.get("nome", "")}}
@@ -726,3 +755,242 @@ def build_segments(scenes: list[dict], out: Path) -> tuple[list[dict], list[str]
                          "testo": f"[{v.get('tipo')}] {s['testo']}" if j == 0 else f"[{v.get('tipo')}]"})
             print(f"Scena {i + 1}.{j + 1}: {v.get('tipo')} {res[1]}")
     return segs, list(dict.fromkeys(credits)), issues
+
+
+# ------------------------------------------------------------------ mappe "da canale di mappe"
+
+_CTRY_CACHE = DATA.parent / ".cache" / "ne_50m_admin_0_countries.geojson"
+_CTRY_URL = ("https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/"
+             "ne_50m_admin_0_countries.geojson")
+_CTRY: list[dict] = []
+
+
+def _countries() -> list[dict]:
+    """Paesi con confini, nome italiano e punto dell'etichetta (Natural Earth, pubblico dominio)."""
+    if _CTRY:
+        return _CTRY
+    if not _CTRY_CACHE.exists():
+        _CTRY_CACHE.parent.mkdir(parents=True, exist_ok=True)
+        r = requests.get(_CTRY_URL, timeout=120)
+        r.raise_for_status()
+        _CTRY_CACHE.write_bytes(r.content)
+    for f in json.loads(_CTRY_CACHE.read_text())["features"]:
+        g, pr = f["geometry"], f["properties"]
+        polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+        rings = [[tuple(p) for p in poly[0]] for poly in polys]
+        xs = [p[0] for r in rings for p in r]
+        ys = [p[1] for r in rings for p in r]
+        _CTRY.append({"nome": pr.get("NAME_IT") or pr.get("NAME"), "rings": rings,
+                      "bbox": (min(xs), min(ys), max(xs), max(ys)),
+                      "label": (pr.get("LABEL_X"), pr.get("LABEL_Y")), "min_label": pr.get("MIN_LABEL", 5)})
+    return _CTRY
+
+
+def _inside(pt: tuple[float, float], ring: list[tuple[float, float]]) -> bool:
+    x, y, ins = pt[0], pt[1], False
+    for (x1, y1), (x2, y2) in zip(ring, ring[1:] + ring[:1]):
+        if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1 + 1e-12) + x1:
+            ins = not ins
+    return ins
+
+
+def _country_at(lon: float, lat: float) -> str | None:
+    for c in _countries():
+        b = c["bbox"]
+        if b[0] <= lon <= b[2] and b[1] <= lat <= b[3] and any(_inside((lon, lat), r) for r in c["rings"]):
+            return c["nome"]
+    return None
+
+
+def _draw_world(lon: float, lat: float, span: float, cy: int, highlight: set[str], t: float) -> Image.Image:
+    """Disegna il mondo centrato su (lon, lat) con `span` gradi di larghezza: mare sfumato,
+    reticolo, ombra delle terre, confini, paesi evidenziati e nomi dei paesi."""
+    scale = W / span
+    k = 1 / math.cos(math.radians(max(-70, min(70, lat))))
+    lat_span = H / scale / k
+    lat_top = lat + (cy / H) * lat_span
+    lat_bot = lat_top - lat_span
+    lon_min, lon_max = lon - span / 2, lon + span / 2
+
+    def xy(x, y):
+        return ((x - lon) * scale + W / 2, cy - (y - lat) * scale * k)
+
+    # mare con sfumatura radiale
+    sea = Image.new("RGB", (W // 8, H // 8), SEA)
+    sd = ImageDraw.Draw(sea)
+    light = tuple(min(255, c + 22) for c in SEA)
+    sd.ellipse((-W // 16, cy // 8 - H // 14, W // 8 + W // 16, cy // 8 + H // 14), fill=light)
+    img = sea.filter(ImageFilter.GaussianBlur(14)).resize((W, H), Image.BICUBIC)
+    d = ImageDraw.Draw(img)
+    # reticolo leggero (meridiani e paralleli)
+    step = 10 if span > 30 else (5 if span > 10 else 1)
+    grid = tuple(min(255, c + 14) for c in SEA)
+    for gx in range(int(lon_min // step) * step, int(lon_max) + step, step):
+        x0, _ = xy(gx, 0)
+        d.line((x0, 0, x0, H), fill=grid, width=1)
+    for gy in range(int(lat_bot // step) * step, int(lat_top) + step, step):
+        _, y0 = xy(0, gy)
+        d.line((0, y0, W, y0), fill=grid, width=1)
+
+    visible = [c for c in _countries() if not (c["bbox"][2] < lon_min or c["bbox"][0] > lon_max
+                                                 or c["bbox"][3] < lat_bot or c["bbox"][1] > lat_top)]
+    # ombra delle terre
+    mask = Image.new("L", (W, H), 0)
+    md = ImageDraw.Draw(mask)
+    for c in visible:
+        for r in c["rings"]:
+            md.polygon([xy(*p) for p in r], fill=255)
+    shadow = mask.filter(ImageFilter.GaussianBlur(14))
+    img.paste((0, 0, 0), (12, 16), Image.eval(shadow, lambda v: int(v * 0.55)))
+    d = ImageDraw.Draw(img)
+    hl = tuple(min(255, int(c * 1.0)) for c in GOLD)
+    for c in visible:
+        on = c["nome"] in highlight
+        for r in c["rings"]:
+            pts = [xy(*p) for p in r]
+            d.polygon(pts, fill=hl if on else LAND)
+    for c in visible:  # confini sopra i riempimenti
+        on = c["nome"] in highlight
+        for r in c["rings"]:
+            pts = [xy(*p) for p in r]
+            d.line(pts + pts[:1], fill=INK if on else LAND_EDGE, width=5 if on else 2)
+    # nomi dei paesi (solo quelli abbastanza grandi per lo zoom attuale)
+    lab = _font(34 if span > 25 else 44)
+    for c in visible:
+        lx, ly = c["label"]
+        if lx is None or c["nome"] in highlight:
+            continue
+        w_px = (c["bbox"][2] - c["bbox"][0]) * scale
+        if w_px < 180:
+            continue
+        x0, y0 = xy(lx, ly)
+        if 40 < x0 < W - 40 and 60 < y0 < H * 0.6:
+            tw = d.textlength(c["nome"].upper(), font=lab)
+            d.text((x0 - tw / 2, y0 - 20), c["nome"].upper(), font=lab, fill=LAND_EDGE)
+    return _vignette(img, 0.45)
+
+
+def _pin(d: ImageDraw.ImageDraw, x: float, y: float, drop: float, color) -> None:
+    """Puntina a goccia che cade e rimbalza (drop 0..1)."""
+    b = _ease(drop)
+    bounce = math.sin(min(1, drop * 1.3) * math.pi) * 18 if drop < 1 else 0
+    yy = y - (1 - b) * 260 - bounce
+    d.ellipse((x - 26, y - 8, x + 26, y + 8), fill=(0, 0, 0))  # ombra a terra
+    d.polygon([(x - 30, yy - 62), (x + 30, yy - 62), (x, yy)], fill=color)
+    d.ellipse((x - 34, yy - 108, x + 34, yy - 40), fill=color)
+    d.ellipse((x - 13, yy - 87, x + 13, yy - 61), fill=(255, 255, 255))
+
+
+def _pill(d: ImageDraw.ImageDraw, cx: float, y: float, text: str, font, alpha: float) -> None:
+    if alpha <= 0:
+        return
+    tw = d.textlength(text, font=font)
+    pad = 26
+    box = (cx - tw / 2 - pad, y, cx + tw / 2 + pad, y + font.size + 30)
+    box = (max(20, box[0]), box[1], min(W - 20, box[2]), box[3])
+    d.rounded_rectangle(box, radius=24, fill=BG, outline=GOLD, width=4)
+    d.text(((box[0] + box[2]) / 2 - tw / 2, y + 12), text, font=font,
+           fill=tuple(int(c * alpha + b * (1 - alpha)) for c, b in zip(INK, BG)))
+
+
+def _card(img: Image.Image, photo: Image.Image, cx: float, cy: float, width: int, pop: float,
+          caption: str = "") -> Image.Image:
+    """Foto con bordo bianco, ombra e leggera rotazione che "salta fuori" (pop 0..1)."""
+    if pop <= 0:
+        return img
+    s = _ease(min(1, pop / 0.7)) * (1 + 0.08 * math.sin(min(1, pop) * math.pi))
+    w = max(10, int(width * s))
+    h = max(10, int(photo.height * w / photo.width))
+    if h > H * 0.36 * s:
+        h = max(10, int(H * 0.36 * s))
+        w = max(10, int(photo.width * h / photo.height))
+    border = max(4, int(14 * s))
+    card = Image.new("RGB", (w + 2 * border, h + 2 * border + (int(56 * s) if caption else 0)), (250, 247, 240))
+    card.paste(photo.resize((w, h), Image.BILINEAR), (border, border))
+    if caption and s > 0.6:
+        cd = ImageDraw.Draw(card)
+        f = _font(max(12, int(34 * s)))
+        tw = cd.textlength(caption, font=f)
+        cd.text(((card.width - tw) / 2, h + border + 8 * s), caption, font=f, fill=(40, 32, 26))
+    card = card.convert("RGBA").rotate(-3, expand=True, resample=Image.BICUBIC)
+    sh = Image.new("RGBA", card.size, (0, 0, 0, 0))
+    sh.putalpha(card.split()[3].point(lambda v: int(v * 0.5)))
+    sh = sh.filter(ImageFilter.GaussianBlur(12))
+    base = img.convert("RGBA")
+    x, y = int(cx - card.width / 2), int(cy - card.height / 2)
+    base.alpha_composite(sh, (max(0, x + 14), max(0, y + 18)))
+    base.alpha_composite(card, (max(0, x), max(0, y)))
+    return base.convert("RGB")
+
+
+def map_pro(path: Path, dur: float, lon: float, lat: float, etichetta: str, photo: Image.Image | None = None,
+            didascalia: str = "", span_start: float = 60.0, span_end: float = 9.0) -> Path:
+    """Mappa ricca: zoom morbido, paese evidenziato, puntina che cade, etichetta e (opzionale)
+    una foto d'epoca che appare sulla mappa accanto al luogo."""
+    country = _country_at(lon, lat)
+    hl = {country} if country else set()
+    lab = _font(64)
+    w = _Writer(path)
+    n = int(dur * FPS)
+    cy = 820 if photo is None else 900
+    for f in range(n):
+        t = f / FPS
+        p = _ease(f / max(n * 0.55, 1))
+        span = span_start * (span_end / span_start) ** p
+        # leggera deriva della camera anche a zoom finito: niente fermo immagine
+        drift = 0.015 * span * math.sin(t * 0.7)
+        img = _draw_world(lon + drift, lat, span, cy, hl if p > 0.3 else set(), t)
+        d = ImageDraw.Draw(img)
+        x_pt = W / 2 - drift * (W / span)
+        drop = (f - n * 0.45) / (FPS * 0.5)
+        if drop > 0:
+            _pin(d, x_pt, cy, min(1, drop), RED)
+            _pill(d, W / 2, cy + 40, etichetta, lab, _ease(drop - 0.6))
+        if photo is not None:
+            pop = (f - n * 0.55) / (FPS * 0.45)
+            img = _card(img, photo, W / 2, 360, 560, pop, didascalia)
+        w.add(img)
+    w.close()
+    return path
+
+
+def route_pro(path: Path, dur: float, da: dict, a: dict) -> Path:
+    """Rotta animata con camera che segue la linea, puntine e icona che viaggia."""
+    lon0, lat0 = (da["lon"] + a["lon"]) / 2, (da["lat"] + a["lat"]) / 2
+    span = max(abs(da["lon"] - a["lon"]) * 1.5, abs(da["lat"] - a["lat"]) * 1.1, 8)
+    hl = {c for c in (_country_at(da["lon"], da["lat"]), _country_at(a["lon"], a["lat"])) if c}
+    lab = _font(50)
+    w = _Writer(path)
+    n = int(dur * FPS)
+    cy = 760
+    base_world = None
+    for f in range(n):
+        t = f / FPS
+        zoom = 1.12 - 0.12 * _ease(f / n)  # lento zoom-out
+        sp = span * zoom
+        if base_world is None or f % 3 == 0:
+            base_world = _draw_world(lon0, lat0, sp, cy, hl, t)
+        img = base_world.copy()
+        d = ImageDraw.Draw(img)
+        scale = W / sp
+        k = 1 / math.cos(math.radians(max(-70, min(70, lat0))))
+        xy = lambda lo, la: ((lo - lon0) * scale + W / 2, cy - (la - lat0) * scale * k)
+        p0, p1 = xy(da["lon"], da["lat"]), xy(a["lon"], a["lat"])
+        arc_h = 0.25 * math.dist(p0, p1)
+        arc = lambda u: (p0[0] + (p1[0] - p0[0]) * u, p0[1] + (p1[1] - p0[1]) * u - math.sin(u * math.pi) * arc_h)
+        prog = _ease((t - 0.4) / max(dur * 0.65, 0.1))
+        steps = 80
+        for i in range(int(steps * prog)):
+            if i % 3 != 2:
+                d.line((*arc(i / steps), *arc((i + 1) / steps)), fill=RED, width=9)
+        _pin(d, *p0, min(1, t / 0.4), RED)
+        if prog > 0:
+            hx, hy = arc(prog)
+            d.ellipse((hx - 20, hy - 20, hx + 20, hy + 20), fill=INK, outline=RED, width=6)
+        if prog >= 1:
+            _pin(d, *p1, min(1, (t - 0.4 - dur * 0.65) / 0.4), RED)
+        for pt, info in ((p0, da), (p1, a)):
+            _pill(d, pt[0], pt[1] + 30, info.get("etichetta", ""), lab, 1.0 if pt is p0 or prog >= 1 else 0)
+        w.add(img)
+    w.close()
+    return path

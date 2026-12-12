@@ -77,7 +77,14 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False) -> N
                 segs = footage.download_for_scenes(timed, out, cfg.get("clip", {}).get("fonte", "pixabay"), cfg)
         run.set(numero_clip=len(segs), tipi_visual=[s["testo"].split("]")[0][1:] for s in segs if animato])
         with run.step("montaggio"):
-            video = render.render(cfg, segs, voice, ass, out)
+            fx = None
+            if animato:
+                try:
+                    from . import sfx
+                    fx = sfx.build(segs, timed[-1]["end"] + 0.6, out)
+                except Exception as e:
+                    print(f"Effetti sonori non creati: {e}")
+            video = render.render(cfg, segs, voice, ass, out, fx)
         print(f"Video pronto: {video}")
         try:
             from . import preview

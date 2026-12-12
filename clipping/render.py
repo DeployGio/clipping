@@ -43,7 +43,7 @@ def _pick_music() -> Path | None:
     return random.choice(tracks) if tracks else None
 
 
-def render(cfg: dict, segments: list[dict], voice: Path, ass: Path, out: Path) -> Path:
+def render(cfg: dict, segments: list[dict], voice: Path, ass: Path, out: Path, sfx: Path | None = None) -> Path:
     parts = [_segment(cfg, s, out, i) for i, s in enumerate(segments)]
     concat_list = out / "concat.txt"
     concat_list.write_text("".join(f"file '{p.name}'\n" for p in parts))
@@ -69,6 +69,11 @@ def render(cfg: dict, segments: list[dict], voice: Path, ass: Path, out: Path) -
                    f"afade=t=out:st={total - 0.6:.2f}:d=0.6[a]")
     else:
         afilter = "[1:a]aresample=48000,loudnorm=I=-15:TP=-1.5:LRA=7,apad[a]"
+    if sfx:  # effetti sonori sotto la voce, mixati alla fine
+        idx = 3 if music else 2
+        cmd += ["-i", str(sfx)]
+        afilter = afilter[:-3] + "[pre]"  # entrambe le catene finiscono con [a]
+        afilter += f";[{idx}:a]aresample=48000,volume=0.55[fx];[pre][fx]amix=inputs=2:duration=first:normalize=0[a]"
     final = out / "video.mp4"
     cmd += ["-filter_complex", f"{vfilter};{afilter}", "-map", "[v]", "-map", "[a]",
             "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "medium", "-crf", "19",

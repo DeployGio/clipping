@@ -14,7 +14,7 @@ _PLACE = {"type": "object", "properties": {"nome": {"type": "string"}, "lon": {"
                                            "lat": {"type": "number"}},
           "required": ["nome", "lon", "lat"], "additionalProperties": False}
 
-VISUAL_TYPES = ["video", "titolo", "mappa", "rotta", "orologio", "contatore", "telegramma", "corona",
+VISUAL_TYPES = ["video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
                 "dipinto", "navi", "fuoco", "bandiera"]
 
 VISUAL = {
@@ -150,7 +150,10 @@ luogo con nome "" e coordinate 0):
 - "video": ripresa video vera (stock Pixabay) per atmosfera e azione: mare in tempesta, fiamme, cavalli,
   rovine, candele, deserto, battaglia ricostruita... "cerca" = 2-3 parole IN INGLESE, soggetto concreto
   che esiste davvero nei video stock, senza nomi propri né persone famose.
-- "mappa": zoom su un luogo. "luogo1" con nome in MAIUSCOLO e coordinate reali.
+- "mappa": zoom su un luogo con paese evidenziato e puntina. "luogo1" con nome in MAIUSCOLO e coordinate reali.
+- "mappa_immagine": come "mappa" ma con una foto/dipinto d'epoca che appare sopra la mappa vicino al
+  luogo ("cerca" in inglese come per "dipinto", "didascalia" breve). È il visual più spettacolare:
+  usalo 2-3 volte quando la frase nomina una persona o un evento in un luogo preciso.
 - "rotta": linea da "luogo1" a "luogo2" (viaggi, spedizioni, lettere, migrazioni).
 - "titolo": 1-2 "righe" grandi (max 14 caratteri ciascuna) + "sotto" (data, luogo o spiegazione).
 - "contatore": numero che sale fino a "valore", "sotto" = cosa conta (es. "SOLDATI", "ANNI").
@@ -160,7 +163,8 @@ luogo con nome "" e coordinate 0):
 - "corona": potere, re, trono, eredità: "righe"[0] = titolo, "sotto" = nome.
 - "navi": flotta che spara (battaglie navali). "fuoco": edificio in fiamme. "bandiera": bandiera
   che viene abbattuta ("sotto" = titolo).
-IL VIDEO DEVE INTRATTENERE, non sembrare una presentazione di scritte: almeno 4 "dipinto" e almeno 3 "video"
+IL VIDEO DEVE INTRATTENERE, non sembrare una presentazione di scritte: almeno 2 "mappa_immagine", almeno 3 "dipinto"
+e almeno 2 "video"
 (immagini e riprese vere), il resto animazioni (mappa, rotta, contatore, corona, orologio, navi, fuoco, bandiera).
 Visual fatti solo di testo ("titolo" + "telegramma") al massimo 3 in tutto il video. Alterna sempre
 immagine vera -> animazione -> immagine vera.
