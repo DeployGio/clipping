@@ -30,6 +30,31 @@ RED = (214, 58, 46)
 SEA = (14, 27, 42)
 LAND = (196, 164, 108)
 LAND_EDGE = (120, 92, 52)
+BG = (24, 20, 17)
+
+# Temi di colore: ogni video ne usa uno diverso, così il canale non sembra sempre uguale.
+THEMES = {
+    "pergamena": dict(INK=(245, 233, 210), GOLD=(232, 178, 74), RED=(214, 58, 46), SEA=(14, 27, 42),
+                      LAND=(196, 164, 108), LAND_EDGE=(120, 92, 52), BG=(24, 20, 17)),
+    "notte_blu": dict(INK=(232, 238, 248), GOLD=(110, 190, 255), RED=(255, 90, 80), SEA=(8, 14, 30),
+                      LAND=(52, 74, 110), LAND_EDGE=(120, 150, 200), BG=(10, 16, 30)),
+    "imperiale": dict(INK=(250, 240, 228), GOLD=(222, 60, 52), RED=(255, 200, 70), SEA=(30, 12, 14),
+                      LAND=(150, 60, 50), LAND_EDGE=(230, 160, 90), BG=(26, 10, 10)),
+    "giada": dict(INK=(236, 244, 236), GOLD=(120, 214, 160), RED=(240, 110, 80), SEA=(10, 26, 24),
+                  LAND=(70, 120, 100), LAND_EDGE=(160, 220, 180), BG=(12, 24, 22)),
+    "inchiostro": dict(INK=(30, 26, 22), GOLD=(170, 40, 30), RED=(170, 40, 30), SEA=(230, 220, 196),
+                       LAND=(120, 104, 80), LAND_EDGE=(40, 30, 20), BG=(236, 226, 202)),
+}
+CURRENT_THEME = "pergamena"
+
+
+def set_theme(name: str | None = None, seed: int | None = None) -> str:
+    """Sceglie un tema (a caso se non indicato) e aggiorna i colori usati dalle animazioni."""
+    global CURRENT_THEME
+    name = name if name in THEMES else random.Random(seed).choice(sorted(THEMES))
+    globals().update(THEMES[name])
+    CURRENT_THEME = name
+    return name
 
 
 def _font(size: int) -> ImageFont.FreeTypeFont:
@@ -63,12 +88,12 @@ class _Writer:
 def _grain_bg(seed: int = 0) -> Image.Image:
     """Sfondo scuro con vignetta e grana, stile documentario."""
     rnd = random.Random(seed)
-    base = Image.new("RGB", (W // 4, H // 4), (24, 20, 17))
+    base = Image.new("RGB", (W // 4, H // 4), BG)
     d = ImageDraw.Draw(base)
     for _ in range(900):
         x, y = rnd.randrange(W // 4), rnd.randrange(H // 4)
-        c = rnd.randrange(18, 40)
-        d.point((x, y), (c + 6, c, c - 6))
+        c = rnd.randrange(-10, 14)
+        d.point((x, y), tuple(max(0, min(255, v + c)) for v in BG))
     base = base.resize((W, H), Image.BICUBIC).filter(ImageFilter.GaussianBlur(3))
     return _vignette(base)
 
@@ -670,6 +695,7 @@ def _stock(scene: dict, path: Path, dur: float) -> Path | None:
 def build_segments(scenes: list[dict], out: Path) -> tuple[list[dict], list[str], list[dict]]:
     """Crea tutte le animazioni del video. Restituisce (segmenti, crediti, problemi)."""
     segs, credits, issues = [], [], []
+    print(f"Tema colori: {set_theme()}")
     for i, s in enumerate(scenes):
         end = scenes[i + 1]["start"] if i + 1 < len(scenes) else s["end"] + 0.6
         dur = end - s["start"]

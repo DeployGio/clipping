@@ -70,6 +70,7 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False) -> N
                 from . import animate
                 cfg["montaggio"]["zoom_lento"] = False  # le animazioni hanno già il loro movimento
                 segs, crediti, problemi_visual = animate.build_segments(timed, out)
+                run.set(tema=animate.CURRENT_THEME)
                 if crediti:
                     sc["descrizione"] = sc["descrizione"] + "\n\nCrediti immagini:\n" + "\n".join(crediti)
             else:
