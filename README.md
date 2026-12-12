@@ -7,7 +7,7 @@ Ogni giorno GitHub Actions:
 2. scrive il copione con Claude (aggancio iniziale, scene, titolo, descrizione, tag);
 3. controlla i fatti con una seconda passata di Claude con ricerca web e corregge o scarta;
 4. genera la voce (Kokoro gratis, oppure ElevenLabs) e i tempi di ogni parola;
-5. scarica clip verticali da Pexels, monta in 9:16 con ffmpeg, aggiunge sottotitoli animati e musica;
+5. scarica clip gratuite da Pixabay (o Pexels), monta in 9:16 con ffmpeg, aggiunge sottotitoli animati e musica;
 6. carica su YouTube con orario di pubblicazione programmato;
 7. salva storico e coda nel repo.
 
@@ -30,7 +30,8 @@ Ogni lunedì un secondo workflow legge le statistiche di YouTube Analytics e ris
 | Nome | Da dove |
 |---|---|
 | `ANTHROPIC_API_KEY` | console.anthropic.com → API Keys |
-| `PEXELS_API_KEY` | pexels.com/api |
+| `PIXABAY_API_KEY` | pixabay.com/api/docs (dopo l'accesso) |
+| `PEXELS_API_KEY` | opzionale, se `clip.fonte: pexels` |
 | `ELEVENLABS_API_KEY` | solo se `voce.motore: elevenlabs` |
 | `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` | `python scripts/ottieni_refresh_token.py` (vedi sotto) |
 
@@ -48,6 +49,6 @@ Ogni lunedì un secondo workflow legge le statistiche di YouTube Analytics e ris
 ```bash
 sudo apt install ffmpeg espeak-ng
 pip install -r requirements.txt
-export ANTHROPIC_API_KEY=... PEXELS_API_KEY=...
+export ANTHROPIC_API_KEY=... PIXABAY_API_KEY=...
 python -m clipping.main --no-upload --n 1
 ```

@@ -34,7 +34,7 @@ def make_one(cfg: dict, slot: int, upload: bool) -> None:
         voice, timed = tts.synthesize(cfg, sc["scene"], out)
         words = tts.word_timestamps(cfg, voice, timed)
         ass = captions.build_ass(cfg, words, out)
-        segs = footage.download_for_scenes(timed, out)
+        segs = footage.download_for_scenes(timed, out, cfg.get("clip", {}).get("fonte", "pixabay"))
         video = render.render(cfg, segs, voice, ass, out)
         print(f"Video pronto: {video}")
 

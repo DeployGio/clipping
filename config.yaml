@@ -40,6 +40,9 @@ voce:
   elevenlabs_voice_id: "21m00Tcm4TlvDq8ikWAM"
   elevenlabs_modello: "eleven_multilingual_v2"
 
+clip:
+  fonte: "pixabay"             # pixabay (chiave PIXABAY_API_KEY) oppure pexels (PEXELS_API_KEY)
+
 montaggio:
   larghezza: 1080
   altezza: 1920
