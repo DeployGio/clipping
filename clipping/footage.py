@@ -17,7 +17,7 @@ PEXELS_API = "https://api.pexels.com/videos/search"
 PIXABAY_API = "https://pixabay.com/api/videos/"
 USED = DATA / "clip_usate.json"
 MAX_SEGMENT = 5.0      # oltre questa durata la scena usa due clip
-CANDIDATES = 6         # anteprime mostrate a Claude per scena
+CANDIDATES = 8         # anteprime mostrate a Claude per scena
 
 
 # ---------------------------------------------------------------- ricerca
@@ -97,6 +97,43 @@ def _choose(cfg: dict, scene_text: str, cands: list[dict]) -> list[int]:
         return list(range(len(cands)))
 
 
+_CLIP = {}
+
+
+def _choose_free(visual_en: str, cands: list[dict]) -> list[int]:
+    """Scelta gratuita: il modello open source CLIP confronta ogni anteprima con la
+    descrizione dell'inquadratura e ordina per somiglianza. Gira su GitHub, 0 $."""
+    try:
+        import io
+        import torch
+        from PIL import Image
+        from transformers import CLIPModel, CLIPProcessor
+        if not _CLIP:
+            name = "openai/clip-vit-base-patch32"
+            _CLIP["m"], _CLIP["p"] = CLIPModel.from_pretrained(name).eval(), CLIPProcessor.from_pretrained(name)
+        imgs, idx = [], []
+        for i, c in enumerate(cands):
+            try:
+                r = requests.get(c["thumb"], timeout=30)
+                r.raise_for_status()
+                imgs.append(Image.open(io.BytesIO(r.content)).convert("RGB"))
+                idx.append(i)
+            except Exception:
+                pass
+        if not imgs:
+            return list(range(len(cands)))
+        texts = [visual_en, f"cinematic historical footage: {visual_en}", "text, logo, watermark, modern office"]
+        with torch.no_grad():
+            inp = _CLIP["p"](text=texts, images=imgs, return_tensors="pt", padding=True, truncation=True)
+            sim = _CLIP["m"](**inp).logits_per_image  # [immagini, testi]
+        score = sim[:, 0] + sim[:, 1] - 0.5 * sim[:, 2]
+        ranked = [idx[k] for k in score.argsort(descending=True).tolist()]
+        return ranked + [i for i in range(len(cands)) if i not in ranked]
+    except Exception as e:
+        print(f"Scelta clip gratuita fallita: {e}")
+        return list(range(len(cands)))
+
+
 # ---------------------------------------------------------------- download
 
 def _download(url: str, path: Path) -> None:
@@ -122,17 +159,22 @@ def download_for_scenes(scenes: list[dict], out: Path, provider: str = "pixabay"
         queries = [scene["ricerca_video"]] + list(scene.get("ricerche_alternative", []))
         if " " in scene["ricerca_video"]:
             queries.append(" ".join(scene["ricerca_video"].split()[:2]))
-        pool, seen = [], set()
+        pool, seen, per_query = [], set(), []
         for q in queries:
+            ok = []
             for v in _search(provider, q):
                 if v["id"] in seen or v["id"] in used_global or v["id"] in used_now:
                     continue
                 if v.get("duration", 0) < min(seg_len, 3) or not _best_file(v):
                     continue
                 seen.add(v["id"])
-                pool.append(v)
-            if len(pool) >= CANDIDATES * 2:
-                break
+                ok.append(v)
+            per_query.append(ok)
+        quota = [4] + [2] * (len(per_query) - 1)  # metà dalla ricerca principale, il resto dalle riserve
+        for ok, qn in zip(per_query, quota):
+            pool += ok[:qn]
+        for ok in per_query:  # riempi se mancano candidati
+            pool += [v for v in ok if v not in pool]
         if not pool:
             pool = [v for v in _search(provider, "ancient history") if _best_file(v)]
         if not pool:
@@ -140,7 +182,11 @@ def download_for_scenes(scenes: list[dict], out: Path, provider: str = "pixabay"
 
         cands = pool[:CANDIDATES]
         if cfg and all(c.get("thumb") for c in cands) and len(cands) > 1:
-            order = _choose(cfg, scene["testo"], cands)
+            metodo = cfg.get("clip", {}).get("scelta", "clip")
+            if metodo == "claude":
+                order = _choose(cfg, scene["testo"], cands)
+            else:
+                order = _choose_free(scene.get("cosa_si_vede") or scene["ricerca_video"], cands)
             cands = [cands[k] for k in order] + [c for k, c in enumerate(cands) if k not in order]
 
         for k in range(n):

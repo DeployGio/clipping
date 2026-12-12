@@ -49,6 +49,7 @@ voce:
 
 clip:
   fonte: "pixabay"             # pixabay (chiave PIXABAY_API_KEY) oppure pexels (PEXELS_API_KEY)
+  scelta: "clip"               # clip = modello gratuito CLIP (0 $) · claude = Claude guarda le anteprime (costa)
 
 montaggio:
   larghezza: 1080

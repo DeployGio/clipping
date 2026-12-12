@@ -52,6 +52,12 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False) -> N
         with run.step("montaggio"):
             video = render.render(cfg, segs, voice, ass, out)
         print(f"Video pronto: {video}")
+        try:
+            from . import preview
+            prev = preview.build(video, timed, out.name)
+            run.set(anteprima=str(prev.relative_to(prev.parents[2])))
+        except Exception as e:  # l'anteprima non deve mai bloccare la pubblicazione
+            print(f"Anteprima non creata: {e}")
 
         video_id, when = None, None
         if upload:
