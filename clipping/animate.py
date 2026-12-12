@@ -480,7 +480,12 @@ def counter(path: Path, dur: float, valore: int, etichetta: str, icone: bool = F
 def telegram(path: Path, dur: float, righe: list[str], intestazione: str = "TELEGRAMMA") -> Path:
     """Foglio di telegramma con testo scritto a macchina."""
     bg = _grain_bg(11)
-    head, body = _font(64), _font(66)
+    head = _font(64)
+    size = 66
+    probe = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    while size > 36 and max(probe.textlength(r, font=_font(size)) for r in righe) > W - 300:
+        size -= 2  # rimpicciolisce finché le righe stanno nel foglio
+    body = _font(size)
     total = sum(len(r) for r in righe)
     w = _Writer(path)
     n = int(dur * FPS)
