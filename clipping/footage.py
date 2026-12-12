@@ -17,7 +17,7 @@ PEXELS_API = "https://api.pexels.com/videos/search"
 PIXABAY_API = "https://pixabay.com/api/videos/"
 USED = DATA / "clip_usate.json"
 MAX_SEGMENT = 5.0      # oltre questa durata la scena usa due clip
-CANDIDATES = 8         # anteprime mostrate a Claude per scena
+CANDIDATES = 6         # anteprime mostrate a Claude per scena
 
 
 # ---------------------------------------------------------------- ricerca
@@ -31,7 +31,7 @@ def _pixabay(query: str) -> list[dict]:
         sizes = h.get("videos", {})
         files = [{"link": v["url"], "width": v.get("width"), "height": v.get("height")}
                  for v in sizes.values() if v.get("url")]
-        thumb = next((v.get("thumbnail") for k in ("medium", "small", "large", "tiny")
+        thumb = next((v.get("thumbnail") for k in ("tiny", "small", "medium", "large")
                       if (v := sizes.get(k)) and v.get("thumbnail")), None)
         out.append({"id": f"px{h['id']}", "duration": h.get("duration", 0), "files": files,
                     "thumb": thumb, "tags": h.get("tags", "")})

@@ -62,6 +62,9 @@ Scrivi il copione di uno Short verticale.
 - Scrivi per la VOCE, stile "story time": come un narratore che racconta a un amico un segreto incredibile.
   Frasi brevi e ritmate, domande retoriche, punti esclamativi dove serve enfasi, pause con i puntini (...).
   Numeri scritti in lettere se aiutano la pronuncia ("tremila anni").
+- Parla direttamente allo spettatore ("tu"). Non nominare MAI chi ha proposto l'idea, il canale o persone
+  dietro le quinte, e non scrivere frasi come "mi hanno chiesto".
+- Rispetta il limite di parole: è il vincolo più importante dopo la verità dei fatti.
 - Titolo: max 60 caratteri, specifico, senza clickbait ingannevole, senza #.
 - Descrizione: 2-3 frasi + 3 hashtag pertinenti (incluso #shorts).
 - Tag: 8-12 tag.
@@ -86,7 +89,10 @@ Regole:
 - Se un'affermazione è falsa, esagerata o non verificabile, correggi il testo della scena
   (stessa lingua, stessa lunghezza circa) oppure rimuovi il dettaglio.
 - "approvato" è false solo se il cuore del video è falso e non si può salvare.
-- Non cambiare stile né aggancio se non serve.
+- Non cambiare stile né aggancio se non serve. Se l'aggancio si basa su una leggenda, riformulalo
+  in modo vero ma ancora sorprendente (non trasformare il video in un elenco di dubbi).
+- Il testo totale deve restare entro {int(cfg['video']['durata_secondi'][1] * 2.6)} parole: se aggiungi precisazioni, togli altro.
+- Non nominare mai chi ha proposto l'idea o persone dietro le quinte.
 
 Rispondi alla fine con un blocco ```json con questa forma:
 {{"approvato": true, "problemi": ["..."], "scene": [{{"testo": "...", "ricerca_video": "..."}}]}}"""

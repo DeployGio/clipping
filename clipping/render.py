@@ -33,7 +33,7 @@ def _segment(cfg: dict, seg: dict, out: Path, idx: int) -> Path:
     if clip_len < d:
         cmd += ["-stream_loop", "-1"]
     cmd += ["-ss", f"{offset:.2f}", "-i", str(seg["path"]), "-t", f"{d:.3f}", "-an", "-vf", vf,
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", str(path)]
+            "-c:v", "libx264", "-preset", "ultrafast", "-crf", "18", str(path)]
     _run(cmd)
     return path
 
