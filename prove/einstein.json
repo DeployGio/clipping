@@ -1,0 +1,34 @@
+{
+  "titolo": "Einstein poteva diventare presidente di Israele",
+  "descrizione": "Nel 1952 Albert Einstein ricevette l'offerta di diventare presidente dello Stato di Israele. La sua risposta? #storia #curiosità #shorts",
+  "tag": ["einstein", "israele", "storia", "curiosità storiche", "1952", "presidente"],
+  "scene": [
+    {"testo": "Nel 1952, ad Albert Einstein offrono di diventare presidente di un paese.",
+     "visuals": [
+       {"tipo": "titolo", "righe": ["PRESIDENTE", "EINSTEIN?"], "sotto": "anno 1952"},
+       {"tipo": "dipinto", "cerca": "Albert Einstein 1921 portrait Schmutzer", "alternative": ["Albert Einstein portrait", "Einstein 1930s photograph"], "didascalia": "Albert Einstein",
+        "riserva": {"tipo": "titolo", "righe": ["ALBERT", "EINSTEIN"], "sotto": "il genio della relatività"}}]},
+    {"testo": "A novembre muore Chaim Weizmann, il primo presidente di Israele.",
+     "visuals": [
+       {"tipo": "mappa", "lon": 35.2, "lat": 31.8, "etichetta": "ISRAELE", "ampiezza_iniziale": 50, "ampiezza_finale": 7},
+       {"tipo": "dipinto", "cerca": "Chaim Weizmann portrait", "alternative": ["Chaim Weizmann 1949", "Chaim Weizmann photograph"], "didascalia": "Chaim Weizmann",
+        "riserva": {"tipo": "titolo", "righe": ["CHAIM", "WEIZMANN"], "sotto": "primo presidente di Israele"}}]},
+    {"testo": "Il primo ministro, Ben Gurion, ha un'idea: chiedere all'ebreo più famoso del mondo.",
+     "visuals": [
+       {"tipo": "dipinto", "cerca": "David Ben-Gurion 1948", "alternative": ["David Ben-Gurion portrait", "Ben-Gurion photograph 1949"], "didascalia": "David Ben Gurion",
+        "riserva": {"tipo": "titolo", "righe": ["BEN", "GURION"], "sotto": "primo ministro"}},
+       {"tipo": "corona", "titolo": "CERCASI PRESIDENTE", "sotto": "l'ebreo più famoso del mondo"}]},
+    {"testo": "Einstein vive negli Stati Uniti, ha settantatré anni. E gli arriva una lettera ufficiale.",
+     "visuals": [
+       {"tipo": "rotta", "da": {"lon": 35.2, "lat": 31.8, "etichetta": "ISRAELE"}, "a": {"lon": -74.66, "lat": 40.35, "etichetta": "PRINCETON"}},
+       {"tipo": "telegramma", "intestazione": "AMBASCIATA DI ISRAELE", "righe": ["Caro professor Einstein,", "il governo le offre", "la presidenza", "dello Stato di Israele."]}]},
+    {"testo": "Lui risponde di no: dice che gli mancano l'esperienza e il talento per trattare con le persone.",
+     "visuals": [
+       {"tipo": "telegramma", "intestazione": "RISPOSTA DI EINSTEIN", "righe": ["Sono profondamente", "commosso, ma mi mancano", "l'attitudine e", "l'esperienza necessarie."]},
+       {"tipo": "titolo", "righe": ["NO,", "GRAZIE"], "sotto": "Albert Einstein"}]},
+    {"testo": "Così il genio della relatività non diventò mai presidente. Seguimi per una curiosità al giorno.",
+     "visuals": [
+       {"tipo": "contatore", "valore": 73, "etichetta": "ANNI, E DISSE NO"},
+       {"tipo": "titolo", "righe": ["E = mc²", "NON PRESIDENTE"], "sotto": "la scelta di Einstein"}]}
+  ]
+}

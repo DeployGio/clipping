@@ -32,14 +32,17 @@ def main() -> int:
     for i, s in enumerate(timed):
         end = timed[i + 1]["start"] if i + 1 < len(timed) else s["end"] + 0.6
         dur = end - s["start"]
-        res = animate.make(s["visual"], out / f"anim_{i:02d}.mp4", dur + 0.1, seed=i)
-        if not res:
-            res = animate.make({"tipo": "titolo", "righe": [s["testo"].split()[0].upper()]},
-                               out / f"anim_{i:02d}.mp4", dur + 0.1, seed=i)
-        print(f"Scena {i + 1}: {s['visual'].get('tipo')} -> {res[1] or 'animazione'}")
-        if res[1]:
-            crediti.append(res[1])
-        segs.append({"path": res[0], "duration": dur, "clip_len": dur + 0.1})
+        visuals = s.get("visuals") or [s["visual"]]
+        part = dur / len(visuals)  # più visual per scena: si dividono il tempo
+        for j, v in enumerate(visuals):
+            p = out / f"anim_{i:02d}_{j}.mp4"
+            res = animate.make(v, p, part + 0.1, seed=i * 10 + j)
+            if not res:
+                res = animate.make({"tipo": "titolo", "righe": [s["testo"].split()[0].upper()]}, p, part + 0.1, seed=i)
+            print(f"Scena {i + 1}.{j + 1}: {v.get('tipo')} -> {res[1] or 'animazione'}")
+            if res[1]:
+                crediti.append(res[1])
+            segs.append({"path": res[0], "duration": part, "clip_len": part + 0.1})
 
     video = render.render(cfg, segs, voice, ass, out)
     sheet = preview.build(video, timed, out.name)
