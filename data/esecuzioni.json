@@ -474,5 +474,101 @@
    "chiamate": 7,
    "costo_usd": 0.992
   }
+ },
+ {
+  "inizio": "2026-12-12T21:42:58.853041+00:00",
+  "argomento": "Gli antichi Romani usavano l'urina per sbiancare i denti, e Vespasiano la tassava",
+  "formato": "mito da sfatare",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 328.6,
+   "voce": 8.5,
+   "sottotitoli": 19.0,
+   "clip": 133.6,
+   "montaggio": 83.9,
+   "controllo qualità": 5.0,
+   "upload": 2.3
+  },
+  "esito": "caricato",
+  "titolo": "Pipì sui denti? I Romani ridevano… ma la tassavano",
+  "descrizione": "I denti lavati con la pipì? Roba da Celtiberi, presa in giro dal poeta Catullo. Ma a Roma la pipì valeva oro, e l'imperatore Vespasiano ci mise sopra una tassa. #storia #antichiromani #shorts",
+  "tag": [
+   "antica roma",
+   "vespasiano",
+   "pecunia non olet",
+   "tassa sull'urina",
+   "catullo",
+   "celtiberi",
+   "curiosità storiche",
+   "storia romana",
+   "tito",
+   "vespasiani",
+   "lavandai romani",
+   "storia"
+  ],
+  "testo": "Denti lavati con la pipì? I Romani ne ridevano... ma la tassavano. Lo facevano i Celtiberi, in Spagna. E il poeta Catullo li deride. Il bersaglio è Egnazio: più i suoi denti brillano, più pipì ha bevuto. Ma a Roma la pipì vale oro: i lavandai ci sbiancano le stoffe. Così, nel 70 circa, l'imperatore Vespasiano la tassa. Il figlio Tito protesta: che schifo! Vespasiano gli mette sotto il naso una moneta. «Puzza?» «No.» «Eppure viene dall'urina.» I Romani ridevano dei denti lavati con la pipì. Ma la pipì ha reso immortale Vespasiano: gli orinatoi si chiamano vespasiani. Seguimi per una curiosità al giorno.",
+  "ricerche_clip": [
+   "roman marble bust",
+   "stone fortress ruins",
+   "parchment scroll candle",
+   "washing cloth water",
+   "roman marble statue",
+   "ancient silver coins",
+   "cast iron urinal"
+  ],
+  "correzioni_fatti": [
+   "Frase 1: 'ma la tassavano' crea ambiguità: sembra che tassassero il lavaggio dei denti, non l'urina in sé; il collegamento si chiarisce solo più avanti.",
+   "Frase 2: 'Celtiberi, in Spagna' va bene, ma non si dice che Catullo ne parla di seconda mano; non è un errore, però 'lo facevano' presentato come fatto certo si regge solo su fonti letterarie (si potrebbe citare Diodoro per rafforzarlo).",
+   "Frase 3: chi è Egnazio? Uno spettatore che non conosce l'argomento non capisce che è un celtibero a Roma; il passaggio da 'i Celtiberi' a 'Egnazio' è brusco. Manca il dettaglio forte del sorriso continuo, anche ai funerali, che renderebbe la battuta comprensibile.",
+   "Frase 4: 'vale oro' è un'iperbole accettabile, ma il salto da Catullo (I sec. a.C.) a Vespasiano (I sec. d.C.) avviene senza alcun segnale temporale: sembrano contemporanei.",
+   "Frase 5: 'nel 70 circa' senza 'dopo Cristo' è ambiguo all'ascolto. 'Tito protesta: che schifo!' è una drammatizzazione non presente nei fatti: Svetonio dice che Tito lo rimproverava, non cita quelle parole.",
+   "Frase 6: dialogo ricostruito liberamente ('Puzza?' 'No.'): fedele nella sostanza a Svetonio, ma 'Eppure viene dall'urina' andrebbe segnalato come la celebre frase latina; buona la resa, ma all'ascolto non è chiaro chi parla.",
+   "Frase 7: 'gli orinatoi si chiamano vespasiani' omette che è un calco dal francese 'vespasienne'; 'reso immortale' è un'esagerazione. Il finale ripete l'aggancio in modo circolare ma il filo celtiberi→Roma resta debole: sono due storie (denti dei Celtiberi e tassa di Vespasiano) cucite insieme, non una sola.",
+   "Struttura: la parte su Catullo occupa metà del video e poi sparisce; la storia vera e più forte è quella di Vespasiano. Il contrasto 'ne ridevano ma la tassavano' regge, ma non è un unico racconto."
+  ],
+  "durata_video_s": 51.8,
+  "tema": "pergamena",
+  "numero_clip": 14,
+  "tipi_visual": [
+   "titolo",
+   "dipinto",
+   "mappa_immagine",
+   "dipinto",
+   "telegramma",
+   "dipinto",
+   "mappa_immagine",
+   "video",
+   "corona",
+   "dipinto",
+   "video",
+   "titolo",
+   "dipinto",
+   "contatore"
+  ],
+  "anteprima": "data/anteprime/20261212-2142-gli-antichi-romani-usavano-l-urina-per-sbiancare-i.jpg",
+  "qualita": {
+   "problemi": [
+    "Copione sotto la soglia: voto 7/10"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 7,
+   "volume_lufs": -15.6,
+   "durata_s": 51.8,
+   "parole_al_secondo": 2.01,
+   "voto_copione": 7,
+   "voto_qualita": 90
+  },
+  "video_id": "-PIVrEC0TQU",
+  "pubblicazione": "subito",
+  "durata_totale_s": 587.4,
+  "claude": {
+   "input": 108505,
+   "output": 37048,
+   "ricerche_web": 6,
+   "chiamate": 7,
+   "costo_usd": 1.235
+  }
  }
 ]

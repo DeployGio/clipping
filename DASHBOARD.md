@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 12/12/2026 21:50_
+_Aggiornata: 12/12/2026 22:52_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 12/12/2026 21:50_
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
 | Video al giorno | 3 — orari: 12:30, 18:30, 21:00 |
 | Voce | edge (21m00Tcm4TlvDq8ikWAM) |
-| Argomenti in coda | 23 |
+| Argomenti in coda | 22 |
 
 ## Connessioni
 
@@ -24,15 +24,15 @@ _Aggiornata: 12/12/2026 21:50_
 
 ## 💰 Spesa Claude di 12/2026
 
-🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ **6%**
+🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ **7%**
 
 | | |
 |---|---|
-| Speso questo mese | **6.04 $** (video 6.04 $ + analisi 0.00 $) |
-| Rimane dei 100 $ | **93.96 $** |
-| Costo medio per video | 1.01 $ |
-| Previsione a fine mese | 64.74 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~93 |
+| Speso questo mese | **7.27 $** (video 7.27 $ + analisi 0.00 $) |
+| Rimane dei 100 $ | **92.73 $** |
+| Costo medio per video | 1.04 $ |
+| Previsione a fine mese | 67.84 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~89 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -40,21 +40,22 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | | |
 |---|---|
-| Video caricati | 2 |
-| Esecuzioni totali | 6 (errori: 0, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 6.7 min |
-| Costo Claude stimato | 6.04 $ totali — 1.01 $ a video |
+| Video caricati | 3 |
+| Esecuzioni totali | 7 (errori: 0, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 7.1 min |
+| Costo Claude stimato | 7.27 $ totali — 1.04 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 192 | 9 | 19 | 35 | 140 | 2 |
+| 212 | 9 | 19 | 49 | 132 | 2 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 12/12 22:42 | Pipì sui denti? I Romani ridevano… ma la tassavano | mito da sfatare | 51.8 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/-PIVrEC0TQU) |
 | 12/12 21:42 | La pipì a Roma si vendeva, e Vespasiano la tassava | mito da sfatare | 51.3 s | generato (non caricato) | — | — |
 | 12/12 21:29 | Cento unicorni d'oro in tasca a un inglese | fatto singolo | 52.2 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/So3tevIDiSc) |
 | 12/12 20:43 | Oxford faceva lezione prima che nascesse Tenochtitlan | confronto di scale | 64.1 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/yPp9jTOFziU) |
@@ -64,52 +65,50 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 ## Dettaglio dell'ultimo video
 
-**La pipì a Roma si vendeva, e Vespasiano la tassava**
+**Pipì sui denti? I Romani ridevano… ma la tassavano**
 
 - Argomento: Gli antichi Romani usavano l'urina per sbiancare i denti, e Vespasiano la tassava
 - Voce: edge · Clip: pixabay (14 clip)
-- Tempi: copione 310.7s, voce 7.4s, sottotitoli 14.2s, clip 60.1s, montaggio 64.8s, controllo qualità 4.2s
-- Claude: 7 chiamate, 4 ricerche web, ~0.99 $
+- Tempi: copione 328.6s, voce 8.5s, sottotitoli 19.0s, clip 133.6s, montaggio 83.9s, controllo qualità 5.0s, upload 2.3s
+- Claude: 7 chiamate, 6 ricerche web, ~1.24 $
 
-### 🩺 Controllo qualità automatico: **85/100**
+### 🩺 Controllo qualità automatico: **90/100**
 
-- Coerenza immagini: 86/100 (per scena: )
-- Voto copione: 7/10 · Durata 51.3s · 1.91 parole/s · Volume -15.6 LUFS
+- Coerenza immagini: 100/100 (per scena: )
+- Voto copione: 7/10 · Durata 51.8s · 2.01 parole/s · Volume -15.6 LUFS
 
-- ⚠️ Immagine d'epoca non trovata per 'Pompeii fullers fresco' (usata una scritta)
-- ⚠️ Immagine d'epoca non trovata per 'Vespasian denarius coin' (usata una scritta)
 - ⚠️ Copione sotto la soglia: voto 7/10
 
-![Anteprima scene](data/anteprime/20261212-2042-gli-antichi-romani-usavano-l-urina-per-sbiancare-i.jpg)
+![Anteprima scene](data/anteprime/20261212-2142-gli-antichi-romani-usavano-l-urina-per-sbiancare-i.jpg)
 
 <details><summary>📝 Copione</summary>
 
-A Roma la pipì si vende... e l'imperatore la tassa. Intorno al 70 dopo Cristo, per strada ci sono vasi... per fare pipì. Pieni, vanno alle lavanderie. Lì i vestiti si pestano coi piedi... nell'urina. L'urina invecchiata fa ammoniaca, che scioglie il grasso. E le lavanderie la pagano. Vespasiano, l'imperatore, deve risanare le casse. Rimette una vecchia tassa sull'urina dei bagni pubblici. Il figlio Tito protesta. Vespasiano gli avvicina una moneta al naso: puzza? Tito nega. E lui: eppure viene dall'urina! Ecco il detto: il denaro non puzza... nemmeno quello della pipì. Seguimi per una curiosità al giorno.
+Denti lavati con la pipì? I Romani ne ridevano... ma la tassavano. Lo facevano i Celtiberi, in Spagna. E il poeta Catullo li deride. Il bersaglio è Egnazio: più i suoi denti brillano, più pipì ha bevuto. Ma a Roma la pipì vale oro: i lavandai ci sbiancano le stoffe. Così, nel 70 circa, l'imperatore Vespasiano la tassa. Il figlio Tito protesta: che schifo! Vespasiano gli mette sotto il naso una moneta. «Puzza?» «No.» «Eppure viene dall'urina.» I Romani ridevano dei denti lavati con la pipì. Ma la pipì ha reso immortale Vespasiano: gli orinatoi si chiamano vespasiani. Seguimi per una curiosità al giorno.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
 1. roman marble bust
-2. clay amphora
-3. stone basins ruins
-4. old washing tub
-5. ancient stone latrine
-6. ancient silver coin
-7. ancient coins pile
+2. stone fortress ruins
+3. parchment scroll candle
+4. washing cloth water
+5. roman marble statue
+6. ancient silver coins
+7. cast iron urinal
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Frase 1: aggancio buono ma 'si vende' viene giustificato solo alla frase 4; al primo ascolto è chiaro, ok.
-- Frase 2: 'Intorno al 70 dopo Cristo' è messo sui vasi per strada, mentre il fatto datato è la tassa di Vespasiano; la data è collocata nel punto sbagliato.
-- Frase 3: 'Pieni, vanno alle lavanderie' è sintatticamente secco, non si capisce subito che il soggetto sono i vasi; meglio 'Quando sono pieni, li portano alle lavanderie'.
-- Frase 4: 'E le lavanderie la pagano' non compare nei fatti verificati (si parla di vasi portati in lavanderia e di tassa, non di un pagamento dei lavandai); affermazione aggiunta.
-- Frase 5: la tassa riguardava l'urina dei bagni pubblici, ma il copione ha parlato finora di vasi in strada; il collegamento tra vasi e bagni pubblici non è spiegato e crea confusione su cosa venga tassato e chi paghi.
-- Frase 6: 'Tito nega' è un dettaglio drammatizzato; la battuta 'eppure viene dall'urina' è fedele ad 'Atqui e lotio est', ma il fatto stesso segnala che il testo è da verificare.
-- Frase 7: 'Ecco il detto' suggerisce che Vespasiano abbia detto 'pecunia non olet', mentre la formula è successiva; serve precisare 'da qui nasce il detto'. La chiusa 'nemmeno quello della pipì' è ridondante; la CTA generica spezza il finale.
-- Filo logico: unica storia, scorre, ma l'ordine (lavanderie prima, tassa dopo) rende l'aggancio 'l'imperatore la tassa' lento a ripagarsi.
+- Frase 1: 'ma la tassavano' crea ambiguità: sembra che tassassero il lavaggio dei denti, non l'urina in sé; il collegamento si chiarisce solo più avanti.
+- Frase 2: 'Celtiberi, in Spagna' va bene, ma non si dice che Catullo ne parla di seconda mano; non è un errore, però 'lo facevano' presentato come fatto certo si regge solo su fonti letterarie (si potrebbe citare Diodoro per rafforzarlo).
+- Frase 3: chi è Egnazio? Uno spettatore che non conosce l'argomento non capisce che è un celtibero a Roma; il passaggio da 'i Celtiberi' a 'Egnazio' è brusco. Manca il dettaglio forte del sorriso continuo, anche ai funerali, che renderebbe la battuta comprensibile.
+- Frase 4: 'vale oro' è un'iperbole accettabile, ma il salto da Catullo (I sec. a.C.) a Vespasiano (I sec. d.C.) avviene senza alcun segnale temporale: sembrano contemporanei.
+- Frase 5: 'nel 70 circa' senza 'dopo Cristo' è ambiguo all'ascolto. 'Tito protesta: che schifo!' è una drammatizzazione non presente nei fatti: Svetonio dice che Tito lo rimproverava, non cita quelle parole.
+- Frase 6: dialogo ricostruito liberamente ('Puzza?' 'No.'): fedele nella sostanza a Svetonio, ma 'Eppure viene dall'urina' andrebbe segnalato come la celebre frase latina; buona la resa, ma all'ascolto non è chiaro chi parla.
+- Frase 7: 'gli orinatoi si chiamano vespasiani' omette che è un calco dal francese 'vespasienne'; 'reso immortale' è un'esagerazione. Il finale ripete l'aggancio in modo circolare ma il filo celtiberi→Roma resta debole: sono due storie (denti dei Celtiberi e tassa di Vespasiano) cucite insieme, non una sola.
+- Struttura: la parte su Catullo occupa metà del video e poi sparisce; la storia vera e più forte è quella di Vespasiano. Il contrasto 'ne ridevano ma la tassavano' regge, ma non è un unico racconto.
 
 </details>
 
@@ -144,16 +143,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. Gli antichi Romani usavano l'urina per sbiancare i denti, e Vespasiano la tassava _( mito da sfatare )_
-2. La guerra più breve della storia: Gran Bretagna contro Zanzibar nel 1896, durata 38 minuti _( fatto singolo )_
-3. Nel 1952 Einstein rifiutò la presidenza di Israele _( storia di una scoperta )_
-4. Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo _( mito da sfatare )_
-5. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
-6. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
-7. Nell'antica Roma l'urina si comprava e si tassava _( fatto singolo )_
-8. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
-9. Napoleone non era basso _( mito da sfatare )_
-10. L'Università di Oxford è più antica dell'Impero azteco _( confronto di scale )_
+1. La guerra più breve della storia: Gran Bretagna contro Zanzibar nel 1896, durata 38 minuti _( fatto singolo )_
+2. Nel 1952 Einstein rifiutò la presidenza di Israele _( storia di una scoperta )_
+3. Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo _( mito da sfatare )_
+4. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
+5. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
+6. Nell'antica Roma l'urina si comprava e si tassava _( fatto singolo )_
+7. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
+8. Napoleone non era basso _( mito da sfatare )_
+9. L'Università di Oxford è più antica dell'Impero azteco _( confronto di scale )_
+10. La Grande Guerra degli Emù: l'Australia del 1932 perde contro gli uccelli _( fatto singolo )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
