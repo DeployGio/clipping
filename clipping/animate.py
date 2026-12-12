@@ -127,7 +127,7 @@ def clock(path: Path, dur: float, da: str = "09:00", a: str = "09:40", titolo: s
     bg = _grain_bg(3)
     digital = _font(140)
     tfont = _font(88)
-    cx, cy, R = W // 2, 860, 330
+    cx, cy, R = W // 2, 800, 300
     w = _Writer(path)
     n = int(dur * FPS)
     for f in range(n):
@@ -136,7 +136,7 @@ def clock(path: Path, dur: float, da: str = "09:00", a: str = "09:40", titolo: s
         img = bg.copy()
         d = ImageDraw.Draw(img)
         if titolo:
-            _text_center(d, 250, titolo, tfont, GOLD, _ease(f / 12))
+            _text_center(d, 120, titolo, tfont, GOLD, _ease(f / 12))
         d.ellipse((cx - R, cy - R, cx + R, cy + R), fill=(236, 224, 196), outline=GOLD, width=14)
         # spicchio rosso del tempo trascorso
         a0 = (start % 60) * 6 - 90
@@ -156,7 +156,7 @@ def clock(path: Path, dur: float, da: str = "09:00", a: str = "09:40", titolo: s
         d.line((cx, cy, cx + R * 0.8 * math.cos(mm), cy + R * 0.8 * math.sin(mm)), fill=(30, 22, 16), width=12)
         d.ellipse((cx - 22, cy - 22, cx + 22, cy + 22), fill=RED)
         hm = int(round(mins))
-        _text_center(d, cy + R + 60, f"{hm // 60:02d}:{hm % 60:02d}", digital, INK, stroke=4)
+        _text_center(d, cy - R - 190, f"{hm // 60:02d}:{hm % 60:02d}", digital, INK, stroke=4)
         w.add(img)
     w.close()
     return path
@@ -229,8 +229,16 @@ def map_zoom(path: Path, dur: float, lon: float, lat: float, etichetta: str,
 
 # ------------------------------------------------------------------ dipinti / foto d'epoca
 
-def commons_image(query: str) -> tuple[Image.Image, str] | None:
-    """Cerca su Wikimedia Commons un'immagine (dipinto, foto d'epoca) libera da diritti."""
+def _year(meta: dict) -> int | None:
+    import re
+    raw = (meta.get("DateTimeOriginal", {}) or {}).get("value", "")
+    m = re.search(r"\b(1[0-9]{3})\b", re.sub(r"<[^>]+>", "", raw))
+    return int(m.group(1)) if m else None
+
+
+def commons_image(query: str, max_year: int = 1950) -> tuple[Image.Image, str] | None:
+    """Cerca su Wikimedia Commons un'immagine D'EPOCA (dipinto, incisione, foto storica):
+    scarta le foto moderne guardando la data dell'opera."""
     try:
         r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params={
             "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
@@ -241,6 +249,9 @@ def commons_image(query: str) -> tuple[Image.Image, str] | None:
         for pg in pages:
             ii = (pg.get("imageinfo") or [{}])[0]
             if ii.get("mime") not in ("image/jpeg", "image/png") or ii.get("width", 0) < 700:
+                continue
+            y = _year(ii.get("extmetadata", {}))
+            if y is None or y > max_year:
                 continue
             lic = (ii.get("extmetadata", {}).get("LicenseShortName", {}) or {}).get("value", "")
             img = requests.get(ii.get("thumburl") or ii["url"], headers=UA, timeout=60)
