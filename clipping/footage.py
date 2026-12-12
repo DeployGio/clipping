@@ -128,11 +128,12 @@ def _choose_free(visual_en: str, cands: list[dict]) -> list[int]:
                 pass
         if not imgs:
             return list(range(len(cands)))
-        texts = [visual_en, f"cinematic historical footage: {visual_en}", "text, logo, watermark, modern office"]
+        texts = [visual_en, f"cinematic historical footage: {visual_en}", "text, logo, watermark, modern office",
+                 "modern city, cars, amusement park, neon lights, people in modern clothes"]
         with torch.no_grad():
             inp = proc(text=texts, images=imgs, return_tensors="pt", padding=True, truncation=True)
             sim = model(**inp).logits_per_image  # [immagini, testi]
-        score = sim[:, 0] + sim[:, 1] - 0.5 * sim[:, 2]
+        score = sim[:, 0] + sim[:, 1] - 0.5 * sim[:, 2] - 0.5 * sim[:, 3]
         ranked = [idx[k] for k in score.argsort(descending=True).tolist()]
         return ranked + [i for i in range(len(cands)) if i not in ranked]
     except Exception as e:

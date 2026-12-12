@@ -55,6 +55,8 @@ Regole d'oro:
 - Ogni frase segue logicamente la precedente (causa -> effetto, prima -> dopo).
 - Frasi corte (max 15 parole), parole semplici, niente subordinate annidate.
 - Dai sempre il contesto prima del dettaglio: chi era, quando, dove.
+- Al massimo 2 date in tutto il video, scritte in cifre (es. 1209): troppe date confondono.
+- Ogni causa va spiegata: se succede qualcosa, di' subito perché (chi, per quale motivo).
 - Non smentire miti a metà: racconta direttamente la versione vera, in modo sorprendente.
 - Mai nominare il canale, chi ha proposto l'idea o persone dietro le quinte.
 
@@ -116,6 +118,8 @@ Poi il copione, in questa struttura:
 - "ricerca_video": 2-3 parole IN INGLESE, un SOGGETTO CONCRETO e fotografabile che esiste in
   video stock (es. "honey jar", "pyramids desert", "old sailing ship", "candle dark room",
   "ancient ruins"). Mai persone famose, mai concetti astratti, mai date.
+  Mai nomi di città o luoghi famosi da soli (danno riprese moderne): descrivi invece
+  come appariva all'epoca ("medieval stone college", "gothic church interior").
   "ricerche_alternative": 2 query più generiche ma coerenti con l'atmosfera (riserva).
 - Titolo: max 60 caratteri, specifico, senza #. Descrizione: 2-3 frasi + 3 hashtag (incluso #shorts). Tag: 8-12.
 
@@ -143,6 +147,10 @@ Elenca i problemi concreti (frase per frase). Voto 8+ solo se lo pubblicheresti 
                         prompt, REVIEW_SCHEMA, effort="low")
 
 
+def _limit(cfg: dict) -> int:
+    return int(cfg["video"]["durata_secondi"][1] * _wps(cfg["canale"]["lingua"]))
+
+
 def generate(cfg: dict, item: dict) -> dict:
     facts = research(cfg, item) if cfg["copione"]["controllo_fatti"] else {"fatti": []}
     if facts and facts.get("usabile") is False:
@@ -151,6 +159,11 @@ def generate(cfg: dict, item: dict) -> dict:
     for _ in range(cfg["copione"]["max_tentativi"]):
         script = write(cfg, item, facts, feedback)
         rev = review(cfg, script, facts)
+        n = sum(len(sc["testo"].split()) for sc in script["scene"])
+        if n > _limit(cfg):  # troppo lungo: il video supererebbe la durata massima
+            rev["voto"] = min(rev.get("voto", 0), 6)
+            rev.setdefault("problemi", []).insert(
+                0, f"TROPPO LUNGO: {n} parole, il massimo è {_limit(cfg)}. Taglia le parti che non servono alla storia.")
         script["voto_revisione"] = rev.get("voto", 0)
         script["problemi_corretti"] = rev.get("problemi", [])
         if best is None or script["voto_revisione"] > best["voto_revisione"]:
