@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: "3.11"
           cache: pip
-      - run: pip install anthropic pyyaml requests google-api-python-client google-auth
+      - run: pip install anthropic pyyaml requests google-api-python-client google-auth cryptography
       - name: Aggiorna le regole dalle statistiche
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

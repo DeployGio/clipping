@@ -1,0 +1,36 @@
+name: Collega YouTube
+
+on:
+  workflow_dispatch:
+    inputs:
+      codice:
+        description: "Incolla qui l'indirizzo copiato dalla barra (localhost:8080/?code=...) oppure solo il codice"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  collega:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests cryptography
+      - name: Scambia il codice
+        env:
+          AUTH_CODE: ${{ inputs.codice }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+        run: |
+          echo "::add-mask::$AUTH_CODE"
+          python scripts/scambia_codice.py
+      - name: Salva
+        run: |
+          git config user.name "clipping-bot"
+          git config user.email "clipping-bot@users.noreply.github.com"
+          git add data/yt_token.enc
+          git commit -m "Collega YouTube (token cifrato)"
+          git push

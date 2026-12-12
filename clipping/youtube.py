@@ -9,7 +9,7 @@ from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
-from .config import env
+from .config import DATA, env
 
 SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
@@ -18,10 +18,22 @@ SCOPES = [
 ]
 
 
+def _refresh_token() -> str:
+    """Dal secret YT_REFRESH_TOKEN, oppure dal file cifrato creato da "Collega YouTube"."""
+    token = env("YT_REFRESH_TOKEN", required=False)
+    if token:
+        return token
+    enc = DATA / "yt_token.enc"
+    if not enc.exists():
+        raise RuntimeError("YouTube non collegato: esegui il workflow 'Collega YouTube'")
+    from .secure import decrypt
+    return decrypt(enc.read_text(), env("YT_CLIENT_SECRET"))
+
+
 def credentials() -> Credentials:
     return Credentials(
         token=None,
-        refresh_token=env("YT_REFRESH_TOKEN"),
+        refresh_token=_refresh_token(),
         client_id=env("YT_CLIENT_ID"),
         client_secret=env("YT_CLIENT_SECRET"),
         token_uri="https://oauth2.googleapis.com/token",
