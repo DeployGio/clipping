@@ -11,7 +11,7 @@ attivo: true
 solo_test: false
 
 canale:
-  nicchia: "curiosità di scienza e spazio"
+  nicchia: "curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche)"
   lingua: "it"                 # lingua dei copioni e della voce (it / en)
   pubblico: "adulti curiosi, 18-45 anni"
   tono: "meravigliato ma preciso, ritmo veloce, frasi brevi, niente clickbait falso"
@@ -24,8 +24,8 @@ video:
   orari_pubblicazione: ["18:30", "12:30", "21:00"]
   fuso_orario: "Europe/Rome"
   privacy: "public"            # public / unlisted / private
-  categoria_youtube: 28        # 28 = Scienza e tecnologia, 27 = Istruzione
-  tag_base: ["curiosità", "shorts", "scienza"]
+  categoria_youtube: 27        # 27 = Istruzione, 28 = Scienza e tecnologia
+  tag_base: ["curiosità", "shorts", "storia"]
   contenuto_sintetico: false   # dichiarazione "contenuti alterati o sintetici"
 
 copione:
