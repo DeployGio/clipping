@@ -1,0 +1,82 @@
+name: Video giornaliero
+
+on:
+  schedule:
+    - cron: "0 6 * * *"     # ogni giorno alle 06:00 UTC (07:00 / 08:00 in Italia)
+  workflow_dispatch:
+    inputs:
+      no_upload:
+        description: "Solo test: genera senza caricare su YouTube"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: clipping
+  cancel-in-progress: false
+
+jobs:
+  genera:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Interruttore
+        id: switch
+        run: |
+          if grep -Eq '^attivo:\s*true' config.yaml; then echo "on=true" >> "$GITHUB_OUTPUT"; else echo "Interruttore spento"; echo "on=false" >> "$GITHUB_OUTPUT"; fi
+
+      - uses: actions/setup-python@v5
+        if: steps.switch.outputs.on == 'true'
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Dipendenze di sistema
+        if: steps.switch.outputs.on == 'true'
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng
+
+      - name: Dipendenze Python
+        if: steps.switch.outputs.on == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Cache modelli (Kokoro, Whisper)
+        if: steps.switch.outputs.on == 'true'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-models-v1
+
+      - name: Genera e pubblica
+        if: steps.switch.outputs.on == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python -m clipping.main ${{ inputs.no_upload && '--no-upload' || '' }}
+
+      - name: Salva storico e coda
+        if: always() && steps.switch.outputs.on == 'true'
+        run: |
+          git config user.name "clipping-bot"
+          git config user.email "clipping-bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Aggiorna storico e coda argomenti"
+          git push
+
+      - name: Allega i video (7 giorni)
+        if: always() && steps.switch.outputs.on == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ github.run_number }}
+          path: |
+            output/*/video.mp4
+            output/*/copione.json
+          retention-days: 7
+          if-no-files-found: ignore

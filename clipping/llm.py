@@ -1,0 +1,55 @@
+"""Chiamate a Claude, con fallback lato server in caso di rifiuto."""
+from __future__ import annotations
+
+import json
+import re
+
+import anthropic
+
+_client: anthropic.Anthropic | None = None
+
+
+def client() -> anthropic.Anthropic:
+    global _client
+    if _client is None:
+        _client = anthropic.Anthropic()  # legge ANTHROPIC_API_KEY
+    return _client
+
+
+def ask(model: str, system: str, prompt: str, *, schema: dict | None = None,
+        web_search: bool = False, effort: str = "medium", max_tokens: int = 16000) -> str:
+    """Restituisce il testo finale della risposta di Claude."""
+    kwargs: dict = {
+        "model": model,
+        "max_tokens": max_tokens,
+        "system": system,
+        "messages": [{"role": "user", "content": prompt}],
+        "thinking": {"type": "adaptive"},
+        "output_config": {"effort": effort},
+        "betas": ["server-side-fallback-2026-07-01"],
+        "fallbacks": "default",
+    }
+    if schema is not None:
+        kwargs["output_config"]["format"] = {"type": "json_schema", "schema": schema}
+    if web_search:
+        kwargs["tools"] = [{"type": "web_search_20260318", "name": "web_search", "max_uses": 6}]
+
+    with client().beta.messages.stream(**kwargs) as stream:
+        msg = stream.get_final_message()
+
+    if msg.stop_reason == "refusal":
+        raise RuntimeError("Claude ha rifiutato la richiesta")
+    return "".join(b.text for b in msg.content if b.type == "text")
+
+
+def ask_json(model: str, system: str, prompt: str, schema: dict, **kw) -> dict:
+    return json.loads(ask(model, system, prompt, schema=schema, **kw))
+
+
+def extract_json_block(text: str) -> dict:
+    """Estrae l'ultimo blocco ```json ... ``` (usato quando c'è la ricerca web)."""
+    blocks = re.findall(r"```json\s*(\{.*?\})\s*```", text, re.S)
+    if blocks:
+        return json.loads(blocks[-1])
+    start, end = text.find("{"), text.rfind("}")
+    return json.loads(text[start:end + 1])

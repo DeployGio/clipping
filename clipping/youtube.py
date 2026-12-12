@@ -1,0 +1,91 @@
+"""Upload su YouTube (Data API v3) e lettura statistiche (Analytics API)."""
+from __future__ import annotations
+
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from google.oauth2.credentials import Credentials
+from googleapiclient.discovery import build
+from googleapiclient.http import MediaFileUpload
+
+from .config import env
+
+SCOPES = [
+    "https://www.googleapis.com/auth/youtube.upload",
+    "https://www.googleapis.com/auth/youtube.readonly",
+    "https://www.googleapis.com/auth/yt-analytics.readonly",
+]
+
+
+def credentials() -> Credentials:
+    return Credentials(
+        token=None,
+        refresh_token=env("YT_REFRESH_TOKEN"),
+        client_id=env("YT_CLIENT_ID"),
+        client_secret=env("YT_CLIENT_SECRET"),
+        token_uri="https://oauth2.googleapis.com/token",
+        scopes=SCOPES,
+    )
+
+
+def next_publish_time(cfg: dict, slot: int) -> datetime | None:
+    """Prossimo orario libero per lo slot `slot` (0, 1, ...). None = pubblica subito."""
+    v = cfg["video"]
+    tz = ZoneInfo(v["fuso_orario"])
+    hh, mm = map(int, v["orari_pubblicazione"][slot % len(v["orari_pubblicazione"])].split(":"))
+    now = datetime.now(tz)
+    when = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
+    if when < now + timedelta(minutes=20):
+        when += timedelta(days=1)
+    return when
+
+
+def upload(cfg: dict, video: Path, script: dict, publish_at: datetime | None) -> str:
+    v = cfg["video"]
+    tags = list(dict.fromkeys(v["tag_base"] + script.get("tag", [])))[:30]
+    status = {
+        "privacyStatus": v["privacy"],
+        "selfDeclaredMadeForKids": False,
+        "containsSyntheticMedia": bool(v.get("contenuto_sintetico", False)),
+    }
+    if publish_at and v["privacy"] == "public":
+        status["privacyStatus"] = "private"
+        status["publishAt"] = publish_at.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    body = {
+        "snippet": {
+            "title": script["titolo"][:100],
+            "description": script["descrizione"][:4900],
+            "tags": tags,
+            "categoryId": str(v["categoria_youtube"]),
+            "defaultLanguage": cfg["canale"]["lingua"],
+            "defaultAudioLanguage": cfg["canale"]["lingua"],
+        },
+        "status": status,
+    }
+    yt = build("youtube", "v3", credentials=credentials(), cache_discovery=False)
+    req = yt.videos().insert(part="snippet,status", body=body,
+                             media_body=MediaFileUpload(str(video), chunksize=-1, resumable=True,
+                                                        mimetype="video/mp4"))
+    resp = None
+    while resp is None:
+        _, resp = req.next_chunk()
+    return resp["id"]
+
+
+def video_stats(video_ids: list[str], start: str, end: str) -> list[dict]:
+    """Statistiche per video: views, durata media vista, % vista, like, iscritti."""
+    if not video_ids:
+        return []
+    ya = build("youtubeAnalytics", "v2", credentials=credentials(), cache_discovery=False)
+    rows = []
+    for i in range(0, len(video_ids), 200):
+        chunk = video_ids[i:i + 200]
+        r = ya.reports().query(
+            ids="channel==MINE", startDate=start, endDate=end, dimensions="video",
+            metrics="views,averageViewDuration,averageViewPercentage,likes,subscribersGained,shares",
+            filters="video==" + ",".join(chunk), maxResults=200,
+        ).execute()
+        cols = [c["name"] for c in r.get("columnHeaders", [])]
+        rows += [dict(zip(cols, row)) for row in r.get("rows", [])]
+    return rows

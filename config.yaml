@@ -1,0 +1,57 @@
+# ============================================================
+#  CLIPPING - configurazione del canale
+#  Modifica solo questo file per cambiare il comportamento.
+# ============================================================
+
+# INTERRUTTORE GENERALE: metti false per fermare tutto
+# (nessun video generato, nessun upload). Le Actions girano ma escono subito.
+attivo: true
+
+# Se true genera il video ma NON lo carica su YouTube (utile per i test).
+solo_test: false
+
+canale:
+  nicchia: "curiosità di scienza e spazio"
+  lingua: "it"                 # lingua dei copioni e della voce (it / en)
+  pubblico: "adulti curiosi, 18-45 anni"
+  tono: "meravigliato ma preciso, ritmo veloce, frasi brevi, niente clickbait falso"
+  cta_finale: "Seguimi per una curiosità al giorno."
+
+video:
+  durata_secondi: [35, 50]     # durata target del parlato (min, max)
+  video_al_giorno: 1
+  # Orari di pubblicazione (ora italiana). Ne usa i primi `video_al_giorno`.
+  orari_pubblicazione: ["18:30", "12:30", "21:00"]
+  fuso_orario: "Europe/Rome"
+  privacy: "public"            # public / unlisted / private
+  categoria_youtube: 28        # 28 = Scienza e tecnologia, 27 = Istruzione
+  tag_base: ["curiosità", "shorts", "scienza"]
+  contenuto_sintetico: false   # dichiarazione "contenuti alterati o sintetici"
+
+copione:
+  modello: "claude-opus-5-5"
+  controllo_fatti: true        # seconda passata con ricerca web
+  max_tentativi: 3
+
+voce:
+  motore: "kokoro"             # kokoro (gratis) oppure elevenlabs
+  kokoro_voce: "if_sara"       # it: if_sara, im_nicola | en: af_heart, am_michael
+  kokoro_velocita: 1.1
+  elevenlabs_voice_id: "21m00Tcm4TlvDq8ikWAM"
+  elevenlabs_modello: "eleven_multilingual_v2"
+
+montaggio:
+  larghezza: 1080
+  altezza: 1920
+  fps: 30
+  font: "Montserrat ExtraBold"
+  dimensione_font: 92
+  parole_per_riga: 3
+  colore_testo: "&H00FFFFFF"    # formato ASS (BGR): bianco
+  colore_evidenziato: "&H0000E5FF"  # giallo
+  volume_musica: 0.12
+  zoom_lento: true
+
+coda_argomenti:
+  minimo_in_coda: 10           # sotto questa soglia Claude ne genera altri
+  nuovi_per_volta: 20
