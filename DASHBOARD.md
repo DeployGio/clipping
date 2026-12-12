@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 12/12/2026 20:38_
+_Aggiornata: 12/12/2026 20:49_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 12/12/2026 20:38_
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
 | Video al giorno | 1 — orari: 18:30 |
 | Voce | edge (21m00Tcm4TlvDq8ikWAM) |
-| Argomenti in coda | 26 |
+| Argomenti in coda | 25 |
 
 ## Connessioni
 
@@ -24,15 +24,15 @@ _Aggiornata: 12/12/2026 20:38_
 
 ## 💰 Spesa Claude di 12/2026
 
-🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ **3%**
+🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ **4%**
 
 | | |
 |---|---|
-| Speso questo mese | **3.28 $** (video 3.28 $ + analisi 0.00 $) |
-| Rimane dei 100 $ | **96.72 $** |
-| Costo medio per video | 1.09 $ |
-| Previsione a fine mese | 25.41 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~88 |
+| Speso questo mese | **4.09 $** (video 4.09 $ + analisi 0.00 $) |
+| Rimane dei 100 $ | **95.91 $** |
+| Costo medio per video | 1.02 $ |
+| Previsione a fine mese | 24.85 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~93 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -40,63 +40,78 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | | |
 |---|---|
-| Video caricati | 0 |
-| Esecuzioni totali | 3 (errori: 0, scartati dal controllo fatti: 0) |
+| Video caricati | 1 |
+| Esecuzioni totali | 4 (errori: 0, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 6.4 min |
-| Costo Claude stimato | 3.28 $ totali — 1.09 $ a video |
+| Costo Claude stimato | 4.09 $ totali — 1.02 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 126 | 10 | 22 | 20 | 204 | 0 |
+| 142 | 9 | 20 | 25 | 183 | 2 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 12/12 20:43 | Oxford faceva lezione prima che nascesse Tenochtitlan | confronto di scale | 64.1 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/yPp9jTOFziU) |
 | 12/12 20:31 | Oxford è più antica della capitale degli Aztechi | confronto di scale | 67.4 s | generato (non caricato) | — | — |
 | 12/12 20:04 | Miele di tremila anni ancora buono: il perché | fatto singolo | 62.9 s | generato (non caricato) | — | — |
 | 12/12 19:51 | Miele di 3.000 anni ancora commestibile: perché? | fatto singolo | 61.6 s | generato (non caricato) | — | — |
 
 ## Dettaglio dell'ultimo video
 
-**Oxford è più antica della capitale degli Aztechi**
+**Oxford faceva lezione prima che nascesse Tenochtitlan**
 
 - Argomento: L'Università di Oxford insegnava già nel 1096, prima che gli Aztechi fondassero Tenochtitlan nel 1325
 - Voce: edge · Clip: pixabay (14 clip)
-- Tempi: copione 165.4s, voce 8.2s, sottotitoli 26.8s, clip 28.8s, montaggio 226.6s
-- Claude: 7 chiamate, 5 ricerche web, ~0.76 $
+- Tempi: copione 192.7s, voce 8.6s, sottotitoli 12.8s, clip 38.5s, montaggio 119.2s, controllo qualità 10.3s, upload 1.8s
+- Claude: 7 chiamate, 6 ricerche web, ~0.81 $
+
+### 🩺 Controllo qualità automatico: **51/100**
+
+- Coerenza immagini: 24/100 (per scena: 39, 0, 42, 50, 22, 0, 18)
+- Voto copione: 7/10 · Durata 64.1s · 2.01 parole/s · Volume -15.6 LUFS
+
+- ⚠️ Scena 1: immagine poco coerente (39/100) con 'medieval stone college'
+- ⚠️ Scena 2: immagine poco coerente (0/100) con 'eagle on cactus'
+- ⚠️ Scena 5: immagine poco coerente (22/100) con 'medieval street torches'
+- ⚠️ Scena 6: immagine poco coerente (0/100) con 'ancient library books'
+- ⚠️ Scena 7: immagine poco coerente (18/100) con 'gothic spires sunset'
+- ⚠️ Durata 64s fuori dall'obiettivo 35-50s
+- ⚠️ Copione sotto la soglia: voto 7/10
+
+![Anteprima scene](data/anteprime/20261212-1943-l-universit-di-oxford-insegnava-gi-nel-1096-prima-.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Oxford è più antica della capitale degli Aztechi. Di oltre due secoli. Inghilterra, anno millenovantasei. A Oxford qualcuno insegna già. Non è ancora un'università vera... solo maestri e studenti. Ma nel millecentosessantasette, il re Enrico Secondo vieta agli inglesi di studiare a Parigi. Così restano a casa... e Oxford cresce in fretta. Nel milleduecentonove, in città muore una donna. Le autorità cittadine impiccano due o tre studenti. Molti maestri e studenti scappano. Si rifugiano in un'altra città... e lì fondano Cambridge. E dall'altra parte dell'oceano? Gli Aztechi non hanno ancora fondato la loro capitale, Tenochtitlan. Lo faranno, secondo la tradizione, nel milletrecentoventicinque. Centosedici anni dopo. Quando nasce Tenochtitlan, Oxford insegna da oltre due secoli... e ha già fatto nascere Cambridge. Seguimi per una curiosità al giorno.
+Gli Aztechi non avevano ancora una capitale... e Oxford già faceva lezione. Messico, anno 1325, data tradizionale. I Mexica cercano casa. Secondo la leggenda, il loro dio li guida verso un segno: un'aquila su un fico d'India. La trovano su un'isola del lago Texcoco. Lì nasce Tenochtitlan, la capitale degli Aztechi. Ma oltre l'oceano, a Oxford, si fa lezione già dal 1096. Poi il re inglese litiga col suo arcivescovo e vieta Parigi ai suoi studenti. Così Oxford cresce in fretta. E non è tutto. Più tardi la città giustizia due studenti. Alcuni studiosi se ne vanno... e fondano Cambridge. Quindi, quando l'aquila si posa sul cactus, Oxford insegna da oltre duecento anni. Gli Aztechi cercavano casa... e Oxford aveva già una sorella. Seguimi per una curiosità al giorno.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. oxford university
-2. old parchment candle
-3. wax seal document
-4. rope noose
-5. cambridge college
-6. aztec ruins
-7. oxford skyline dusk
+1. medieval stone college
+2. eagle on cactus
+3. misty lake island
+4. medieval manuscript candle
+5. medieval street torches
+6. ancient library books
+7. gothic spires sunset
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Frase 1: 'Oxford è più antica' è un confronto ambiguo: Oxford non ha data di fondazione precisa, quindi va chiarito che si parla dell'insegnamento dal 1096, non dell'università già esistente. Più avanti la frase 2 lo chiarisce, ma l'aggancio resta un po' forzato.
-- Frase 2: 'qualcuno insegna già' è corretto, ma 'non è ancora un'università vera' è un'aggiunta interpretativa. È ragionevole (corporazione solo nel 1231), però non è detta esplicitamente nei fatti.
-- Frase 3: 'vieta agli inglesi' semplifica. Nei fatti il divieto riguarda gli studenti inglesi e manca il motivo, cioè la lite con Thomas Becket: si perde un dettaglio che darebbe sapore alla storia.
-- Frase 4: il nesso causale è vago. 'Muore una donna' e 'impiccano studenti' senza spiegare il legame lascia confuso chi ascolta una volta sola: chi l'ha uccisa? Perché gli studenti?
-- Frase 5: 'molti maestri e studenti' non corrisponde ai fatti, che parlano di 'parte degli studenti'; i maestri sono un'aggiunta. Anche 'si rifugiano in un'altra città' è vago: meglio nominare Cambridge subito.
-- Frase 6: il salto dal 1209 agli Aztechi è brusco. Il calcolo 1325-1209=116 è corretto, ma il confronto passa da 'Oxford fondata' a 'Cambridge fondata' e la logica si sposta. Manca anche la menzione dell'ipotesi 1345, accettabile ma non segnalata.
-- Frase 7: 'oltre due secoli' è corretto (1096-1325=229 anni). Il finale chiude il cerchio, ma la CTA è generica.
-- Troppe date pronunciate per esteso (millenovantasei, millecentosessantasette, milleduecentonove, milletrecentoventicinque): al primo ascolto si fanno fatica a seguire.
-- Il filo logico è doppio (crescita di Oxford e paragone con gli Aztechi): la storia di Cambridge è interessante ma divaga rispetto alla promessa dell'aggancio.
+- Frase 1: 'Gli Aztechi non avevano ancora una capitale' è efficace, ma 'già faceva lezione' resta vago: non dice il dato sorprendente (oltre 200 anni prima). Un numero nell'aggancio renderebbe più forte il gancio.
+- Frase 2: 'il loro dio' senza nome va bene per la chiarezza, ma 'data tradizionale' detta così è un inciso freddo che uno spettatore non capisce al primo ascolto; meglio 'secondo la tradizione, nel 1325'.
+- Frase 4: troppe informazioni compresse: 1096, re inglese, arcivescovo, Parigi. Manca l'anno 1167 e i nomi (Enrico II, Becket); lo spettatore non capisce perché il re vieta Parigi né quando. Inoltre 'si fa lezione già dal 1096' omette che è solo la prima prova di insegnamento e che non c'è una data di fondazione certa: rischio di presentarlo come fatto preciso.
+- Frase 5: 'la città giustizia due studenti' è senza data (1209) e senza motivo; 'giustizia' è un verbo poco comune all'orale. Il salto a Cambridge è interessante ma sembra una divagazione rispetto al confronto Aztechi-Oxford.
+- Frase 6: 'quando l'aquila si posa sul cactus' tratta la leggenda come evento reale; 'oltre duecento anni' è corretto (1096-1325 = 229) ma regge solo sulla data incerta del 1096.
+- Frase 7: il finale 'Oxford aveva già una sorella' è un buon richiamo, ma la sorella (Cambridge) è nata nel 1209, quindi il confronto funziona; tuttavia la chiusa sposta il focus da Oxford-insegnamento a Cambridge, indebolendo il filo unico. La CTA è generica.
+- Filo logico: due storie parallele (fondazione Tenochtitlan e storia di Oxford) più una terza (Cambridge); il ritmo è buono ma l'informazione su Oxford è troppo densa per un primo ascolto.
+- Non ci sono affermazioni chiaramente false, ma manca la cautela 'alcuni indicano il 1345' e 'non c'è una data di fondazione chiara', che non è grave per uno Short.
 
 </details>
 
@@ -125,16 +140,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. L'Università di Oxford insegnava già nel 1096, prima che gli Aztechi fondassero Tenochtitlan nel 1325 _( confronto di scale )_
-2. Nintendo nel 1889 vendeva carte da gioco Hanafuda dipinte a mano _( storia di una scoperta )_
-3. L'animale nazionale della Scozia è l'unicorno, scelto nel XV secolo _( fatto singolo )_
-4. Gli antichi Romani usavano l'urina per sbiancare i denti, e Vespasiano la tassava _( mito da sfatare )_
-5. La guerra più breve della storia: Gran Bretagna contro Zanzibar nel 1896, durata 38 minuti _( fatto singolo )_
-6. Nel 1952 Einstein rifiutò la presidenza di Israele _( storia di una scoperta )_
-7. Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo _( mito da sfatare )_
-8. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
-9. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
-10. Nell'antica Roma l'urina si comprava e si tassava _( fatto singolo )_
+1. Nintendo nel 1889 vendeva carte da gioco Hanafuda dipinte a mano _( storia di una scoperta )_
+2. L'animale nazionale della Scozia è l'unicorno, scelto nel XV secolo _( fatto singolo )_
+3. Gli antichi Romani usavano l'urina per sbiancare i denti, e Vespasiano la tassava _( mito da sfatare )_
+4. La guerra più breve della storia: Gran Bretagna contro Zanzibar nel 1896, durata 38 minuti _( fatto singolo )_
+5. Nel 1952 Einstein rifiutò la presidenza di Israele _( storia di una scoperta )_
+6. Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo _( mito da sfatare )_
+7. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
+8. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
+9. Nell'antica Roma l'urina si comprava e si tassava _( fatto singolo )_
+10. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.

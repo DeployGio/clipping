@@ -185,5 +185,97 @@
    "chiamate": 7,
    "costo_usd": 0.7587
   }
+ },
+ {
+  "inizio": "2026-12-12T19:43:17.824739+00:00",
+  "argomento": "L'Università di Oxford insegnava già nel 1096, prima che gli Aztechi fondassero Tenochtitlan nel 1325",
+  "formato": "confronto di scale",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 192.7,
+   "voce": 8.6,
+   "sottotitoli": 12.8,
+   "clip": 38.5,
+   "montaggio": 119.2,
+   "controllo qualità": 10.3,
+   "upload": 1.8
+  },
+  "esito": "caricato",
+  "titolo": "Oxford faceva lezione prima che nascesse Tenochtitlan",
+  "descrizione": "Nel 1325 i Mexica fondano Tenochtitlan su un'isola del lago Texcoco. In Inghilterra, a Oxford, si insegnava già da più di due secoli, e da una sua crisi era nata perfino Cambridge. #shorts #storia #aztechi",
+  "tag": [
+   "Oxford",
+   "Tenochtitlan",
+   "Aztechi",
+   "Mexica",
+   "Cambridge",
+   "università medievale",
+   "storia",
+   "Medioevo",
+   "curiosità storiche",
+   "lago Texcoco",
+   "Huitzilopochtli",
+   "storia in un minuto"
+  ],
+  "testo": "Gli Aztechi non avevano ancora una capitale... e Oxford già faceva lezione. Messico, anno 1325, data tradizionale. I Mexica cercano casa. Secondo la leggenda, il loro dio li guida verso un segno: un'aquila su un fico d'India. La trovano su un'isola del lago Texcoco. Lì nasce Tenochtitlan, la capitale degli Aztechi. Ma oltre l'oceano, a Oxford, si fa lezione già dal 1096. Poi il re inglese litiga col suo arcivescovo e vieta Parigi ai suoi studenti. Così Oxford cresce in fretta. E non è tutto. Più tardi la città giustizia due studenti. Alcuni studiosi se ne vanno... e fondano Cambridge. Quindi, quando l'aquila si posa sul cactus, Oxford insegna da oltre duecento anni. Gli Aztechi cercavano casa... e Oxford aveva già una sorella. Seguimi per una curiosità al giorno.",
+  "ricerche_clip": [
+   "medieval stone college",
+   "eagle on cactus",
+   "misty lake island",
+   "medieval manuscript candle",
+   "medieval street torches",
+   "ancient library books",
+   "gothic spires sunset"
+  ],
+  "correzioni_fatti": [
+   "Frase 1: 'Gli Aztechi non avevano ancora una capitale' è efficace, ma 'già faceva lezione' resta vago: non dice il dato sorprendente (oltre 200 anni prima). Un numero nell'aggancio renderebbe più forte il gancio.",
+   "Frase 2: 'il loro dio' senza nome va bene per la chiarezza, ma 'data tradizionale' detta così è un inciso freddo che uno spettatore non capisce al primo ascolto; meglio 'secondo la tradizione, nel 1325'.",
+   "Frase 4: troppe informazioni compresse: 1096, re inglese, arcivescovo, Parigi. Manca l'anno 1167 e i nomi (Enrico II, Becket); lo spettatore non capisce perché il re vieta Parigi né quando. Inoltre 'si fa lezione già dal 1096' omette che è solo la prima prova di insegnamento e che non c'è una data di fondazione certa: rischio di presentarlo come fatto preciso.",
+   "Frase 5: 'la città giustizia due studenti' è senza data (1209) e senza motivo; 'giustizia' è un verbo poco comune all'orale. Il salto a Cambridge è interessante ma sembra una divagazione rispetto al confronto Aztechi-Oxford.",
+   "Frase 6: 'quando l'aquila si posa sul cactus' tratta la leggenda come evento reale; 'oltre duecento anni' è corretto (1096-1325 = 229) ma regge solo sulla data incerta del 1096.",
+   "Frase 7: il finale 'Oxford aveva già una sorella' è un buon richiamo, ma la sorella (Cambridge) è nata nel 1209, quindi il confronto funziona; tuttavia la chiusa sposta il focus da Oxford-insegnamento a Cambridge, indebolendo il filo unico. La CTA è generica.",
+   "Filo logico: due storie parallele (fondazione Tenochtitlan e storia di Oxford) più una terza (Cambridge); il ritmo è buono ma l'informazione su Oxford è troppo densa per un primo ascolto.",
+   "Non ci sono affermazioni chiaramente false, ma manca la cautela 'alcuni indicano il 1345' e 'non c'è una data di fondazione chiara', che non è grave per uno Short."
+  ],
+  "durata_video_s": 64.1,
+  "numero_clip": 14,
+  "anteprima": "data/anteprime/20261212-1943-l-universit-di-oxford-insegnava-gi-nel-1096-prima-.jpg",
+  "qualita": {
+   "problemi": [
+    "Scena 1: immagine poco coerente (39/100) con 'medieval stone college'",
+    "Scena 2: immagine poco coerente (0/100) con 'eagle on cactus'",
+    "Scena 5: immagine poco coerente (22/100) con 'medieval street torches'",
+    "Scena 6: immagine poco coerente (0/100) con 'ancient library books'",
+    "Scena 7: immagine poco coerente (18/100) con 'gothic spires sunset'",
+    "Durata 64s fuori dall'obiettivo 35-50s",
+    "Copione sotto la soglia: voto 7/10"
+   ],
+   "coerenza_scene": [
+    39,
+    0,
+    42,
+    50,
+    22,
+    0,
+    18
+   ],
+   "coerenza_media": 24,
+   "volume_lufs": -15.6,
+   "durata_s": 64.1,
+   "parole_al_secondo": 2.01,
+   "voto_copione": 7,
+   "voto_qualita": 51
+  },
+  "video_id": "yPp9jTOFziU",
+  "pubblicazione": "subito",
+  "durata_totale_s": 387.6,
+  "claude": {
+   "input": 81375,
+   "output": 20992,
+   "ricerche_web": 6,
+   "chiamate": 7,
+   "costo_usd": 0.8053
+  }
  }
 ]
