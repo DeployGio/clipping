@@ -71,7 +71,7 @@ di sempre."
 
 
 def _wps(lang: str) -> float:
-    return 2.6 if lang == "it" else 2.7
+    return 2.1 if lang == "it" else 2.3  # misurato: la voce Edge con le pause parla ~2 parole/s
 
 
 def research(cfg: dict, item: dict) -> dict:
