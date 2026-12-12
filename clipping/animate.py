@@ -261,9 +261,25 @@ def _year(meta: dict) -> int | None:
     return int(m.group(1)) if m else None
 
 
-def commons_image(query: str, max_year: int = 1950) -> tuple[Image.Image, str] | None:
+def _clip_score(img: Image.Image, text: str) -> float | None:
+    """Somiglianza immagine-testo con il modello gratuito CLIP (None se non disponibile)."""
+    try:
+        import torch
+        from .footage import clip_model
+        model, proc = clip_model()
+        with torch.no_grad():
+            inp = proc(text=[text], images=[img], return_tensors="pt", padding=True, truncation=True)
+            o = model(**inp)
+            return torch.nn.functional.cosine_similarity(o.image_embeds, o.text_embeds).item()
+    except Exception as e:
+        print(f"CLIP non disponibile: {e}")
+        return None
+
+
+def commons_image(query: str, max_year: int = 1950, check: str = "") -> tuple[Image.Image, str] | None:
     """Cerca su Wikimedia Commons un'immagine D'EPOCA (dipinto, incisione, foto storica):
-    scarta le foto moderne guardando la data dell'opera."""
+    scarta le foto moderne guardando la data dell'opera e, tra i candidati, sceglie con CLIP
+    quello che somiglia di più a ciò che si deve vedere (scarta quelli fuori tema)."""
     try:
         r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params={
             "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
@@ -271,6 +287,7 @@ def commons_image(query: str, max_year: int = 1950) -> tuple[Image.Image, str] |
             "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1600})
         r.raise_for_status()
         pages = sorted(r.json().get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+        cands = []
         for pg in pages:
             ii = (pg.get("imageinfo") or [{}])[0]
             if ii.get("mime") not in ("image/jpeg", "image/png") or ii.get("width", 0) < 700:
@@ -283,7 +300,19 @@ def commons_image(query: str, max_year: int = 1950) -> tuple[Image.Image, str] |
                 continue
             img = requests.get(ii.get("thumburl") or ii["url"], headers=UA, timeout=60)
             img.raise_for_status()
-            return Image.open(io.BytesIO(img.content)).convert("RGB"), f"{pg['title']} ({lic})"
+            cands.append((Image.open(io.BytesIO(img.content)).convert("RGB"), f"{pg['title']} ({lic})"))
+            if len(cands) >= 4:
+                break
+        if not cands:
+            return None
+        text = f"{check or query}, historical image"
+        scored = [(_clip_score(c[0], text), c) for c in cands]
+        if any(sc is not None for sc, _ in scored):
+            scored = [(sc or 0, c) for sc, c in scored]
+            best_sc, best = max(scored, key=lambda x: x[0])
+            print(f"Commons '{query}': migliore {best[1]} (CLIP {best_sc:.3f})")
+            return best if best_sc >= 0.21 else None
+        return cands[0]
     except Exception as e:
         print(f"Wikimedia Commons: ricerca '{query}' fallita: {e}")
     return None
@@ -631,7 +660,7 @@ def make(visual: dict, path: Path, dur: float, seed: int = 0) -> tuple[Path, str
             photo, cred = None, "Mappa: Natural Earth (pubblico dominio)"
             if tipo == "mappa_immagine" and visual.get("cerca"):
                 for q in [visual["cerca"]] + visual.get("alternative", []):
-                    found = commons_image(q)
+                    found = commons_image(q, check=f"{q} {visual.get('didascalia', '')}")
                     if found:
                         photo, cred = found[0], cred + f" · Immagine: Wikimedia Commons, {found[1]}"
                         break
@@ -654,7 +683,7 @@ def make(visual: dict, path: Path, dur: float, seed: int = 0) -> tuple[Path, str
             return route_pro(path, dur, visual["da"], visual["a"]), "Mappa: Natural Earth (pubblico dominio)"
         if tipo == "dipinto":
             for q in [visual["cerca"]] + visual.get("alternative", []):
-                found = commons_image(q)
+                found = commons_image(q, check=f"{q} {visual.get('didascalia', '')}")
                 if found:
                     fn = painting_card if random.Random(seed).random() < 0.45 else painting
                     return fn(path, dur, found[0], visual.get("didascalia", ""), seed), \
