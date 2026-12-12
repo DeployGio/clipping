@@ -250,10 +250,12 @@ def commons_image(query: str, max_year: int = 1950) -> tuple[Image.Image, str] |
             ii = (pg.get("imageinfo") or [{}])[0]
             if ii.get("mime") not in ("image/jpeg", "image/png") or ii.get("width", 0) < 700:
                 continue
-            y = _year(ii.get("extmetadata", {}))
-            if y is None or y > max_year:
-                continue
             lic = (ii.get("extmetadata", {}).get("LicenseShortName", {}) or {}).get("value", "")
+            y = _year(ii.get("extmetadata", {}))
+            # serve un'opera d'epoca: data <= 1950, oppure nessuna data ma pubblico dominio
+            if (y is not None and y > max_year) or (y is None and "public domain" not in lic.lower()
+                                                     and "pd" not in lic.lower()):
+                continue
             img = requests.get(ii.get("thumburl") or ii["url"], headers=UA, timeout=60)
             img.raise_for_status()
             return Image.open(io.BytesIO(img.content)).convert("RGB"), f"{pg['title']} ({lic})"
@@ -624,7 +626,9 @@ def from_script(v: dict) -> dict:
     riserva = {"tipo": "titolo", "righe": (righe or [sotto or "…"])[:2], "sotto": sotto if righe else ""}
     if t == "dipinto":
         q = v.get("cerca", "")
-        alt = [" ".join(q.split()[:3])] if len(q.split()) > 3 else []
+        words = q.split()
+        alt = list(dict.fromkeys(a for a in [" ".join(words[:3]), " ".join(words[:2]), " ".join(words[-2:])]
+                                 if a and a != q))
         return {"tipo": "dipinto", "cerca": q, "alternative": alt, "didascalia": v.get("didascalia", ""),
                 "riserva": riserva}
     if t == "mappa":
@@ -648,6 +652,21 @@ def from_script(v: dict) -> dict:
     return {"tipo": "titolo", "righe": [r.upper() for r in righe[:2]] or [sotto.upper()], "sotto": sotto if righe else ""}
 
 
+def _stock(scene: dict, path: Path, dur: float) -> Path | None:
+    """Clip stock Pixabay per la scena (riserva quando manca un'immagine d'epoca)."""
+    try:
+        from . import footage
+        for q in [scene.get("ricerca_video", "")] + list(scene.get("ricerche_alternative", [])):
+            for v in footage._search("pixabay", q)[:3] if q else []:
+                f = footage._best_file(v)
+                if f and v.get("duration", 0) >= dur:
+                    footage._download(f["link"], path)
+                    return path
+    except Exception as e:
+        print(f"Clip di riserva non trovata: {e}")
+    return None
+
+
 def build_segments(scenes: list[dict], out: Path) -> tuple[list[dict], list[str], list[dict]]:
     """Crea tutte le animazioni del video. Restituisce (segmenti, crediti, problemi)."""
     segs, credits, issues = [], [], []
@@ -662,6 +681,10 @@ def build_segments(scenes: list[dict], out: Path) -> tuple[list[dict], list[str]
             res = make(v, p, part + 0.1, seed=i * 10 + j)
             if v.get("tipo") == "dipinto" and (not res or "Commons" not in res[1]):
                 issues.append({"tipo": "dipinto", "query": v.get("cerca", ""), "scena": s["testo"][:80]})
+            if not res or (v.get("tipo") == "dipinto" and "Commons" not in res[1]):
+                clip = _stock(s, p.with_name(p.stem + "_stock.mp4"), part)  # riserva: clip stock coerente
+                if clip:
+                    res = (clip, "Video: Pixabay")
             if not res:
                 res = make({"tipo": "titolo", "righe": [w.upper() for w in s["testo"].split()[:2]]}, p, part + 0.1, i)
             if res[1]:

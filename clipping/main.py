@@ -8,12 +8,29 @@ import sys
 import traceback
 from datetime import datetime
 
-from .config import OUTPUT, load_config
+from .config import DATA, OUTPUT, load_config
 from . import captions, footage, llm, render, runlog, script, topics, tts
 
 
 def slug(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:50]
+
+
+def _month_spend(cfg: dict) -> float:
+    """Spesa Claude del mese corrente (video + analisi), dai registri in data/."""
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo(cfg["video"]["fuso_orario"])
+    key = datetime.now(tz).strftime("%Y-%m")
+    total = 0.0
+    for name, date_key in (("esecuzioni.json", "inizio"), ("costi_extra.json", "data")):
+        f = DATA / name
+        for r in (json.loads(f.read_text()) if f.exists() else []):
+            try:
+                if datetime.fromisoformat(r[date_key]).astimezone(tz).strftime("%Y-%m") == key:
+                    total += r.get("claude", {}).get("costo_usd", 0) if name == "esecuzioni.json" else r.get("costo_usd", 0)
+            except (KeyError, ValueError):
+                pass
+    return total
 
 
 def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False) -> None:
@@ -119,6 +136,10 @@ def main() -> int:
 
     errors = 0
     for slot in range(n):
+        spent = _month_spend(cfg)
+        if spent + 1.5 > cfg.get("budget", {}).get("mensile_usd", 100):  # 1,5 $ = margine per un video
+            print(f"Budget del mese quasi finito ({spent:.2f} $): niente altri video fino al mese prossimo.")
+            break
         try:
             if args.privato:
                 cfg["video"]["privacy"] = "private"
