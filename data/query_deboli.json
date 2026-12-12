@@ -47,5 +47,17 @@
   "scena": "Nel 1603 il re di Scozia diventa re d'Inghilterra. E nello stemma affianca all'u",
   "coerenza": 0,
   "tipo": "dipinto"
+ },
+ {
+  "query": "Pompeii fullers fresco",
+  "scena": "L'urina invecchiata fa ammoniaca, che scioglie il grasso. E le lavanderie la pag",
+  "coerenza": 0,
+  "tipo": "dipinto"
+ },
+ {
+  "query": "Vespasian denarius coin",
+  "scena": "Ecco il detto: il denaro non puzza... nemmeno quello della pipì. Seguimi per una",
+  "coerenza": 0,
+  "tipo": "dipinto"
  }
 ]

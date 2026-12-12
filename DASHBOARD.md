@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 12/12/2026 21:36_
+_Aggiornata: 12/12/2026 21:50_
 
 ## Stato
 
@@ -8,7 +8,7 @@ _Aggiornata: 12/12/2026 21:36_
 | Interruttore | 🟢 ACCESO |
 | Modalità | 🚀 pubblicazione automatica |
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
-| Video al giorno | 1 — orari: 18:30 |
+| Video al giorno | 3 — orari: 12:30, 18:30, 21:00 |
 | Voce | edge (21m00Tcm4TlvDq8ikWAM) |
 | Argomenti in coda | 23 |
 
@@ -24,15 +24,15 @@ _Aggiornata: 12/12/2026 21:36_
 
 ## 💰 Spesa Claude di 12/2026
 
-🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ **5%**
+🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ **6%**
 
 | | |
 |---|---|
-| Speso questo mese | **5.04 $** (video 5.04 $ + analisi 0.00 $) |
-| Rimane dei 100 $ | **94.96 $** |
+| Speso questo mese | **6.04 $** (video 6.04 $ + analisi 0.00 $) |
+| Rimane dei 100 $ | **93.96 $** |
 | Costo medio per video | 1.01 $ |
-| Previsione a fine mese | 25.57 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~94 |
+| Previsione a fine mese | 64.74 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~93 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -41,20 +41,21 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 2 |
-| Esecuzioni totali | 5 (errori: 0, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 6.5 min |
-| Costo Claude stimato | 5.04 $ totali — 1.01 $ a video |
+| Esecuzioni totali | 6 (errori: 0, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 6.7 min |
+| Costo Claude stimato | 6.04 $ totali — 1.01 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 169 | 9 | 20 | 30 | 155 | 2 |
+| 192 | 9 | 19 | 35 | 140 | 2 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 12/12 21:42 | La pipì a Roma si vendeva, e Vespasiano la tassava | mito da sfatare | 51.3 s | generato (non caricato) | — | — |
 | 12/12 21:29 | Cento unicorni d'oro in tasca a un inglese | fatto singolo | 52.2 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/So3tevIDiSc) |
 | 12/12 20:43 | Oxford faceva lezione prima che nascesse Tenochtitlan | confronto di scale | 64.1 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/yPp9jTOFziU) |
 | 12/12 20:31 | Oxford è più antica della capitale degli Aztechi | confronto di scale | 67.4 s | generato (non caricato) | — | — |
@@ -63,56 +64,52 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 ## Dettaglio dell'ultimo video
 
-**Cento unicorni d'oro in tasca a un inglese**
+**La pipì a Roma si vendeva, e Vespasiano la tassava**
 
-- Argomento: L'animale nazionale della Scozia è l'unicorno, scelto nel XV secolo
-- Voce: edge · Clip: pixabay (16 clip)
-- Tempi: copione 273.6s, voce 6.9s, sottotitoli 18.8s, clip 50.8s, montaggio 42.4s, controllo qualità 3.5s, upload 1.6s
-- Claude: 7 chiamate, 4 ricerche web, ~0.96 $
+- Argomento: Gli antichi Romani usavano l'urina per sbiancare i denti, e Vespasiano la tassava
+- Voce: edge · Clip: pixabay (14 clip)
+- Tempi: copione 310.7s, voce 7.4s, sottotitoli 14.2s, clip 60.1s, montaggio 64.8s, controllo qualità 4.2s
+- Claude: 7 chiamate, 4 ricerche web, ~0.99 $
 
-### 🩺 Controllo qualità automatico: **78/100**
+### 🩺 Controllo qualità automatico: **85/100**
 
-- Coerenza immagini: 75/100 (per scena: )
-- Voto copione: 6/10 · Durata 52.2s · 1.92 parole/s · Volume -15.7 LUFS
+- Coerenza immagini: 86/100 (per scena: )
+- Voto copione: 7/10 · Durata 51.3s · 1.91 parole/s · Volume -15.6 LUFS
 
-- ⚠️ Immagine d'epoca non trovata per 'James III Scotland gold unicorn coin' (usata una scritta)
-- ⚠️ Immagine d'epoca non trovata per 'Royal Arms of Scotland unicorn supporters' (usata una scritta)
-- ⚠️ Immagine d'epoca non trovata per 'lion and unicorn fighting engraving' (usata una scritta)
-- ⚠️ Immagine d'epoca non trovata per 'Royal coat of arms of James I of England 1603' (usata una scritta)
-- ⚠️ Copione sotto la soglia: voto 6/10
+- ⚠️ Immagine d'epoca non trovata per 'Pompeii fullers fresco' (usata una scritta)
+- ⚠️ Immagine d'epoca non trovata per 'Vespasian denarius coin' (usata una scritta)
+- ⚠️ Copione sotto la soglia: voto 7/10
 
-![Anteprima scene](data/anteprime/20261212-2029-l-animale-nazionale-della-scozia-l-unicorno-scelto.jpg)
+![Anteprima scene](data/anteprime/20261212-2042-gli-antichi-romani-usavano-l-urina-per-sbiancare-i.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Un ambasciatore inglese torna a casa con cento unicorni in tasca. Scozia, 1503. La corte regala cento monete d'oro all'ambasciatore Lord Dacre. Si chiamano proprio... unicorni. Le ha coniate re Giacomo Terzo. Sopra, un unicorno con la corona al collo regge lo scudo scozzese. Perché l'unicorno? Nessuno lo sa. Ma diventa l'animale nazionale scozzese. E qui c'è il bello: si credeva che leone e unicorno fossero nemici naturali. Nel 1603 il re di Scozia diventa re d'Inghilterra. E nello stemma affianca all'unicorno il leone inglese. Cento unicorni in tasca: cento nemici del leone inglese. Seguimi per una curiosità al giorno.
+A Roma la pipì si vende... e l'imperatore la tassa. Intorno al 70 dopo Cristo, per strada ci sono vasi... per fare pipì. Pieni, vanno alle lavanderie. Lì i vestiti si pestano coi piedi... nell'urina. L'urina invecchiata fa ammoniaca, che scioglie il grasso. E le lavanderie la pagano. Vespasiano, l'imperatore, deve risanare le casse. Rimette una vecchia tassa sull'urina dei bagni pubblici. Il figlio Tito protesta. Vespasiano gli avvicina una moneta al naso: puzza? Tito nega. E lui: eppure viene dall'urina! Ecco il detto: il denaro non puzza... nemmeno quello della pipì. Seguimi per una curiosità al giorno.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. gold coins pile
-2. scottish castle ruins
-3. ancient gold coin
-4. unicorn stone statue
-5. unicorn stone statue
-6. lion roaring
-7. royal coat of arms
-8. gold coins falling
+1. roman marble bust
+2. clay amphora
+3. stone basins ruins
+4. old washing tub
+5. ancient stone latrine
+6. ancient silver coin
+7. ancient coins pile
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Frase 1: aggancio buono e curioso, ma 'cento unicorni in tasca' è ambiguo finché non si spiega che sono monete; funziona solo se la frase 2 arriva subito.
-- Frase 2: 'La corte regala' va bene, ma non si dice perché gliele regalano: manca un motivo che dia senso alla scena.
-- Frase 3: Giacomo III le ha introdotte circa nel 1484-85; ok, ma nel 1503 regnava Giacomo IV: lo spettatore può pensare che sia stato Giacomo III a regalarle. Ambiguità temporale.
-- Frase 5: 'Perché l'unicorno? Nessuno lo sa' è impreciso: i fatti dicono che fu Giacomo I a sceglierlo, non Giacomo III, e il copione fa credere che la scelta sia legata alla moneta. 'Diventa l'animale nazionale' non è nei fatti come conseguenza della moneta.
-- Frase 6: 'si credeva che leone e unicorno fossero nemici naturali' NON è nei fatti verificati: è l'affermazione su cui regge tutto il finale ed è non verificata.
-- Frase 7: impreciso rispetto ai fatti: il leone inglese SOSTITUÌ uno dei due unicorni, non fu semplicemente affiancato. Inoltre non si è mai detto che lo stemma avesse due unicorni (fatto di Melrose omesso), quindi la sostituzione non si capisce.
-- Frase 7: manca il nome Giacomo VI/I; con tre Giacomo diversi impliciti, al primo ascolto si perde chi è chi.
-- Frase 8: il finale è carino come ritorno all'aggancio, ma si basa sull'affermazione non verificata della frase 6 e la logica è forzata (regalo nel 1503 letto come provocazione, senza fondamento).
-- Il filo logico salta: moneta/regalo → origine dell'unicorno → unione delle corone; sono tre storie cucite, non una.
+- Frase 1: aggancio buono ma 'si vende' viene giustificato solo alla frase 4; al primo ascolto è chiaro, ok.
+- Frase 2: 'Intorno al 70 dopo Cristo' è messo sui vasi per strada, mentre il fatto datato è la tassa di Vespasiano; la data è collocata nel punto sbagliato.
+- Frase 3: 'Pieni, vanno alle lavanderie' è sintatticamente secco, non si capisce subito che il soggetto sono i vasi; meglio 'Quando sono pieni, li portano alle lavanderie'.
+- Frase 4: 'E le lavanderie la pagano' non compare nei fatti verificati (si parla di vasi portati in lavanderia e di tassa, non di un pagamento dei lavandai); affermazione aggiunta.
+- Frase 5: la tassa riguardava l'urina dei bagni pubblici, ma il copione ha parlato finora di vasi in strada; il collegamento tra vasi e bagni pubblici non è spiegato e crea confusione su cosa venga tassato e chi paghi.
+- Frase 6: 'Tito nega' è un dettaglio drammatizzato; la battuta 'eppure viene dall'urina' è fedele ad 'Atqui e lotio est', ma il fatto stesso segnala che il testo è da verificare.
+- Frase 7: 'Ecco il detto' suggerisce che Vespasiano abbia detto 'pecunia non olet', mentre la formula è successiva; serve precisare 'da qui nasce il detto'. La chiusa 'nemmeno quello della pipì' è ridondante; la CTA generica spezza il finale.
+- Filo logico: unica storia, scorre, ma l'ordine (lavanderie prima, tassa dopo) rende l'aggancio 'l'imperatore la tassa' lento a ripagarsi.
 
 </details>
 

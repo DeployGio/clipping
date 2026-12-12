@@ -379,5 +379,100 @@
    "chiamate": 7,
    "costo_usd": 0.9593
   }
+ },
+ {
+  "inizio": "2026-12-12T20:42:44.581402+00:00",
+  "argomento": "Gli antichi Romani usavano l'urina per sbiancare i denti, e Vespasiano la tassava",
+  "formato": "mito da sfatare",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 310.7,
+   "voce": 7.4,
+   "sottotitoli": 14.2,
+   "clip": 60.1,
+   "montaggio": 64.8,
+   "controllo qualità": 4.2
+  },
+  "esito": "generato (non caricato)",
+  "titolo": "La pipì a Roma si vendeva, e Vespasiano la tassava",
+  "descrizione": "Nella Roma antica la pipì era una merce: si raccoglieva per strada e serviva a lavare i vestiti. Vespasiano ci rimise una tassa, e al figlio che protestava fece annusare una moneta. #shorts #storia #antica roma",
+  "tag": [
+   "antica Roma",
+   "Vespasiano",
+   "tassa sull'urina",
+   "pecunia non olet",
+   "Tito",
+   "fullonicae",
+   "Pompei",
+   "storia romana",
+   "curiosità storiche",
+   "imperatori romani",
+   "Svetonio"
+  ],
+  "testo": "A Roma la pipì si vende... e l'imperatore la tassa. Intorno al 70 dopo Cristo, per strada ci sono vasi... per fare pipì. Pieni, vanno alle lavanderie. Lì i vestiti si pestano coi piedi... nell'urina. L'urina invecchiata fa ammoniaca, che scioglie il grasso. E le lavanderie la pagano. Vespasiano, l'imperatore, deve risanare le casse. Rimette una vecchia tassa sull'urina dei bagni pubblici. Il figlio Tito protesta. Vespasiano gli avvicina una moneta al naso: puzza? Tito nega. E lui: eppure viene dall'urina! Ecco il detto: il denaro non puzza... nemmeno quello della pipì. Seguimi per una curiosità al giorno.",
+  "ricerche_clip": [
+   "roman marble bust",
+   "clay amphora",
+   "stone basins ruins",
+   "old washing tub",
+   "ancient stone latrine",
+   "ancient silver coin",
+   "ancient coins pile"
+  ],
+  "correzioni_fatti": [
+   "Frase 1: aggancio buono ma 'si vende' viene giustificato solo alla frase 4; al primo ascolto è chiaro, ok.",
+   "Frase 2: 'Intorno al 70 dopo Cristo' è messo sui vasi per strada, mentre il fatto datato è la tassa di Vespasiano; la data è collocata nel punto sbagliato.",
+   "Frase 3: 'Pieni, vanno alle lavanderie' è sintatticamente secco, non si capisce subito che il soggetto sono i vasi; meglio 'Quando sono pieni, li portano alle lavanderie'.",
+   "Frase 4: 'E le lavanderie la pagano' non compare nei fatti verificati (si parla di vasi portati in lavanderia e di tassa, non di un pagamento dei lavandai); affermazione aggiunta.",
+   "Frase 5: la tassa riguardava l'urina dei bagni pubblici, ma il copione ha parlato finora di vasi in strada; il collegamento tra vasi e bagni pubblici non è spiegato e crea confusione su cosa venga tassato e chi paghi.",
+   "Frase 6: 'Tito nega' è un dettaglio drammatizzato; la battuta 'eppure viene dall'urina' è fedele ad 'Atqui e lotio est', ma il fatto stesso segnala che il testo è da verificare.",
+   "Frase 7: 'Ecco il detto' suggerisce che Vespasiano abbia detto 'pecunia non olet', mentre la formula è successiva; serve precisare 'da qui nasce il detto'. La chiusa 'nemmeno quello della pipì' è ridondante; la CTA generica spezza il finale.",
+   "Filo logico: unica storia, scorre, ma l'ordine (lavanderie prima, tassa dopo) rende l'aggancio 'l'imperatore la tassa' lento a ripagarsi."
+  ],
+  "durata_video_s": 51.3,
+  "numero_clip": 14,
+  "tipi_visual": [
+   "titolo",
+   "dipinto",
+   "mappa",
+   "dipinto",
+   "mappa",
+   "dipinto",
+   "titolo",
+   "dipinto",
+   "corona",
+   "dipinto",
+   "corona",
+   "telegramma",
+   "dipinto",
+   "titolo"
+  ],
+  "anteprima": "data/anteprime/20261212-2042-gli-antichi-romani-usavano-l-urina-per-sbiancare-i.jpg",
+  "qualita": {
+   "problemi": [
+    "Immagine d'epoca non trovata per 'Pompeii fullers fresco' (usata una scritta)",
+    "Immagine d'epoca non trovata per 'Vespasian denarius coin' (usata una scritta)",
+    "Copione sotto la soglia: voto 7/10"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 86,
+   "tipi_diversi": 5,
+   "volume_lufs": -15.6,
+   "durata_s": 51.3,
+   "parole_al_secondo": 1.91,
+   "voto_copione": 7,
+   "voto_qualita": 85
+  },
+  "video_id": null,
+  "pubblicazione": null,
+  "durata_totale_s": 466.6,
+  "claude": {
+   "input": 61376,
+   "output": 35324,
+   "ricerche_web": 4,
+   "chiamate": 7,
+   "costo_usd": 0.992
+  }
  }
 ]
