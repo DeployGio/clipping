@@ -1,0 +1,63 @@
+[
+ {
+  "inizio": "2026-12-12T18:51:16.906864+00:00",
+  "argomento": "Il miele non scade mai: nelle tombe egizie è stato trovato miele di 3.000 anni ancora commestibile",
+  "formato": "fatto singolo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 87.5,
+   "voce": 8.9,
+   "sottotitoli": 26.7,
+   "clip": 17.5,
+   "montaggio": 251.2
+  },
+  "esito": "generato (non caricato)",
+  "titolo": "Miele di 3.000 anni ancora commestibile: perché?",
+  "descrizione": "Nelle tombe egizie sarebbero stati trovati vasi di miele antichissimi, ancora commestibili. Il segreto sta in poca acqua, tanto zucchero, acidità e un enzima aggiunto dalle api. Ecco perché il miele, ben chiuso, praticamente non scade. #shorts #curiosità #antichiegizi",
+  "tag": [
+   "miele",
+   "miele non scade",
+   "antico Egitto",
+   "tombe egizie",
+   "archeologia",
+   "api",
+   "scienza del cibo",
+   "curiosità",
+   "storia",
+   "conservazione alimenti",
+   "acqua ossigenata"
+  ],
+  "testo": "Miele di tremila anni... e si potrebbe ancora mangiare? Gio mi ha fatto una domanda: il miele scade? Ti racconto una storia. Si racconta di miele trovato nelle tombe egizie, ancora commestibile. Ma nessuno ha mai provato di averlo assaggiato! Però il miele dura davvero tantissimo. Il latte fresco, in frigo, una settimana! Primo segreto: nel miele c'è poca acqua. E tantissimo zucchero, che risucchia l'acqua dai batteri. E non è tutto... il miele è anche acido. Un ambiente ostile per quasi ogni microbo. Ma il colpo di genio è delle api. Aggiungono un enzima che, con un po' d'acqua, produce acqua ossigenata. Un disinfettante... fatto da loro! Quindi quel vasetto in dispensa? Tienilo ben chiuso... e potrebbe durare più di te. Seguimi per una curiosità al giorno.",
+  "ricerche_clip": [
+   "honey jar close up",
+   "honey pouring slow motion",
+   "egyptian tomb interior",
+   "milk bottle fridge",
+   "thick honey macro",
+   "honeycomb close up",
+   "bees on honeycomb",
+   "honey jar lid"
+  ],
+  "correzioni_fatti": [
+   "Miele delle tombe egizie 'ancora commestibile dopo 3.000 anni': non verificabile. Nessun assaggio è documentato; le giare di Tutankhamon con la scritta 'miele' erano quasi vuote e i residui non sono stati confermati come miele; il 'miele liquido' della tomba di Yuya e Tuya era olio di ricino. Scene 1 e 3 riformulate come mito, mantenendo l'aggancio.",
+   "Titolo e descrizione presentano il miele delle tombe come commestibile: vanno corretti (es. 'Miele di 3.000 anni ancora commestibile? Mito e scienza').",
+   "'Pochissima acqua' è un po' esagerato (circa 15-18%): cambiato in 'poca acqua'.",
+   "Latte in frigo 'una settimana': vale per il latte fresco aperto, non per quello a lunga conservazione o UHT. Aggiunto 'fresco'.",
+   "Scena 4: 'Ma come è possibile?' non funziona più dopo aver chiarito che è un mito. Riformulata.",
+   "Durata del miele: corretta se resta ben chiuso (assorbe umidità e può fermentare); col tempo può cristallizzare o perdere aroma. 'Ben chiuso' va mantenuto."
+  ],
+  "durata_video_s": 61.6,
+  "numero_clip": 15,
+  "video_id": null,
+  "pubblicazione": null,
+  "durata_totale_s": 391.8,
+  "claude": {
+   "input": 226101,
+   "output": 9006,
+   "ricerche_web": 4,
+   "chiamate": 10,
+   "costo_usd": 1.1245
+  }
+ }
+]
