@@ -613,3 +613,61 @@ def make(visual: dict, path: Path, dur: float, seed: int = 0) -> tuple[Path, str
     except Exception as e:
         print(f"Visual '{tipo}' non riuscito: {e}")
     return None
+
+
+# ------------------------------------------------------------------ dal copione
+
+def from_script(v: dict) -> dict:
+    """Converte un visual scritto da Claude (schema fisso) nel formato di make()."""
+    t, righe, sotto = v.get("tipo"), [r for r in v.get("righe", []) if r], v.get("sotto", "")
+    l1, l2 = v.get("luogo1") or {}, v.get("luogo2") or {}
+    riserva = {"tipo": "titolo", "righe": (righe or [sotto or "…"])[:2], "sotto": sotto if righe else ""}
+    if t == "dipinto":
+        q = v.get("cerca", "")
+        alt = [" ".join(q.split()[:3])] if len(q.split()) > 3 else []
+        return {"tipo": "dipinto", "cerca": q, "alternative": alt, "didascalia": v.get("didascalia", ""),
+                "riserva": riserva}
+    if t == "mappa":
+        return {"tipo": "mappa", "lon": l1.get("lon", 0), "lat": l1.get("lat", 0), "etichetta": l1.get("nome", "")}
+    if t == "rotta":
+        return {"tipo": "rotta", "da": {"lon": l1.get("lon", 0), "lat": l1.get("lat", 0), "etichetta": l1.get("nome", "")},
+                "a": {"lon": l2.get("lon", 0), "lat": l2.get("lat", 0), "etichetta": l2.get("nome", "")}}
+    if t == "orologio":
+        return {"tipo": "orologio", "da": v.get("ora_da") or "09:00", "a": v.get("ora_a") or "10:00", "titolo": sotto}
+    if t == "contatore":
+        val = int(v.get("valore") or 0)
+        return {"tipo": "contatore", "valore": val, "etichetta": sotto.upper(), "icone": val >= 100}
+    if t == "telegramma":
+        return {"tipo": "telegramma", "intestazione": (sotto or "MESSAGGIO").upper(), "righe": righe[:5] or [sotto]}
+    if t == "corona":
+        return {"tipo": "corona", "titolo": (righe[0] if righe else "").upper(), "sotto": sotto}
+    if t == "bandiera":
+        return {"tipo": "bandiera", "titolo": sotto.upper()}
+    if t in ("navi", "fuoco"):
+        return {"tipo": t}
+    return {"tipo": "titolo", "righe": [r.upper() for r in righe[:2]] or [sotto.upper()], "sotto": sotto if righe else ""}
+
+
+def build_segments(scenes: list[dict], out: Path) -> tuple[list[dict], list[str], list[dict]]:
+    """Crea tutte le animazioni del video. Restituisce (segmenti, crediti, problemi)."""
+    segs, credits, issues = [], [], []
+    for i, s in enumerate(scenes):
+        end = scenes[i + 1]["start"] if i + 1 < len(scenes) else s["end"] + 0.6
+        dur = end - s["start"]
+        visuals = s.get("visuals") or [{"tipo": "titolo", "righe": s["testo"].split()[:2], "sotto": ""}]
+        part = dur / len(visuals)
+        for j, raw in enumerate(visuals):
+            v = from_script(raw) if "luogo1" in raw else raw
+            p = out / f"anim_{i:02d}_{j}.mp4"
+            res = make(v, p, part + 0.1, seed=i * 10 + j)
+            if v.get("tipo") == "dipinto" and (not res or "Commons" not in res[1]):
+                issues.append({"tipo": "dipinto", "query": v.get("cerca", ""), "scena": s["testo"][:80]})
+            if not res:
+                res = make({"tipo": "titolo", "righe": [w.upper() for w in s["testo"].split()[:2]]}, p, part + 0.1, i)
+            if res[1]:
+                credits.append(res[1])
+            segs.append({"path": res[0], "duration": part, "clip_len": part + 0.1,
+                         "start": s["start"] + j * part, "end": s["start"] + (j + 1) * part,
+                         "testo": f"[{v.get('tipo')}] {s['testo']}" if j == 0 else f"[{v.get('tipo')}]"})
+            print(f"Scena {i + 1}.{j + 1}: {v.get('tipo')} {res[1]}")
+    return segs, list(dict.fromkeys(credits)), issues

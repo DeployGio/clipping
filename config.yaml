@@ -52,6 +52,7 @@ clip:
   scelta: "clip"               # clip = modello gratuito CLIP (0 $) · claude = Claude guarda le anteprime (costa)
 
 montaggio:
+  stile: "animato"             # animato = mappe, titoli, immagini d'epoca (gratis) · stock = clip Pixabay
   larghezza: 1080
   altezza: 1920
   fps: 30

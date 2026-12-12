@@ -10,6 +10,31 @@ import json
 from .config import read_rules
 from . import llm, quality
 
+_PLACE = {"type": "object", "properties": {"nome": {"type": "string"}, "lon": {"type": "number"},
+                                           "lat": {"type": "number"}},
+          "required": ["nome", "lon", "lat"], "additionalProperties": False}
+
+VISUAL_TYPES = ["titolo", "mappa", "rotta", "orologio", "contatore", "telegramma", "corona",
+                "dipinto", "navi", "fuoco", "bandiera"]
+
+VISUAL = {
+    "type": "object",
+    "properties": {
+        "tipo": {"type": "string", "enum": VISUAL_TYPES},
+        "righe": {"type": "array", "items": {"type": "string"}},
+        "sotto": {"type": "string"},
+        "cerca": {"type": "string"},
+        "didascalia": {"type": "string"},
+        "valore": {"type": "integer"},
+        "luogo1": _PLACE,
+        "luogo2": _PLACE,
+        "ora_da": {"type": "string"},
+        "ora_a": {"type": "string"},
+    },
+    "required": ["tipo", "righe", "sotto", "cerca", "didascalia", "valore", "luogo1", "luogo2", "ora_da", "ora_a"],
+    "additionalProperties": False,
+}
+
 SCRIPT_SCHEMA = {
     "type": "object",
     "properties": {
@@ -26,8 +51,9 @@ SCRIPT_SCHEMA = {
                     "cosa_si_vede": {"type": "string"},
                     "ricerca_video": {"type": "string"},
                     "ricerche_alternative": {"type": "array", "items": {"type": "string"}},
+                    "visuals": {"type": "array", "items": VISUAL},
                 },
-                "required": ["testo", "cosa_si_vede", "ricerca_video", "ricerche_alternative"],
+                "required": ["testo", "cosa_si_vede", "ricerca_video", "ricerche_alternative", "visuals"],
                 "additionalProperties": False,
             },
         },
@@ -112,10 +138,31 @@ Poi il copione, in questa struttura:
 5. CHIUSURA (1 scena): una frase che chiude il cerchio con l'aggancio + "{ch['cta_finale']}".
 
 - Totale parlato: {int(lo * wps)}-{int(hi * wps)} parole. È un limite rigido.
-- Scrivi per la voce: punteggiatura che guida le pause (virgole, puntini...), numeri in lettere.
+- Scrivi per la voce: punteggiatura che guida le pause (virgole, puntini...).
+
+ANIMAZIONI ("visuals"): per OGNI scena esattamente 2 visual, che si alternano mentre la voce parla.
+Devono mostrare ESATTAMENTE ciò che dice la frase. Tipi disponibili (campi non usati: "" / 0 / [] /
+luogo con nome "" e coordinate 0):
+- "dipinto": foto, dipinto o incisione D'EPOCA da Wikimedia Commons. "cerca" = query IN INGLESE
+  precisa (nome della persona + anno, nome dell'evento, "painting"/"engraving"/"photograph"),
+  "didascalia" = chi/cosa si vede (max 30 caratteri). Usalo per persone e luoghi reali.
+  "righe" = 2 parole di riserva se l'immagine non esiste.
+- "mappa": zoom su un luogo. "luogo1" con nome in MAIUSCOLO e coordinate reali.
+- "rotta": linea da "luogo1" a "luogo2" (viaggi, spedizioni, lettere, migrazioni).
+- "titolo": 1-2 "righe" grandi (max 14 caratteri ciascuna) + "sotto" (data, luogo o spiegazione).
+- "contatore": numero che sale fino a "valore", "sotto" = cosa conta (es. "SOLDATI", "ANNI").
+- "orologio": ore che scorrono da "ora_da" a "ora_a" (HH:MM), "sotto" = titolo. Solo se l'ora conta.
+- "telegramma": lettera/messaggio/ordine scritto a macchina: "sotto" = intestazione, "righe" = 3-4 righe brevi
+  (max 24 caratteri l'una), parafrasi fedele del messaggio vero.
+- "corona": potere, re, trono, eredità: "righe"[0] = titolo, "sotto" = nome.
+- "navi": flotta che spara (battaglie navali). "fuoco": edificio in fiamme. "bandiera": bandiera
+  che viene abbattuta ("sotto" = titolo).
+Varia i tipi (almeno 5 tipi diversi nel video), alterna immagini d'epoca e animazioni,
+non ripetere lo stesso tipo due volte di fila. Il primo visual deve colpire subito (aggancio).
+Scritte brevissime: lo spettatore le legge in 2 secondi.
 - "cosa_si_vede": descrivi IN INGLESE, in 6-12 parole, l'inquadratura ideale per quella scena
   (es. "close up of an old clay jar full of golden honey").
-- "ricerca_video": 2-3 parole IN INGLESE, un SOGGETTO CONCRETO e fotografabile che esiste in
+- "ricerca_video" (solo riserva, se le animazioni falliscono): 2-3 parole IN INGLESE, un SOGGETTO CONCRETO e fotografabile che esiste in
   video stock (es. "honey jar", "pyramids desert", "old sailing ship", "candle dark room",
   "ancient ruins"). Mai persone famose, mai concetti astratti, mai date.
   Mai nomi di città o luoghi famosi da soli (danno riprese moderne): descrivi invece

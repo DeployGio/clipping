@@ -46,22 +46,31 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False) -> N
         with run.step("sottotitoli"):
             words = tts.word_timestamps(cfg, voice, timed)
             ass = captions.build_ass(cfg, words, out)
+        animato = cfg["montaggio"].get("stile", "animato") == "animato"
+        problemi_visual = []
         with run.step("clip"):
-            segs = footage.download_for_scenes(timed, out, cfg.get("clip", {}).get("fonte", "pixabay"), cfg)
-        run.set(numero_clip=len(segs))
+            if animato:
+                from . import animate
+                cfg["montaggio"]["zoom_lento"] = False  # le animazioni hanno già il loro movimento
+                segs, crediti, problemi_visual = animate.build_segments(timed, out)
+                if crediti:
+                    sc["descrizione"] = sc["descrizione"] + "\n\nCrediti immagini:\n" + "\n".join(crediti)
+            else:
+                segs = footage.download_for_scenes(timed, out, cfg.get("clip", {}).get("fonte", "pixabay"), cfg)
+        run.set(numero_clip=len(segs), tipi_visual=[s["testo"].split("]")[0][1:] for s in segs if animato])
         with run.step("montaggio"):
             video = render.render(cfg, segs, voice, ass, out)
         print(f"Video pronto: {video}")
         try:
             from . import preview
-            prev = preview.build(video, timed, out.name)
+            prev = preview.build(video, segs if animato else timed, out.name)
             run.set(anteprima=str(prev.relative_to(prev.parents[2])))
         except Exception as e:  # l'anteprima non deve mai bloccare la pubblicazione
             print(f"Anteprima non creata: {e}")
         with run.step("controllo qualità"):
             try:
                 from . import quality
-                qc = quality.check(cfg, video, timed, sc)
+                qc = quality.check(cfg, video, timed, sc, segs if animato else None, problemi_visual)
                 run.set(qualita=qc)
                 print(f"Qualità: {qc['voto_qualita']}/100 · problemi: {qc['problemi']}")
             except Exception as e:

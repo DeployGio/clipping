@@ -11,3 +11,9 @@
 - Chiusura che fa pensare o rimanda all'inizio, poi la CTA.
 - Stile "story time": il narratore racconta come a un amico un segreto incredibile, con enfasi, domande e pause.
 - Alterna i formati e i sotto-temi: mai due video consecutivi sullo stesso sotto-tema.
+- Primi 2 secondi decisivi (è lì che si decide "guardato" o "scorso via"): la prima frase e il primo visual dicono SUBITO di cosa parla il video e promettono la risposta. Niente introduzioni.
+- Il payoff non va rimandato troppo: la svolta arriva entro i due terzi del video, poi si chiude in fretta.
+- Lo schermo cambia ogni 2-3 secondi (due visual per scena) e ogni visual mostra proprio ciò che la voce dice in quel momento.
+- Durata: la più corta che racconta bene la storia. Meglio 38 secondi densi che 55 lenti.
+- L'ultima frase prima della CTA riprende le parole dell'aggancio, così chi riguarda il video sente un cerchio che si chiude.
+- Pubblico sempre uguale (curiosi di storia): niente argomenti fuori nicchia, così l'algoritmo trova le persone giuste.

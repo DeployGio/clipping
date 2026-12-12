@@ -44,7 +44,8 @@ def main() -> int:
         return 0
 
     runs = json.loads((DATA / "esecuzioni.json").read_text()) if (DATA / "esecuzioni.json").exists() else []
-    qual = [{"titolo": r.get("titolo"), **{k: v for k, v in r.get("qualita", {}).items() if k != "coerenza_scene"}}
+    qual = [{"titolo": r.get("titolo"), "aggancio": (r.get("testo") or "")[:90], "tipi_visual": r.get("tipi_visual"),
+             **{k: v for k, v in r.get("qualita", {}).items() if k != "coerenza_scene"}}
             for r in runs[-14:] if r.get("qualita")]
     prompt = f"""Sei l'analista di un canale YouTube Shorts automatico ({cfg['canale']['nicchia']}).
 Ecco le statistiche degli ultimi 28 giorni per video (averageViewPercentage = retention media):
@@ -57,6 +58,10 @@ Regole di stile attuali (usate per scrivere i copioni e scegliere gli argomenti)
 ---
 {read_rules()}
 ---
+
+Guarda soprattutto: retention media (averageViewPercentage) e quanto i video vengono guardati
+fino in fondo. Confronta i tipi di animazione usati, la durata, l'aggancio e il voto qualità
+dei video migliori e peggiori: cosa hanno in comune quelli che tengono di più?
 
 1. "report": analisi breve in italiano (max 250 parole): cosa funziona, cosa no, con numeri.
 2. "nuove_regole": riscrivi il file di regole (markdown, max 40 righe). Mantieni ciò che

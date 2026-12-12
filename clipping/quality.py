@@ -51,23 +51,36 @@ def _coherence(video: Path, scenes: list[dict]) -> list[int]:
     return out
 
 
-def check(cfg: dict, video: Path, scenes: list[dict], script: dict) -> dict:
+def check(cfg: dict, video: Path, scenes: list[dict], script: dict,
+          segs: list[dict] | None = None, visual_issues: list[dict] | None = None) -> dict:
     lo, hi = cfg["video"]["durata_secondi"]
     dur = scenes[-1]["end"] + 0.6
     words = sum(len(s["testo"].split()) for s in scenes)
     q: dict = {"problemi": []}
-    try:
-        q["coerenza_scene"] = _coherence(video, scenes)
-        q["coerenza_media"] = round(sum(q["coerenza_scene"]) / len(q["coerenza_scene"]))
-    except Exception as e:
-        print(f"Coerenza non misurata: {e}")
-        q["coerenza_scene"], q["coerenza_media"] = [], None
+    weak = []
+    if segs is not None:  # stile animato: misura quante animazioni sono riuscite come previsto e la varietà
+        tipi = [s["testo"].split("]")[0][1:] for s in segs]
+        ok = len(segs) - len(visual_issues or [])
+        q["coerenza_scene"] = []
+        q["coerenza_media"] = round(100 * ok / max(len(segs), 1))
+        q["tipi_diversi"] = len(set(tipi))
+        if q["tipi_diversi"] < 5:
+            q["problemi"].append(f"Poca varietà: solo {q['tipi_diversi']} tipi di animazione")
+        for v in visual_issues or []:
+            weak.append({"query": v["query"], "scena": v["scena"], "coerenza": 0, "tipo": "dipinto"})
+            q["problemi"].append(f"Immagine d'epoca non trovata per '{v['query']}' (usata una scritta)")
+    else:
+        try:
+            q["coerenza_scene"] = _coherence(video, scenes)
+            q["coerenza_media"] = round(sum(q["coerenza_scene"]) / len(q["coerenza_scene"]))
+        except Exception as e:
+            print(f"Coerenza non misurata: {e}")
+            q["coerenza_scene"], q["coerenza_media"] = [], None
     q["volume_lufs"] = _loudness(video)
     q["durata_s"] = round(dur, 1)
     q["parole_al_secondo"] = round(words / dur, 2)
     q["voto_copione"] = script.get("voto_revisione")
 
-    weak = []
     for i, c in enumerate(q["coerenza_scene"]):
         if c < 40:
             weak.append({"query": scenes[i]["ricerca_video"], "scena": scenes[i]["testo"][:80], "coerenza": c})
@@ -99,6 +112,12 @@ def lessons() -> str:
     weak = json.loads(WEAK.read_text())[-25:]
     if not weak:
         return ""
-    qs = sorted({w["query"] for w in weak})
-    return ("Ricerche clip che in passato hanno dato immagini poco coerenti (evitale o rendile più "
-            "concrete e comuni nei video stock): " + "; ".join(qs))
+    stock = sorted({w["query"] for w in weak if w.get("tipo") != "dipinto"})
+    commons = sorted({w["query"] for w in weak if w.get("tipo") == "dipinto"})
+    out = []
+    if commons:
+        out.append("Ricerche Wikimedia Commons che NON hanno trovato immagini d'epoca (usa query più semplici: "
+                   "nome completo + 'portrait' o 'painting', oppure scegli un'animazione): " + "; ".join(commons))
+    if stock:
+        out.append("Ricerche clip stock che hanno dato immagini poco coerenti: " + "; ".join(stock))
+    return "\n".join(out)
