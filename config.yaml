@@ -34,7 +34,10 @@ copione:
   max_tentativi: 3
 
 voce:
-  motore: "kokoro"             # kokoro (gratis) oppure elevenlabs
+  motore: "edge"               # edge (gratis, naturale) | kokoro (gratis, robotica) | elevenlabs (a pagamento)
+  edge_voce: "it-IT-DiegoNeural"   # altre: it-IT-GiuseppeMultilingualNeural, it-IT-IsabellaNeural, it-IT-ElsaNeural
+  edge_velocita: "+5%"
+  edge_tono: "+0Hz"
   kokoro_voce: "if_sara"       # it: if_sara, im_nicola | en: af_heart, am_michael
   kokoro_velocita: 1.1
   elevenlabs_voice_id: "21m00Tcm4TlvDq8ikWAM"
@@ -52,7 +55,7 @@ montaggio:
   parole_per_riga: 3
   colore_testo: "&H00FFFFFF"    # formato ASS (BGR): bianco
   colore_evidenziato: "&H0000E5FF"  # giallo
-  volume_musica: 0.12
+  volume_musica: 0.18          # volume della musica quando la voce tace (si abbassa da sola sotto la voce)
   zoom_lento: true
 
 coda_argomenti:

@@ -47,7 +47,7 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False) -> N
             words = tts.word_timestamps(cfg, voice, timed)
             ass = captions.build_ass(cfg, words, out)
         with run.step("clip"):
-            segs = footage.download_for_scenes(timed, out, cfg.get("clip", {}).get("fonte", "pixabay"))
+            segs = footage.download_for_scenes(timed, out, cfg.get("clip", {}).get("fonte", "pixabay"), cfg)
         run.set(numero_clip=len(segs))
         with run.step("montaggio"):
             video = render.render(cfg, segs, voice, ass, out)
@@ -60,7 +60,10 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False) -> N
             with run.step("upload"):
                 video_id = youtube.upload(cfg, video, sc, when)
             print(f"Caricato: https://youtube.com/shorts/{video_id} (uscita: {when or 'subito'})")
-        topics.record(item, sc, video_id, when.isoformat() if when else None)
+        if video_id:
+            topics.record(item, sc, video_id, when.isoformat() if when else None)
+        else:
+            topics.push_front(item)  # video di prova: l'argomento resta disponibile per la pubblicazione
         run.set(video_id=video_id, pubblicazione=when.isoformat() if when else ("subito" if video_id else None))
         run.save("caricato" if video_id else "generato (non caricato)")
     except Exception as e:

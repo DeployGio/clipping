@@ -22,10 +22,12 @@ def _segment(cfg: dict, seg: dict, out: Path, idx: int) -> Path:
     d = seg["duration"]
     clip_len = float(seg.get("clip_len") or d)
     offset = random.uniform(0, max(clip_len - d - 0.2, 0)) if clip_len > d + 0.5 else 0
-    zoom = 1.10 if m.get("zoom_lento", True) else 1.0
-    direction = random.choice(["(iw-ow)*t/{d}", "(iw-ow)*(1-t/{d})", "(iw-ow)/2"]).format(d=d)
-    vf = (f"scale={int(W * zoom)}:{int(H * zoom)}:force_original_aspect_ratio=increase,"
-          f"crop={W}:{H}:x='{direction}':y='(ih-oh)/2',fps={fps},setsar=1,format=yuv420p")
+    # copre il 9:16 tagliando al centro, poi zoom lento e costante (effetto "Ken Burns" leggero)
+    zoom_end = 1.08 if m.get("zoom_lento", True) else 1.0
+    z = f"(1+{zoom_end - 1:.3f}*t/{d:.3f})"
+    vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+          f"scale=w='trunc({W}*{z}/2)*2':h='trunc({H}*{z}/2)*2':eval=frame,"
+          f"crop={W}:{H},fps={fps},setsar=1,format=yuv420p")
     path = out / f"seg_{idx:03d}.mp4"
     cmd = ["ffmpeg", "-y", "-loglevel", "error"]
     if clip_len < d:
@@ -60,13 +62,13 @@ def render(cfg: dict, segments: list[dict], voice: Path, ass: Path, out: Path) -
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-i", str(voice)]
     if music:
         cmd += ["-stream_loop", "-1", "-i", str(music)]
-        afilter = (f"[1:a]aresample=48000,apad[voice];[voice]asplit=2[vmix][vkey];"
-                   f"[2:a]aresample=48000,volume={vol},afade=t=in:d=0.5[mus];"
-                   f"[mus][vkey]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[duck];"
+        afilter = (f"[1:a]aresample=48000,loudnorm=I=-15:TP=-1.5:LRA=7,apad[voice];[voice]asplit=2[vmix][vkey];"
+                   f"[2:a]aresample=48000,loudnorm=I=-20,volume={vol * 4:.2f},afade=t=in:d=0.8[mus];"
+                   f"[mus][vkey]sidechaincompress=threshold=0.015:ratio=12:attack=15:release=350:makeup=1[duck];"
                    f"[vmix][duck]amix=inputs=2:duration=first:normalize=0,"
                    f"afade=t=out:st={total - 0.6:.2f}:d=0.6[a]")
     else:
-        afilter = "[1:a]aresample=48000,apad[a]"
+        afilter = "[1:a]aresample=48000,loudnorm=I=-15:TP=-1.5:LRA=7,apad[a]"
     final = out / "video.mp4"
     cmd += ["-filter_complex", f"{vfilter};{afilter}", "-map", "[v]", "-map", "[a]",
             "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "medium", "-crf", "19",

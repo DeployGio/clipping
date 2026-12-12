@@ -19,8 +19,9 @@ SCRIPT_SCHEMA = {
                 "properties": {
                     "testo": {"type": "string"},
                     "ricerca_video": {"type": "string"},
+                    "ricerche_alternative": {"type": "array", "items": {"type": "string"}},
                 },
-                "required": ["testo", "ricerca_video"],
+                "required": ["testo", "ricerca_video", "ricerche_alternative"],
                 "additionalProperties": False,
             },
         },
@@ -54,8 +55,13 @@ Scrivi il copione di uno Short verticale.
   Niente "Lo sapevi che", niente saluti.
 - 5-9 scene in totale, una o due frasi ciascuna. Ogni scena aggiunge un'informazione nuova.
 - Penultima scena: il dettaglio più sorprendente (payoff). Ultima scena: chiusura breve + "{ch['cta_finale']}".
-- "ricerca_video": 2-4 parole IN INGLESE per cercare una clip stock su Pexels che mostri
-  qualcosa di concreto e visivo legato alla scena (es. "milky way night sky", "bee on flower macro").
+- "ricerca_video": 2-4 parole IN INGLESE per cercare una clip stock (Pixabay) che mostri
+  ESATTAMENTE ciò di cui parla la frase, in modo concreto: oggetti, luoghi, paesaggi, rovine,
+  ricostruzioni d'epoca (es. "honey jar close up", "egyptian pyramids desert", "viking ship sea").
+  Niente concetti astratti. "ricerche_alternative": altre 2 query diverse, sempre concrete, come riserva.
+- Scrivi per la VOCE, stile "story time": come un narratore che racconta a un amico un segreto incredibile.
+  Frasi brevi e ritmate, domande retoriche, punti esclamativi dove serve enfasi, pause con i puntini (...).
+  Numeri scritti in lettere se aiutano la pronuncia ("tremila anni").
 - Titolo: max 60 caratteri, specifico, senza clickbait ingannevole, senza #.
 - Descrizione: 2-3 frasi + 3 hashtag pertinenti (incluso #shorts).
 - Tag: 8-12 tag.
@@ -98,7 +104,11 @@ def generate(cfg: dict, item: dict) -> dict:
         check = fact_check(cfg, script)
         if check.get("approvato"):
             if check.get("scene"):
-                script["scene"] = check["scene"]
+                fixed = check["scene"]
+                if len(fixed) == len(script["scene"]):  # conserva le query di riserva
+                    for new, old in zip(fixed, script["scene"]):
+                        new.setdefault("ricerche_alternative", old.get("ricerche_alternative", []))
+                script["scene"] = fixed
             script["problemi_corretti"] = check.get("problemi", [])
             return script
         feedback = "; ".join(check.get("problemi", [])) or "fatti non verificabili"

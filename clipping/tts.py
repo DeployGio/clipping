@@ -29,6 +29,23 @@ def _kokoro_scene(cfg: dict, text: str) -> np.ndarray:
     return np.concatenate(parts) if parts else np.zeros(0, dtype=np.float32)
 
 
+def _decode_mp3(data: bytes) -> np.ndarray:
+    import subprocess
+    r = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", "pipe:0", "-f", "s16le", "-ac", "1",
+                        "-ar", str(SR), "pipe:1"], input=data, capture_output=True, check=True)
+    return np.frombuffer(r.stdout, dtype=np.int16).astype(np.float32) / 32768.0
+
+
+def _edge_scene(cfg: dict, text: str) -> np.ndarray:
+    """Voci neurali Microsoft (gratis): molto più naturali di Kokoro in italiano."""
+    import edge_tts
+    v = cfg["voce"]
+    com = edge_tts.Communicate(text, v.get("edge_voce", "it-IT-DiegoNeural"),
+                               rate=v.get("edge_velocita", "+5%"), pitch=v.get("edge_tono", "+0Hz"))
+    audio = b"".join(c["data"] for c in com.stream_sync() if c["type"] == "audio")
+    return _decode_mp3(audio)
+
+
 def _elevenlabs_scene(cfg: dict, text: str, previous: str, following: str) -> np.ndarray:
     v = cfg["voce"]
     r = requests.post(
@@ -49,8 +66,11 @@ def synthesize(cfg: dict, scenes: list[dict], out: Path) -> tuple[Path, list[dic
     silence = np.zeros(int(PAUSE * SR), dtype=np.float32)
     texts = [s["testo"] for s in scenes]
     for i, scene in enumerate(scenes):
-        if cfg["voce"]["motore"] == "elevenlabs":
+        engine = cfg["voce"]["motore"]
+        if engine == "elevenlabs":
             audio = _elevenlabs_scene(cfg, scene["testo"], " ".join(texts[:i]), " ".join(texts[i + 1:]))
+        elif engine == "edge":
+            audio = _edge_scene(cfg, scene["testo"])
         else:
             audio = _kokoro_scene(cfg, scene["testo"])
         dur = len(audio) / SR

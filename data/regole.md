@@ -9,4 +9,5 @@
 - Date e nomi solo se servono; meglio una scena vivida che tre date.
 - Per le clip stock cerca luoghi, oggetti, paesaggi e ricostruzioni (rovine, pergamene, mappe, candele), mai persone moderne riconoscibili come se fossero personaggi storici.
 - Chiusura che fa pensare o rimanda all'inizio, poi la CTA.
+- Stile "story time": il narratore racconta come a un amico un segreto incredibile, con enfasi, domande e pause.
 - Alterna i formati e i sotto-temi: mai due video consecutivi sullo stesso sotto-tema.
