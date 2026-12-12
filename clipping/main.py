@@ -101,6 +101,7 @@ def main() -> int:
     ap.add_argument("--n", type=int, help="quanti video (default: config)")
     ap.add_argument("--no-upload", action="store_true", help="genera senza caricare")
     ap.add_argument("--subito", action="store_true", help="pubblica subito invece che all'orario")
+    ap.add_argument("--privato", action="store_true", help="carica subito come video privato (prova)")
     args = ap.parse_args()
 
     cfg = load_config()
@@ -119,7 +120,9 @@ def main() -> int:
     errors = 0
     for slot in range(n):
         try:
-            make_one(cfg, slot, upload, args.subito)
+            if args.privato:
+                cfg["video"]["privacy"] = "private"
+            make_one(cfg, slot, upload, args.subito or args.privato)
         except Exception:
             errors += 1
             traceback.print_exc()

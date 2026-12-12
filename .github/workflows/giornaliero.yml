@@ -13,6 +13,10 @@ on:
         description: "Pubblica subito invece che all'orario programmato"
         type: boolean
         default: false
+      privato:
+        description: "Carica subito come video PRIVATO (prova)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -64,7 +68,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python -m clipping.main ${{ inputs.no_upload && '--no-upload' || '' }} ${{ inputs.subito && '--subito' || '' }}
+        run: python -m clipping.main ${{ inputs.no_upload && '--no-upload' || '' }} ${{ inputs.subito && '--subito' || '' }} ${{ inputs.privato && '--privato' || '' }}
 
       - name: Aggiorna dashboard
         if: always() && steps.switch.outputs.on == 'true'
