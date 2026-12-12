@@ -9,44 +9,64 @@ import traceback
 from datetime import datetime
 
 from .config import OUTPUT, load_config
-from . import captions, footage, render, script, topics, tts
+from . import captions, footage, llm, render, runlog, script, topics, tts
 
 
 def slug(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:50]
 
 
-def make_one(cfg: dict, slot: int, upload: bool) -> None:
+def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False) -> None:
     item = topics.pop()
     print(f"\n=== Argomento: {item['argomento']}")
     out = OUTPUT / f"{datetime.now():%Y%m%d-%H%M}-{slug(item['argomento'])}"
     out.mkdir(parents=True, exist_ok=True)
+    llm.reset_usage()
+    run = runlog.Run(item, cfg)
     try:
-        sc = script.generate(cfg, item)
+        with run.step("copione"):
+            sc = script.generate(cfg, item)
     except RuntimeError as e:  # copione bocciato dal controllo fatti: scarta l'argomento
         print(f"Argomento scartato: {e}")
         topics.record(item, {"titolo": f"[SCARTATO] {e}"[:200]}, None, None)
+        run.set(errore=str(e)[:500])
+        run.save("scartato dal controllo fatti")
         return
+    run.set(titolo=sc["titolo"], descrizione=sc["descrizione"], tag=sc["tag"],
+            testo=" ".join(s["testo"] for s in sc["scene"]),
+            ricerche_clip=[s["ricerca_video"] for s in sc["scene"]],
+            correzioni_fatti=sc.get("problemi_corretti", []))
     try:
         (out / "copione.json").write_text(json.dumps(sc, ensure_ascii=False, indent=2))
         print(f"Titolo: {sc['titolo']}")
 
-        voice, timed = tts.synthesize(cfg, sc["scene"], out)
-        words = tts.word_timestamps(cfg, voice, timed)
-        ass = captions.build_ass(cfg, words, out)
-        segs = footage.download_for_scenes(timed, out, cfg.get("clip", {}).get("fonte", "pixabay"))
-        video = render.render(cfg, segs, voice, ass, out)
+        with run.step("voce"):
+            voice, timed = tts.synthesize(cfg, sc["scene"], out)
+        run.set(durata_video_s=round(timed[-1]["end"] + 0.6, 1))
+        with run.step("sottotitoli"):
+            words = tts.word_timestamps(cfg, voice, timed)
+            ass = captions.build_ass(cfg, words, out)
+        with run.step("clip"):
+            segs = footage.download_for_scenes(timed, out, cfg.get("clip", {}).get("fonte", "pixabay"))
+        run.set(numero_clip=len(segs))
+        with run.step("montaggio"):
+            video = render.render(cfg, segs, voice, ass, out)
         print(f"Video pronto: {video}")
 
         video_id, when = None, None
         if upload:
             from . import youtube
-            when = youtube.next_publish_time(cfg, slot)
-            video_id = youtube.upload(cfg, video, sc, when)
-            print(f"Caricato: https://youtube.com/shorts/{video_id} (uscita: {when})")
+            when = None if publish_now else youtube.next_publish_time(cfg, slot)
+            with run.step("upload"):
+                video_id = youtube.upload(cfg, video, sc, when)
+            print(f"Caricato: https://youtube.com/shorts/{video_id} (uscita: {when or 'subito'})")
         topics.record(item, sc, video_id, when.isoformat() if when else None)
-    except Exception:
+        run.set(video_id=video_id, pubblicazione=when.isoformat() if when else ("subito" if video_id else None))
+        run.save("caricato" if video_id else "generato (non caricato)")
+    except Exception as e:
         topics.push_front(item)  # errore tecnico: riprova lo stesso argomento la prossima volta
+        run.set(errore=f"{type(e).__name__}: {e}"[:800])
+        run.save("errore")
         raise
 
 
@@ -54,6 +74,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--n", type=int, help="quanti video (default: config)")
     ap.add_argument("--no-upload", action="store_true", help="genera senza caricare")
+    ap.add_argument("--subito", action="store_true", help="pubblica subito invece che all'orario")
     args = ap.parse_args()
 
     cfg = load_config()
@@ -70,7 +91,7 @@ def main() -> int:
     errors = 0
     for slot in range(n):
         try:
-            make_one(cfg, slot, upload)
+            make_one(cfg, slot, upload, args.subito)
         except Exception:
             errors += 1
             traceback.print_exc()

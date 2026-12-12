@@ -9,6 +9,10 @@ on:
         description: "Solo test: genera senza caricare su YouTube"
         type: boolean
         default: false
+      subito:
+        description: "Pubblica subito invece che all'orario programmato"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -60,15 +64,27 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python -m clipping.main ${{ inputs.no_upload && '--no-upload' || '' }}
+        run: python -m clipping.main ${{ inputs.no_upload && '--no-upload' || '' }} ${{ inputs.subito && '--subito' || '' }}
+
+      - name: Aggiorna dashboard
+        if: always() && steps.switch.outputs.on == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python -m clipping.dashboard
 
       - name: Salva storico e coda
         if: always() && steps.switch.outputs.on == 'true'
         run: |
           git config user.name "clipping-bot"
           git config user.email "clipping-bot@users.noreply.github.com"
-          git add data/
-          git diff --cached --quiet || git commit -m "Aggiorna storico e coda argomenti"
+          git add data/ DASHBOARD.md
+          git diff --cached --quiet || git commit -m "Aggiorna storico, coda e dashboard"
+          git pull --rebase -q
           git push
 
       - name: Allega i video (7 giorni)

@@ -8,6 +8,20 @@ import anthropic
 
 _client: anthropic.Anthropic | None = None
 
+# consumo accumulato (per la dashboard): token e ricerche web
+USAGE = {"input": 0, "output": 0, "ricerche_web": 0, "chiamate": 0}
+PRICE_IN, PRICE_OUT, PRICE_SEARCH = 4 / 1e6, 20 / 1e6, 10 / 1000  # claude-opus-5-5, $ (stima)
+
+
+def cost_usd() -> float:
+    return round(USAGE["input"] * PRICE_IN + USAGE["output"] * PRICE_OUT
+                 + USAGE["ricerche_web"] * PRICE_SEARCH, 4)
+
+
+def reset_usage() -> None:
+    for k in USAGE:
+        USAGE[k] = 0
+
 
 def client() -> anthropic.Anthropic:
     global _client
@@ -37,6 +51,12 @@ def ask(model: str, system: str, prompt: str, *, schema: dict | None = None,
     with client().beta.messages.stream(**kwargs) as stream:
         msg = stream.get_final_message()
 
+    u = msg.usage
+    USAGE["chiamate"] += 1
+    USAGE["input"] += (u.input_tokens or 0) + (getattr(u, "cache_read_input_tokens", 0) or 0)
+    USAGE["output"] += u.output_tokens or 0
+    stu = getattr(u, "server_tool_use", None)
+    USAGE["ricerche_web"] += (getattr(stu, "web_search_requests", 0) or 0) if stu else 0
     if msg.stop_reason == "refusal":
         raise RuntimeError("Claude ha rifiutato la richiesta")
     return "".join(b.text for b in msg.content if b.type == "text")
