@@ -277,5 +277,107 @@
    "chiamate": 7,
    "costo_usd": 0.8053
   }
+ },
+ {
+  "inizio": "2026-12-12T20:29:53.482040+00:00",
+  "argomento": "L'animale nazionale della Scozia è l'unicorno, scelto nel XV secolo",
+  "formato": "fatto singolo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 273.6,
+   "voce": 6.9,
+   "sottotitoli": 18.8,
+   "clip": 50.8,
+   "montaggio": 42.4,
+   "controllo qualità": 3.5,
+   "upload": 1.6
+  },
+  "esito": "caricato",
+  "titolo": "Cento unicorni d'oro in tasca a un inglese",
+  "descrizione": "Nel 1503 un ambasciatore inglese lascia la Scozia con cento unicorni in tasca. Non sono animali, ma monete d'oro con il simbolo nazionale scozzese. E all'epoca si credeva che l'unicorno fosse il nemico naturale del leone. #storia #scozia #shorts",
+  "tag": [
+   "storia",
+   "scozia",
+   "unicorno",
+   "animale nazionale",
+   "Giacomo III",
+   "monete medievali",
+   "leone e unicorno",
+   "Unione delle Corone",
+   "curiosità storiche",
+   "medioevo",
+   "stemma reale"
+  ],
+  "testo": "Un ambasciatore inglese torna a casa con cento unicorni in tasca. Scozia, 1503. La corte regala cento monete d'oro all'ambasciatore Lord Dacre. Si chiamano proprio... unicorni. Le ha coniate re Giacomo Terzo. Sopra, un unicorno con la corona al collo regge lo scudo scozzese. Perché l'unicorno? Nessuno lo sa. Ma diventa l'animale nazionale scozzese. E qui c'è il bello: si credeva che leone e unicorno fossero nemici naturali. Nel 1603 il re di Scozia diventa re d'Inghilterra. E nello stemma affianca all'unicorno il leone inglese. Cento unicorni in tasca: cento nemici del leone inglese. Seguimi per una curiosità al giorno.",
+  "ricerche_clip": [
+   "gold coins pile",
+   "scottish castle ruins",
+   "ancient gold coin",
+   "unicorn stone statue",
+   "unicorn stone statue",
+   "lion roaring",
+   "royal coat of arms",
+   "gold coins falling"
+  ],
+  "correzioni_fatti": [
+   "Frase 1: aggancio buono e curioso, ma 'cento unicorni in tasca' è ambiguo finché non si spiega che sono monete; funziona solo se la frase 2 arriva subito.",
+   "Frase 2: 'La corte regala' va bene, ma non si dice perché gliele regalano: manca un motivo che dia senso alla scena.",
+   "Frase 3: Giacomo III le ha introdotte circa nel 1484-85; ok, ma nel 1503 regnava Giacomo IV: lo spettatore può pensare che sia stato Giacomo III a regalarle. Ambiguità temporale.",
+   "Frase 5: 'Perché l'unicorno? Nessuno lo sa' è impreciso: i fatti dicono che fu Giacomo I a sceglierlo, non Giacomo III, e il copione fa credere che la scelta sia legata alla moneta. 'Diventa l'animale nazionale' non è nei fatti come conseguenza della moneta.",
+   "Frase 6: 'si credeva che leone e unicorno fossero nemici naturali' NON è nei fatti verificati: è l'affermazione su cui regge tutto il finale ed è non verificata.",
+   "Frase 7: impreciso rispetto ai fatti: il leone inglese SOSTITUÌ uno dei due unicorni, non fu semplicemente affiancato. Inoltre non si è mai detto che lo stemma avesse due unicorni (fatto di Melrose omesso), quindi la sostituzione non si capisce.",
+   "Frase 7: manca il nome Giacomo VI/I; con tre Giacomo diversi impliciti, al primo ascolto si perde chi è chi.",
+   "Frase 8: il finale è carino come ritorno all'aggancio, ma si basa sull'affermazione non verificata della frase 6 e la logica è forzata (regalo nel 1503 letto come provocazione, senza fondamento).",
+   "Il filo logico salta: moneta/regalo → origine dell'unicorno → unione delle corone; sono tre storie cucite, non una."
+  ],
+  "durata_video_s": 52.2,
+  "numero_clip": 16,
+  "tipi_visual": [
+   "contatore",
+   "titolo",
+   "mappa",
+   "rotta",
+   "titolo",
+   "corona",
+   "titolo",
+   "dipinto",
+   "titolo",
+   "dipinto",
+   "titolo",
+   "dipinto",
+   "corona",
+   "dipinto",
+   "contatore",
+   "titolo"
+  ],
+  "anteprima": "data/anteprime/20261212-2029-l-animale-nazionale-della-scozia-l-unicorno-scelto.jpg",
+  "qualita": {
+   "problemi": [
+    "Immagine d'epoca non trovata per 'James III Scotland gold unicorn coin' (usata una scritta)",
+    "Immagine d'epoca non trovata per 'Royal Arms of Scotland unicorn supporters' (usata una scritta)",
+    "Immagine d'epoca non trovata per 'lion and unicorn fighting engraving' (usata una scritta)",
+    "Immagine d'epoca non trovata per 'Royal coat of arms of James I of England 1603' (usata una scritta)",
+    "Copione sotto la soglia: voto 6/10"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 75,
+   "tipi_diversi": 6,
+   "volume_lufs": -15.7,
+   "durata_s": 52.2,
+   "parole_al_secondo": 1.92,
+   "voto_copione": 6,
+   "voto_qualita": 78
+  },
+  "video_id": "So3tevIDiSc",
+  "pubblicazione": "subito",
+  "durata_totale_s": 403.2,
+  "claude": {
+   "input": 72697,
+   "output": 31424,
+   "ricerche_web": 4,
+   "chiamate": 7,
+   "costo_usd": 0.9593
+  }
  }
 ]

@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 12/12/2026 21:26_
+_Aggiornata: 12/12/2026 21:36_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 12/12/2026 21:26_
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
 | Video al giorno | 1 — orari: 18:30 |
 | Voce | edge (21m00Tcm4TlvDq8ikWAM) |
-| Argomenti in coda | 24 |
+| Argomenti in coda | 23 |
 
 ## Connessioni
 
@@ -24,15 +24,15 @@ _Aggiornata: 12/12/2026 21:26_
 
 ## 💰 Spesa Claude di 12/2026
 
-🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ **4%**
+🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ **5%**
 
 | | |
 |---|---|
-| Speso questo mese | **4.09 $** (video 4.09 $ + analisi 0.00 $) |
-| Rimane dei 100 $ | **95.91 $** |
-| Costo medio per video | 1.02 $ |
-| Previsione a fine mese | 24.85 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~93 |
+| Speso questo mese | **5.04 $** (video 5.04 $ + analisi 0.00 $) |
+| Rimane dei 100 $ | **94.96 $** |
+| Costo medio per video | 1.01 $ |
+| Previsione a fine mese | 25.57 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~94 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -40,21 +40,22 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | | |
 |---|---|
-| Video caricati | 1 |
-| Esecuzioni totali | 4 (errori: 0, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 6.4 min |
-| Costo Claude stimato | 4.09 $ totali — 1.02 $ a video |
+| Video caricati | 2 |
+| Esecuzioni totali | 5 (errori: 0, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 6.5 min |
+| Costo Claude stimato | 5.04 $ totali — 1.01 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 142 | 9 | 20 | 25 | 183 | 2 |
+| 169 | 9 | 20 | 30 | 155 | 2 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 12/12 21:29 | Cento unicorni d'oro in tasca a un inglese | fatto singolo | 52.2 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/So3tevIDiSc) |
 | 12/12 20:43 | Oxford faceva lezione prima che nascesse Tenochtitlan | confronto di scale | 64.1 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/yPp9jTOFziU) |
 | 12/12 20:31 | Oxford è più antica della capitale degli Aztechi | confronto di scale | 67.4 s | generato (non caricato) | — | — |
 | 12/12 20:04 | Miele di tremila anni ancora buono: il perché | fatto singolo | 62.9 s | generato (non caricato) | — | — |
@@ -62,56 +63,56 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 ## Dettaglio dell'ultimo video
 
-**Oxford faceva lezione prima che nascesse Tenochtitlan**
+**Cento unicorni d'oro in tasca a un inglese**
 
-- Argomento: L'Università di Oxford insegnava già nel 1096, prima che gli Aztechi fondassero Tenochtitlan nel 1325
-- Voce: edge · Clip: pixabay (14 clip)
-- Tempi: copione 192.7s, voce 8.6s, sottotitoli 12.8s, clip 38.5s, montaggio 119.2s, controllo qualità 10.3s, upload 1.8s
-- Claude: 7 chiamate, 6 ricerche web, ~0.81 $
+- Argomento: L'animale nazionale della Scozia è l'unicorno, scelto nel XV secolo
+- Voce: edge · Clip: pixabay (16 clip)
+- Tempi: copione 273.6s, voce 6.9s, sottotitoli 18.8s, clip 50.8s, montaggio 42.4s, controllo qualità 3.5s, upload 1.6s
+- Claude: 7 chiamate, 4 ricerche web, ~0.96 $
 
-### 🩺 Controllo qualità automatico: **51/100**
+### 🩺 Controllo qualità automatico: **78/100**
 
-- Coerenza immagini: 24/100 (per scena: 39, 0, 42, 50, 22, 0, 18)
-- Voto copione: 7/10 · Durata 64.1s · 2.01 parole/s · Volume -15.6 LUFS
+- Coerenza immagini: 75/100 (per scena: )
+- Voto copione: 6/10 · Durata 52.2s · 1.92 parole/s · Volume -15.7 LUFS
 
-- ⚠️ Scena 1: immagine poco coerente (39/100) con 'medieval stone college'
-- ⚠️ Scena 2: immagine poco coerente (0/100) con 'eagle on cactus'
-- ⚠️ Scena 5: immagine poco coerente (22/100) con 'medieval street torches'
-- ⚠️ Scena 6: immagine poco coerente (0/100) con 'ancient library books'
-- ⚠️ Scena 7: immagine poco coerente (18/100) con 'gothic spires sunset'
-- ⚠️ Durata 64s fuori dall'obiettivo 35-50s
-- ⚠️ Copione sotto la soglia: voto 7/10
+- ⚠️ Immagine d'epoca non trovata per 'James III Scotland gold unicorn coin' (usata una scritta)
+- ⚠️ Immagine d'epoca non trovata per 'Royal Arms of Scotland unicorn supporters' (usata una scritta)
+- ⚠️ Immagine d'epoca non trovata per 'lion and unicorn fighting engraving' (usata una scritta)
+- ⚠️ Immagine d'epoca non trovata per 'Royal coat of arms of James I of England 1603' (usata una scritta)
+- ⚠️ Copione sotto la soglia: voto 6/10
 
-![Anteprima scene](data/anteprime/20261212-1943-l-universit-di-oxford-insegnava-gi-nel-1096-prima-.jpg)
+![Anteprima scene](data/anteprime/20261212-2029-l-animale-nazionale-della-scozia-l-unicorno-scelto.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Gli Aztechi non avevano ancora una capitale... e Oxford già faceva lezione. Messico, anno 1325, data tradizionale. I Mexica cercano casa. Secondo la leggenda, il loro dio li guida verso un segno: un'aquila su un fico d'India. La trovano su un'isola del lago Texcoco. Lì nasce Tenochtitlan, la capitale degli Aztechi. Ma oltre l'oceano, a Oxford, si fa lezione già dal 1096. Poi il re inglese litiga col suo arcivescovo e vieta Parigi ai suoi studenti. Così Oxford cresce in fretta. E non è tutto. Più tardi la città giustizia due studenti. Alcuni studiosi se ne vanno... e fondano Cambridge. Quindi, quando l'aquila si posa sul cactus, Oxford insegna da oltre duecento anni. Gli Aztechi cercavano casa... e Oxford aveva già una sorella. Seguimi per una curiosità al giorno.
+Un ambasciatore inglese torna a casa con cento unicorni in tasca. Scozia, 1503. La corte regala cento monete d'oro all'ambasciatore Lord Dacre. Si chiamano proprio... unicorni. Le ha coniate re Giacomo Terzo. Sopra, un unicorno con la corona al collo regge lo scudo scozzese. Perché l'unicorno? Nessuno lo sa. Ma diventa l'animale nazionale scozzese. E qui c'è il bello: si credeva che leone e unicorno fossero nemici naturali. Nel 1603 il re di Scozia diventa re d'Inghilterra. E nello stemma affianca all'unicorno il leone inglese. Cento unicorni in tasca: cento nemici del leone inglese. Seguimi per una curiosità al giorno.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. medieval stone college
-2. eagle on cactus
-3. misty lake island
-4. medieval manuscript candle
-5. medieval street torches
-6. ancient library books
-7. gothic spires sunset
+1. gold coins pile
+2. scottish castle ruins
+3. ancient gold coin
+4. unicorn stone statue
+5. unicorn stone statue
+6. lion roaring
+7. royal coat of arms
+8. gold coins falling
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Frase 1: 'Gli Aztechi non avevano ancora una capitale' è efficace, ma 'già faceva lezione' resta vago: non dice il dato sorprendente (oltre 200 anni prima). Un numero nell'aggancio renderebbe più forte il gancio.
-- Frase 2: 'il loro dio' senza nome va bene per la chiarezza, ma 'data tradizionale' detta così è un inciso freddo che uno spettatore non capisce al primo ascolto; meglio 'secondo la tradizione, nel 1325'.
-- Frase 4: troppe informazioni compresse: 1096, re inglese, arcivescovo, Parigi. Manca l'anno 1167 e i nomi (Enrico II, Becket); lo spettatore non capisce perché il re vieta Parigi né quando. Inoltre 'si fa lezione già dal 1096' omette che è solo la prima prova di insegnamento e che non c'è una data di fondazione certa: rischio di presentarlo come fatto preciso.
-- Frase 5: 'la città giustizia due studenti' è senza data (1209) e senza motivo; 'giustizia' è un verbo poco comune all'orale. Il salto a Cambridge è interessante ma sembra una divagazione rispetto al confronto Aztechi-Oxford.
-- Frase 6: 'quando l'aquila si posa sul cactus' tratta la leggenda come evento reale; 'oltre duecento anni' è corretto (1096-1325 = 229) ma regge solo sulla data incerta del 1096.
-- Frase 7: il finale 'Oxford aveva già una sorella' è un buon richiamo, ma la sorella (Cambridge) è nata nel 1209, quindi il confronto funziona; tuttavia la chiusa sposta il focus da Oxford-insegnamento a Cambridge, indebolendo il filo unico. La CTA è generica.
-- Filo logico: due storie parallele (fondazione Tenochtitlan e storia di Oxford) più una terza (Cambridge); il ritmo è buono ma l'informazione su Oxford è troppo densa per un primo ascolto.
-- Non ci sono affermazioni chiaramente false, ma manca la cautela 'alcuni indicano il 1345' e 'non c'è una data di fondazione chiara', che non è grave per uno Short.
+- Frase 1: aggancio buono e curioso, ma 'cento unicorni in tasca' è ambiguo finché non si spiega che sono monete; funziona solo se la frase 2 arriva subito.
+- Frase 2: 'La corte regala' va bene, ma non si dice perché gliele regalano: manca un motivo che dia senso alla scena.
+- Frase 3: Giacomo III le ha introdotte circa nel 1484-85; ok, ma nel 1503 regnava Giacomo IV: lo spettatore può pensare che sia stato Giacomo III a regalarle. Ambiguità temporale.
+- Frase 5: 'Perché l'unicorno? Nessuno lo sa' è impreciso: i fatti dicono che fu Giacomo I a sceglierlo, non Giacomo III, e il copione fa credere che la scelta sia legata alla moneta. 'Diventa l'animale nazionale' non è nei fatti come conseguenza della moneta.
+- Frase 6: 'si credeva che leone e unicorno fossero nemici naturali' NON è nei fatti verificati: è l'affermazione su cui regge tutto il finale ed è non verificata.
+- Frase 7: impreciso rispetto ai fatti: il leone inglese SOSTITUÌ uno dei due unicorni, non fu semplicemente affiancato. Inoltre non si è mai detto che lo stemma avesse due unicorni (fatto di Melrose omesso), quindi la sostituzione non si capisce.
+- Frase 7: manca il nome Giacomo VI/I; con tre Giacomo diversi impliciti, al primo ascolto si perde chi è chi.
+- Frase 8: il finale è carino come ritorno all'aggancio, ma si basa sull'affermazione non verificata della frase 6 e la logica è forzata (regalo nel 1503 letto come provocazione, senza fondamento).
+- Il filo logico salta: moneta/regalo → origine dell'unicorno → unione delle corone; sono tre storie cucite, non una.
 
 </details>
 
@@ -146,16 +147,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. L'animale nazionale della Scozia è l'unicorno, scelto nel XV secolo _( fatto singolo )_
-2. Gli antichi Romani usavano l'urina per sbiancare i denti, e Vespasiano la tassava _( mito da sfatare )_
-3. La guerra più breve della storia: Gran Bretagna contro Zanzibar nel 1896, durata 38 minuti _( fatto singolo )_
-4. Nel 1952 Einstein rifiutò la presidenza di Israele _( storia di una scoperta )_
-5. Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo _( mito da sfatare )_
-6. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
-7. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
-8. Nell'antica Roma l'urina si comprava e si tassava _( fatto singolo )_
-9. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
-10. Napoleone non era basso _( mito da sfatare )_
+1. Gli antichi Romani usavano l'urina per sbiancare i denti, e Vespasiano la tassava _( mito da sfatare )_
+2. La guerra più breve della storia: Gran Bretagna contro Zanzibar nel 1896, durata 38 minuti _( fatto singolo )_
+3. Nel 1952 Einstein rifiutò la presidenza di Israele _( storia di una scoperta )_
+4. Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo _( mito da sfatare )_
+5. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
+6. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
+7. Nell'antica Roma l'urina si comprava e si tassava _( fatto singolo )_
+8. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
+9. Napoleone non era basso _( mito da sfatare )_
+10. L'Università di Oxford è più antica dell'Impero azteco _( confronto di scale )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.

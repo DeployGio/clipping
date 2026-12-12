@@ -23,5 +23,29 @@
   "query": "gothic spires sunset",
   "scena": "Gli Aztechi cercavano casa... e Oxford aveva già una sorella. Seguimi per una cu",
   "coerenza": 18
+ },
+ {
+  "query": "James III Scotland gold unicorn coin",
+  "scena": "Sopra, un unicorno con la corona al collo regge lo scudo scozzese.",
+  "coerenza": 0,
+  "tipo": "dipinto"
+ },
+ {
+  "query": "Royal Arms of Scotland unicorn supporters",
+  "scena": "Perché l'unicorno? Nessuno lo sa. Ma diventa l'animale nazionale scozzese.",
+  "coerenza": 0,
+  "tipo": "dipinto"
+ },
+ {
+  "query": "lion and unicorn fighting engraving",
+  "scena": "E qui c'è il bello: si credeva che leone e unicorno fossero nemici naturali.",
+  "coerenza": 0,
+  "tipo": "dipinto"
+ },
+ {
+  "query": "Royal coat of arms of James I of England 1603",
+  "scena": "Nel 1603 il re di Scozia diventa re d'Inghilterra. E nello stemma affianca all'u",
+  "coerenza": 0,
+  "tipo": "dipinto"
  }
 ]
