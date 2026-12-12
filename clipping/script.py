@@ -8,7 +8,7 @@ from __future__ import annotations
 import json
 
 from .config import read_rules
-from . import llm
+from . import llm, quality
 
 SCRIPT_SCHEMA = {
     "type": "object",
@@ -121,6 +121,7 @@ Poi il copione, in questa struttura:
 
 Regole di stile del canale (aggiornate in base alle statistiche):
 {read_rules()}
+{quality.lessons()}
 {('PROBLEMI DELLA VERSIONE PRECEDENTE DA CORREGGERE: ' + feedback) if feedback else ''}"""
     return llm.ask_json(cfg["copione"]["modello"], WRITER, prompt, SCRIPT_SCHEMA, effort="high")
 

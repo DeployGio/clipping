@@ -100,6 +100,15 @@ def _choose(cfg: dict, scene_text: str, cands: list[dict]) -> list[int]:
 _CLIP = {}
 
 
+def clip_model():
+    """Modello CLIP open source (gratuito, gira su GitHub). Caricato una volta sola."""
+    if not _CLIP:
+        from transformers import CLIPModel, CLIPProcessor
+        name = "openai/clip-vit-base-patch32"
+        _CLIP["m"], _CLIP["p"] = CLIPModel.from_pretrained(name).eval(), CLIPProcessor.from_pretrained(name)
+    return _CLIP["m"], _CLIP["p"]
+
+
 def _choose_free(visual_en: str, cands: list[dict]) -> list[int]:
     """Scelta gratuita: il modello open source CLIP confronta ogni anteprima con la
     descrizione dell'inquadratura e ordina per somiglianza. Gira su GitHub, 0 $."""
@@ -107,10 +116,7 @@ def _choose_free(visual_en: str, cands: list[dict]) -> list[int]:
         import io
         import torch
         from PIL import Image
-        from transformers import CLIPModel, CLIPProcessor
-        if not _CLIP:
-            name = "openai/clip-vit-base-patch32"
-            _CLIP["m"], _CLIP["p"] = CLIPModel.from_pretrained(name).eval(), CLIPProcessor.from_pretrained(name)
+        model, proc = clip_model()
         imgs, idx = [], []
         for i, c in enumerate(cands):
             try:
@@ -124,8 +130,8 @@ def _choose_free(visual_en: str, cands: list[dict]) -> list[int]:
             return list(range(len(cands)))
         texts = [visual_en, f"cinematic historical footage: {visual_en}", "text, logo, watermark, modern office"]
         with torch.no_grad():
-            inp = _CLIP["p"](text=texts, images=imgs, return_tensors="pt", padding=True, truncation=True)
-            sim = _CLIP["m"](**inp).logits_per_image  # [immagini, testi]
+            inp = proc(text=texts, images=imgs, return_tensors="pt", padding=True, truncation=True)
+            sim = model(**inp).logits_per_image  # [immagini, testi]
         score = sim[:, 0] + sim[:, 1] - 0.5 * sim[:, 2]
         ranked = [idx[k] for k in score.argsort(descending=True).tolist()]
         return ranked + [i for i in range(len(cands)) if i not in ranked]

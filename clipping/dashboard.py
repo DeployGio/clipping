@@ -147,6 +147,16 @@ def build() -> str:
               f"- Tempi: " + ", ".join(f"{k} {v}s" for k, v in r.get("tempi_s", {}).items()),
               f"- Claude: {r.get('claude', {}).get('chiamate', 0)} chiamate, "
               f"{r.get('claude', {}).get('ricerche_web', 0)} ricerche web, ~{r.get('claude', {}).get('costo_usd', 0):.2f} $", ""]
+        qc = r.get("qualita")
+        if qc:
+            L += [f"### 🩺 Controllo qualità automatico: **{qc.get('voto_qualita')}/100**", "",
+                  f"- Coerenza immagini: {qc.get('coerenza_media')}/100 (per scena: {', '.join(map(str, qc.get('coerenza_scene', [])))})",
+                  f"- Voto copione: {qc.get('voto_copione')}/10 · Durata {qc.get('durata_s')}s · "
+                  f"{qc.get('parole_al_secondo')} parole/s · Volume {qc.get('volume_lufs')} LUFS", ""]
+            L += [f"- ⚠️ {p}" for p in qc.get("problemi", [])] or ["- ✅ Nessun problema trovato"]
+            L += [""]
+        if r.get("anteprima"):
+            L += [f"![Anteprima scene]({r['anteprima']})", ""]
         if r.get("testo"):
             L += ["<details><summary>📝 Copione</summary>", "", r["testo"], "", "</details>", ""]
         if r.get("ricerche_clip"):

@@ -43,9 +43,15 @@ def main() -> int:
         print("Nessuna statistica disponibile ancora.")
         return 0
 
+    runs = json.loads((DATA / "esecuzioni.json").read_text()) if (DATA / "esecuzioni.json").exists() else []
+    qual = [{"titolo": r.get("titolo"), **{k: v for k, v in r.get("qualita", {}).items() if k != "coerenza_scene"}}
+            for r in runs[-14:] if r.get("qualita")]
     prompt = f"""Sei l'analista di un canale YouTube Shorts automatico ({cfg['canale']['nicchia']}).
 Ecco le statistiche degli ultimi 28 giorni per video (averageViewPercentage = retention media):
 {json.dumps(rows, ensure_ascii=False, indent=1)}
+
+Controlli qualità automatici degli ultimi video (coerenza immagini, voto copione, ritmo, volume):
+{json.dumps(qual, ensure_ascii=False, indent=1)}
 
 Regole di stile attuali (usate per scrivere i copioni e scegliere gli argomenti):
 ---

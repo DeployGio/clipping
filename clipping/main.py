@@ -58,6 +58,14 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False) -> N
             run.set(anteprima=str(prev.relative_to(prev.parents[2])))
         except Exception as e:  # l'anteprima non deve mai bloccare la pubblicazione
             print(f"Anteprima non creata: {e}")
+        with run.step("controllo qualità"):
+            try:
+                from . import quality
+                qc = quality.check(cfg, video, timed, sc)
+                run.set(qualita=qc)
+                print(f"Qualità: {qc['voto_qualita']}/100 · problemi: {qc['problemi']}")
+            except Exception as e:
+                print(f"Controllo qualità non riuscito: {e}")
 
         video_id, when = None, None
         if upload:
