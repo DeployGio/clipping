@@ -1,0 +1,27 @@
+{
+  "titolo": "La guerra più corta della storia: 38 minuti",
+  "descrizione": "Nel 1896 l'Impero britannico e il sultanato di Zanzibar combatterono la guerra più breve mai registrata. #storia #curiosità #shorts",
+  "tag": ["guerra anglo-zanzibariana", "zanzibar", "storia", "curiosità storiche", "impero britannico", "1896"],
+  "scene": [
+    {"testo": "La guerra più corta della storia è durata trentotto minuti.",
+     "visual": {"tipo": "orologio", "da": "09:02", "a": "09:40", "titolo": "38 MINUTI"}},
+    {"testo": "Siamo nel 1896, a Zanzibar, un'isola al largo dell'Africa orientale.",
+     "visual": {"tipo": "mappa", "lon": 39.33, "lat": -6.12, "etichetta": "ZANZIBAR", "ampiezza_iniziale": 60, "ampiezza_finale": 5}},
+    {"testo": "Il sultano muore all'improvviso. E suo cugino, Khalid, si prende il trono... senza chiedere il permesso agli inglesi.",
+     "visual": {"tipo": "dipinto", "cerca": "Khalid bin Barghash", "alternative": ["Sultan of Zanzibar 1896 portrait", "Zanzibar sultan 19th century"], "didascalia": "Khalid bin Barghash",
+                "riserva": {"tipo": "titolo", "righe": ["IL NUOVO", "SULTANO"], "sotto": "Khalid bin Barghash"}}},
+    {"testo": "Gli inglesi gli danno un ultimatum: lascia il palazzo entro le nove del mattino.",
+     "visual": {"tipo": "titolo", "righe": ["ULTIMATUM", "ORE 9:00"], "sotto": "27 agosto"}},
+    {"testo": "Khalid non se ne va. Si chiude nel palazzo con quasi tremila uomini.",
+     "visual": {"tipo": "dipinto", "cerca": "Zanzibar sultan palace 1896", "alternative": ["Beit al-Hukm Zanzibar", "Zanzibar palace harem before bombardment"], "didascalia": "Il palazzo del sultano",
+                "riserva": {"tipo": "titolo", "righe": ["3.000", "UOMINI"], "sotto": "chiusi nel palazzo"}}},
+    {"testo": "Alle nove e due minuti, le navi britanniche aprono il fuoco.",
+     "visual": {"tipo": "dipinto", "cerca": "Bombardment of Zanzibar 1896 ships", "alternative": ["HMS St George 1892", "Royal Navy cruiser 1890s"], "didascalia": "Le navi della Royal Navy",
+                "riserva": {"tipo": "orologio", "da": "09:00", "a": "09:02", "titolo": "FUOCO!"}}},
+    {"testo": "Alle nove e quaranta il palazzo è in fiamme, la bandiera viene abbattuta... ed è tutto finito.",
+     "visual": {"tipo": "dipinto", "cerca": "Zanzibar palace after bombardment 1896", "alternative": ["Anglo-Zanzibar War aftermath", "Sultan's palace Zanzibar ruins 1896"], "didascalia": "Dopo il bombardamento",
+                "riserva": {"tipo": "orologio", "da": "09:02", "a": "09:40", "titolo": "FINITO"}}},
+    {"testo": "Trentotto minuti. Ancora oggi, nessuna guerra è durata meno. Seguimi per una curiosità al giorno.",
+     "visual": {"tipo": "titolo", "righe": ["38", "MINUTI"], "sotto": "la guerra più corta della storia"}}
+  ]
+}
