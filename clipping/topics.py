@@ -82,7 +82,10 @@ Requisiti:
 {json.dumps(seen[-300:], ensure_ascii=False)}
 
 Regole di stile attuali del canale:
-{read_rules()}"""
+{read_rules()}
+
+Esempi di idee che piacciono a Gio (ispirati a questo livello e tono, senza copiarli né ripeterli):
+{(DATA / "ispirazione.md").read_text(encoding="utf-8") if (DATA / "ispirazione.md").exists() else ""}"""
     out = llm.ask_json(cfg["copione"]["modello"], "Sei l'editor di un canale educativo di Shorts.",
                        prompt, TOPICS_SCHEMA)
     added = 0
