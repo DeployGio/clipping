@@ -36,11 +36,19 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     hi = m["colore_evidenziato"]
     pos = f"\\an5\\pos({W // 2},{int(H * 0.66)})"
     lines = []
-    for g in range(0, len(words), n):
-        group = words[g:g + n]
+    # gruppi di max n parole e max ~20 caratteri, così la riga non esce dallo schermo
+    groups, cur = [], []
+    for w in words:
+        if cur and (len(cur) >= n or sum(len(x["word"]) + 1 for x in cur) + len(w["word"]) > 20):
+            groups.append(cur)
+            cur = []
+        cur.append(w)
+    if cur:
+        groups.append(cur)
+    for gi, group in enumerate(groups):
         g_end = group[-1]["end"]
-        if g + n < len(words):
-            g_end = min(words[g + n]["start"], g_end + 0.4)
+        if gi + 1 < len(groups):
+            g_end = min(groups[gi + 1][0]["start"], g_end + 0.4)
         for k, w in enumerate(group):
             start = w["start"]
             end = group[k + 1]["start"] if k + 1 < len(group) else g_end

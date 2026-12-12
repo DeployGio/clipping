@@ -158,7 +158,7 @@ luogo con nome "" e coordinate 0):
 - "navi": flotta che spara (battaglie navali). "fuoco": edificio in fiamme. "bandiera": bandiera
   che viene abbattuta ("sotto" = titolo).
 Usa "dipinto" in almeno 4 visual (le immagini vere tengono lo spettatore), "titolo" al massimo 3 volte,
-mai due scritte uguali o quasi uguali. Varia i tipi (almeno 5 tipi diversi nel video), alterna immagini d'epoca e animazioni,
+mai due scritte uguali o quasi uguali, mai la stessa mappa o lo stesso luogo due volte. Varia i tipi (almeno 5 tipi diversi nel video), alterna immagini d'epoca e animazioni,
 non ripetere lo stesso tipo due volte di fila. Il primo visual deve colpire subito (aggancio).
 Scritte brevissime: lo spettatore le legge in 2 secondi.
 - "cosa_si_vede": descrivi IN INGLESE, in 6-12 parole, l'inquadratura ideale per quella scena
