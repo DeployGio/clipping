@@ -28,6 +28,10 @@ video:
   tag_base: ["curiosità", "shorts", "storia"]
   contenuto_sintetico: false   # dichiarazione "contenuti alterati o sintetici"
 
+budget:
+  mensile_usd: 100             # credito API incluso nell'abbonamento Max
+  avviso_percentuale: 80       # oltre questa soglia la dashboard mostra un avviso
+
 copione:
   modello: "claude-opus-5-5"
   controllo_fatti: true        # seconda passata con ricerca web

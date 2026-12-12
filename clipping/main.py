@@ -87,9 +87,11 @@ def main() -> int:
     upload = not (args.no_upload or cfg.get("solo_test"))
     n = args.n or cfg["video"]["video_al_giorno"]
 
+    llm.reset_usage()
     added = topics.refill(cfg)
     if added:
         print(f"Aggiunti {added} argomenti alla coda")
+        runlog.log_cost("nuovi argomenti")
 
     errors = 0
     for slot in range(n):

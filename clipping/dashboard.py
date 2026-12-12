@@ -70,6 +70,42 @@ def build() -> str:
           f"| YouTube | upload + statistiche | {_ok(yt and has('YT_CLIENT_SECRET'))} |",
           "| GitHub Actions | esecuzione giornaliera e settimanale | ✅ |", ""]
 
+    # ------------------------------------------------------------ budget
+    import calendar
+    today = datetime.now(tz)
+    month_key = today.strftime("%Y-%m")
+    def in_month(iso: str) -> bool:
+        try:
+            return datetime.fromisoformat(iso).astimezone(tz).strftime("%Y-%m") == month_key
+        except ValueError:
+            return False
+    extra = _load("costi_extra.json")
+    month_runs = [r for r in runs if in_month(r["inizio"])]
+    spent_videos = sum(r.get("claude", {}).get("costo_usd", 0) for r in month_runs)
+    spent_extra = sum(e.get("costo_usd", 0) for e in extra if in_month(e["data"]))
+    spent = spent_videos + spent_extra
+    budget = cfg.get("budget", {}).get("mensile_usd", 100)
+    left = budget - spent
+    days_in_month = calendar.monthrange(today.year, today.month)[1]
+    days_left = days_in_month - today.day
+    per_video = (spent_videos / len(month_runs)) if month_runs else 0.3
+    forecast = spent + per_video * cfg["video"]["video_al_giorno"] * days_left + 0.5 * (days_left / 7)
+    pct = 100 * spent / budget if budget else 0
+    filled = min(20, round(pct / 5))
+    bar = "🟩" * filled + "⬜" * (20 - filled)
+    warn = pct >= cfg.get("budget", {}).get("avviso_percentuale", 80) or forecast > budget
+    L += [f"## 💰 Spesa Claude di {today.strftime('%m/%Y')}", "",
+          f"{bar} **{pct:.0f}%**", "",
+          "| | |", "|---|---|",
+          f"| Speso questo mese | **{spent:.2f} $** (video {spent_videos:.2f} $ + analisi {spent_extra:.2f} $) |",
+          f"| Rimane dei {budget:.0f} $ | **{left:.2f} $** |",
+          f"| Costo medio per video | {per_video:.2f} $ |",
+          f"| Previsione a fine mese | {forecast:.2f} $ {'⚠️ oltre il budget!' if forecast > budget else '✅ dentro il budget'} |",
+          f"| Video ancora possibili col budget | ~{int(left / per_video) if per_video else '—'} |", ""]
+    if warn:
+        L += ["> ⚠️ **Attenzione:** spesa vicina o oltre il budget. Riduci `video_al_giorno` o metti `controllo_fatti: false`.", ""]
+    L += ["_Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._", ""]
+
     # ------------------------------------------------------------ numeri
     done = [r for r in runs if r.get("esito") == "caricato"]
     L += ["## In numeri", ""]

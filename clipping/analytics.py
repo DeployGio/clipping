@@ -64,6 +64,8 @@ Regole di stile attuali (usate per scrivere i copioni e scegliere gli argomenti)
     rep_dir.mkdir(exist_ok=True)
     (rep_dir / f"{date.today().isoformat()}.md").write_text(out["report"].strip() + "\n", encoding="utf-8")
     print(out["report"])
+    from . import runlog
+    runlog.log_cost("analisi settimanale")
     return 0
 
 

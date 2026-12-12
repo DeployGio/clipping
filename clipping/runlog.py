@@ -43,3 +43,14 @@ class Run:
         runs = json.loads(LOG.read_text(encoding="utf-8")) if LOG.exists() else []
         runs.append(self.data)
         LOG.write_text(json.dumps(runs[-500:], ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+COSTS = DATA / "costi_extra.json"
+
+
+def log_cost(what: str) -> None:
+    """Registra il costo Claude di attività che non sono video (es. analisi settimanale)."""
+    from . import llm
+    items = json.loads(COSTS.read_text(encoding="utf-8")) if COSTS.exists() else []
+    items.append({"data": datetime.now(timezone.utc).isoformat(), "cosa": what, "costo_usd": llm.cost_usd()})
+    COSTS.write_text(json.dumps(items[-500:], ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
