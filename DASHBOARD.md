@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 13/12/2026 23:49_
+_Aggiornata: 14/12/2026 00:02_
 
 ## Stato
 
@@ -30,9 +30,9 @@ _Aggiornata: 13/12/2026 23:49_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.36 $ |
-| Previsione a fine mese | 42.86 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~251 |
+| Costo medio per video | 0.35 $ |
+| Previsione a fine mese | 39.80 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~261 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -40,21 +40,22 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | | |
 |---|---|
-| Video caricati | 8 |
-| Esecuzioni totali | 25 (errori: 5, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 8.6 min |
-| Costo Claude stimato | 9.04 $ totali — 0.36 $ a video |
+| Video caricati | 9 |
+| Esecuzioni totali | 26 (errori: 5, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 8.5 min |
+| Costo Claude stimato | 9.04 $ totali — 0.35 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 115 | 16 | 16 | 69 | 135 | 3 |
+| 108 | 16 | 16 | 69 | 135 | 3 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 13/12 23:55 | Il primo bug informatico era una falena vera | storia di una scoperta | 41.6 s | caricato | 14/12 09:00 | [▶️ guarda](https://youtube.com/shorts/MAIxj5-EgS8) |
 | 13/12 23:33 | Il primo bug informatico era una falena vera | storia di una scoperta | 47.1 s | generato (non caricato) | — | — |
 | 13/12 23:24 | Il primo bug informatico era una falena vera | storia di una scoperta | 48.7 s | generato (non caricato) | — | — |
 | 13/12 23:15 | Il primo bug informatico era una falena vera | storia di una scoperta | 41.6 s | generato (non caricato) | — | — |
@@ -74,7 +75,6 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 13/12 02:59 | La Torre Eiffel aveva una data di scadenza | fatto singolo | 53.2 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/y7diY4xOWsA) |
 | 13/12 02:20 | La guerra più breve della storia: 38 minuti | fatto singolo | 52.7 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/8KeFodzve2k) |
 | 12/12 22:42 | Pipì sui denti? I Romani ridevano… ma la tassavano | mito da sfatare | 51.8 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/-PIVrEC0TQU) |
-| 12/12 21:42 | La pipì a Roma si vendeva, e Vespasiano la tassava | mito da sfatare | 51.3 s | generato (non caricato) | — | — |
 
 ## Dettaglio dell'ultimo video
 
@@ -82,17 +82,17 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 - Argomento: Il primo 'bug' informatico era un vero insetto: nel 1947 a Harvard trovarono una falena nel computer
 - Voce: edge · Clip: pixabay (16 clip)
-- Tempi: copione 0.0s, voce 20.4s, sottotitoli 17.0s, remotion 492.2s, controllo qualità 5.8s
+- Tempi: copione 0.0s, voce 14.3s, sottotitoli 12.1s, remotion 380.1s, controllo qualità 4.3s, upload 6.0s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 47.1s · 2.06 parole/s · Volume -15.6 LUFS
+- Voto copione: 8/10 · Durata 41.6s · 2.33 parole/s · Volume -15.4 LUFS
 
 - ✅ Nessun problema trovato
 
-![Anteprima scene](data/anteprime/20261213-2233-il-primo-bug-informatico-era-un-vero-insetto-nel-1.jpg)
+![Anteprima scene](data/anteprime/20261213-2255-il-primo-bug-informatico-era-un-vero-insetto-nel-1.jpg)
 
 <details><summary>📝 Copione</summary>
 
