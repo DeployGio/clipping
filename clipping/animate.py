@@ -761,7 +761,7 @@ def _stock(scene: dict, path: Path, dur: float, queries: list[str] | None = None
                 r = requests.get(v["thumb"], timeout=20)
                 im = Image.open(io.BytesIO(r.content)).convert("RGB")
                 good = _clip_score(im, f"{want}, realistic historical documentary footage")
-                bad = _clip_score(im, "fantasy, video game, 3d render, cartoon, modern people, neon")
+                bad = _clip_score(im, "fantasy, video game, 3d render, cartoon, modern people, neon, green screen, chroma key background")
                 sc = (good or 0) - 0.5 * (bad or 0)
             except Exception:
                 pass

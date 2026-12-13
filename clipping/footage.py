@@ -28,6 +28,8 @@ def _pixabay(query: str) -> list[dict]:
     r.raise_for_status()
     out = []
     for h in r.json().get("hits", []):
+        if any(b in h.get("tags", "").lower() for b in ("green screen", "chroma", "greenscreen", "alpha")):
+            continue  # sfondi verdi da scontornare: inutilizzabili così come sono
         sizes = h.get("videos", {})
         files = [{"link": v["url"], "width": v.get("width"), "height": v.get("height")}
                  for v in sizes.values() if v.get("url")]

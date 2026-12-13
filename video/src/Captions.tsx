@@ -24,9 +24,9 @@ export const Captions: React.FC<{groups: CaptionGroup[]; theme: Theme}> = ({grou
           const pop = active ? spring({frame: Math.round((t - w.s) * fps), fps, config: {damping: 10, stiffness: 260}}) : 0;
           return (
             <span key={i} style={{
-              display: 'inline-block', fontSize: 92, fontWeight: 800, margin: '0 22px',
+              display: 'inline-block', fontSize: 92, fontWeight: 800, margin: '0 24px',
               color: active ? '#FFE54C' : '#FFFFFF', textTransform: 'uppercase',
-              transform: `scale(${1 + 0.12 * pop})`,
+              transform: `translateY(${-12 * pop}px) scale(${1 + 0.04 * pop})`,
               WebkitTextStroke: '10px black', paintOrder: 'stroke fill',
               textShadow: '0 8px 18px rgba(0,0,0,0.55)',
             }}>{w.t}</span>
