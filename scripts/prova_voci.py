@@ -19,12 +19,16 @@ async def one(voice, text, rate, pitch, name):
 
 async def main():
     voices = [v["ShortName"] for v in await edge_tts.list_voices() if v["Locale"] == "it-IT"]
-    print("Voci italiane:", voices)
+    # voci "multilingue" di altri paesi: leggono anche l'italiano, spesso più espressive
+    multi = [v["ShortName"] for v in await edge_tts.list_voices() if "Multilingual" in v["ShortName"] and v["Locale"] != "it-IT"]
+    print("Voci italiane:", voices, "multilingue:", multi)
     jobs = []
     for v in voices:
         short = v.replace("it-IT-", "").replace("Neural", "")
         jobs.append(one(v, TESTO, "+5%", "+0Hz", f"{short}-normale"))
         jobs.append(one(v, UMANO, "+0%", "-2Hz", f"{short}-umana"))
+    for v in multi:
+        jobs.append(one(v, UMANO, "+0%", "+0Hz", "multi-" + v.replace("Neural", "") + "-umana"))
     for j in jobs:
         try:
             await j
