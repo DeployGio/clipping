@@ -76,6 +76,12 @@ def free_slots(cfg: dict, horizon_hours: float = 24) -> list[datetime]:
             if now + timedelta(minutes=20) <= when <= now + timedelta(hours=horizon_hours) \
                     and when.strftime("%Y-%m-%d %H:%M") not in taken:
                 out.append(when)
+    # orari una tantum (es. "2026-12-13 22:00"), chiesti da Gio
+    for x in v.get("orari_extra", []) or []:
+        when = datetime.strptime(x, "%Y-%m-%d %H:%M").replace(tzinfo=tz)
+        if now + timedelta(minutes=20) <= when <= now + timedelta(hours=horizon_hours) \
+                and x not in taken and when not in out:
+            out.append(when)
     return sorted(out)
 
 
