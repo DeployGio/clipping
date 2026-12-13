@@ -73,9 +73,16 @@ testo a schermo, finale) e **applicala**: nel copione se riguarda solo lui, nel 
 tutti (es. "quando si dice una data non usare il contatore con gli omini"). Annota in `data/miglioramenti.md` una riga:
 data, copione, video di riferimento (link), cosa fa meglio, cosa hai cambiato. Non copiare testi o immagini altrui.
 
-### 3b. Animazioni nuove (ogni notte)
-Guarda i copioni che hai appena scritto e il repertorio in `docs/animazioni.md`. Per ogni notte crea
-**almeno 1 animazione nuova** (al massimo 2, meglio poche e belle) che serve davvero a quelle storie
+### 3b. Animazioni su misura e coerenza (OGNI copione, Gio 13/12)
+Rileggi ogni copione visual per visual e chiediti: "questa immagine mostra proprio ciò che la voce dice in quel momento?"
+Se il soggetto è un oggetto, una macchina, un luogo o un evento preciso (il calcolatore Mark II, il museo Smithsonian,
+la carrozza di Napoleone) e non c'è un dipinto/foto d'epoca sicuro, **non usare stock**: crea un'animazione fatta
+apposta (es. armadio di relè che si accende e una falena dentro il relè 70; vetrina di museo con l'oggetto).
+Ogni copione deve avere **almeno 1 animazione nata per la sua storia** (nuova o un'esistente adattata), e ogni notte
+nasce almeno 1 animazione nuova nel repertorio. Le clip stock "video" sono ammesse solo per atmosfere senza tempo
+(massimo 2 per copione): il validatore ora lo blocca come errore. Aggiungi il nuovo tipo a `NUOVE` in
+`scripts/valida_copione.py`.
+Guarda il repertorio in `docs/animazioni.md`; crea le animazioni che servono davvero a quelle storie
 (es. assedio, albero genealogico, mappa che si colora, statua che si costruisce, moneta che gira, bilancia).
 Per ognuna:
 1. componente React in `video/src/Scenes.tsx` (stile come gli altri: `Backdrop`, `spring`, colori `theme`,

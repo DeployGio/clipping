@@ -153,8 +153,9 @@ def build_segments(timed: list[dict], run: Path) -> tuple[list[dict], list[str],
                 print(f"Visual '{raw.get('tipo')}' non riuscito: {e}")
             if raw.get("tipo") == "dipinto" and not res:
                 issues.append({"tipo": "dipinto", "query": raw.get("cerca", ""), "scena": s["testo"][:80]})
-            if not res and raw.get("tipo") in ("dipinto", "video"):
-                # riserva: clip stock solo se CLIP la trova MOLTO coerente, altrimenti meglio una scritta giusta
+            if not res and raw.get("tipo") == "video":
+                # riserva: clip stock solo se CLIP la trova MOLTO coerente, altrimenti meglio una scritta giusta.
+                # Un "dipinto" non trovato NON diventa mai una clip a caso (Gio 13/12: coerenza prima di tutto)
                 res = _stock(s, run, name + "_r", part, [raw.get("cerca", "")], rng, min_score=0.13)
             if not res:
                 fb = dict(raw)

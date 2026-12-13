@@ -6,6 +6,7 @@ Esce con codice 1 se c'è un errore bloccante. Gli "avvisi" non bloccano ma vann
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -15,6 +16,12 @@ ROOT = Path(__file__).resolve().parents[1]
 TYPES = {"video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
          "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena"}
 VISUAL_KEYS = ["tipo", "righe", "sotto", "cerca", "didascalia", "valore", "luogo1", "luogo2", "ora_da", "ora_a"]
+ATMOSFERE = {"rain", "fire", "flames", "candle", "candles", "sea", "ocean", "waves", "sky", "clouds", "storm", "fog", "mist",
+             "smoke", "ruins", "snow", "night", "stars", "sunset", "sunrise", "forest", "desert", "river", "lightning",
+             "dust", "embers", "torch", "water", "wind", "moon", "grass", "field", "mountains", "rabbit", "rabbits",
+             "birds", "insect", "moth", "butterfly", "flower", "flowers"}
+# animazioni nate per storie specifiche (passo 3b): aggiornare quando se ne aggiunge una
+NUOVE = {"linea_tempo", "confronto", "pergamena"}
 SCENE_KEYS = ["testo", "cosa_si_vede", "ricerca_video", "ricerche_alternative", "visuals"]
 TOP_KEYS = ["filo_narrativo", "titolo", "descrizione", "tag", "scene"]
 
@@ -100,8 +107,15 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
         warn.append("meno di 2 mappa_immagine")
     if c.get("dipinto", 0) < 3:
         warn.append("meno di 3 dipinto")
-    if c.get("video", 0) < 2:
-        warn.append("meno di 2 video")
+    if c.get("video", 0) > 2:
+        err.append(f"{c['video']} clip stock 'video' (massimo 2, solo atmosfere): usa immagini d'epoca o animazioni")
+    vis_all = [v for s in sc["scene"] for v in s.get("visuals", [])]
+    for i, v in enumerate(vis_all):
+        if v.get("tipo") == "video" and not (set(re.findall(r"[a-z]+", v.get("cerca", "").lower())) & ATMOSFERE):
+            err.append(f"visual {i+1}: clip stock '{v.get('cerca')}' non è un'atmosfera senza tempo "
+                       "(pioggia, fuoco, mare, cielo, candele...): mostra il soggetto con un dipinto o un'animazione su misura")
+    if not set(tipi) & NUOVE:
+        warn.append("nessuna animazione su misura per questa storia (vedi passo 3b): aggiungine una")
     if c.get("titolo", 0) + c.get("telegramma", 0) + c.get("pergamena", 0) > 3:
         warn.append("più di 3 visual solo testo (titolo/telegramma/pergamena)")
     if len(c) < 5:
