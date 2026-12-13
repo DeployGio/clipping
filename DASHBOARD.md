@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 13/12/2026 03:11_
+_Aggiornata: 13/12/2026 12:24_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 13/12/2026 03:11_
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
 | Video al giorno | 3 — orari: 12:30, 18:30, 21:00 |
 | Voce | edge (21m00Tcm4TlvDq8ikWAM) |
-| Argomenti in coda | 28 |
+| Argomenti in coda | 27 |
 
 ## Connessioni
 
@@ -30,9 +30,9 @@ _Aggiornata: 13/12/2026 03:11_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 1.00 $ |
-| Previsione a fine mese | 64.54 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~90 |
+| Costo medio per video | 0.90 $ |
+| Previsione a fine mese | 59.12 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~100 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -40,21 +40,22 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | | |
 |---|---|
-| Video caricati | 5 |
-| Esecuzioni totali | 9 (errori: 0, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 8.1 min |
-| Costo Claude stimato | 9.04 $ totali — 1.00 $ a video |
+| Video caricati | 6 |
+| Esecuzioni totali | 10 (errori: 0, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 8.3 min |
+| Costo Claude stimato | 9.04 $ totali — 0.90 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 217 | 13 | 19 | 69 | 135 | 2 |
+| 195 | 13 | 18 | 69 | 135 | 2 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 13/12 12:14 | Einstein presidente di Israele? Disse no | storia di una scoperta | 49.9 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/4Hvl-i8dFVg) |
 | 13/12 02:59 | La Torre Eiffel aveva una data di scadenza | fatto singolo | 53.2 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/y7diY4xOWsA) |
 | 13/12 02:20 | La guerra più breve della storia: 38 minuti | fatto singolo | 52.7 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/8KeFodzve2k) |
 | 12/12 22:42 | Pipì sui denti? I Romani ridevano… ma la tassavano | mito da sfatare | 51.8 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/-PIVrEC0TQU) |
@@ -67,54 +68,46 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 ## Dettaglio dell'ultimo video
 
-**La Torre Eiffel aveva una data di scadenza**
+**Einstein presidente di Israele? Disse no**
 
-- Argomento: La Torre Eiffel doveva essere smontata: costruita per l'Expo 1889, fu salvata perché utile come antenna radio
-- Voce: edge · Clip: pixabay (14 clip)
-- Tempi: copione 210.3s, voce 26.9s, sottotitoli 20.9s, remotion 450.4s, controllo qualità 5.0s, upload 1.9s
-- Claude: 5 chiamate, 5 ricerche web, ~0.80 $
+- Argomento: Nel 1952 Einstein rifiutò la presidenza di Israele
+- Voce: edge · Clip: pixabay (18 clip)
+- Tempi: copione 0.0s, voce 19.8s, sottotitoli 11.9s, remotion 533.6s, controllo qualità 5.9s, upload 2.6s
+- Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
-### 🩺 Controllo qualità automatico: **85/100**
+### 🩺 Controllo qualità automatico: **91/100**
 
-- Coerenza immagini: 86/100 (per scena: )
-- Voto copione: 7/10 · Durata 53.2s · 1.86 parole/s · Volume -15.6 LUFS
+- Coerenza immagini: 94/100 (per scena: )
+- Voto copione: 8/10 · Durata 49.9s · 2.08 parole/s · Volume -15.9 LUFS
 
-- ⚠️ Immagine d'epoca non trovata per 'Gustave Eiffel portrait' (usata una scritta)
-- ⚠️ Immagine d'epoca non trovata per 'Eiffel Tower 1900 photograph' (usata una scritta)
-- ⚠️ Copione sotto la soglia: voto 7/10
+- ⚠️ Immagine d'epoca non trovata per 'Chaim Weizmann photograph' (usata una scritta)
 
-![Anteprima scene](data/anteprime/20261213-0159-la-torre-eiffel-doveva-essere-smontata-costruita-p.jpg)
+![Anteprima scene](data/anteprime/20261213-1114-nel-1952-einstein-rifiut-la-presidenza-di-israele.jpg)
 
 <details><summary>📝 Copione</summary>
 
-La Torre Eiffel è nata con una data di scadenza. Parigi, 1889. Eiffel costruisce la torre per l'Esposizione Universale. Ma il permesso dura solo vent'anni... poi si può smontare. Allora Eiffel ha un'idea: renderla indispensabile. Finanzia la scienza... e soprattutto la radio. Paga di tasca sua le antenne militari. I segnali arrivano a quattrocento chilometri. Funziona. Nel 1910 la concessione viene rinnovata per settant'anni. E non è tutto. Nella Grande Guerra diventa il "Grande Orecchio". Intercetta i messaggi tedeschi... e smaschera Mata Hari. La torre con la data di scadenza... l'ha salvata un'antenna. Seguimi per una curiosità al giorno.
+Nel 1952 offrono ad Einstein un lavoro incredibile: presidente di Israele. Novembre: muore Chaim Weizmann, il primo presidente del nuovo Stato. Il premier Ben Gurion cerca il nome più famoso del mondo ebraico. Il nome è Einstein, che vive in America, a Princeton. L'ambasciatore Abba Eban gli scrive da Washington una lettera ufficiale. Einstein ha 73 anni. E il giorno dopo risponde: no, grazie. Scrive: ho studiato la natura tutta la vita, non so trattare con le persone. Ben Gurion, in privato, confessa: se diceva sì, erano guai. Così Einstein disse no al potere, per restare uno scienziato. Seguimi per una curiosità al giorno.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. iron tower construction
-2. vintage world fair
-3. old radio equipment
-4. radio antenna tower
-5. wax seal stamp
-6. morse telegraph key
-7. radio antenna sunset
+1. old black and white portrait
+2. old portrait photograph
+3. old black and white portrait
+4. old university campus
+5. old handwritten letter
+6. old man writing letter
+7. chalk blackboard equations
+8. old city stone walls
+9. starry night sky
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Frase 2: 'poi si può smontare' non è nei fatti verificati (si parla solo di concessione di 20 anni in scadenza al 1909); è un'inferenza plausibile ma va formulata con cautela, es. 'poi rischia di sparire'.
-- Frase 2: 'Parigi, 1889' e 'per l'Esposizione Universale' non sono nei fatti forniti; probabilmente corretti, ma non verificati nel riferimento.
-- Frase 3: 'Finanzia la scienza' è vago e non supportato: i fatti parlano solo della radio (Ducretet 1898, Ferrié 1903). Meglio dire subito 'offre la torre all'esercito per la radio'.
-- Frase 4: 'Paga di tasca sua le antenne militari' è una semplificazione: i fatti dicono che finanzia il progetto (40.000 franchi). Citare la cifra renderebbe la frase più concreta e credibile.
-- Frase 4: manca il soggetto/contesto per chi ascolta una volta: chi usa le antenne? Nominare l'esercito francese o il capitano Ferrié aiuterebbe.
-- Frase 5: 'Funziona.' è troppo sbrigativo; il nesso causale 'la radio la rende indispensabile, quindi rinnovano' va reso esplicito, altrimenti sembra una coincidenza.
-- Frase 6: 'Grande Orecchio' è un buon dettaglio, ma la frase su Mata Hari è troppo compressa: senza contesto (spia, messaggi Parigi-Madrid) uno spettatore 25enne che non conosce il tema perde il punto. Manca anche la Marne, il colpo più forte.
-- Frase 1: l'aggancio funziona ma è debole come promessa; potrebbe essere più incisivo, es. 'La Torre Eiffel doveva essere smontata nel 1909'.
-- Assente la protesta degli artisti del 1887 (Maupassant, Garnier): avrebbe rafforzato la tensione 'nessuno la voleva'.
-- Frase 7: il finale chiude bene il cerchio con l'aggancio; la call to action è standard ma accettabile.
+- Tolte le date del 17 e 18 novembre: massimo 2 date
+- Aggancio con la domanda diretta sul lavoro offerto
 
 </details>
 
@@ -143,22 +136,27 @@ La Torre Eiffel è nata con una data di scadenza. Parigi, 1889. Eiffel costruisc
 - L'ultima frase prima della CTA riprende le parole dell'aggancio, così chi riguarda il video sente un cerchio che si chiude.
 - Pubblico sempre uguale (curiosi di storia): niente argomenti fuori nicchia, così l'algoritmo trova le persone giuste.
 
+## Lezioni dalle anteprime
+- Numeri sullo schermo = numeri detti dalla voce: se la voce dice "quattrocento chilometri" il contatore mostra 400, non 397; "trentotto minuti" -> 38, non 30. Se il numero preciso non si dice, non mostrarlo.
+- Mappa solo sul luogo che la frase nomina in quel momento (Madrid mostrata su "messaggi tedeschi" confonde): se la voce non dice il posto, usa un'immagine o un'animazione del soggetto.
+- I "dipinto" non trovati diventano clip a caso fuori tema (parabola moderna su "Eiffel ha un'idea", trono fantasy su "gli inglesi", pianoforte su "muore il sultano"): `cerca` corta e famosa (nome + parola chiave, es. "Gustave Eiffel", "Anubis papyrus"), e `righe` di riserva che ripetono la parola chiave della frase.
+
 ### Ultima analisi settimanale
 
 _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. Nel 1952 Einstein rifiutò la presidenza di Israele _( storia di una scoperta )_
-2. Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo _( mito da sfatare )_
-3. Il primo selfie della storia è del 1839: Robert Cornelius si fotografò da solo restando fermo oltre un minuto _( fatto singolo )_
-4. Per gli Egizi il cuore del defunto veniva pesato contro la piuma della verità: se era più pesante, veniva divorato _( fatto singolo )_
-5. Napoleone fu attaccato da centinaia di conigli durante una battuta di caccia e dovette ritirarsi _( aneddoto )_
-6. Il primo 'bug' informatico era un vero insetto: nel 1947 a Harvard trovarono una falena nel computer _( fatto singolo )_
-7. I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa _( mito da sfatare )_
-8. La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione _( fatto singolo )_
-9. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
-10. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
+1. Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo _( mito da sfatare )_
+2. Il primo selfie della storia è del 1839: Robert Cornelius si fotografò da solo restando fermo oltre un minuto _( fatto singolo )_
+3. Per gli Egizi il cuore del defunto veniva pesato contro la piuma della verità: se era più pesante, veniva divorato _( fatto singolo )_
+4. Napoleone fu attaccato da centinaia di conigli durante una battuta di caccia e dovette ritirarsi _( aneddoto )_
+5. Il primo 'bug' informatico era un vero insetto: nel 1947 a Harvard trovarono una falena nel computer _( fatto singolo )_
+6. I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa _( mito da sfatare )_
+7. La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione _( fatto singolo )_
+8. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
+9. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
+10. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.

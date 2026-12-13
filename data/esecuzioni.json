@@ -766,5 +766,100 @@
    "chiamate": 5,
    "costo_usd": 0.7985
   }
+ },
+ {
+  "inizio": "2026-12-13T11:14:26.533952+00:00",
+  "argomento": "Nel 1952 Einstein rifiutò la presidenza di Israele",
+  "formato": "storia di una scoperta",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 19.8,
+   "sottotitoli": 11.9,
+   "remotion": 533.6,
+   "controllo qualità": 5.9,
+   "upload": 2.6
+  },
+  "esito": "caricato",
+  "fonte_copione": "claude_qui",
+  "titolo": "Einstein presidente di Israele? Disse no",
+  "descrizione": "Nel 1952 Israele offrì la presidenza ad Albert Einstein. Lui rispose il giorno dopo, e la sua risposta fu sorprendente. #storia #einstein #shorts",
+  "tag": [
+   "Einstein",
+   "Israele",
+   "presidente",
+   "1952",
+   "Ben Gurion",
+   "Weizmann",
+   "storia",
+   "curiosità storiche",
+   "Princeton",
+   "Abba Eban"
+  ],
+  "testo": "Nel 1952 offrono ad Einstein un lavoro incredibile: presidente di Israele. Novembre: muore Chaim Weizmann, il primo presidente del nuovo Stato. Il premier Ben Gurion cerca il nome più famoso del mondo ebraico. Il nome è Einstein, che vive in America, a Princeton. L'ambasciatore Abba Eban gli scrive da Washington una lettera ufficiale. Einstein ha 73 anni. E il giorno dopo risponde: no, grazie. Scrive: ho studiato la natura tutta la vita, non so trattare con le persone. Ben Gurion, in privato, confessa: se diceva sì, erano guai. Così Einstein disse no al potere, per restare uno scienziato. Seguimi per una curiosità al giorno.",
+  "ricerche_clip": [
+   "old black and white portrait",
+   "old portrait photograph",
+   "old black and white portrait",
+   "old university campus",
+   "old handwritten letter",
+   "old man writing letter",
+   "chalk blackboard equations",
+   "old city stone walls",
+   "starry night sky"
+  ],
+  "correzioni_fatti": [
+   "Tolte le date del 17 e 18 novembre: massimo 2 date",
+   "Aggancio con la domanda diretta sul lavoro offerto"
+  ],
+  "durata_video_s": 49.9,
+  "tema": "inchiostro",
+  "motore": "remotion",
+  "numero_clip": 18,
+  "tipi_visual": [
+   "dipinto",
+   "titolo",
+   "mappa",
+   "dipinto",
+   "dipinto",
+   "corona",
+   "mappa_immagine",
+   "video",
+   "rotta",
+   "telegramma",
+   "contatore",
+   "video",
+   "dipinto",
+   "video",
+   "mappa_immagine",
+   "titolo",
+   "dipinto",
+   "video"
+  ],
+  "anteprima": "data/anteprime/20261213-1114-nel-1952-einstein-rifiut-la-presidenza-di-israele.jpg",
+  "qualita": {
+   "problemi": [
+    "Immagine d'epoca non trovata per 'Chaim Weizmann photograph' (usata una scritta)"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 94,
+   "tipi_diversi": 9,
+   "volume_lufs": -15.9,
+   "durata_s": 49.9,
+   "parole_al_secondo": 2.08,
+   "voto_copione": 8,
+   "voto_qualita": 91
+  },
+  "video_id": "4Hvl-i8dFVg",
+  "pubblicazione": "subito",
+  "durata_totale_s": 583.8,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]

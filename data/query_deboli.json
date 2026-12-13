@@ -89,5 +89,11 @@
   "scena": "La torre con la data di scadenza... l'ha salvata un'antenna. Seguimi per una cur",
   "coerenza": 0,
   "tipo": "dipinto"
+ },
+ {
+  "query": "Chaim Weizmann photograph",
+  "scena": "Novembre: muore Chaim Weizmann, il primo presidente del nuovo Stato.",
+  "coerenza": 0,
+  "tipo": "dipinto"
  }
 ]
