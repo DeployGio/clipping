@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 13/12/2026 22:43_
+_Aggiornata: 13/12/2026 23:49_
 
 ## Stato
 
@@ -30,9 +30,9 @@ _Aggiornata: 13/12/2026 22:43_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.41 $ |
-| Previsione a fine mese | 47.29 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~221 |
+| Costo medio per video | 0.36 $ |
+| Previsione a fine mese | 42.86 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~251 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -41,20 +41,23 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 8 |
-| Esecuzioni totali | 22 (errori: 5, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 8.4 min |
-| Costo Claude stimato | 9.04 $ totali — 0.41 $ a video |
+| Esecuzioni totali | 25 (errori: 5, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 8.6 min |
+| Costo Claude stimato | 9.04 $ totali — 0.36 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 139 | 14 | 16 | 69 | 135 | 3 |
+| 115 | 16 | 16 | 69 | 135 | 3 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 13/12 23:33 | Il primo bug informatico era una falena vera | storia di una scoperta | 47.1 s | generato (non caricato) | — | — |
+| 13/12 23:24 | Il primo bug informatico era una falena vera | storia di una scoperta | 48.7 s | generato (non caricato) | — | — |
+| 13/12 23:15 | Il primo bug informatico era una falena vera | storia di una scoperta | 41.6 s | generato (non caricato) | — | — |
 | 13/12 22:34 | Il primo bug informatico era una falena vera | fatto singolo | 47.1 s | caricato | 14/12 09:00 | [▶️ guarda](https://youtube.com/shorts/U64zRoRgolM) |
 | 13/12 19:49 | Napoleone sconfitto dai conigli | aneddoto | 50.9 s | caricato | 14/12 18:30 | [▶️ guarda](https://youtube.com/shorts/PKrom0iuLeQ) |
 | 13/12 17:53 | Napoleone sconfitto dai conigli | aneddoto | 50.9 s | generato (non caricato) | — | — |
@@ -72,9 +75,6 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 13/12 02:20 | La guerra più breve della storia: 38 minuti | fatto singolo | 52.7 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/8KeFodzve2k) |
 | 12/12 22:42 | Pipì sui denti? I Romani ridevano… ma la tassavano | mito da sfatare | 51.8 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/-PIVrEC0TQU) |
 | 12/12 21:42 | La pipì a Roma si vendeva, e Vespasiano la tassava | mito da sfatare | 51.3 s | generato (non caricato) | — | — |
-| 12/12 21:29 | Cento unicorni d'oro in tasca a un inglese | fatto singolo | 52.2 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/So3tevIDiSc) |
-| 12/12 20:43 | Oxford faceva lezione prima che nascesse Tenochtitlan | confronto di scale | 64.1 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/yPp9jTOFziU) |
-| 12/12 20:31 | Oxford è più antica della capitale degli Aztechi | confronto di scale | 67.4 s | generato (non caricato) | — | — |
 
 ## Dettaglio dell'ultimo video
 
@@ -82,17 +82,17 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 - Argomento: Il primo 'bug' informatico era un vero insetto: nel 1947 a Harvard trovarono una falena nel computer
 - Voce: edge · Clip: pixabay (16 clip)
-- Tempi: copione 0.0s, voce 20.5s, sottotitoli 11.6s, remotion 436.4s, controllo qualità 4.6s, upload 4.7s
+- Tempi: copione 0.0s, voce 20.4s, sottotitoli 17.0s, remotion 492.2s, controllo qualità 5.8s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 47.1s · 2.06 parole/s · Volume -15.8 LUFS
+- Voto copione: 8/10 · Durata 47.1s · 2.06 parole/s · Volume -15.6 LUFS
 
 - ✅ Nessun problema trovato
 
-![Anteprima scene](data/anteprime/20261213-2134-il-primo-bug-informatico-era-un-vero-insetto-nel-1.jpg)
+![Anteprima scene](data/anteprime/20261213-2233-il-primo-bug-informatico-era-un-vero-insetto-nel-1.jpg)
 
 <details><summary>📝 Copione</summary>
 
@@ -154,6 +154,7 @@ Il primo bug informatico era un insetto vero. Una falena. 9 settembre 1947, Univ
 - "video" stock solo per atmosfere senza tempo (pioggia, fuoco, mare, candele, cielo, rovine): mai per un oggetto di cui conta il colore, l'epoca o la forma. Nelle carote "purple carrots" ha mostrato carote arancioni proprio mentre la voce diceva "erano viola", e "contadini al lavoro" una macchina agricola moderna nel Cinquecento. Per questi casi usa "dipinto", "mappa_immagine" o un'animazione.
 - Il primo visual (aggancio) non è mai una clip stock: deve essere un'immagine d'epoca o un'animazione che dice subito il fatto.
 - Niente clip stock per veicoli, edifici o folle di un'epoca (carrozza 1807 -> cavalli di una parata moderna davanti a villette): usa "dipinto" o "titolo". Non usare "dipinto" per persone poco famose (ritratto di Thiébault sbagliato): meglio un "titolo" col nome. "mappa" solo su una città o un paese, mai su "Europa" (zooma sulla Germania).
+- Per un anno non usare "contatore" (veniva "1.947" con gli omini): usa "titolo" o "linea_tempo". Niente stock per oggetti tecnici d'epoca (una ciabatta elettrica moderna per il calcolatore Mark II) né per musei precisi (vasi a caso per lo Smithsonian): usa "dipinto"/foto d'epoca o "titolo".
 
 ### Ultima analisi settimanale
 
