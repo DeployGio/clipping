@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 13/12/2026 02:32_
+_Aggiornata: 13/12/2026 02:53_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 13/12/2026 02:32_
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
 | Video al giorno | 3 — orari: 12:30, 18:30, 21:00 |
 | Voce | edge (21m00Tcm4TlvDq8ikWAM) |
-| Argomenti in coda | 29 |
+| Argomenti in coda | 28 |
 
 ## Connessioni
 
@@ -151,13 +151,13 @@ _Arriverà dopo i primi 5 video pubblicati._
 1. Nel 1952 Einstein rifiutò la presidenza di Israele _( storia di una scoperta )_
 2. Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo _( mito da sfatare )_
 3. Il primo selfie della storia è del 1839: Robert Cornelius si fotografò da solo restando fermo oltre un minuto _( fatto singolo )_
-4. La Torre Eiffel doveva essere smontata: costruita per l'Expo 1889, fu salvata perché utile come antenna radio _( fatto singolo )_
-5. Per gli Egizi il cuore del defunto veniva pesato contro la piuma della verità: se era più pesante, veniva divorato _( fatto singolo )_
-6. Napoleone fu attaccato da centinaia di conigli durante una battuta di caccia e dovette ritirarsi _( aneddoto )_
-7. Il primo 'bug' informatico era un vero insetto: nel 1947 a Harvard trovarono una falena nel computer _( fatto singolo )_
-8. I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa _( mito da sfatare )_
-9. La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione _( fatto singolo )_
-10. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
+4. Per gli Egizi il cuore del defunto veniva pesato contro la piuma della verità: se era più pesante, veniva divorato _( fatto singolo )_
+5. Napoleone fu attaccato da centinaia di conigli durante una battuta di caccia e dovette ritirarsi _( aneddoto )_
+6. Il primo 'bug' informatico era un vero insetto: nel 1947 a Harvard trovarono una falena nel computer _( fatto singolo )_
+7. I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa _( mito da sfatare )_
+8. La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione _( fatto singolo )_
+9. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
+10. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
