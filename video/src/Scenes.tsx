@@ -33,6 +33,7 @@ export const PhotoScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme})
       </AbsoluteFill>
     );
   }
+  if (seg.variant === 'panorama') return <PanoramaPhoto seg={seg} theme={theme} p={p} />;
   const zoomIn = (seg.seed ?? 0) % 2 === 0;
   const scale = zoomIn ? 1 + 0.14 * p : 1.14 - 0.14 * p;
   const pan = ((seg.seed ?? 0) % 3 - 1) * 40 * p;
@@ -49,6 +50,68 @@ export const PhotoScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme})
         </div>
       ) : null}
     </AbsoluteFill>
+  );
+};
+
+// Immagine molto larga (papiro, battaglia, panorama): a tutta altezza, scorre lentamente da un lato all'altro
+// come una telecamera da documentario, con bordi sfumati. Così non resta una striscia minuscola.
+const PanoramaPhoto: React.FC<{seg: Segment; theme: Theme; p: number}> = ({seg, theme, p}) => {
+  const frame = useCurrentFrame();
+  const src = staticFile(seg.src);
+  const H = 980, TOP = 170;
+  const w = Math.max(W, H * (seg.aspect ?? 2));
+  const travel = Math.min(w - W, 1400); // non correre troppo su immagini lunghissime
+  const ease = Easing.inOut(Easing.sin)(p);
+  const ltr = (seg.seed ?? 0) % 2 === 0;
+  const startX = ltr ? 0 : -travel;
+  const x = startX + (ltr ? -travel : travel) * ease;
+  const centerShift = -(w - W - travel) / 2; // se l'immagine è più lunga del percorso, resta centrata
+  const capP = interpolate(frame, [6, 20], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const fade = 'linear-gradient(to right, transparent 0, #000 9%, #000 91%, transparent 100%)';
+  return (
+    <AbsoluteFill>
+      <Img src={src} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(40px) brightness(0.4)', transform: 'scale(1.25)'}} />
+      <div style={{position: 'absolute', top: TOP, left: 0, width: W, height: H, overflow: 'hidden',
+        WebkitMaskImage: fade, maskImage: fade}}>
+        <Img src={src} style={{position: 'absolute', top: 0, left: centerShift + x, height: H, width: w,
+          transform: `scale(${1.04 + 0.04 * p})`, transformOrigin: '50% 50%'}} />
+      </div>
+      <div style={{position: 'absolute', top: TOP - 6, left: 0, width: W, height: 6, background: theme.gold, opacity: 0.8}} />
+      <div style={{position: 'absolute', top: TOP + H, left: 0, width: W, height: 6, background: theme.gold, opacity: 0.8}} />
+      {seg.caption ? (
+        <div style={{position: 'absolute', top: TOP + 40, width: '100%', textAlign: 'center', opacity: capP, transform: `translateY(${(1 - capP) * 20}px)`}}>
+          <span style={{background: theme.bg + 'DD', color: theme.gold, fontSize: 48, fontWeight: 800, padding: '10px 26px', borderRadius: 16, letterSpacing: 1}}>{seg.caption}</span>
+        </div>
+      ) : null}
+    </AbsoluteFill>
+  );
+};
+
+// Quadrante per i contatori di tempo/misure (anni, minuti, km...): un anello che si riempie con tacche,
+// al posto degli "omini" che servono solo per persone, animali o oggetti.
+const Dial: React.FC<{theme: Theme; p: number}> = ({theme, p}) => {
+  const frame = useCurrentFrame();
+  const cx = W / 2, cy = 880, r = 200;
+  const circ = 2 * Math.PI * r;
+  const ang = -90 + 360 * p;
+  const hx = cx + (r - 40) * Math.cos(ang * Math.PI / 180), hy = cy + (r - 40) * Math.sin(ang * Math.PI / 180);
+  return (
+    <svg width={W} height={1920} style={{position: 'absolute', top: 0, left: 0}}>
+      <circle cx={cx} cy={cy} r={r + 40} fill={theme.gold} opacity={0.06 + 0.03 * Math.sin(frame / 6)} />
+      {Array.from({length: 60}, (_, i) => {
+        const a = (i * 6 - 90) * Math.PI / 180;
+        const big = i % 5 === 0;
+        const on = i / 60 <= p;
+        const r0 = r + 18, r1 = r + (big ? 44 : 30);
+        return <line key={i} x1={cx + r0 * Math.cos(a)} y1={cy + r0 * Math.sin(a)} x2={cx + r1 * Math.cos(a)} y2={cy + r1 * Math.sin(a)}
+          stroke={on ? theme.gold : theme.ink} strokeOpacity={on ? 1 : 0.25} strokeWidth={big ? 6 : 3} strokeLinecap="round" />;
+      })}
+      <circle cx={cx} cy={cy} r={r} fill="none" stroke={theme.ink} strokeOpacity={0.15} strokeWidth={22} />
+      <circle cx={cx} cy={cy} r={r} fill="none" stroke={theme.gold} strokeWidth={22} strokeLinecap="round"
+        strokeDasharray={`${circ * p} ${circ}`} transform={`rotate(-90 ${cx} ${cy})`} />
+      <line x1={cx} y1={cy} x2={hx} y2={hy} stroke={theme.ink} strokeWidth={10} strokeLinecap="round" />
+      <circle cx={cx} cy={cy} r={16} fill={theme.gold} stroke={theme.bg} strokeWidth={5} />
+    </svg>
   );
 };
 
@@ -119,7 +182,7 @@ export const CounterScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme
             </svg>
           ))}
         </div>
-      ) : null}
+      ) : <Dial theme={theme} p={p} />}
     </AbsoluteFill>
   );
 };

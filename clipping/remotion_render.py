@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import random
+import re
 import shutil
 import subprocess
 from pathlib import Path
@@ -41,6 +42,27 @@ def _photo(v: dict, run: Path, name: str) -> tuple[str, str] | None:
             found[0].convert("RGB").save(p, quality=92)
             return f"run/{run.name}/{p.name}", f"Immagine: Wikimedia Commons, {found[1]}"
     return None
+
+
+def _aspect(path: Path) -> float:
+    try:
+        from PIL import Image
+        with Image.open(path) as im:
+            return im.width / max(1, im.height)
+    except Exception:
+        return 1.0
+
+
+# Unità di tempo o misura: per queste gli "omini" non hanno senso (es. 2.999 ANNI FA, 38 MINUTI).
+_MISURE = re.compile(
+    r"^(ANN[IO]|SECOL[IO]|GIORN[IO]|MES[EI]|SETTIMAN[AE]|ORA|ORE|MINUT[IO]|SECOND[IO]|KM|CHILOMETR[IO]|METR[IO]|"
+    r"CHIL[IO]|KG|TONNELLAT[AE]|LITR[IO]|GRAD[IO]|EURO|LIRE|DOLLAR[IO]|FRANCH[IO]|MONET[AE]|FIORIN[IO]|STERLIN[AE]|"
+    r"DUCAT[IO]|PASS[IO]|PIED[IE]|MIGLI[AO]|VOLT|CALORIE|%|PER)$")
+
+
+def _countable(label: str) -> bool:
+    words = label.strip().split()
+    return bool(words) and not _MISURE.match(words[0]) and "%" not in label
 
 
 def _stock(scene: dict, run: Path, name: str, dur: float, queries: list[str] | None, rng: random.Random,
@@ -80,14 +102,18 @@ def _visual(raw: dict, scene: dict, run: Path, name: str, dur: float, seed: int,
     if t == "dipinto":
         ph = _photo(v, run, name)
         if ph:
+            aspect = _aspect(run / f"{name}.jpg")
+            # immagini molto larghe (papiri, battaglie, panorami): scorrono a tutta altezza invece di restare una striscia
+            variant = "panorama" if aspect >= 1.6 else ("card" if rng.random() < 0.4 else "kenburns")
             return {"type": "photo", "src": ph[0], "caption": raw.get("didascalia", ""),
-                    "variant": "card" if rng.random() < 0.4 else "kenburns", "seed": seed}, ph[1]
+                    "variant": variant, "aspect": round(aspect, 3), "seed": seed}, ph[1]
         return None
     if t == "video":
         return _stock(scene, run, name, dur, [raw.get("cerca", "")], rng)
     if t == "contatore":
         val = int(raw.get("valore") or 0)
-        return {"type": "counter", "value": val, "label": (raw.get("sotto") or "").upper(), "icons": val >= 100}, ""
+        label = (raw.get("sotto") or "").upper()
+        return {"type": "counter", "value": val, "label": label, "icons": val >= 100 and _countable(label)}, ""
     if t == "telegramma":
         righe = [r for r in raw.get("righe", []) if r]
         return {"type": "telegram", "header": (raw.get("sotto") or "MESSAGGIO").upper(),
