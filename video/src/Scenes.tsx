@@ -324,3 +324,180 @@ export const ScrollScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme}
     </AbsoluteFill>
   );
 };
+
+// ---------- Insetto disegnato (falena): ali che battono, usato dentro il pannello ----------
+const Moth: React.FC<{size: number; flap: number; color?: string}> = ({size, flap, color = '#8A6A45'}) => {
+  const w = 0.55 + 0.45 * Math.abs(Math.cos(flap));
+  return (
+    <svg width={size} height={size} viewBox="-100 -100 200 200" style={{overflow: 'visible', filter: 'drop-shadow(0 8px 10px rgba(0,0,0,0.6))'}}>
+      {[-1, 1].map((s) => (
+        <g key={s} transform={`scale(${s * w}, 1)`}>
+          <path d="M6,-8 C40,-70 95,-60 92,-20 C90,10 50,18 8,6 Z" fill={color} stroke="#3B2A1A" strokeWidth={3} />
+          <path d="M6,6 C40,20 70,40 58,70 C46,92 18,60 6,18 Z" fill={color} stroke="#3B2A1A" strokeWidth={3} opacity={0.92} />
+          <circle cx={55} cy={-28} r={11} fill="#3B2A1A" opacity={0.55} />
+          <path d="M20,-14 C45,-40 70,-42 80,-28" stroke="#3B2A1A" strokeWidth={2} fill="none" opacity={0.5} />
+        </g>
+      ))}
+      <ellipse cx={0} cy={4} rx={9} ry={34} fill="#4A3622" />
+      <circle cx={0} cy={-30} r={9} fill="#4A3622" />
+      <path d="M-3,-36 C-14,-60 -24,-66 -32,-70 M3,-36 C14,-60 24,-66 32,-70" stroke="#4A3622" strokeWidth={3} fill="none" />
+    </svg>
+  );
+};
+
+// ---------- "pannello": armadio di un calcolatore antico (relè, lampadine, cavi) ----------
+// seg.title = nome della macchina, seg.n = numero del relè da evidenziare (0 = nessuno), seg.bug = insetto dentro.
+export const PanelScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const dur = (seg.end - seg.start) * fps;
+  const cols = 8, rows = 10;
+  const n: number = seg.n ?? 0;
+  const target = n > 0 ? (n - 1) % (cols * rows) : -1;
+  const tr = Math.floor(target / cols), tc = target % cols;
+  const zoom = n > 0 ? interpolate(frame, [dur * 0.25, dur * 0.7], [1, 2.1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)}) : 1 + 0.05 * frame / dur;
+  const cellW = 96, cellH = 104, gx = 150, gy = 420;
+  const cx = gx + tc * cellW + cellW / 2, cy = gy + tr * cellH + cellH / 2;
+  const ox = n > 0 ? (W / 2 - cx) * (zoom - 1) / 1.1 : 0, oy = n > 0 ? (960 - cy) * (zoom - 1) / 1.1 : 0;
+  const ring = spring({frame: frame - dur * 0.55, fps, config: {damping: 10, stiffness: 120}});
+  const bug = spring({frame: frame - dur * 0.62, fps, config: {damping: 12}});
+  const head = spring({frame, fps, config: {damping: 14}});
+  return (
+    <AbsoluteFill style={{background: '#14110E', overflow: 'hidden'}}>
+      <AbsoluteFill style={{transform: `translate(${ox}px, ${oy}px) scale(${zoom})`, transformOrigin: `${cx}px ${cy}px`}}>
+        {/* armadio metallico */}
+        <div style={{position: 'absolute', left: 110, top: 360, width: cols * cellW + 80, height: rows * cellH + 120, borderRadius: 14,
+          background: 'linear-gradient(135deg, #5E6A66 0%, #3E4744 50%, #2C3330 100%)', boxShadow: 'inset 0 0 40px rgba(0,0,0,0.6), 0 30px 60px rgba(0,0,0,0.7)'}} />
+        {Array.from({length: cols * rows}).map((_, i) => {
+          const r = Math.floor(i / cols), c = i % cols;
+          const on = Math.sin(frame / 3 + i * 1.7) > 0.55 && !(seg.stopped && frame > dur * 0.4);
+          const click = Math.sin(frame / 2 + i) > 0.8 ? 3 : 0;
+          const isT = i === target;
+          return (
+            <div key={i} style={{position: 'absolute', left: gx + c * cellW + 8, top: gy + r * cellH + 8, width: cellW - 16, height: cellH - 16,
+              borderRadius: 6, background: 'linear-gradient(#2A2420, #191512)', border: `2px solid ${isT && ring > 0.1 ? theme.gold : '#55504A'}`}}>
+              <div style={{position: 'absolute', left: 10, top: 10 + click, width: cellW - 36, height: 26, borderRadius: 4, background: 'linear-gradient(#C08A4A, #7A4F22)'}} />
+              <div style={{position: 'absolute', left: 14, top: 46, width: cellW - 44, height: 14, background: '#9AA3A0', borderRadius: 3}} />
+              <div style={{position: 'absolute', right: 10, bottom: 10, width: 16, height: 16, borderRadius: 8,
+                background: on ? '#FFC94D' : '#4A3B22', boxShadow: on ? '0 0 16px #FFC94D' : 'none'}} />
+              <div style={{position: 'absolute', left: 10, bottom: 6, fontSize: 15, color: '#CFC6B6', fontWeight: 800}}>{i + 1}</div>
+            </div>
+          );
+        })}
+        {/* cavi */}
+        <svg width={W} height={1920} style={{position: 'absolute', left: 0, top: 0}}>
+          {[0, 1, 2, 3, 4].map((k) => (
+            <path key={k} d={`M ${180 + k * 170} ${gy + rows * cellH + 40} C ${220 + k * 150} ${1600}, ${120 + k * 200} ${1700}, ${200 + k * 160} 1920`}
+              stroke={['#8E2B22', '#2C4E7A', '#B08A2E', '#3B6B3B', '#6A3A6A'][k]} strokeWidth={10} fill="none" opacity={0.85} />
+          ))}
+        </svg>
+        {target >= 0 ? (
+          <>
+            <div style={{position: 'absolute', left: cx - 75, top: cy - 75, width: 150, height: 150, borderRadius: 75,
+              border: `8px solid ${theme.red}`, transform: `scale(${ring * (1 + 0.04 * Math.sin(frame / 4))})`, opacity: ring, boxShadow: `0 0 30px ${theme.red}`}} />
+            {seg.bug ? <div style={{position: 'absolute', left: cx - 70, top: cy - 80, transform: `scale(${bug})`, opacity: bug}}><Moth size={140} flap={frame / 2.5} /></div> : null}
+          </>
+        ) : null}
+      </AbsoluteFill>
+      {/* targhetta */}
+      <div style={{position: 'absolute', top: 120, width: '100%', textAlign: 'center', opacity: head, transform: `translateY(${(1 - head) * -30}px)`}}>
+        <div style={{display: 'inline-block', background: '#C9B48A', color: '#2A2016', fontSize: 74, fontWeight: 800, padding: '14px 40px', borderRadius: 10,
+          border: '4px solid #6E5A3A', boxShadow: '0 12px 30px rgba(0,0,0,0.6)', letterSpacing: 4}}>{seg.title}</div>
+        {seg.sub ? <div style={{marginTop: 18, fontSize: 46, fontWeight: 800, color: theme.ink, textShadow: '0 4px 14px #000'}}>{seg.sub}</div> : null}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// ---------- "dettaglio": foto d'epoca con un cerchio e una freccia che indicano un punto preciso ----------
+// seg.x, seg.y = posizione del dettaglio in % dell'immagine; seg.label = etichetta.
+export const DetailScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const dur = (seg.end - seg.start) * fps;
+  const aspect: number = seg.aspect || 1;
+  const w = aspect >= 0.6 ? 1000 : 1250 * aspect, h = w / aspect;
+  const left = (W - w) / 2, top = 860 - h / 2;
+  const px = left + w * (seg.x ?? 50) / 100, py = top + h * (seg.y ?? 50) / 100;
+  const zoom = interpolate(frame, [dur * 0.15, dur * 0.8], [1, 1.35], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)});
+  const ring = spring({frame: frame - 8, fps, config: {damping: 11, stiffness: 120}});
+  const arrow = spring({frame: frame - 16, fps, config: {damping: 13}});
+  const lab = spring({frame: frame - 22, fps, config: {damping: 14}});
+  const R = 110;
+  const ay = py < 960 ? py + R + 40 : py - R - 260;
+  return (
+    <AbsoluteFill style={{background: '#100D0B', overflow: 'hidden'}}>
+      <Img src={staticFile(seg.src)} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(36px) brightness(0.4)', transform: 'scale(1.2)'}} />
+      <AbsoluteFill style={{transform: `scale(${zoom})`, transformOrigin: `${px}px ${py}px`}}>
+        <Img src={staticFile(seg.src)} style={{position: 'absolute', left, top, width: w, height: h, objectFit: 'cover', boxShadow: '0 30px 70px rgba(0,0,0,0.7)'}} />
+        {/* tutto più scuro tranne il dettaglio */}
+        <div style={{position: 'absolute', left: 0, top: 0, width: W, height: 1920, opacity: 0.55 * ring,
+          background: `radial-gradient(circle at ${px}px ${py}px, transparent ${R}px, rgba(0,0,0,0.85) ${R + 40}px)`}} />
+        <div style={{position: 'absolute', left: px - R, top: py - R, width: 2 * R, height: 2 * R, borderRadius: R,
+          border: `9px solid ${theme.red}`, transform: `scale(${ring})`, boxShadow: `0 0 24px ${theme.red}`}} />
+        <svg width={W} height={1920} style={{position: 'absolute', left: 0, top: 0, overflow: 'visible'}}>
+          {(() => {
+            const y0 = py < 960 ? ay + 200 : ay + 20, y1 = py < 960 ? py + R + 14 : py - R - 14;
+            const yy = y0 + (y1 - y0) * arrow;
+            const dir = py < 960 ? -1 : 1;
+            return arrow > 0.02 ? (
+              <g>
+                <line x1={px + 90} y1={y0} x2={px + (yy - y0) * 0 + 12} y2={yy} stroke={theme.red} strokeWidth={14} strokeLinecap="round" />
+                <polygon points={`${px + 12},${yy} ${px - 22},${yy - dir * 40} ${px + 46},${yy - dir * 34}`} fill={theme.red} />
+              </g>
+            ) : null;
+          })()}
+        </svg>
+      </AbsoluteFill>
+      {seg.label ? (
+        <div style={{position: 'absolute', top: 150, width: '100%', textAlign: 'center', opacity: lab, transform: `scale(${0.8 + 0.2 * lab})`}}>
+          <span style={{background: theme.red, color: '#FFF', fontSize: 64, fontWeight: 800, padding: '12px 34px', borderRadius: 14, boxShadow: '0 10px 30px rgba(0,0,0,0.6)'}}>{seg.label}</span>
+        </div>
+      ) : null}
+      {seg.caption ? <div style={{position: 'absolute', top: 260, width: '100%', textAlign: 'center', fontSize: 40, fontWeight: 800, color: theme.ink, opacity: lab * 0.9}}>{seg.caption}</div> : null}
+    </AbsoluteFill>
+  );
+};
+
+// ---------- "vetrina": un oggetto (foto) dentro una teca da museo con faretto e targhetta ----------
+export const ShowcaseScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const dur = (seg.end - seg.start) * fps;
+  const light = spring({frame: frame - 4, fps, config: {damping: 20, stiffness: 60}});
+  const plate = spring({frame: frame - 18, fps, config: {damping: 14}});
+  const aspect: number = seg.aspect || 1;
+  const iw = Math.min(760, 700 * aspect), ih = iw / aspect;
+  const drift = interpolate(frame, [0, dur], [0, -20]);
+  const shine = interpolate(frame, [10, dur], [-400, 900], {extrapolateLeft: 'clamp'});
+  return (
+    <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 20%, #2B2520 0%, #0E0B09 70%)', overflow: 'hidden'}}>
+      {/* parete e pavimento */}
+      <div style={{position: 'absolute', left: 0, right: 0, top: 1350, bottom: 0, background: 'linear-gradient(#2A1E14, #120C08)'}} />
+      {/* fascio di luce */}
+      <div style={{position: 'absolute', left: W / 2 - 420, top: -100, width: 840, height: 1500, opacity: 0.35 * light,
+        background: 'linear-gradient(rgba(255,230,170,0.9), rgba(255,230,170,0))', clipPath: 'polygon(42% 0, 58% 0, 100% 100%, 0 100%)'}} />
+      {/* piedistallo */}
+      <div style={{position: 'absolute', left: W / 2 - 360, top: 1150, width: 720, height: 300, background: 'linear-gradient(#3A2E24, #1E1712)', borderRadius: 6, boxShadow: '0 30px 60px rgba(0,0,0,0.8)'}} />
+      {/* oggetto */}
+      <div style={{position: 'absolute', left: W / 2 - iw / 2, top: 1120 - ih + drift, width: iw, height: ih, filter: `brightness(${0.5 + 0.5 * light})`}}>
+        <Img src={staticFile(seg.src)} style={{width: '100%', height: '100%', objectFit: 'cover', boxShadow: '0 20px 50px rgba(0,0,0,0.8)', border: '10px solid #E8DDC8'}} />
+      </div>
+      {/* teca di vetro */}
+      <div style={{position: 'absolute', left: W / 2 - 400, top: 1080 - ih - 120, width: 800, height: ih + 200, border: '4px solid rgba(220,235,255,0.35)',
+        background: 'linear-gradient(120deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02))', borderRadius: 4, overflow: 'hidden'}}>
+        <div style={{position: 'absolute', top: -200, left: shine, width: 120, height: 2000, transform: 'rotate(25deg)', background: 'rgba(255,255,255,0.12)'}} />
+      </div>
+      {/* targhetta */}
+      <div style={{position: 'absolute', left: W / 2 - 300, top: 1230, width: 600, textAlign: 'center', opacity: plate, transform: `translateY(${(1 - plate) * 30}px)`,
+        background: 'linear-gradient(#D8C08A, #A88A4E)', borderRadius: 8, padding: '18px 10px', boxShadow: '0 8px 20px rgba(0,0,0,0.6)'}}>
+        <div style={{fontSize: 46, fontWeight: 800, color: '#2A1E10'}}>{seg.title}</div>
+        {seg.sub ? <div style={{fontSize: 32, fontWeight: 800, color: '#4A3A20', marginTop: 4}}>{seg.sub}</div> : null}
+      </div>
+      {seg.museum ? (
+        <div style={{position: 'absolute', top: 140, width: '100%', textAlign: 'center', fontSize: 58, fontWeight: 800, color: theme.gold, letterSpacing: 3, opacity: light,
+          textShadow: '0 6px 20px #000'}}>{seg.museum}</div>
+      ) : null}
+    </AbsoluteFill>
+  );
+};

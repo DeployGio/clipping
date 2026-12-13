@@ -15,5 +15,8 @@ Ogni notte "Claude qui" ne aggiunge di nuove quando i copioni ne hanno bisogno (
 | linea_tempo | linea del tempo da una data all'altra | righe[0..1], sotto | TimelineScene |
 | confronto | due riquadri con VS | righe[0..1], sotto | CompareScene |
 | pergamena | pergamena che si srotola, scrittura a mano, sigillo | sotto, righe, didascalia | ScrollScene |
+| pannello | armadio di calcolatore antico: relè, lampadine, cavi; zoom su un pezzo, insetto opzionale | righe[0], sotto, valore, didascalia | PanelScene |
+| dettaglio | foto d'epoca con cerchio rosso, freccia ed etichetta su un punto (x,y in %) | cerca, luogo1{nome,lon=x,lat=y} | DetailScene |
+| vetrina | oggetto in teca da museo con faretto e targhetta | cerca, righe[0]=museo, didascalia, sotto | ShowcaseScene |
 | video | clip stock (solo atmosfere senza tempo) | cerca | VideoScene |
 | orologio, corona, navi, fuoco, bandiera | animazioni Python pre-renderizzate | vari | animate.py |

@@ -14,14 +14,14 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 TYPES = {"video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
-         "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena"}
+         "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina"}
 VISUAL_KEYS = ["tipo", "righe", "sotto", "cerca", "didascalia", "valore", "luogo1", "luogo2", "ora_da", "ora_a"]
 ATMOSFERE = {"rain", "fire", "flames", "candle", "candles", "sea", "ocean", "waves", "sky", "clouds", "storm", "fog", "mist",
              "smoke", "ruins", "snow", "night", "stars", "sunset", "sunrise", "forest", "desert", "river", "lightning",
              "dust", "embers", "torch", "water", "wind", "moon", "grass", "field", "mountains", "rabbit", "rabbits",
              "birds", "insect", "moth", "butterfly", "flower", "flowers"}
 # animazioni nate per storie specifiche (passo 3b): aggiornare quando se ne aggiunge una
-NUOVE = {"linea_tempo", "confronto", "pergamena"}
+NUOVE = {"linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina"}
 SCENE_KEYS = ["testo", "cosa_si_vede", "ricerca_video", "ricerche_alternative", "visuals"]
 TOP_KEYS = ["filo_narrativo", "titolo", "descrizione", "tag", "scene"]
 
@@ -86,7 +86,7 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
                 err.append(f"{where}: {t} senza coordinate in luogo1")
             if t == "rotta" and not (l2.get("lon") or l2.get("lat")):
                 err.append(f"{where}: rotta senza coordinate in luogo2")
-            if t in ("dipinto", "mappa_immagine", "video") and len(v.get("cerca", "").split()) < 2:
+            if t in ("dipinto", "mappa_immagine", "video", "dettaglio", "vetrina") and len(v.get("cerca", "").split()) < 2:
                 err.append(f"{where}: '{t}' ha bisogno di una ricerca 'cerca' in inglese di almeno 2 parole")
             if len(v.get("didascalia", "")) > 30:
                 warn.append(f"{where}: didascalia lunga ({len(v['didascalia'])} > 30)")

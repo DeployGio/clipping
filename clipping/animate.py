@@ -729,7 +729,7 @@ def from_script(v: dict) -> dict:
     t, righe, sotto = v.get("tipo"), [r for r in v.get("righe", []) if r], v.get("sotto", "")
     l1, l2 = v.get("luogo1") or {}, v.get("luogo2") or {}
     riserva = {"tipo": "titolo", "righe": (righe or [sotto or "…"])[:2], "sotto": sotto if righe else ""}
-    if t == "dipinto":
+    if t in ("dipinto", "dettaglio", "vetrina"):  # dettaglio/vetrina: stessa ricerca d'immagine (riserva Python = dipinto)
         q = v.get("cerca", "")
         words = q.split()
         alt = list(dict.fromkeys(a for a in [" ".join(words[:3]), " ".join(words[:2]), " ".join(words[-2:])]

@@ -15,7 +15,7 @@ _PLACE = {"type": "object", "properties": {"nome": {"type": "string"}, "lon": {"
           "required": ["nome", "lon", "lat"], "additionalProperties": False}
 
 VISUAL_TYPES = ["video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
-                "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena"]
+                "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina"]
 
 VISUAL = {
     "type": "object",
@@ -170,10 +170,17 @@ luogo con nome "" e coordinate 0):
   "sotto" = domanda o titolo. Per prima/dopo, mito/realtà, due rivali.
 - "pergamena": pergamena antica che si srotola con testo scritto a mano e sigillo: "sotto" = intestazione,
   "righe" = 3-4 righe brevi (max 22 caratteri), "didascalia" = firma. Per lettere, decreti, trattati, diari.
+- "pannello": armadio di un calcolatore/macchina antica con relè e lampadine che lampeggiano: "righe"[0] = nome
+  (es. "MARK II"), "sotto" = luogo e anno, "valore" = numero del pezzo da evidenziare (0 = nessuno),
+  "didascalia" con "falena"/"insetto" = un insetto appare nel pezzo evidenziato.
+- "dettaglio": foto/dipinto d'epoca ("cerca") con cerchio rosso e freccia su un punto preciso:
+  "luogo1" = {"nome": etichetta, "lon": x in % da sinistra, "lat": y in % dall'alto}. Per "guarda qui", firme, oggetti.
+- "vetrina": oggetto ("cerca" = foto dell'oggetto) in una teca da museo con faretto: "righe"[0] = museo,
+  "didascalia" = nome dell'oggetto, "sotto" = data. Per "oggi è conservato al museo...".
 - "navi": flotta che spara (battaglie navali). "fuoco": edificio in fiamme. "bandiera": bandiera
   che viene abbattuta ("sotto" = titolo).
 IL VIDEO DEVE INTRATTENERE, non sembrare una presentazione di scritte: almeno 2 "mappa_immagine", almeno 3 "dipinto"
-e almeno 2 "video"
+e al massimo 2 "video" (solo atmosfere senza tempo: pioggia, fuoco, mare, cielo), almeno 1 animazione su misura
 (immagini e riprese vere), il resto animazioni (mappa, rotta, contatore, corona, orologio, navi, fuoco, bandiera).
 Visual fatti solo di testo ("titolo" + "telegramma") al massimo 3 in tutto il video. Alterna sempre
 immagine vera -> animazione -> immagine vera.

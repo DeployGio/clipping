@@ -124,6 +124,23 @@ def _visual(raw: dict, scene: dict, run: Path, name: str, dur: float, seed: int,
     if t == "confronto":
         r = [x for x in raw.get("righe", []) if x] + ["", ""]
         return {"type": "compare", "left": r[0].upper(), "right": r[1].upper(), "title": raw.get("sotto", "")}, ""
+    if t == "pannello":
+        r = [x for x in raw.get("righe", []) if x]
+        bug = any(k in (raw.get("didascalia") or "").lower() for k in ("falena", "insetto", "moth", "bug"))
+        return {"type": "panel", "title": (r[0] if r else "").upper(), "sub": raw.get("sotto", ""),
+                "n": int(raw.get("valore") or 0), "bug": bug, "stopped": bug}, ""
+    if t in ("dettaglio", "vetrina"):
+        ph = _photo(v, run, name)
+        if not ph:
+            return None
+        aspect = round(_aspect(run / f"{name}.jpg"), 3)
+        r = [x for x in raw.get("righe", []) if x]
+        if t == "dettaglio":
+            return {"type": "detail", "src": ph[0], "aspect": aspect, "x": float(l1.get("lon") or 50),
+                    "y": float(l1.get("lat") or 50), "label": (l1.get("nome") or (r[0] if r else "")).upper(),
+                    "caption": raw.get("didascalia", "")}, ph[1]
+        return {"type": "showcase", "src": ph[0], "aspect": aspect, "title": raw.get("didascalia") or (r[0] if r else ""),
+                "sub": raw.get("sotto", ""), "museum": (r[0] if r else "").upper()}, ph[1]
     if t == "pergamena":
         return {"type": "scroll", "header": raw.get("sotto", ""), "lines": [x for x in raw.get("righe", []) if x][:5],
                 "sign": raw.get("didascalia", ""), "seal": (raw.get("didascalia") or "★")[:1].upper()}, ""
