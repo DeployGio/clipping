@@ -59,11 +59,20 @@ def ask(model: str, system: str, prompt: str, *, schema: dict | None = None,
     USAGE["ricerche_web"] += (getattr(stu, "web_search_requests", 0) or 0) if stu else 0
     if msg.stop_reason == "refusal":
         raise RuntimeError("Claude ha rifiutato la richiesta")
+    if msg.stop_reason == "max_tokens":
+        print(f"Risposta tagliata (max_tokens={max_tokens})")
     return "".join(b.text for b in msg.content if b.type == "text")
 
 
 def ask_json(model: str, system: str, prompt: str, schema: dict, **kw) -> dict:
-    return json.loads(ask(model, system, prompt, schema=schema, **kw))
+    text = ask(model, system, prompt, schema=schema, **kw)
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        # di solito il ragionamento ha consumato tutti i token: un solo nuovo tentativo con più spazio
+        print("Risposta JSON vuota o incompleta: riprovo con più token")
+        kw["max_tokens"] = max(kw.get("max_tokens", 16000) * 2, 32000)
+        return json.loads(ask(model, system, prompt, schema=schema, **kw))
 
 
 def extract_json_block(text: str) -> dict:
