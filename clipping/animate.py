@@ -741,16 +741,36 @@ def from_script(v: dict) -> dict:
     return {"tipo": "titolo", "righe": [r.upper() for r in righe[:2]] or [sotto.upper()], "sotto": sotto if righe else ""}
 
 
-def _stock(scene: dict, path: Path, dur: float, queries: list[str] | None = None) -> Path | None:
-    """Clip stock Pixabay per la scena (tipo "video", o riserva quando manca un'immagine d'epoca)."""
+def _stock(scene: dict, path: Path, dur: float, queries: list[str] | None = None) -> tuple[Path, float] | None:
+    """Clip stock Pixabay per la scena (tipo "video", o riserva quando manca un'immagine d'epoca).
+    CLIP (gratis) confronta le anteprime con l'inquadratura voluta e scarta fantasy, 3D e fuori tema."""
     try:
         from . import footage
+        want = scene.get("cosa_si_vede") or scene.get("ricerca_video", "")
+        cands = []
         for q in (queries or []) + [scene.get("ricerca_video", "")] + list(scene.get("ricerche_alternative", [])):
-            for v in footage._search("pixabay", q)[:3] if q else []:
-                f = footage._best_file(v)
-                if f and v.get("duration", 0) >= dur:
-                    footage._download(f["link"], path)
-                    return path
+            for v in footage._search("pixabay", q)[:4] if q else []:
+                if footage._best_file(v) and v.get("duration", 0) >= dur + 1 and v not in cands:
+                    cands.append(v)
+            if len(cands) >= 6:
+                break
+        best, best_sc = None, -1.0
+        for v in cands:
+            sc = 0.0
+            try:
+                r = requests.get(v["thumb"], timeout=20)
+                im = Image.open(io.BytesIO(r.content)).convert("RGB")
+                good = _clip_score(im, f"{want}, realistic historical documentary footage")
+                bad = _clip_score(im, "fantasy, video game, 3d render, cartoon, modern people, neon")
+                sc = (good or 0) - 0.5 * (bad or 0)
+            except Exception:
+                pass
+            if sc > best_sc:
+                best, best_sc = v, sc
+        if best is not None and best_sc > 0.06:
+            footage._download(footage._best_file(best)["link"], path)
+            return path, float(best.get("duration", dur))
+        print(f"Nessuna clip stock abbastanza coerente per '{want}'")
     except Exception as e:
         print(f"Clip di riserva non trovata: {e}")
     return None
@@ -759,6 +779,7 @@ def _stock(scene: dict, path: Path, dur: float, queries: list[str] | None = None
 def build_segments(scenes: list[dict], out: Path) -> tuple[list[dict], list[str], list[dict]]:
     """Crea tutte le animazioni del video. Restituisce (segmenti, crediti, problemi)."""
     segs, credits, issues = [], [], []
+    clip_lens: dict = {}  # durata vera delle clip stock: il montaggio ne prende un pezzo a caso (salta intro nere)
     print(f"Tema colori: {set_theme()}")
     for i, s in enumerate(scenes):
         end = scenes[i + 1]["start"] if i + 1 < len(scenes) else s["end"] + 0.6
@@ -771,7 +792,9 @@ def build_segments(scenes: list[dict], out: Path) -> tuple[list[dict], list[str]
             extra = 0.5  # margine per la dissolvenza verso il visual successivo
             if v.get("tipo") == "video":
                 clip = _stock(s, p, part + extra, [v.get("cerca", "")])
-                res = (clip, "Video: Pixabay") if clip else make(v.get("riserva") or {"tipo": "titolo", "righe": ["…"]}, p, part + extra, i)
+                if clip:
+                    clip_lens[p] = clip[1]
+                res = (clip[0], "Video: Pixabay") if clip else make(v.get("riserva") or {"tipo": "titolo", "righe": ["…"]}, p, part + extra, i)
             else:
                 res = make(v, p, part + extra, seed=i * 10 + j)
             if v.get("tipo") == "dipinto" and (not res or "Commons" not in res[1]):
@@ -779,12 +802,13 @@ def build_segments(scenes: list[dict], out: Path) -> tuple[list[dict], list[str]
             if not res or (v.get("tipo") == "dipinto" and "Commons" not in res[1]):
                 clip = _stock(s, p.with_name(p.stem + "_stock.mp4"), part + extra)  # riserva: clip stock coerente
                 if clip:
-                    res = (clip, "Video: Pixabay")
+                    res = (clip[0], "Video: Pixabay")
+                    clip_lens[clip[0]] = clip[1]
             if not res:
                 res = make({"tipo": "titolo", "righe": [w.upper() for w in s["testo"].split()[:2]]}, p, part + extra, i)
             if res[1]:
                 credits.append(res[1])
-            segs.append({"path": res[0], "duration": part, "clip_len": part + extra,
+            segs.append({"path": res[0], "duration": part, "clip_len": clip_lens.get(res[0], part + extra),
                          "start": s["start"] + j * part, "end": s["start"] + (j + 1) * part,
                          "testo": f"[{v.get('tipo')}] {s['testo']}" if j == 0 else f"[{v.get('tipo')}]"})
             print(f"Scena {i + 1}.{j + 1}: {v.get('tipo')} {res[1]}")
