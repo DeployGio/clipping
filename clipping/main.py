@@ -55,7 +55,7 @@ def _month_spend(cfg: dict) -> float:
 
 
 def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=None) -> None:
-    ready = topics.next_ready() if cfg.get("claude_qui", {}).get("copioni", True) else None
+    ready = topics.next_ready(cfg.get("_solo_copione", "")) if cfg.get("claude_qui", {}).get("copioni", True) else None
     if ready:
         ready_path, ready_doc = ready
         item = topics.take(ready_doc["argomento"]) or {k: ready_doc.get(k, "") for k in ("argomento", "angolo", "formato")}
@@ -186,6 +186,7 @@ def main() -> int:
     ap.add_argument("--n", type=int, help="quanti video (default: config)")
     ap.add_argument("--no-upload", action="store_true", help="genera senza caricare")
     ap.add_argument("--subito", action="store_true", help="pubblica subito invece che all'orario")
+    ap.add_argument("--copione", default="", help="usa solo il copione pronto il cui nome contiene questo testo")
     ap.add_argument("--privato", action="store_true", help="carica subito come video privato (prova)")
     args = ap.parse_args()
 
@@ -193,6 +194,7 @@ def main() -> int:
     if not cfg.get("attivo", False):
         print("Interruttore spento (attivo: false). Nessuna azione.")
         return 0
+    cfg["_solo_copione"] = args.copione
     upload = not (args.no_upload or cfg.get("solo_test"))
     n = args.n or cfg["video"]["video_al_giorno"]
     slots: list = []

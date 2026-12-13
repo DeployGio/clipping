@@ -126,10 +126,12 @@ def take(argomento: str) -> dict | None:
 READY = DATA / "copioni_pronti"
 
 
-def next_ready() -> tuple[Path, dict] | None:
+def next_ready(only: str = "") -> tuple[Path, dict] | None:
     """Il copione pronto più vecchio (scritto da Claude qui, senza crediti API), se c'è."""
     seen = [h["argomento"] for h in history()]  # solo quelli già fatti, non la coda
     for p in sorted(READY.glob("*.json")) if READY.exists() else []:
+        if only and only.lower() not in p.name.lower():
+            continue
         try:
             d = json.loads(p.read_text(encoding="utf-8"))
         except Exception as e:

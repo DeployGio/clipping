@@ -24,6 +24,9 @@ on:
       quanti:
         description: "Quanti video (vuoto = quelli del config)"
         default: ""
+      copione:
+        description: "Solo il copione pronto il cui nome contiene questo testo (es. selfie)"
+        default: ""
 
 permissions:
   contents: write
@@ -88,7 +91,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python -m clipping.main ${{ inputs.no_upload && '--no-upload' || '' }} ${{ inputs.subito && '--subito' || '' }} ${{ inputs.privato && '--privato' || '' }} ${{ inputs.quanti && format('--n {0}', inputs.quanti) || '' }}
+        run: python -m clipping.main ${{ inputs.no_upload && '--no-upload' || '' }} ${{ inputs.subito && '--subito' || '' }} ${{ inputs.privato && '--privato' || '' }} ${{ inputs.quanti && format('--n {0}', inputs.quanti) || '' }} ${{ inputs.copione && format('--copione {0}', inputs.copione) || '' }}
 
       - name: Aggiorna dashboard
         if: always() && steps.switch.outputs.on == 'true'
