@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 13/12/2026 13:52_
+_Aggiornata: 13/12/2026 14:28_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 13/12/2026 13:52_
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
 | Video al giorno | 3 — orari: 12:30, 18:30, 21:00 |
 | Voce | edge (21m00Tcm4TlvDq8ikWAM) |
-| Argomenti in coda | 26 |
+| Argomenti in coda | 27 |
 
 ## Connessioni
 
@@ -30,9 +30,9 @@ _Aggiornata: 13/12/2026 13:52_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.82 $ |
-| Previsione a fine mese | 54.69 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~110 |
+| Costo medio per video | 0.65 $ |
+| Previsione a fine mese | 45.18 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~140 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -41,9 +41,9 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 6 |
-| Esecuzioni totali | 11 (errori: 1, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 14 (errori: 4, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 8.3 min |
-| Costo Claude stimato | 9.04 $ totali — 0.82 $ a video |
+| Costo Claude stimato | 9.04 $ totali — 0.65 $ a video |
 
 **Tempo medio per fase (secondi)**
 
@@ -55,6 +55,9 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 13/12 14:18 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
+| 13/12 14:08 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
+| 13/12 13:57 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 12:30 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 12:14 | Einstein presidente di Israele? Disse no | storia di una scoperta | 49.9 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/4Hvl-i8dFVg) |
 | 13/12 02:59 | La Torre Eiffel aveva una data di scadenza | fatto singolo | 53.2 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/y7diY4xOWsA) |
@@ -73,19 +76,18 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 - Argomento: Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo
 - Voce: edge · Clip: pixabay (16 clip)
-- Tempi: copione 0.0s, voce 24.6s, sottotitoli 19.0s, remotion 2663.7s, controllo qualità 8.9s, upload 0.4s
+- Tempi: copione 0.0s, voce 14.0s, sottotitoli 12.0s, remotion 549.4s, controllo qualità 6.0s, upload 0.3s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
-### 🩺 Controllo qualità automatico: **87/100**
+### 🩺 Controllo qualità automatico: **89/100**
 
-- Coerenza immagini: 81/100 (per scena: )
-- Voto copione: 8/10 · Durata 47.9s · 2.19 parole/s · Volume -15.6 LUFS
+- Coerenza immagini: 88/100 (per scena: )
+- Voto copione: 8/10 · Durata 47.9s · 2.19 parole/s · Volume -15.7 LUFS
 
 - ⚠️ Immagine d'epoca non trovata per 'Tacuinum sanitatis carrots' (usata una scritta)
 - ⚠️ Immagine d'epoca non trovata per 'Pieter Aertsen market woman vegetables' (usata una scritta)
-- ⚠️ Immagine d'epoca non trovata per 'William the Silent portrait' (usata una scritta)
 
-![Anteprima scene](data/anteprime/20261213-1130-le-carote-non-erano-arancioni-le-selezionarono-i-c.jpg)
+![Anteprima scene](data/anteprime/20261213-1318-le-carote-non-erano-arancioni-le-selezionarono-i-c.jpg)
 
 <details><summary>📝 Copione</summary>
 
@@ -151,16 +153,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. Il primo selfie della storia è del 1839: Robert Cornelius si fotografò da solo restando fermo oltre un minuto _( fatto singolo )_
-2. Per gli Egizi il cuore del defunto veniva pesato contro la piuma della verità: se era più pesante, veniva divorato _( fatto singolo )_
-3. Napoleone fu attaccato da centinaia di conigli durante una battuta di caccia e dovette ritirarsi _( aneddoto )_
-4. Il primo 'bug' informatico era un vero insetto: nel 1947 a Harvard trovarono una falena nel computer _( fatto singolo )_
-5. I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa _( mito da sfatare )_
-6. La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione _( fatto singolo )_
-7. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
-8. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
-9. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
-10. Nell'antica Roma l'urina si comprava e si tassava _( fatto singolo )_
+1. Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo _( mito da sfatare )_
+2. Il primo selfie della storia è del 1839: Robert Cornelius si fotografò da solo restando fermo oltre un minuto _( fatto singolo )_
+3. Per gli Egizi il cuore del defunto veniva pesato contro la piuma della verità: se era più pesante, veniva divorato _( fatto singolo )_
+4. Napoleone fu attaccato da centinaia di conigli durante una battuta di caccia e dovette ritirarsi _( aneddoto )_
+5. Il primo 'bug' informatico era un vero insetto: nel 1947 a Harvard trovarono una falena nel computer _( fatto singolo )_
+6. I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa _( mito da sfatare )_
+7. La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione _( fatto singolo )_
+8. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
+9. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
+10. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.

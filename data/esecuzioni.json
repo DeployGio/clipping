@@ -954,5 +954,281 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-13T12:57:47.404268+00:00",
+  "argomento": "Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo",
+  "formato": "mito da sfatare",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 14.6,
+   "sottotitoli": 11.8,
+   "remotion": 603.6,
+   "controllo qualità": 6.0,
+   "upload": 0.4
+  },
+  "esito": "errore",
+  "fonte_copione": "claude_qui",
+  "titolo": "Le carote erano viola: chi le ha fatte arancioni?",
+  "descrizione": "Per migliaia di anni le carote erano viola e gialle. Poi arrivarono i contadini olandesi... e una leggenda reale che nessuno ha mai provato. #storia #carote #shorts",
+  "tag": [
+   "carote",
+   "carote viola",
+   "Olanda",
+   "Guglielmo d'Orange",
+   "storia del cibo",
+   "mito",
+   "curiosità storiche",
+   "storia",
+   "agricoltura",
+   "Afghanistan"
+  ],
+  "testo": "Le carote, per migliaia di anni, non erano arancioni. Erano viola. Le prime carote coltivate nascono in Asia centrale, nell'attuale Afghanistan: viola e gialle. Con i mercanti arrivano in Europa: in Spagna, nel Trecento, compaiono le prime arancioni. Ma sono gli olandesi, tra Cinquecento e Seicento, a sceglierle e piantarle in massa. Lì il clima umido le fa grosse e dolci, e i mercanti le esportano ovunque. La leggenda dice: arancioni in onore di Guglielmo d'Orange, l'eroe della patria. Ma nessun documento lo prova: le sceglievano solo perché crescevano meglio. Ecco perché oggi le carote non sono più viola. Seguimi per una curiosità al giorno.",
+  "ricerche_clip": [
+   "purple carrots",
+   "yellow carrots harvest",
+   "old trade caravan",
+   "farmer field harvest",
+   "rain on green field",
+   "old royal portrait",
+   "fresh orange carrots",
+   "carrots chopping kitchen"
+  ],
+  "correzioni_fatti": [
+   "Niente data precisa per l'arrivo dell'arancione: le fonti non concordano",
+   "La leggenda reale raccontata come leggenda, senza smentite a metà"
+  ],
+  "durata_video_s": 47.9,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 16,
+  "tipi_visual": [
+   "video",
+   "titolo",
+   "mappa_immagine",
+   "video",
+   "rotta",
+   "dipinto",
+   "mappa_immagine",
+   "video",
+   "video",
+   "dipinto",
+   "dipinto",
+   "corona",
+   "titolo",
+   "video",
+   "dipinto",
+   "video"
+  ],
+  "anteprima": "data/anteprime/20261213-1257-le-carote-non-erano-arancioni-le-selezionarono-i-c.jpg",
+  "qualita": {
+   "problemi": [
+    "Immagine d'epoca non trovata per 'Tacuinum sanitatis carrots' (usata una scritta)",
+    "Immagine d'epoca non trovata per 'Pieter Aertsen market woman vegetables' (usata una scritta)"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 88,
+   "tipi_diversi": 6,
+   "volume_lufs": -15.7,
+   "durata_s": 47.9,
+   "parole_al_secondo": 2.19,
+   "voto_copione": 8,
+   "voto_qualita": 89
+  },
+  "errore": "ResumableUploadError: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">",
+  "durata_totale_s": 644.4,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
+ },
+ {
+  "inizio": "2026-12-13T13:08:31.775916+00:00",
+  "argomento": "Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo",
+  "formato": "mito da sfatare",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 15.1,
+   "sottotitoli": 12.7,
+   "remotion": 547.4,
+   "controllo qualità": 5.8,
+   "upload": 0.3
+  },
+  "esito": "errore",
+  "fonte_copione": "claude_qui",
+  "titolo": "Le carote erano viola: chi le ha fatte arancioni?",
+  "descrizione": "Per migliaia di anni le carote erano viola e gialle. Poi arrivarono i contadini olandesi... e una leggenda reale che nessuno ha mai provato. #storia #carote #shorts",
+  "tag": [
+   "carote",
+   "carote viola",
+   "Olanda",
+   "Guglielmo d'Orange",
+   "storia del cibo",
+   "mito",
+   "curiosità storiche",
+   "storia",
+   "agricoltura",
+   "Afghanistan"
+  ],
+  "testo": "Le carote, per migliaia di anni, non erano arancioni. Erano viola. Le prime carote coltivate nascono in Asia centrale, nell'attuale Afghanistan: viola e gialle. Con i mercanti arrivano in Europa: in Spagna, nel Trecento, compaiono le prime arancioni. Ma sono gli olandesi, tra Cinquecento e Seicento, a sceglierle e piantarle in massa. Lì il clima umido le fa grosse e dolci, e i mercanti le esportano ovunque. La leggenda dice: arancioni in onore di Guglielmo d'Orange, l'eroe della patria. Ma nessun documento lo prova: le sceglievano solo perché crescevano meglio. Ecco perché oggi le carote non sono più viola. Seguimi per una curiosità al giorno.",
+  "ricerche_clip": [
+   "purple carrots",
+   "yellow carrots harvest",
+   "old trade caravan",
+   "farmer field harvest",
+   "rain on green field",
+   "old royal portrait",
+   "fresh orange carrots",
+   "carrots chopping kitchen"
+  ],
+  "correzioni_fatti": [
+   "Niente data precisa per l'arrivo dell'arancione: le fonti non concordano",
+   "La leggenda reale raccontata come leggenda, senza smentite a metà"
+  ],
+  "durata_video_s": 47.9,
+  "tema": "pergamena",
+  "motore": "remotion",
+  "numero_clip": 16,
+  "tipi_visual": [
+   "video",
+   "titolo",
+   "mappa_immagine",
+   "video",
+   "rotta",
+   "dipinto",
+   "mappa_immagine",
+   "video",
+   "video",
+   "dipinto",
+   "dipinto",
+   "corona",
+   "titolo",
+   "video",
+   "dipinto",
+   "video"
+  ],
+  "anteprima": "data/anteprime/20261213-1308-le-carote-non-erano-arancioni-le-selezionarono-i-c.jpg",
+  "qualita": {
+   "problemi": [
+    "Immagine d'epoca non trovata per 'Tacuinum sanitatis carrots' (usata una scritta)",
+    "Immagine d'epoca non trovata per 'Pieter Aertsen market woman vegetables' (usata una scritta)"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 88,
+   "tipi_diversi": 6,
+   "volume_lufs": -15.7,
+   "durata_s": 47.9,
+   "parole_al_secondo": 2.19,
+   "voto_copione": 8,
+   "voto_qualita": 89
+  },
+  "errore": "ResumableUploadError: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">",
+  "durata_totale_s": 588.2,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
+ },
+ {
+  "inizio": "2026-12-13T13:18:20.010504+00:00",
+  "argomento": "Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo",
+  "formato": "mito da sfatare",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 14.0,
+   "sottotitoli": 12.0,
+   "remotion": 549.4,
+   "controllo qualità": 6.0,
+   "upload": 0.3
+  },
+  "esito": "errore",
+  "fonte_copione": "claude_qui",
+  "titolo": "Le carote erano viola: chi le ha fatte arancioni?",
+  "descrizione": "Per migliaia di anni le carote erano viola e gialle. Poi arrivarono i contadini olandesi... e una leggenda reale che nessuno ha mai provato. #storia #carote #shorts",
+  "tag": [
+   "carote",
+   "carote viola",
+   "Olanda",
+   "Guglielmo d'Orange",
+   "storia del cibo",
+   "mito",
+   "curiosità storiche",
+   "storia",
+   "agricoltura",
+   "Afghanistan"
+  ],
+  "testo": "Le carote, per migliaia di anni, non erano arancioni. Erano viola. Le prime carote coltivate nascono in Asia centrale, nell'attuale Afghanistan: viola e gialle. Con i mercanti arrivano in Europa: in Spagna, nel Trecento, compaiono le prime arancioni. Ma sono gli olandesi, tra Cinquecento e Seicento, a sceglierle e piantarle in massa. Lì il clima umido le fa grosse e dolci, e i mercanti le esportano ovunque. La leggenda dice: arancioni in onore di Guglielmo d'Orange, l'eroe della patria. Ma nessun documento lo prova: le sceglievano solo perché crescevano meglio. Ecco perché oggi le carote non sono più viola. Seguimi per una curiosità al giorno.",
+  "ricerche_clip": [
+   "purple carrots",
+   "yellow carrots harvest",
+   "old trade caravan",
+   "farmer field harvest",
+   "rain on green field",
+   "old royal portrait",
+   "fresh orange carrots",
+   "carrots chopping kitchen"
+  ],
+  "correzioni_fatti": [
+   "Niente data precisa per l'arrivo dell'arancione: le fonti non concordano",
+   "La leggenda reale raccontata come leggenda, senza smentite a metà"
+  ],
+  "durata_video_s": 47.9,
+  "tema": "notte_blu",
+  "motore": "remotion",
+  "numero_clip": 16,
+  "tipi_visual": [
+   "video",
+   "titolo",
+   "mappa_immagine",
+   "video",
+   "rotta",
+   "dipinto",
+   "mappa_immagine",
+   "video",
+   "video",
+   "dipinto",
+   "dipinto",
+   "corona",
+   "titolo",
+   "video",
+   "dipinto",
+   "video"
+  ],
+  "anteprima": "data/anteprime/20261213-1318-le-carote-non-erano-arancioni-le-selezionarono-i-c.jpg",
+  "qualita": {
+   "problemi": [
+    "Immagine d'epoca non trovata per 'Tacuinum sanitatis carrots' (usata una scritta)",
+    "Immagine d'epoca non trovata per 'Pieter Aertsen market woman vegetables' (usata una scritta)"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 88,
+   "tipi_diversi": 6,
+   "volume_lufs": -15.7,
+   "durata_s": 47.9,
+   "parole_al_secondo": 2.19,
+   "voto_copione": 8,
+   "voto_qualita": 89
+  },
+  "errore": "ResumableUploadError: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">",
+  "durata_totale_s": 589.5,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
