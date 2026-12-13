@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 13/12/2026 14:28_
+_Aggiornata: 13/12/2026 15:56_
 
 ## Stato
 
@@ -30,9 +30,9 @@ _Aggiornata: 13/12/2026 14:28_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.65 $ |
-| Previsione a fine mese | 45.18 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~140 |
+| Costo medio per video | 0.60 $ |
+| Previsione a fine mese | 42.86 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~150 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -41,9 +41,9 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 6 |
-| Esecuzioni totali | 14 (errori: 4, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 15 (errori: 5, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 8.3 min |
-| Costo Claude stimato | 9.04 $ totali — 0.65 $ a video |
+| Costo Claude stimato | 9.04 $ totali — 0.60 $ a video |
 
 **Tempo medio per fase (secondi)**
 
@@ -55,6 +55,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 13/12 15:43 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 14:18 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 14:08 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 13:57 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
@@ -76,18 +77,17 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 - Argomento: Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo
 - Voce: edge · Clip: pixabay (16 clip)
-- Tempi: copione 0.0s, voce 14.0s, sottotitoli 12.0s, remotion 549.4s, controllo qualità 6.0s, upload 0.3s
+- Tempi: copione 0.0s, voce 20.0s, sottotitoli 18.1s, remotion 699.4s, controllo qualità 8.5s, upload 0.5s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
-### 🩺 Controllo qualità automatico: **89/100**
+### 🩺 Controllo qualità automatico: **93/100**
 
-- Coerenza immagini: 88/100 (per scena: )
-- Voto copione: 8/10 · Durata 47.9s · 2.19 parole/s · Volume -15.7 LUFS
+- Coerenza immagini: 100/100 (per scena: )
+- Voto copione: 8/10 · Durata 47.9s · 2.19 parole/s · Volume -15.6 LUFS
 
-- ⚠️ Immagine d'epoca non trovata per 'Tacuinum sanitatis carrots' (usata una scritta)
-- ⚠️ Immagine d'epoca non trovata per 'Pieter Aertsen market woman vegetables' (usata una scritta)
+- ✅ Nessun problema trovato
 
-![Anteprima scene](data/anteprime/20261213-1318-le-carote-non-erano-arancioni-le-selezionarono-i-c.jpg)
+![Anteprima scene](data/anteprime/20261213-1443-le-carote-non-erano-arancioni-le-selezionarono-i-c.jpg)
 
 <details><summary>📝 Copione</summary>
 
