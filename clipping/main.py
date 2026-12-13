@@ -211,7 +211,7 @@ def main() -> int:
         return 0
     cfg["_solo_copione"] = args.copione
     upload = not (args.no_upload or cfg.get("solo_test"))
-    n = args.n or cfg["video"]["video_al_giorno"]
+    n = args.n or (1 if args.copione else cfg["video"]["video_al_giorno"])  # prova di un copione = 1 solo video
     slots: list = []
     limit = False
     if upload and not (args.subito or args.privato):
