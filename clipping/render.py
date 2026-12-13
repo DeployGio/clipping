@@ -113,3 +113,26 @@ def render(cfg: dict, segments: list[dict], voice: Path, ass: Path, out: Path, s
             "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(final)]
     _run(cmd)
     return final
+
+
+def mix_audio(cfg: dict, voice: Path, out: Path, sfx: Path | None = None) -> tuple[Path, float]:
+    """Solo audio: voce + musica con ducking + effetti sonori, in un unico file (per Remotion)."""
+    total = sf.info(str(voice)).duration + 0.6
+    music = _pick_music()
+    vol = cfg["montaggio"]["volume_musica"]
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(voice)]
+    if music:
+        cmd += ["-stream_loop", "-1", "-i", str(music)]
+        af = (f"[0:a]aresample=48000,loudnorm=I=-15:TP=-1.5:LRA=7,apad[voice];[voice]asplit=2[vmix][vkey];"
+              f"[1:a]aresample=48000,loudnorm=I=-20,volume={vol * 4:.2f},afade=t=in:d=0.8[mus];"
+              f"[mus][vkey]sidechaincompress=threshold=0.015:ratio=12:attack=15:release=350:makeup=1[duck];"
+              f"[vmix][duck]amix=inputs=2:duration=first:normalize=0,afade=t=out:st={total - 0.6:.2f}:d=0.6[a]")
+    else:
+        af = "[0:a]aresample=48000,loudnorm=I=-15:TP=-1.5:LRA=7,apad[a]"
+    if sfx:
+        cmd += ["-i", str(sfx)]
+        af = af[:-3] + "[pre]" + f";[{2 if music else 1}:a]aresample=48000,volume=0.55[fx];[pre][fx]amix=inputs=2:duration=first:normalize=0[a]"
+    path = out / "audio.wav"
+    cmd += ["-filter_complex", af, "-map", "[a]", "-t", f"{total:.2f}", "-ar", "48000", str(path)]
+    _run(cmd)
+    return path, total

@@ -53,6 +53,7 @@ clip:
 
 montaggio:
   stile: "animato"             # animato = mappe, titoli, immagini d'epoca (gratis) · stock = clip Pixabay
+  motore: "remotion"           # remotion = animazioni React fluide (gratis, video/) · python = vecchio montaggio ffmpeg
   larghezza: 1080
   altezza: 1920
   fps: 30

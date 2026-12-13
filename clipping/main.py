@@ -86,26 +86,42 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False) -> N
             ass = captions.build_ass(cfg, words, out)
         animato = cfg["montaggio"].get("stile", "animato") == "animato"
         problemi_visual = []
-        with run.step("clip"):
-            if animato:
-                from . import animate
-                cfg["montaggio"]["zoom_finale"] = 1.04  # spinta leggera e continua: niente fermi immagine
-                segs, crediti, problemi_visual = animate.build_segments(timed, out)
-                run.set(tema=animate.CURRENT_THEME)
-                if crediti:
-                    sc["credits"] = crediti
-            else:
-                segs = footage.download_for_scenes(timed, out, cfg.get("clip", {}).get("fonte", "pixabay"), cfg)
-        run.set(numero_clip=len(segs), tipi_visual=[s["testo"].split("]")[0][1:] for s in segs if animato])
-        with run.step("montaggio"):
-            fx = None
-            if animato:
+        video = None
+        if animato and cfg["montaggio"].get("motore") == "remotion":
+            from . import remotion_render
+            if remotion_render.available():
                 try:
-                    from . import sfx
-                    fx = sfx.build(segs, timed[-1]["end"] + 0.6, out)
+                    with run.step("remotion"):
+                        video, segs, crediti, problemi_visual = remotion_render.render(cfg, timed, words, voice, out)
+                    run.set(tema=remotion_render.animate.CURRENT_THEME, motore="remotion")
+                    if crediti:
+                        sc["credits"] = crediti
                 except Exception as e:
-                    print(f"Effetti sonori non creati: {e}")
-            video = render.render(cfg, segs, voice, ass, out, fx)
+                    print(f"Remotion non riuscito, uso il montaggio Python: {e}")
+                    video = None
+            else:
+                print("Remotion non installato: uso il montaggio Python")
+        if video is None:
+            with run.step("clip"):
+                if animato:
+                    from . import animate
+                    cfg["montaggio"]["zoom_finale"] = 1.04  # spinta leggera e continua: niente fermi immagine
+                    segs, crediti, problemi_visual = animate.build_segments(timed, out)
+                    run.set(tema=animate.CURRENT_THEME)
+                    if crediti:
+                        sc["credits"] = crediti
+                else:
+                    segs = footage.download_for_scenes(timed, out, cfg.get("clip", {}).get("fonte", "pixabay"), cfg)
+            with run.step("montaggio"):
+                fx = None
+                if animato:
+                    try:
+                        from . import sfx
+                        fx = sfx.build(segs, timed[-1]["end"] + 0.6, out)
+                    except Exception as e:
+                        print(f"Effetti sonori non creati: {e}")
+                video = render.render(cfg, segs, voice, ass, out, fx)
+        run.set(numero_clip=len(segs), tipi_visual=[s["testo"].split("]")[0][1:] for s in segs if animato])
         print(f"Video pronto: {video}")
         try:
             from . import preview

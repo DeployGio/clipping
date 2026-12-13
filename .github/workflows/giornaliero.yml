@@ -54,6 +54,19 @@ jobs:
         if: steps.switch.outputs.on == 'true'
         run: pip install -r requirements.txt
 
+      - uses: actions/setup-node@v4
+        if: steps.switch.outputs.on == 'true'
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: video/package-lock.json
+
+      - name: Remotion (montaggio animato)
+        if: steps.switch.outputs.on == 'true'
+        continue-on-error: true   # se fallisce, la pipeline usa il montaggio Python
+        working-directory: video
+        run: npm ci --no-audit --no-fund && npx remotion browser ensure
+
       - name: Cache modelli (Kokoro, Whisper)
         if: steps.switch.outputs.on == 'true'
         uses: actions/cache@v4
