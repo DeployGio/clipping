@@ -54,7 +54,7 @@ def _month_spend(cfg: dict) -> float:
     return total
 
 
-def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=None) -> None:
+def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=None, hold: bool = False) -> str:
     ready = topics.next_ready(cfg.get("_solo_copione", "")) if cfg.get("claude_qui", {}).get("copioni", True) else None
     if ready:
         ready_path, ready_doc = ready
@@ -161,10 +161,21 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
         sc["descrizione"] = _with_hashtags(sc)
         video_id, when = None, None
         if upload:
-            from . import youtube
+            from . import pending, youtube
             when = None if publish_now else (at or youtube.next_publish_time(cfg, slot))
-            with run.step("upload"):
-                video_id = youtube.upload(cfg, video, sc, when)
+            try:
+                if hold:
+                    raise RuntimeError("uploadLimitExceeded (già raggiunto in questa partenza)")
+                with run.step("upload"):
+                    video_id = youtube.upload(cfg, video, sc, when)
+            except Exception as e:
+                if not (pending.is_limit(e) and pending.add(video, item, sc)):
+                    raise
+                if ready_path:
+                    ready_path.unlink(missing_ok=True)  # il copione ora vive nel video messo da parte
+                run.set(errore="limite YouTube: video messo da parte")
+                run.save("da caricare")
+                return "limite"
             print(f"Caricato: https://youtube.com/shorts/{video_id} (uscita: {when or 'subito'})")
         if video_id:
             topics.record(item, sc, video_id, when.isoformat() if when else None)
@@ -174,6 +185,7 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
             topics.push_front(item)  # video di prova: l'argomento resta disponibile per la pubblicazione
         run.set(video_id=video_id, pubblicazione=when.isoformat() if when else ("subito" if video_id else None))
         run.save("caricato" if video_id else "generato (non caricato)")
+        return "ok"
     except Exception as e:
         topics.push_front(item)  # errore tecnico: riprova lo stesso argomento la prossima volta
         run.set(errore=f"{type(e).__name__}: {e}"[:800])
@@ -198,11 +210,14 @@ def main() -> int:
     upload = not (args.no_upload or cfg.get("solo_test"))
     n = args.n or cfg["video"]["video_al_giorno"]
     slots: list = []
+    limit = False
     if upload and not (args.n or args.subito or args.privato):
         from . import youtube
         slots = youtube.free_slots(cfg)  # solo gli orari ancora liberi: niente doppioni se il workflow parte più volte
-        n = len(slots)
         print(f"Orari liberi da riempire: {[s.strftime('%d/%m %H:%M') for s in slots] or 'nessuno'}")
+        from . import pending
+        slots, limit = pending.upload_pending(cfg, slots)  # prima i video già pronti e messi da parte
+        n = min(len(slots), max(0, pending.MAX - len(pending.load())))
         if not n:
             return 0
 
@@ -221,13 +236,13 @@ def main() -> int:
         try:
             if args.privato:
                 cfg["video"]["privacy"] = "private"
-            make_one(cfg, slot, upload, args.subito or args.privato, slots[slot] if slot < len(slots) else None)
+            res = make_one(cfg, slot, upload, args.subito or args.privato,
+                           slots[slot] if slot < len(slots) else None, hold=limit)
+            if res == "limite":
+                limit = True  # i prossimi si montano comunque e si mettono da parte
         except Exception as e:
             errors += 1
             traceback.print_exc()
-            if "exceeded the number of videos" in str(e) or "uploadLimitExceeded" in str(e) or "quotaExceeded" in str(e):
-                print("Limite di caricamenti YouTube raggiunto: mi fermo, riprova la prossima partenza.")
-                break
     return 1 if errors else 0
 
 
