@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 13/12/2026 19:57_
+_Aggiornata: 13/12/2026 22:43_
 
 ## Stato
 
@@ -8,9 +8,9 @@ _Aggiornata: 13/12/2026 19:57_
 | Interruttore | 🟢 ACCESO |
 | Modalità | 🚀 pubblicazione automatica |
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
-| Video al giorno | 3 — orari: 12:30, 18:30, 21:00 |
+| Video al giorno | 5 — orari: 09:00, 12:30, 15:30, 18:30, 21:00 |
 | Voce | edge (21m00Tcm4TlvDq8ikWAM) |
-| Argomenti in coda | 23 |
+| Argomenti in coda | 22 |
 
 ## Connessioni
 
@@ -30,9 +30,9 @@ _Aggiornata: 13/12/2026 19:57_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.43 $ |
-| Previsione a fine mese | 33.56 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~211 |
+| Costo medio per video | 0.41 $ |
+| Previsione a fine mese | 47.29 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~221 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -40,21 +40,22 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | | |
 |---|---|
-| Video caricati | 7 |
-| Esecuzioni totali | 21 (errori: 5, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 8.5 min |
-| Costo Claude stimato | 9.04 $ totali — 0.43 $ a video |
+| Video caricati | 8 |
+| Esecuzioni totali | 22 (errori: 5, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 8.4 min |
+| Costo Claude stimato | 9.04 $ totali — 0.41 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 150 | 14 | 17 | 69 | 135 | 2 |
+| 139 | 14 | 16 | 69 | 135 | 3 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 13/12 22:34 | Il primo bug informatico era una falena vera | fatto singolo | 47.1 s | caricato | 14/12 09:00 | [▶️ guarda](https://youtube.com/shorts/U64zRoRgolM) |
 | 13/12 19:49 | Napoleone sconfitto dai conigli | aneddoto | 50.9 s | caricato | 14/12 18:30 | [▶️ guarda](https://youtube.com/shorts/PKrom0iuLeQ) |
 | 13/12 17:53 | Napoleone sconfitto dai conigli | aneddoto | 50.9 s | generato (non caricato) | — | — |
 | 13/12 17:25 | Il tuo cuore pesato contro una piuma | fatto singolo | 47.5 s | da caricare | — | — |
@@ -74,53 +75,50 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 12/12 21:29 | Cento unicorni d'oro in tasca a un inglese | fatto singolo | 52.2 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/So3tevIDiSc) |
 | 12/12 20:43 | Oxford faceva lezione prima che nascesse Tenochtitlan | confronto di scale | 64.1 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/yPp9jTOFziU) |
 | 12/12 20:31 | Oxford è più antica della capitale degli Aztechi | confronto di scale | 67.4 s | generato (non caricato) | — | — |
-| 12/12 20:04 | Miele di tremila anni ancora buono: il perché | fatto singolo | 62.9 s | generato (non caricato) | — | — |
 
 ## Dettaglio dell'ultimo video
 
-**Napoleone sconfitto dai conigli**
+**Il primo bug informatico era una falena vera**
 
-- Argomento: Napoleone fu attaccato da centinaia di conigli durante una battuta di caccia e dovette ritirarsi
-- Voce: edge · Clip: pixabay (20 clip)
-- Tempi: copione 0.0s, voce 11.9s, sottotitoli 9.8s, remotion 440.8s, controllo qualità 5.1s, upload 4.4s
+- Argomento: Il primo 'bug' informatico era un vero insetto: nel 1947 a Harvard trovarono una falena nel computer
+- Voce: edge · Clip: pixabay (16 clip)
+- Tempi: copione 0.0s, voce 20.5s, sottotitoli 11.6s, remotion 436.4s, controllo qualità 4.6s, upload 4.7s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 50.9s · 2.0 parole/s · Volume -15.6 LUFS
+- Voto copione: 8/10 · Durata 47.1s · 2.06 parole/s · Volume -15.8 LUFS
 
 - ✅ Nessun problema trovato
 
-![Anteprima scene](data/anteprime/20261213-1849-napoleone-fu-attaccato-da-centinaia-di-conigli-dur.jpg)
+![Anteprima scene](data/anteprime/20261213-2134-il-primo-bug-informatico-era-un-vero-insetto-nel-1.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Napoleone ha battuto mezza Europa. Ma un giorno ha perso contro dei conigli. Luglio 1807, a Tilsit: ha appena fatto la pace con lo zar. Per festeggiare, il maresciallo Berthier organizza una caccia al coniglio. Ma compra conigli d'allevamento dai contadini. Centinaia, forse tremila. E quel giorno nessuno li ha nutriti. Aprono le gabbie... e i conigli corrono tutti verso Napoleone. Lo scambiano per chi porta da mangiare, e gli saltano addosso. L'imperatore fugge in carrozza. Alcuni conigli saltano dentro con lui. Lo racconta il generale Thiébault nelle sue memorie. Mezza Europa... ma non i conigli. Seguimi per una curiosità al giorno.
+Il primo bug informatico era un insetto vero. Una falena. 9 settembre 1947, Università di Harvard, vicino a Boston. Qui lavora il Mark II, un calcolatore enorme pieno di relè. Un pomeriggio la macchina si blocca. Nel relè 70 trovano una falena. La attaccano con lo scotch sul registro di bordo. E ci scrivono una battuta. Perché vero? Perché i guasti si chiamavano bug già dai tempi di Edison. Oggi quella falena è ancora lì, nel registro, al museo Smithsonian di Washington. Il primo bug? Un insetto vero, con le ali. Seguimi per una curiosità al giorno.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. rabbits running grass
-2. old river raft
-3. hunting horn
-4. domestic rabbits farm
-5. rabbits in cage
-6. rabbits running
-7. rabbit eating
-8. horse drawn carriage
-9. old book pages
-10. rabbit grass
+1. moth near lamp
+2. old university building
+3. vintage electrical switches
+4. old electrical panel
+5. old notebook page
+6. old light bulb
+7. museum display case
+8. moth wings macro
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Citata la fonte (memorie di Thiébault): è un aneddoto, non un fatto documentato altrove
-- Numero dei conigli detto come incerto ('centinaia, forse tremila') e contatore uguale al numero detto
-- Tilsit nominato dalla voce, così la mappa ha senso
-- Accorciato da 123 a 104 parole
+- Spiegato perché 'vero': la parola bug esisteva già (Edison), altrimenti la battuta non si capisce
+- Tolta Grace Hopper (non trovò lei la falena, e allungava)
+- Contatore 70 = 'relè 70' detto dalla voce; mappe solo su luoghi nominati (Harvard, Washington)
+- Accorciato da 127 a 96 parole
 
 </details>
 
@@ -163,16 +161,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. Il primo 'bug' informatico era un vero insetto: nel 1947 a Harvard trovarono una falena nel computer _( fatto singolo )_
-2. I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa _( mito da sfatare )_
-3. La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione _( fatto singolo )_
-4. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
-5. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
-6. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
-7. Nell'antica Roma l'urina si comprava e si tassava _( fatto singolo )_
-8. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
-9. Napoleone non era basso _( mito da sfatare )_
-10. L'Università di Oxford è più antica dell'Impero azteco _( confronto di scale )_
+1. I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa _( mito da sfatare )_
+2. La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione _( fatto singolo )_
+3. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
+4. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
+5. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
+6. Nell'antica Roma l'urina si comprava e si tassava _( fatto singolo )_
+7. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
+8. Napoleone non era basso _( mito da sfatare )_
+9. L'Università di Oxford è più antica dell'Impero azteco _( confronto di scale )_
+10. La Grande Guerra degli Emù: l'Australia del 1932 perde contro gli uccelli _( fatto singolo )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
