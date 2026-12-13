@@ -144,6 +144,9 @@ def caption_groups(words: list[dict], max_words: int = 3, max_chars: int = 20) -
             groups.append(cur)
             cur = []
         cur.append(w)
+        if w["word"].rstrip("\"'»”)").endswith((".", ",", ":", ";", "?", "!", "…")):
+            groups.append(cur)  # la riga si chiude con la frase: niente "VIOLA. LE"
+            cur = []
     if cur:
         groups.append(cur)
     out = []

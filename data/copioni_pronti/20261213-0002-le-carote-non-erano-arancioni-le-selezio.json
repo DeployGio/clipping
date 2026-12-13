@@ -31,12 +31,12 @@
         ],
         "visuals": [
           {
-            "tipo": "video",
+            "tipo": "titolo",
             "righe": [
               "VIOLA"
             ],
-            "sotto": "",
-            "cerca": "purple carrots",
+            "sotto": "il colore originale delle carote",
+            "cerca": "",
             "didascalia": "",
             "valore": 0,
             "luogo1": {
@@ -53,13 +53,13 @@
             "ora_a": ""
           },
           {
-            "tipo": "titolo",
+            "tipo": "dipinto",
             "righe": [
-              "VIOLA"
+              "CAROTE"
             ],
-            "sotto": "il colore originale",
-            "cerca": "",
-            "didascalia": "",
+            "sotto": "",
+            "cerca": "Daucus carota botanical illustration",
+            "didascalia": "Carota, tavola botanica",
             "valore": 0,
             "luogo1": {
               "nome": "",
@@ -91,7 +91,7 @@
               "CAROTA"
             ],
             "sotto": "",
-            "cerca": "Daucus carota botanical illustration",
+            "cerca": "Daucus carota Kohler medizinal pflanzen",
             "didascalia": "Carota, tavola botanica",
             "valore": 0,
             "luogo1": {
@@ -108,12 +108,13 @@
             "ora_a": ""
           },
           {
-            "tipo": "video",
+            "tipo": "titolo",
             "righe": [
-              "GIALLE"
+              "VIOLA",
+              "E GIALLE"
             ],
-            "sotto": "",
-            "cerca": "yellow carrots harvest",
+            "sotto": "le prime carote coltivate",
+            "cerca": "",
             "didascalia": "",
             "valore": 0,
             "luogo1": {
@@ -218,13 +219,13 @@
             "ora_a": ""
           },
           {
-            "tipo": "video",
+            "tipo": "dipinto",
             "righe": [
-              "CAMPI"
+              "CONTADINI"
             ],
             "sotto": "",
-            "cerca": "farmer harvesting carrots field",
-            "didascalia": "",
+            "cerca": "Pieter Bruegel The Harvesters 1565",
+            "didascalia": "Contadini, 1565",
             "valore": 0,
             "luogo1": {
               "nome": "",
@@ -444,7 +445,7 @@
               "OGGI"
             ],
             "sotto": "",
-            "cerca": "chopping carrots kitchen",
+            "cerca": "vegetable garden sunrise",
             "didascalia": "",
             "valore": 0,
             "luogo1": {

@@ -149,7 +149,9 @@ luogo con nome "" e coordinate 0):
   "righe" = 2 parole di riserva se l'immagine non esiste.
 - "video": ripresa video vera (stock Pixabay) per atmosfera e azione: mare in tempesta, fiamme, cavalli,
   rovine, candele, deserto, battaglia ricostruita... "cerca" = 2-3 parole IN INGLESE, soggetto concreto
-  che esiste davvero nei video stock, senza nomi propri né persone famose.
+  che esiste davvero nei video stock, senza nomi propri né persone famose. SOLO atmosfere senza tempo
+  (pioggia, fuoco, mare, candele, cielo, rovine): mai oggetti di cui conta colore, epoca o forma (la clip
+  mostrerebbe altro). Mai come primo visual.
 - "mappa": zoom su un luogo con paese evidenziato e puntina. "luogo1" con nome in MAIUSCOLO e coordinate reali.
 - "mappa_immagine": come "mappa" ma con una foto/dipinto d'epoca che appare sopra la mappa vicino al
   luogo ("cerca" in inglese come per "dipinto", "didascalia" breve). È il visual più spettacolare:

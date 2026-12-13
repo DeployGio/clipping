@@ -43,6 +43,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             groups.append(cur)
             cur = []
         cur.append(w)
+        if w["word"].rstrip("\"'»”)").endswith((".", ",", ":", ";", "?", "!", "…")):
+            groups.append(cur)
+            cur = []
     if cur:
         groups.append(cur)
     for gi, group in enumerate(groups):

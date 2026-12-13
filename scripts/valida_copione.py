@@ -84,6 +84,8 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
                 err.append(f"{where}: contatore senza valore")
             if t == "orologio" and not (v.get("ora_da") and v.get("ora_a")):
                 err.append(f"{where}: orologio senza ora_da/ora_a")
+    if tipi and tipi[0] == "video":
+        err.append("il primo visual (aggancio) non può essere una clip stock 'video'")
     c = {t: tipi.count(t) for t in set(tipi)}
     if c.get("mappa_immagine", 0) < 2:
         warn.append("meno di 2 mappa_immagine")

@@ -786,7 +786,8 @@ def _stock(scene: dict, path: Path, dur: float, queries: list[str] | None = None
                 im = Image.open(io.BytesIO(r.content)).convert("RGB")
                 good = _clip_score(im, f"{want}, realistic historical documentary footage")
                 bad = _clip_score(im, "fantasy, video game, 3d render, cartoon, modern people, neon, green screen, chroma key background")
-                sc = (good or 0) - 0.5 * (bad or 0)
+                modern = _clip_score(im, "modern machinery, tractor, modern kitchen, stainless steel, plastic, cars, smartphone")
+                sc = (good or 0) - 0.5 * max(bad or 0, modern or 0)
             except Exception:
                 pass
             if sc > best_sc:
