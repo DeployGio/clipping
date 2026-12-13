@@ -1,0 +1,32 @@
+name: Riprova caricamenti
+
+# Catena di riprova: ogni 2 ore (di giorno) guarda se ci sono video montati ma non ancora
+# caricati su YouTube. Se ci sono, fa ripartire "Video giornaliero", che li carica per primi
+# sul primo orario libero. Se non c'è niente da fare, finisce in pochi secondi.
+on:
+  schedule:
+    - cron: "53 7-21/2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  controlla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Video da caricare?
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(python3 -c "import json,os;p='data/da_caricare.json';print(len(json.load(open(p))) if os.path.exists(p) else 0)")
+          echo "Video in attesa: $n"
+          if [ "$n" -gt 0 ]; then
+            busy=$(gh api "repos/${{ github.repository }}/actions/workflows/giornaliero.yml/runs?status=in_progress" --jq '.total_count')
+            [ "$busy" -gt 0 ] && { echo "Video giornaliero già in corso"; exit 0; }
+            gh api -X POST "repos/${{ github.repository }}/actions/workflows/giornaliero.yml/dispatches" -f ref=main
+            echo "Rilanciato Video giornaliero"
+          fi
