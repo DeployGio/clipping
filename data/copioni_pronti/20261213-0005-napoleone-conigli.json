@@ -1,0 +1,605 @@
+{
+  "argomento": "Napoleone fu attaccato da centinaia di conigli durante una battuta di caccia e dovette ritirarsi",
+  "angolo": "racconto in stile story time",
+  "formato": "fatto singolo",
+  "scritto_da": "claude_qui",
+  "data": "2026-12-13",
+  "copione": {
+    "filo_narrativo": "Nel 1807 Berthier organizza una caccia per Napoleone ma compra conigli d'allevamento affamati, che invece di scappare assaltano l'imperatore fino a farlo fuggire in carrozza.",
+    "titolo": "Napoleone sconfitto dai conigli",
+    "descrizione": "Luglio 1807: per festeggiare la pace, Berthier organizza una caccia al coniglio. Ma i conigli sono d'allevamento e affamati, e assaltano Napoleone. #storia #napoleone #shorts",
+    "tag": [
+      "Napoleone",
+      "conigli",
+      "Berthier",
+      "Tilsit",
+      "1807",
+      "Thiébault",
+      "caccia",
+      "curiosità storiche",
+      "storia",
+      "aneddoti storici"
+    ],
+    "scene": [
+      {
+        "testo": "Napoleone ha battuto mezza Europa. Ma un giorno ha perso contro dei conigli.",
+        "cosa_si_vede": "Napoleon crossing the Alps painting, then rabbits running",
+        "ricerca_video": "rabbits running grass",
+        "ricerche_alternative": [
+          "rabbit field",
+          "white rabbits"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "NAPOLEONE"
+            ],
+            "sotto": "",
+            "cerca": "Napoleon Crossing the Alps Jacques-Louis David",
+            "didascalia": "Napoleone",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "video",
+            "righe": [
+              "CONIGLI"
+            ],
+            "sotto": "",
+            "cerca": "rabbits running grass",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Luglio 1807, a Tilsit: ha appena fatto la pace con lo zar.",
+        "cosa_si_vede": "map zooming on Tilsit, painting of Napoleon meeting the tsar",
+        "ricerca_video": "old river raft",
+        "ricerche_alternative": [
+          "river fog",
+          "imperial crown"
+        ],
+        "visuals": [
+          {
+            "tipo": "mappa_immagine",
+            "righe": [
+              "TILSIT"
+            ],
+            "sotto": "",
+            "cerca": "Treaty of Tilsit 1807 painting Napoleon Alexander",
+            "didascalia": "La pace di Tilsit",
+            "valore": 0,
+            "luogo1": {
+              "nome": "TILSIT",
+              "lon": 21.87,
+              "lat": 55.08
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "corona",
+            "righe": [
+              "PACE"
+            ],
+            "sotto": "Napoleone e lo zar",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Per festeggiare, il maresciallo Berthier organizza una caccia al coniglio.",
+        "cosa_si_vede": "portrait of marshal Berthier, then a hunting title",
+        "ricerca_video": "hunting horn",
+        "ricerche_alternative": [
+          "forest meadow",
+          "old hunting rifle"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "BERTHIER"
+            ],
+            "sotto": "",
+            "cerca": "Louis-Alexandre Berthier portrait",
+            "didascalia": "Il maresciallo Berthier",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "titolo",
+            "righe": [
+              "CACCIA AL",
+              "CONIGLIO"
+            ],
+            "sotto": "organizza Berthier",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Ma compra conigli d'allevamento dai contadini. Centinaia, forse tremila.",
+        "cosa_si_vede": "farm rabbits in cages, counter rising to 3000",
+        "ricerca_video": "domestic rabbits farm",
+        "ricerche_alternative": [
+          "rabbit cage",
+          "farm animals"
+        ],
+        "visuals": [
+          {
+            "tipo": "video",
+            "righe": [
+              "ALLEVAMENTO"
+            ],
+            "sotto": "",
+            "cerca": "domestic rabbits farm",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "contatore",
+            "righe": [
+              "CONIGLI"
+            ],
+            "sotto": "CONIGLI",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 3000,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "E quel giorno nessuno li ha nutriti.",
+        "cosa_si_vede": "hungry rabbits in a cage, old rabbit illustration",
+        "ricerca_video": "rabbits in cage",
+        "ricerche_alternative": [
+          "rabbit nose",
+          "farm hutch"
+        ],
+        "visuals": [
+          {
+            "tipo": "video",
+            "righe": [
+              "AFFAMATI"
+            ],
+            "sotto": "",
+            "cerca": "rabbits in cage",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "AFFAMATI"
+            ],
+            "sotto": "",
+            "cerca": "domestic rabbit engraving 19th century",
+            "didascalia": "Conigli d'allevamento",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Aprono le gabbie... e i conigli corrono tutti verso Napoleone.",
+        "cosa_si_vede": "rabbits running toward the camera, then Napoleon 1807 painting",
+        "ricerca_video": "rabbits running",
+        "ricerche_alternative": [
+          "rabbit field",
+          "many rabbits"
+        ],
+        "visuals": [
+          {
+            "tipo": "video",
+            "righe": [
+              "VIA!"
+            ],
+            "sotto": "",
+            "cerca": "rabbits running towards camera",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "NAPOLEONE"
+            ],
+            "sotto": "",
+            "cerca": "Napoleon on the Battlefield of Eylau Gros",
+            "didascalia": "Napoleone, 1807",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Lo scambiano per chi porta da mangiare, e gli saltano addosso.",
+        "cosa_si_vede": "rabbits eating from a hand, rabbits jumping",
+        "ricerca_video": "rabbit eating",
+        "ricerche_alternative": [
+          "rabbit jumping",
+          "rabbits grass"
+        ],
+        "visuals": [
+          {
+            "tipo": "video",
+            "righe": [
+              "CIBO?"
+            ],
+            "sotto": "",
+            "cerca": "rabbit eating from hand",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "video",
+            "righe": [
+              "ALL'ASSALTO"
+            ],
+            "sotto": "",
+            "cerca": "rabbit jumping",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "L'imperatore fugge in carrozza. Alcuni conigli saltano dentro con lui.",
+        "cosa_si_vede": "Napoleon's carriage engraving, horse carriage leaving",
+        "ricerca_video": "horse drawn carriage",
+        "ricerche_alternative": [
+          "old carriage",
+          "horses galloping"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "CARROZZA"
+            ],
+            "sotto": "",
+            "cerca": "Napoleon carriage engraving",
+            "didascalia": "La carrozza dell'imperatore",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "video",
+            "righe": [
+              "IN FUGA"
+            ],
+            "sotto": "",
+            "cerca": "horse drawn carriage",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Lo racconta il generale Thiébault nelle sue memorie.",
+        "cosa_si_vede": "portrait of general Thiebault, then typed quote",
+        "ricerca_video": "old book pages",
+        "ricerche_alternative": [
+          "old handwritten letter",
+          "antique book"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "THIÉBAULT"
+            ],
+            "sotto": "",
+            "cerca": "Paul Thiébault general portrait",
+            "didascalia": "Il generale Thiébault",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "telegramma",
+            "righe": [
+              "L'UOMO DI BERTHIER",
+              "CREDEVA CHE I",
+              "CONIGLI FOSSERO",
+              "TUTTI UGUALI"
+            ],
+            "sotto": "MEMORIE DI THIÉBAULT",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Mezza Europa... ma non i conigli. Seguimi per una curiosità al giorno.",
+        "cosa_si_vede": "map of Europe, then a scoreboard Napoleon 0 rabbits 1",
+        "ricerca_video": "rabbit grass",
+        "ricerche_alternative": [
+          "rabbits field",
+          "old map"
+        ],
+        "visuals": [
+          {
+            "tipo": "mappa",
+            "righe": [
+              "EUROPA"
+            ],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "EUROPA",
+              "lon": 10.0,
+              "lat": 50.0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "titolo",
+            "righe": [
+              "NAPOLEONE 0",
+              "CONIGLI 1"
+            ],
+            "sotto": "luglio 1807",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      }
+    ],
+    "voto_revisione": 8,
+    "problemi_corretti": [
+      "Citata la fonte (memorie di Thiébault): è un aneddoto, non un fatto documentato altrove",
+      "Numero dei conigli detto come incerto ('centinaia, forse tremila') e contatore uguale al numero detto",
+      "Tilsit nominato dalla voce, così la mappa ha senso",
+      "Accorciato da 123 a 104 parole"
+    ],
+    "ricerca": {
+      "storia_vera": "Nel luglio 1807, dopo la pace di Tilsit con la Russia, il maresciallo Berthier organizza una caccia al coniglio per Napoleone. Il suo incaricato compra conigli domestici dai contadini invece di catturarli selvatici: centinaia, secondo alcuni 3000. Non nutriti, appena liberati corrono verso Napoleone come se portasse da mangiare; l'imperatore ripara in carrozza, alcuni conigli saltano dentro. La fonte sono le memorie del generale Thiébault.",
+      "fatti": [
+        "Luglio 1807, subito dopo i trattati di Tilsit tra Francia e Russia",
+        "Organizzatore: Alexandre Berthier, capo di stato maggiore",
+        "Furono comprati conigli domestici dai contadini, non presi selvatici",
+        "Numero: centinaia, alcune versioni dicono 3000",
+        "I conigli non erano stati nutriti e scambiarono Napoleone per chi porta il cibo",
+        "Napoleone si ritirò in carrozza e alcuni conigli saltarono dentro",
+        "Fonte: memorie del generale Paul Thiébault"
+      ],
+      "fonti": [
+        "https://www.mentalfloss.com/article/51364/time-napoleon-was-attacked-rabbits",
+        "https://www.thestar.com.my/news/true-or-not/2024/09/05/quickcheck-did-a-hunt-cause-napoleon-bonaparte-to-retreat-due-to-rabbits",
+        "https://www.ripleys.com/stories/attacked-by-rabbits"
+      ]
+    }
+  }
+}

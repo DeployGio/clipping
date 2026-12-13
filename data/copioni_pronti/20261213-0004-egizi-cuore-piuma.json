@@ -1,0 +1,549 @@
+{
+  "argomento": "Per gli Egizi il cuore del defunto veniva pesato contro la piuma della verità: se era più pesante, veniva divorato",
+  "angolo": "racconto in stile story time",
+  "formato": "fatto singolo",
+  "scritto_da": "claude_qui",
+  "data": "2026-12-13",
+  "copione": {
+    "filo_narrativo": "Per gli Egizi, dopo la morte, il cuore veniva pesato contro la piuma della verità e, se pesava troppo, un mostro lo divorava: così inventarono un amuleto per far tacere il cuore.",
+    "titolo": "Il tuo cuore pesato contro una piuma",
+    "descrizione": "Per gli antichi Egizi, dopo la morte, il cuore finiva su una bilancia contro la piuma della verità. Se pesava di più, lo divorava Ammit. Ma c'era un trucco. #storia #egitto #shorts",
+    "tag": [
+      "antico Egitto",
+      "pesatura del cuore",
+      "Libro dei Morti",
+      "Anubi",
+      "Maat",
+      "Ammit",
+      "scarabeo del cuore",
+      "papiro di Hunefer",
+      "curiosità storiche",
+      "storia"
+    ],
+    "scene": [
+      {
+        "testo": "Nell'antico Egitto, dopo la morte, il tuo cuore veniva pesato contro una piuma.",
+        "cosa_si_vede": "ancient Egyptian papyrus showing a heart on golden scales",
+        "ricerca_video": "egyptian hieroglyphs papyrus",
+        "ricerche_alternative": [
+          "ancient egypt",
+          "white feather"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "CUORE",
+              "PIUMA"
+            ],
+            "sotto": "",
+            "cerca": "Hunefer Book of the Dead weighing of the heart",
+            "didascalia": "Papiro di Hunefer",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "video",
+            "righe": [
+              "UNA PIUMA"
+            ],
+            "sotto": "",
+            "cerca": "white feather falling",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Tebe, più di tremila anni fa.",
+        "cosa_si_vede": "map of Egypt zooming on Thebes, old lithograph of Karnak",
+        "ricerca_video": "egyptian temple ruins",
+        "ricerche_alternative": [
+          "desert ruins",
+          "ancient columns"
+        ],
+        "visuals": [
+          {
+            "tipo": "mappa_immagine",
+            "righe": [
+              "TEBE"
+            ],
+            "sotto": "",
+            "cerca": "Karnak temple David Roberts lithograph",
+            "didascalia": "Tebe, Egitto",
+            "valore": 0,
+            "luogo1": {
+              "nome": "TEBE",
+              "lon": 32.65,
+              "lat": 25.7
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "contatore",
+            "righe": [
+              "ANNI FA"
+            ],
+            "sotto": "ANNI FA",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 3000,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Per gli Egizi, il cuore custodiva i ricordi. Restava perfino nella mummia.",
+        "cosa_si_vede": "big title, then an Egyptian mummy in a museum",
+        "ricerca_video": "egyptian sarcophagus",
+        "ricerche_alternative": [
+          "ancient tomb",
+          "hieroglyphs wall"
+        ],
+        "visuals": [
+          {
+            "tipo": "titolo",
+            "righe": [
+              "RICORDI"
+            ],
+            "sotto": "custoditi nel cuore",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "MUMMIA"
+            ],
+            "sotto": "",
+            "cerca": "Egyptian mummy British Museum",
+            "didascalia": "Una mummia egizia",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Anubi, il dio sciacallo, porta il defunto a una bilancia.",
+        "cosa_si_vede": "Anubis with jackal head leading the dead to a scale",
+        "ricerca_video": "antique balance scale",
+        "ricerche_alternative": [
+          "old scale",
+          "egyptian statue"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "ANUBI"
+            ],
+            "sotto": "",
+            "cerca": "Anubis Book of the Dead papyrus",
+            "didascalia": "Anubi, il dio sciacallo",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "video",
+            "righe": [
+              "BILANCIA"
+            ],
+            "sotto": "",
+            "cerca": "antique balance scale",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Su un piatto il cuore, sull'altro la piuma della verità.",
+        "cosa_si_vede": "papyrus close up of the scale with heart and feather",
+        "ricerca_video": "white feather",
+        "ricerche_alternative": [
+          "antique scale",
+          "feather slow motion"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "IL CUORE"
+            ],
+            "sotto": "",
+            "cerca": "Weighing of the heart papyrus of Ani",
+            "didascalia": "Il cuore sulla bilancia",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "VERITÀ"
+            ],
+            "sotto": "",
+            "cerca": "Maat goddess feather Egyptian painting",
+            "didascalia": "Maat, la verità",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Se il cuore pesa di più, arriva Ammit: coccodrillo, leone e ippopotamo insieme.",
+        "cosa_si_vede": "the monster Ammit on a papyrus, then a crocodile",
+        "ricerca_video": "crocodile close up",
+        "ricerche_alternative": [
+          "crocodile jaws",
+          "lion roaring"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "AMMIT"
+            ],
+            "sotto": "",
+            "cerca": "Ammit devourer Book of the Dead",
+            "didascalia": "Ammit, la Divoratrice",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "video",
+            "righe": [
+              "COCCODRILLO"
+            ],
+            "sotto": "",
+            "cerca": "crocodile close up",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Divora il cuore, e sparisci per sempre.",
+        "cosa_si_vede": "Ammit waiting beside the scale, then dark smoke",
+        "ricerca_video": "dark smoke",
+        "ricerche_alternative": [
+          "black smoke",
+          "darkness"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "DIVORATO"
+            ],
+            "sotto": "",
+            "cerca": "Ammit Hunefer papyrus scale",
+            "didascalia": "Ammit aspetta",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "video",
+            "righe": [
+              "PER SEMPRE"
+            ],
+            "sotto": "",
+            "cerca": "dark smoke swirling",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Ma gli Egizi barano: sul cuore mettono uno scarabeo con scritto: cuore, non testimoniare contro di me!",
+        "cosa_si_vede": "an Egyptian heart scarab amulet, then the inscription",
+        "ricerca_video": "scarab beetle",
+        "ricerche_alternative": [
+          "egyptian amulet",
+          "beetle macro"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "SCARABEO"
+            ],
+            "sotto": "",
+            "cerca": "heart scarab Egypt amulet",
+            "didascalia": "Scarabeo del cuore",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "telegramma",
+            "righe": [
+              "CUORE MIO,",
+              "NON TESTIMONIARE",
+              "CONTRO DI ME"
+            ],
+            "sotto": "SULLO SCARABEO",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Un cuore contro una piuma... e uno scarabeo per barare. Seguimi per una curiosità al giorno.",
+        "cosa_si_vede": "the judgement scene with Osiris, then a scarab beetle walking",
+        "ricerca_video": "scarab beetle",
+        "ricerche_alternative": [
+          "egyptian papyrus",
+          "beetle walking"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "GIUDIZIO"
+            ],
+            "sotto": "",
+            "cerca": "Judgement of Hunefer before Osiris",
+            "didascalia": "Il giudizio dei morti",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "video",
+            "righe": [
+              "SCARABEO"
+            ],
+            "sotto": "",
+            "cerca": "scarab beetle walking",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      }
+    ],
+    "voto_revisione": 8,
+    "problemi_corretti": [
+      "Tolto 'il cervello buttato via' (dettaglio che distraeva dall'unica idea)",
+      "Svolta con lo scarabeo del cuore invece di finire sul mostro",
+      "Accorciato da 122 a 103 parole",
+      "Ogni visual segue la frase: Tebe solo dove la voce dice Tebe, contatore 3000 = 'tremila'"
+    ],
+    "ricerca": {
+      "storia_vera": "Nel Libro dei Morti (formula 125) il defunto, guidato da Anubi, vede il proprio cuore pesato contro la piuma di Maat, la verità; Thoth registra il risultato. Se il cuore pesava di più, Ammit (coccodrillo, leone, ippopotamo) lo divorava e il defunto spariva per sempre; se era leggero, andava nel Campo dei Giunchi. Per sicurezza sul cuore della mummia si metteva uno scarabeo con la formula 30B: 'cuore, non testimoniare contro di me'.",
+      "fatti": [
+        "Il cuore era considerato sede della mente e della memoria",
+        "Anubi conduce il defunto alla bilancia e la sorveglia",
+        "Sull'altro piatto c'è la piuma di Maat, dea della verità; Thoth, a testa di ibis, registra",
+        "Ammit è in parte coccodrillo, leone e ippopotamo e divora i cuori più pesanti",
+        "Chi superava la prova andava nel Campo dei Giunchi (Aaru)",
+        "Lo scarabeo del cuore, con la formula 30B, chiedeva al cuore di non testimoniare contro il defunto",
+        "Il papiro di Hunefer (XIX dinastia, ca. 1300-1275 a.C.) è al British Museum"
+      ],
+      "fonti": [
+        "https://smarthistory.org/?p=4755",
+        "https://www.thecollector.com/weighing-heart-ceremony-ancient-egypt/",
+        "https://archaeologicalmuseum.jhu.edu/staff-projects/ancient-egyptian-amulets/heart-scarab",
+        "https://worldhistory.org/image/113/weighing-the-heart-book-of-the-dead/"
+      ]
+    }
+  }
+}

@@ -17,3 +17,8 @@
 - Durata: la più corta che racconta bene la storia. Meglio 38 secondi densi che 55 lenti.
 - L'ultima frase prima della CTA riprende le parole dell'aggancio, così chi riguarda il video sente un cerchio che si chiude.
 - Pubblico sempre uguale (curiosi di storia): niente argomenti fuori nicchia, così l'algoritmo trova le persone giuste.
+
+## Lezioni dalle anteprime
+- Numeri sullo schermo = numeri detti dalla voce: se la voce dice "quattrocento chilometri" il contatore mostra 400, non 397; "trentotto minuti" -> 38, non 30. Se il numero preciso non si dice, non mostrarlo.
+- Mappa solo sul luogo che la frase nomina in quel momento (Madrid mostrata su "messaggi tedeschi" confonde): se la voce non dice il posto, usa un'immagine o un'animazione del soggetto.
+- I "dipinto" non trovati diventano clip a caso fuori tema (parabola moderna su "Eiffel ha un'idea", trono fantasy su "gli inglesi", pianoforte su "muore il sultano"): `cerca` corta e famosa (nome + parola chiave, es. "Gustave Eiffel", "Anubis papyrus"), e `righe` di riserva che ripetono la parola chiave della frase.
