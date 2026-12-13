@@ -220,9 +220,12 @@ def main() -> int:
             if args.privato:
                 cfg["video"]["privacy"] = "private"
             make_one(cfg, slot, upload, args.subito or args.privato, slots[slot] if slot < len(slots) else None)
-        except Exception:
+        except Exception as e:
             errors += 1
             traceback.print_exc()
+            if "exceeded the number of videos" in str(e) or "uploadLimitExceeded" in str(e) or "quotaExceeded" in str(e):
+                print("Limite di caricamenti YouTube raggiunto: mi fermo, riprova la prossima partenza.")
+                break
     return 1 if errors else 0
 
 
