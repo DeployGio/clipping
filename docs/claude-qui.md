@@ -61,6 +61,12 @@ Per ogni argomento:
 6. **Controllo**: `python3 scripts/valida_copione.py data/copioni_pronti/*.json`
    (se manca: `pip install pyyaml`). Correggi tutti gli ERRORI e quasi tutti gli avvisi.
 
+**Modello da seguire (Gio, 14/12: "un capolavoro"):** `docs/copione_modello.json` (il primo bug, versione rifatta).
+Ogni copione nuovo deve avere la stessa cura: zero clip a caso, il documento o l'oggetto vero mostrato con "dettaglio"
+(cerchio e freccia), una macchina o un luogo ricostruiti con un'animazione su misura, la data come "titolo",
+la citazione su "pergamena", l'oggetto al museo in "vetrina", e un finale animato che riprende l'aggancio.
+Leggilo prima di scrivere e confronta ogni copione con lui prima di salvarlo.
+
 ### 3a. Un reel simile fa meglio? (ogni copione, richiesta di Gio 13/12)
 Per ogni copione pronto, prima che venga usato, guarda un video simile che funziona:
 - `data/riferimenti/indice.json` (chiave = argomento): gli Shorts più visti sullo stesso tema, con titolo,

@@ -1,0 +1,495 @@
+{
+  "argomento": "Il primo 'bug' informatico era un vero insetto: nel 1947 a Harvard trovarono una falena nel computer",
+  "angolo": "racconto in stile story time",
+  "formato": "storia di una scoperta",
+  "scritto_da": "claude_qui",
+  "data": "2026-12-13",
+  "copione": {
+    "filo_narrativo": "Nel 1947 a Harvard il calcolatore Mark II si blocca per colpa di una falena vera, che i tecnici incollano nel registro con una battuta: il primo bug 'vero' della storia.",
+    "titolo": "Il primo bug informatico era una falena vera",
+    "descrizione": "9 settembre 1947, Harvard: il calcolatore Mark II si blocca. Nel relè 70 c'è una falena. I tecnici la incollano nel registro: primo caso vero di bug. #storia #informatica #shorts",
+    "tag": [
+      "primo bug",
+      "falena",
+      "Harvard Mark II",
+      "1947",
+      "Grace Hopper",
+      "storia dell'informatica",
+      "computer",
+      "Smithsonian",
+      "curiosità storiche",
+      "storia"
+    ],
+    "scene": [
+      {
+        "testo": "Il primo bug informatico era un insetto vero. Una falena.",
+        "cosa_si_vede": "big title, then a moth fluttering near a lamp",
+        "ricerca_video": "moth near lamp",
+        "ricerche_alternative": [
+          "moth flying",
+          "insect macro"
+        ],
+        "visuals": [
+          {
+            "tipo": "titolo",
+            "righe": [
+              "IL PRIMO",
+              "BUG"
+            ],
+            "sotto": "un insetto vero",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "dettaglio",
+            "righe": [],
+            "sotto": "",
+            "cerca": "First Computer Bug 1945",
+            "didascalia": "Registro del Mark II, 1947",
+            "valore": 0,
+            "luogo1": {
+              "nome": "UNA FALENA",
+              "lon": 22,
+              "lat": 60
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "9 settembre 1947, Università di Harvard, vicino a Boston.",
+        "cosa_si_vede": "map zooming on Cambridge Massachusetts with old Harvard photo",
+        "ricerca_video": "old university building",
+        "ricerche_alternative": [
+          "brick college",
+          "autumn campus"
+        ],
+        "visuals": [
+          {
+            "tipo": "titolo",
+            "righe": [
+              "9 SETTEMBRE",
+              "1947"
+            ],
+            "sotto": "Università di Harvard",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "mappa_immagine",
+            "righe": [
+              "HARVARD"
+            ],
+            "sotto": "",
+            "cerca": "Harvard Yard 1900",
+            "didascalia": "Harvard",
+            "valore": 0,
+            "luogo1": {
+              "nome": "HARVARD",
+              "lon": -71.12,
+              "lat": 42.37
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Qui lavora il Mark II, un calcolatore enorme pieno di relè.",
+        "cosa_si_vede": "the huge Harvard Mark II relay computer, then clicking switches",
+        "ricerca_video": "vintage electrical switches",
+        "ricerche_alternative": [
+          "old control panel",
+          "relay switch"
+        ],
+        "visuals": [
+          {
+            "tipo": "titolo",
+            "righe": [
+              "IL MARK II"
+            ],
+            "sotto": "un calcolatore a relè",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "pannello",
+            "righe": [
+              "MARK II"
+            ],
+            "sotto": "Harvard, 1947",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Un pomeriggio la macchina si blocca. Nel relè 70 trovano una falena.",
+        "cosa_si_vede": "clock turning in the afternoon, counter reaching 70",
+        "ricerca_video": "old electrical panel",
+        "ricerche_alternative": [
+          "vintage wires",
+          "old fuse box"
+        ],
+        "visuals": [
+          {
+            "tipo": "orologio",
+            "righe": [],
+            "sotto": "SI BLOCCA",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "15:00",
+            "ora_a": "15:45"
+          },
+          {
+            "tipo": "pannello",
+            "righe": [
+              "MARK II"
+            ],
+            "sotto": "relè numero 70",
+            "cerca": "",
+            "didascalia": "falena",
+            "valore": 70,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "La attaccano con lo scotch sul registro di bordo. E ci scrivono una battuta.",
+        "cosa_si_vede": "the 1947 logbook page with the moth taped on it, then the typed note",
+        "ricerca_video": "old notebook page",
+        "ricerche_alternative": [
+          "handwritten notes",
+          "vintage paper"
+        ],
+        "visuals": [
+          {
+            "tipo": "dettaglio",
+            "righe": [],
+            "sotto": "",
+            "cerca": "First Computer Bug 1945",
+            "didascalia": "attaccata con lo scotch",
+            "valore": 0,
+            "luogo1": {
+              "nome": "CON LO SCOTCH",
+              "lon": 22,
+              "lat": 60
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "telegramma",
+            "righe": [
+              "FIRST ACTUAL CASE",
+              "OF BUG",
+              "BEING FOUND"
+            ],
+            "sotto": "REGISTRO, 9/9/1947",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Perché vero? Perché i guasti si chiamavano bug già dai tempi di Edison.",
+        "cosa_si_vede": "photo of Thomas Edison, then an old light bulb filament",
+        "ricerca_video": "old light bulb",
+        "ricerche_alternative": [
+          "edison bulb",
+          "glowing filament"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "EDISON"
+            ],
+            "sotto": "",
+            "cerca": "Thomas Edison 1878 photograph",
+            "didascalia": "Thomas Edison",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "pergamena",
+            "righe": [
+              "piccoli difetti",
+              "e difficoltà:",
+              "li chiamiamo «bugs»"
+            ],
+            "sotto": "Lettera, 1878",
+            "cerca": "",
+            "didascalia": "T. A. Edison",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Oggi quella falena è ancora lì, nel registro, al museo Smithsonian di Washington.",
+        "cosa_si_vede": "map zooming on Washington with old Smithsonian photo, museum case",
+        "ricerca_video": "museum display case",
+        "ricerche_alternative": [
+          "museum hall",
+          "old notebook"
+        ],
+        "visuals": [
+          {
+            "tipo": "mappa_immagine",
+            "righe": [
+              "WASHINGTON"
+            ],
+            "sotto": "",
+            "cerca": "Smithsonian Institution Building photograph",
+            "didascalia": "Smithsonian, Washington",
+            "valore": 0,
+            "luogo1": {
+              "nome": "WASHINGTON",
+              "lon": -77.03,
+              "lat": 38.89
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "vetrina",
+            "righe": [
+              "SMITHSONIAN"
+            ],
+            "sotto": "9 settembre 1947",
+            "cerca": "First Computer Bug 1945",
+            "didascalia": "Il registro del Mark II",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Il primo bug? Un insetto vero, con le ali. Seguimi per una curiosità al giorno.",
+        "cosa_si_vede": "moth wings close up, then final title",
+        "ricerca_video": "moth wings macro",
+        "ricerche_alternative": [
+          "moth",
+          "insect wings"
+        ],
+        "visuals": [
+          {
+            "tipo": "falena",
+            "righe": [
+              "CON LE ALI"
+            ],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "titolo",
+            "righe": [
+              "UN INSETTO",
+              "VERO"
+            ],
+            "sotto": "Harvard, 1947",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      }
+    ],
+    "voto_revisione": 8,
+    "problemi_corretti": [
+      "Spiegato perché 'vero': la parola bug esisteva già (Edison), altrimenti la battuta non si capisce",
+      "Tolta Grace Hopper (non trovò lei la falena, e allungava)",
+      "Contatore 70 = 'relè 70' detto dalla voce; mappe solo su luoghi nominati (Harvard, Washington)",
+      "Accorciato da 127 a 96 parole"
+    ],
+    "ricerca": {
+      "storia_vera": "Il 9 settembre 1947 i tecnici del calcolatore a relè Harvard Mark II trovarono una falena incastrata nel relè 70 del pannello F. La incollarono nel registro scrivendo 'First actual case of bug being found': una battuta, perché 'bug' indicava già i guasti (lo usava Edison nel 1878). Grace Hopper faceva parte del gruppo e rese famosa la storia. Il registro con la falena è allo Smithsonian National Museum of American History.",
+      "fatti": [
+        "Data: 9 settembre 1947",
+        "Macchina: Harvard Mark II, calcolatore a relè, Cambridge (Massachusetts)",
+        "La falena era nel relè 70, pannello F",
+        "Fu incollata nel registro con la nota 'First actual case of bug being found'",
+        "'Bug' per indicare difetti era già usato da Edison in una lettera del 1878",
+        "Grace Hopper era nel gruppo; il registro probabilmente non era il suo",
+        "Il registro è allo Smithsonian National Museum of American History (ID 1994.0191.01)"
+      ],
+      "fonti": [
+        "https://www.si.edu/object/log-book-computer-bug:nmah_334663",
+        "https://daily.jstor.org/the-bug-in-the-computer-bug-story",
+        "https://www.computerhistory.org/tdih/September/9/"
+      ]
+    },
+    "copertina": [
+      "IL PRIMO BUG",
+      "ERA VIVO"
+    ]
+  }
+}
