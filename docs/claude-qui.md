@@ -61,6 +61,18 @@ Per ogni argomento:
 6. **Controllo**: `python3 scripts/valida_copione.py data/copioni_pronti/*.json`
    (se manca: `pip install pyyaml`). Correggi tutti gli ERRORI e quasi tutti gli avvisi.
 
+### 3a. Un reel simile fa meglio? (ogni copione, richiesta di Gio 13/12)
+Per ogni copione pronto, prima che venga usato, guarda un video simile che funziona:
+- `data/riferimenti/indice.json` (chiave = argomento): gli Shorts più visti sullo stesso tema, con titolo,
+  visualizzazioni, durata, e `foglio` = immagine in `data/riferimenti/` con copertina + 3 fotogrammi (aprila con Read).
+  Li riempie da solo il workflow giornaliero (passo "Riferimenti da YouTube"), per i copioni ancora in scorta.
+- Se per un copione non c'è ancora niente, cerca con la ricerca web "<argomento> shorts" e guarda titolo e miniatura.
+
+Trova **una cosa** che quel reel fa meglio del nostro (aggancio, titolo, ritmo, durata, copertina, tipo di immagini,
+testo a schermo, finale) e **applicala**: nel copione se riguarda solo lui, nel codice o in `data/regole.md` se vale per
+tutti (es. "quando si dice una data non usare il contatore con gli omini"). Annota in `data/miglioramenti.md` una riga:
+data, copione, video di riferimento (link), cosa fa meglio, cosa hai cambiato. Non copiare testi o immagini altrui.
+
 ### 3b. Animazioni nuove (ogni notte)
 Guarda i copioni che hai appena scritto e il repertorio in `docs/animazioni.md`. Per ogni notte crea
 **almeno 1 animazione nuova** (al massimo 2, meglio poche e belle) che serve davvero a quelle storie
