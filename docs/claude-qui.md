@@ -61,6 +61,22 @@ Per ogni argomento:
 6. **Controllo**: `python3 scripts/valida_copione.py data/copioni_pronti/*.json`
    (se manca: `pip install pyyaml`). Correggi tutti gli ERRORI e quasi tutti gli avvisi.
 
+### 3b. Animazioni nuove (ogni notte)
+Guarda i copioni che hai appena scritto e il repertorio in `docs/animazioni.md`. Per ogni notte crea
+**almeno 1 animazione nuova** (al massimo 2, meglio poche e belle) che serve davvero a quelle storie
+(es. assedio, albero genealogico, mappa che si colora, statua che si costruisce, moneta che gira, bilancia).
+Per ognuna:
+1. componente React in `video/src/Scenes.tsx` (stile come gli altri: `Backdrop`, `spring`, colori `theme`,
+   1080×1920, niente immagini esterne) e `case` in `video/src/Short.tsx`;
+2. nuovo tipo in `VISUAL_TYPES` e descrizione nel prompt di `write()` in `clipping/script.py`, mappa in
+   `_visual()` di `clipping/remotion_render.py`, riserva in `animate.from_script` (un "titolo" va bene),
+   tipo in `TYPES` di `scripts/valida_copione.py`, riga in `docs/animazioni.md`;
+3. prova: `cd video && npm ci` (se serve) e
+   `npx remotion still src/index.ts Short /tmp/prova.jpg --frame=60 --props=/tmp/props.json --browser-executable=$(ls /opt/pw-browsers/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell | head -1)`
+   con un props.json di prova; guarda l'immagine con Read e correggi finché è bella;
+4. usala in almeno uno dei copioni pronti, dove la frase la giustifica.
+Puoi anche migliorare un'animazione esistente invece di crearne una (se le anteprime mostrano un difetto).
+
 ### 4. Idee nuove
 Se in `data/argomenti.json` restano meno di 15 argomenti, aggiungine fino ad averne 25:
 fatti specifici, sorprendenti e verificabili, epoche e luoghi vari, formati alternati

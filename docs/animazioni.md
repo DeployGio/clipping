@@ -1,0 +1,19 @@
+# Repertorio animazioni
+
+Tutte gratis (Remotion in `video/src`, Python di riserva in `clipping/animate.py`).
+Ogni notte "Claude qui" ne aggiunge di nuove quando i copioni ne hanno bisogno (vedi docs/claude-qui.md).
+
+| tipo nel copione | cosa si vede | campi usati | componente |
+|---|---|---|---|
+| dipinto | foto/dipinto d'epoca (Commons), zoom lento o cartolina | cerca, didascalia | PhotoScene |
+| mappa | zoom su un luogo, paese evidenziato, puntina | luogo1 | MapScene |
+| mappa_immagine | mappa + foto d'epoca che salta fuori | luogo1, cerca, didascalia | MapScene |
+| rotta | linea animata da luogo1 a luogo2 | luogo1, luogo2 | RouteScene |
+| titolo | 1-2 parole grandi + sottotitolo | righe, sotto | TitleScene |
+| contatore | numero che sale (+ omini se ≥100) | valore, sotto | CounterScene |
+| telegramma | foglio scritto a macchina | sotto, righe | TelegramScene |
+| linea_tempo | linea del tempo da una data all'altra | righe[0..1], sotto | TimelineScene |
+| confronto | due riquadri con VS | righe[0..1], sotto | CompareScene |
+| pergamena | pergamena che si srotola, scrittura a mano, sigillo | sotto, righe, didascalia | ScrollScene |
+| video | clip stock (solo atmosfere senza tempo) | cerca | VideoScene |
+| orologio, corona, navi, fuoco, bandiera | animazioni Python pre-renderizzate | vari | animate.py |
