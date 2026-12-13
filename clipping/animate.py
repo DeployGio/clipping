@@ -23,7 +23,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 from .config import DATA, FONTS
 
 W, H, FPS = 1080, 1920, 30
-UA = {"User-Agent": "clipping-shorts-bot/1.0 (educational history shorts)"}
+UA = {"User-Agent": "clipping-shorts-bot/1.0 (https://deploygio.github.io/clipping-info/; educational history shorts) python-requests"}
 
 
 _WM_WAITED = [0.0]  # secondi già passati ad aspettare Wikimedia in questo video
