@@ -668,5 +668,103 @@
    "chiamate": 5,
    "costo_usd": 0.9668
   }
+ },
+ {
+  "inizio": "2026-12-13T01:59:41.928713+00:00",
+  "argomento": "La Torre Eiffel doveva essere smontata: costruita per l'Expo 1889, fu salvata perché utile come antenna radio",
+  "formato": "fatto singolo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 210.3,
+   "voce": 26.9,
+   "sottotitoli": 20.9,
+   "remotion": 450.4,
+   "controllo qualità": 5.0,
+   "upload": 1.9
+  },
+  "esito": "caricato",
+  "titolo": "La Torre Eiffel aveva una data di scadenza",
+  "descrizione": "La Torre Eiffel nasce con un permesso di soli vent'anni, poi poteva essere smontata. Gustave Eiffel la salva con un'idea geniale: trasformarla in un'antenna radio indispensabile. E in guerra quella torre smaschera perfino Mata Hari.",
+  "tag": [
+   "Torre Eiffel",
+   "Gustave Eiffel",
+   "storia di Parigi",
+   "Expo 1889",
+   "radio",
+   "Mata Hari",
+   "Prima guerra mondiale",
+   "curiosità storiche",
+   "storia",
+   "shorts storia"
+  ],
+  "testo": "La Torre Eiffel è nata con una data di scadenza. Parigi, 1889. Eiffel costruisce la torre per l'Esposizione Universale. Ma il permesso dura solo vent'anni... poi si può smontare. Allora Eiffel ha un'idea: renderla indispensabile. Finanzia la scienza... e soprattutto la radio. Paga di tasca sua le antenne militari. I segnali arrivano a quattrocento chilometri. Funziona. Nel 1910 la concessione viene rinnovata per settant'anni. E non è tutto. Nella Grande Guerra diventa il \"Grande Orecchio\". Intercetta i messaggi tedeschi... e smaschera Mata Hari. La torre con la data di scadenza... l'ha salvata un'antenna. Seguimi per una curiosità al giorno.",
+  "ricerche_clip": [
+   "iron tower construction",
+   "vintage world fair",
+   "old radio equipment",
+   "radio antenna tower",
+   "wax seal stamp",
+   "morse telegraph key",
+   "radio antenna sunset"
+  ],
+  "correzioni_fatti": [
+   "Frase 2: 'poi si può smontare' non è nei fatti verificati (si parla solo di concessione di 20 anni in scadenza al 1909); è un'inferenza plausibile ma va formulata con cautela, es. 'poi rischia di sparire'.",
+   "Frase 2: 'Parigi, 1889' e 'per l'Esposizione Universale' non sono nei fatti forniti; probabilmente corretti, ma non verificati nel riferimento.",
+   "Frase 3: 'Finanzia la scienza' è vago e non supportato: i fatti parlano solo della radio (Ducretet 1898, Ferrié 1903). Meglio dire subito 'offre la torre all'esercito per la radio'.",
+   "Frase 4: 'Paga di tasca sua le antenne militari' è una semplificazione: i fatti dicono che finanzia il progetto (40.000 franchi). Citare la cifra renderebbe la frase più concreta e credibile.",
+   "Frase 4: manca il soggetto/contesto per chi ascolta una volta: chi usa le antenne? Nominare l'esercito francese o il capitano Ferrié aiuterebbe.",
+   "Frase 5: 'Funziona.' è troppo sbrigativo; il nesso causale 'la radio la rende indispensabile, quindi rinnovano' va reso esplicito, altrimenti sembra una coincidenza.",
+   "Frase 6: 'Grande Orecchio' è un buon dettaglio, ma la frase su Mata Hari è troppo compressa: senza contesto (spia, messaggi Parigi-Madrid) uno spettatore 25enne che non conosce il tema perde il punto. Manca anche la Marne, il colpo più forte.",
+   "Frase 1: l'aggancio funziona ma è debole come promessa; potrebbe essere più incisivo, es. 'La Torre Eiffel doveva essere smontata nel 1909'.",
+   "Assente la protesta degli artisti del 1887 (Maupassant, Garnier): avrebbe rafforzato la tensione 'nessuno la voleva'.",
+   "Frase 7: il finale chiude bene il cerchio con l'aggancio; la call to action è standard ma accettabile."
+  ],
+  "durata_video_s": 53.2,
+  "tema": "notte_blu",
+  "motore": "remotion",
+  "numero_clip": 14,
+  "tipi_visual": [
+   "dipinto",
+   "titolo",
+   "mappa_immagine",
+   "contatore",
+   "dipinto",
+   "rotta",
+   "dipinto",
+   "contatore",
+   "video",
+   "titolo",
+   "video",
+   "mappa_immagine",
+   "dipinto",
+   "video"
+  ],
+  "anteprima": "data/anteprime/20261213-0159-la-torre-eiffel-doveva-essere-smontata-costruita-p.jpg",
+  "qualita": {
+   "problemi": [
+    "Immagine d'epoca non trovata per 'Gustave Eiffel portrait' (usata una scritta)",
+    "Immagine d'epoca non trovata per 'Eiffel Tower 1900 photograph' (usata una scritta)",
+    "Copione sotto la soglia: voto 7/10"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 86,
+   "tipi_diversi": 6,
+   "volume_lufs": -15.6,
+   "durata_s": 53.2,
+   "parole_al_secondo": 1.86,
+   "voto_copione": 7,
+   "voto_qualita": 85
+  },
+  "video_id": "y7diY4xOWsA",
+  "pubblicazione": "subito",
+  "durata_totale_s": 721.9,
+  "claude": {
+   "input": 63511,
+   "output": 24722,
+   "ricerche_web": 5,
+   "chiamate": 5,
+   "costo_usd": 0.7985
+  }
  }
 ]

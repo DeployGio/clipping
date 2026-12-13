@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 13/12/2026 02:53_
+_Aggiornata: 13/12/2026 03:11_
 
 ## Stato
 
@@ -24,15 +24,15 @@ _Aggiornata: 13/12/2026 02:53_
 
 ## 💰 Spesa Claude di 12/2026
 
-🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ **8%**
+🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ **9%**
 
 | | |
 |---|---|
-| Speso questo mese | **8.24 $** (video 8.24 $ + analisi 0.00 $) |
-| Rimane dei 100 $ | **91.76 $** |
-| Costo medio per video | 1.03 $ |
-| Previsione a fine mese | 65.13 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~89 |
+| Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
+| Rimane dei 100 $ | **90.96 $** |
+| Costo medio per video | 1.00 $ |
+| Previsione a fine mese | 64.54 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~90 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -40,21 +40,22 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | | |
 |---|---|
-| Video caricati | 4 |
-| Esecuzioni totali | 8 (errori: 0, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 7.7 min |
-| Costo Claude stimato | 8.24 $ totali — 1.03 $ a video |
+| Video caricati | 5 |
+| Esecuzioni totali | 9 (errori: 0, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 8.1 min |
+| Costo Claude stimato | 9.04 $ totali — 1.00 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 218 | 11 | 19 | 69 | 135 | 2 |
+| 217 | 13 | 19 | 69 | 135 | 2 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 13/12 02:59 | La Torre Eiffel aveva una data di scadenza | fatto singolo | 53.2 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/y7diY4xOWsA) |
 | 13/12 02:20 | La guerra più breve della storia: 38 minuti | fatto singolo | 52.7 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/8KeFodzve2k) |
 | 12/12 22:42 | Pipì sui denti? I Romani ridevano… ma la tassavano | mito da sfatare | 51.8 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/-PIVrEC0TQU) |
 | 12/12 21:42 | La pipì a Roma si vendeva, e Vespasiano la tassava | mito da sfatare | 51.3 s | generato (non caricato) | — | — |
@@ -66,54 +67,54 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 ## Dettaglio dell'ultimo video
 
-**La guerra più breve della storia: 38 minuti**
+**La Torre Eiffel aveva una data di scadenza**
 
-- Argomento: La guerra più breve della storia: Gran Bretagna contro Zanzibar nel 1896, durata 38 minuti
+- Argomento: La Torre Eiffel doveva essere smontata: costruita per l'Expo 1889, fu salvata perché utile come antenna radio
 - Voce: edge · Clip: pixabay (14 clip)
-- Tempi: copione 258.9s, voce 26.2s, sottotitoli 19.7s, clip 205.2s, montaggio 155.9s, controllo qualità 5.8s, upload 1.6s
-- Claude: 5 chiamate, 5 ricerche web, ~0.97 $
+- Tempi: copione 210.3s, voce 26.9s, sottotitoli 20.9s, remotion 450.4s, controllo qualità 5.0s, upload 1.9s
+- Claude: 5 chiamate, 5 ricerche web, ~0.80 $
 
-### 🩺 Controllo qualità automatico: **83/100**
+### 🩺 Controllo qualità automatico: **85/100**
 
-- Coerenza immagini: 79/100 (per scena: )
-- Voto copione: 7/10 · Durata 52.7s · 1.99 parole/s · Volume -15.7 LUFS
+- Coerenza immagini: 86/100 (per scena: )
+- Voto copione: 7/10 · Durata 53.2s · 1.86 parole/s · Volume -15.6 LUFS
 
-- ⚠️ Immagine d'epoca non trovata per 'Khalid bin Barghash portrait' (usata una scritta)
-- ⚠️ Immagine d'epoca non trovata per 'Sultan's Palace Zanzibar 1890s photograph' (usata una scritta)
-- ⚠️ Immagine d'epoca non trovata per 'Zanzibar royal yacht Glasgow sunk 1896' (usata una scritta)
+- ⚠️ Immagine d'epoca non trovata per 'Gustave Eiffel portrait' (usata una scritta)
+- ⚠️ Immagine d'epoca non trovata per 'Eiffel Tower 1900 photograph' (usata una scritta)
 - ⚠️ Copione sotto la soglia: voto 7/10
 
-![Anteprima scene](data/anteprime/20261213-0120-la-guerra-pi-breve-della-storia-gran-bretagna-cont.jpg)
+![Anteprima scene](data/anteprime/20261213-0159-la-torre-eiffel-doveva-essere-smontata-costruita-p.jpg)
 
 <details><summary>📝 Copione</summary>
 
-La guerra più breve della storia? Trentotto minuti. Agosto 1896, isola di Zanzibar. Muore all'improvviso il sultano amico degli inglesi. Il cugino Khalid occupa il palazzo e si proclama sultano. Ma senza il permesso inglese, obbligatorio per trattato. Gli inglesi danno un ultimatum: via dal palazzo entro le nove. Khalid resta. Alle nove e due, le navi inglesi aprono il fuoco. Zanzibar risponde con la sua unica nave: uno yacht reale. La mitragliatrice a bordo? Regalo della regina Vittoria. Affonda in pochi minuti. Verso le nove e quaranta la bandiera cade. La guerra più breve della storia è finita. Seguimi per una curiosità al giorno.
+La Torre Eiffel è nata con una data di scadenza. Parigi, 1889. Eiffel costruisce la torre per l'Esposizione Universale. Ma il permesso dura solo vent'anni... poi si può smontare. Allora Eiffel ha un'idea: renderla indispensabile. Finanzia la scienza... e soprattutto la radio. Paga di tasca sua le antenne militari. I segnali arrivano a quattrocento chilometri. Funziona. Nel 1910 la concessione viene rinnovata per settant'anni. E non è tutto. Nella Grande Guerra diventa il "Grande Orecchio". Intercetta i messaggi tedeschi... e smaschera Mata Hari. La torre con la data di scadenza... l'ha salvata un'antenna. Seguimi per una curiosità al giorno.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. old pocket watch
-2. tropical island coast
-3. ornate throne room
-4. old letter oil lamp
-5. cannon firing smoke
-6. old sailing ship
-7. flag pole wind
+1. iron tower construction
+2. vintage world fair
+3. old radio equipment
+4. radio antenna tower
+5. wax seal stamp
+6. morse telegraph key
+7. radio antenna sunset
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Frase 1: aggancio efficace ma 'la guerra più breve della storia' è dato come assoluto; manca un 'circa' o 'secondo molti' (alcune fonti dicono 45 minuti).
-- Frase 3: 'Il cugino Khalid': la parentela non è presente nei fatti verificati, quindi è un'affermazione non supportata.
-- Frase 2: 'Muore all'improvviso' omette il sospetto sulla morte, che è l'elemento intrigante; e si perde il nome Hamad, va bene per semplicità ma la sospettosità renderebbe più forte il movente.
-- Frase 4: non si dice chi è assediato né quante persone ci sono nel palazzo (3.000) né la sproporzione delle forze; manca la tensione.
-- Frase 6: 'Affonda in pochi minuti' non è nei fatti; si sa solo che viene affondato. Inoltre manca il bersaglio (la St George) e i dettagli come gli alberi fuori dall'acqua.
-- Frase 6: 'Zanzibar risponde con la sua unica nave' è ambiguo all'ascolto: unica nave della marina del sultano, ok, ma la battuta sulla Gatling regalata dalla regina è il momento migliore e passa veloce.
-- Frase 7: 'la bandiera cade' non è nei fatti verificati; non c'è menzione della bandiera.
-- Frase 7: il finale ripete l'aggancio senza payoff: mancano le conseguenze (circa 500 vittime contro un solo ferito britannico, fuga di Khalid al consolato tedesco), che chiuderebbero con impatto.
-- Frase 7: la call-to-action 'Seguimi per una curiosità al giorno' smorza la chiusura.
+- Frase 2: 'poi si può smontare' non è nei fatti verificati (si parla solo di concessione di 20 anni in scadenza al 1909); è un'inferenza plausibile ma va formulata con cautela, es. 'poi rischia di sparire'.
+- Frase 2: 'Parigi, 1889' e 'per l'Esposizione Universale' non sono nei fatti forniti; probabilmente corretti, ma non verificati nel riferimento.
+- Frase 3: 'Finanzia la scienza' è vago e non supportato: i fatti parlano solo della radio (Ducretet 1898, Ferrié 1903). Meglio dire subito 'offre la torre all'esercito per la radio'.
+- Frase 4: 'Paga di tasca sua le antenne militari' è una semplificazione: i fatti dicono che finanzia il progetto (40.000 franchi). Citare la cifra renderebbe la frase più concreta e credibile.
+- Frase 4: manca il soggetto/contesto per chi ascolta una volta: chi usa le antenne? Nominare l'esercito francese o il capitano Ferrié aiuterebbe.
+- Frase 5: 'Funziona.' è troppo sbrigativo; il nesso causale 'la radio la rende indispensabile, quindi rinnovano' va reso esplicito, altrimenti sembra una coincidenza.
+- Frase 6: 'Grande Orecchio' è un buon dettaglio, ma la frase su Mata Hari è troppo compressa: senza contesto (spia, messaggi Parigi-Madrid) uno spettatore 25enne che non conosce il tema perde il punto. Manca anche la Marne, il colpo più forte.
+- Frase 1: l'aggancio funziona ma è debole come promessa; potrebbe essere più incisivo, es. 'La Torre Eiffel doveva essere smontata nel 1909'.
+- Assente la protesta degli artisti del 1887 (Maupassant, Garnier): avrebbe rafforzato la tensione 'nessuno la voleva'.
+- Frase 7: il finale chiude bene il cerchio con l'aggancio; la call to action è standard ma accettabile.
 
 </details>
 
