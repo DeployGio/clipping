@@ -570,5 +570,103 @@
    "chiamate": 7,
    "costo_usd": 1.235
   }
+ },
+ {
+  "inizio": "2026-12-13T01:20:41.065733+00:00",
+  "argomento": "La guerra più breve della storia: Gran Bretagna contro Zanzibar nel 1896, durata 38 minuti",
+  "formato": "fatto singolo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 258.9,
+   "voce": 26.2,
+   "sottotitoli": 19.7,
+   "clip": 205.2,
+   "montaggio": 155.9,
+   "controllo qualità": 5.8,
+   "upload": 1.6
+  },
+  "esito": "caricato",
+  "titolo": "La guerra più breve della storia: 38 minuti",
+  "descrizione": "Zanzibar, 1896: un sultano sale al trono senza il permesso britannico. Alle 9 scade l'ultimatum, alle 9:02 le navi aprono il fuoco e verso le 9:40 è tutto finito. E l'unica nave di Zanzibar aveva un regalo della regina Vittoria a bordo. #storia #zanzibar #shorts",
+  "tag": [
+   "guerra più breve",
+   "Zanzibar",
+   "guerra anglo-zanzibariana",
+   "1896",
+   "storia",
+   "impero britannico",
+   "regina Vittoria",
+   "curiosità storiche",
+   "storia africana",
+   "sultano"
+  ],
+  "testo": "La guerra più breve della storia? Trentotto minuti. Agosto 1896, isola di Zanzibar. Muore all'improvviso il sultano amico degli inglesi. Il cugino Khalid occupa il palazzo e si proclama sultano. Ma senza il permesso inglese, obbligatorio per trattato. Gli inglesi danno un ultimatum: via dal palazzo entro le nove. Khalid resta. Alle nove e due, le navi inglesi aprono il fuoco. Zanzibar risponde con la sua unica nave: uno yacht reale. La mitragliatrice a bordo? Regalo della regina Vittoria. Affonda in pochi minuti. Verso le nove e quaranta la bandiera cade. La guerra più breve della storia è finita. Seguimi per una curiosità al giorno.",
+  "ricerche_clip": [
+   "old pocket watch",
+   "tropical island coast",
+   "ornate throne room",
+   "old letter oil lamp",
+   "cannon firing smoke",
+   "old sailing ship",
+   "flag pole wind"
+  ],
+  "correzioni_fatti": [
+   "Frase 1: aggancio efficace ma 'la guerra più breve della storia' è dato come assoluto; manca un 'circa' o 'secondo molti' (alcune fonti dicono 45 minuti).",
+   "Frase 3: 'Il cugino Khalid': la parentela non è presente nei fatti verificati, quindi è un'affermazione non supportata.",
+   "Frase 2: 'Muore all'improvviso' omette il sospetto sulla morte, che è l'elemento intrigante; e si perde il nome Hamad, va bene per semplicità ma la sospettosità renderebbe più forte il movente.",
+   "Frase 4: non si dice chi è assediato né quante persone ci sono nel palazzo (3.000) né la sproporzione delle forze; manca la tensione.",
+   "Frase 6: 'Affonda in pochi minuti' non è nei fatti; si sa solo che viene affondato. Inoltre manca il bersaglio (la St George) e i dettagli come gli alberi fuori dall'acqua.",
+   "Frase 6: 'Zanzibar risponde con la sua unica nave' è ambiguo all'ascolto: unica nave della marina del sultano, ok, ma la battuta sulla Gatling regalata dalla regina è il momento migliore e passa veloce.",
+   "Frase 7: 'la bandiera cade' non è nei fatti verificati; non c'è menzione della bandiera.",
+   "Frase 7: il finale ripete l'aggancio senza payoff: mancano le conseguenze (circa 500 vittime contro un solo ferito britannico, fuga di Khalid al consolato tedesco), che chiuderebbero con impatto.",
+   "Frase 7: la call-to-action 'Seguimi per una curiosità al giorno' smorza la chiusura."
+  ],
+  "durata_video_s": 52.7,
+  "tema": "giada",
+  "numero_clip": 14,
+  "tipi_visual": [
+   "orologio",
+   "dipinto",
+   "mappa_immagine",
+   "video",
+   "corona",
+   "dipinto",
+   "telegramma",
+   "dipinto",
+   "navi",
+   "video",
+   "dipinto",
+   "mappa_immagine",
+   "bandiera",
+   "contatore"
+  ],
+  "anteprima": "data/anteprime/20261213-0120-la-guerra-pi-breve-della-storia-gran-bretagna-cont.jpg",
+  "qualita": {
+   "problemi": [
+    "Immagine d'epoca non trovata per 'Khalid bin Barghash portrait' (usata una scritta)",
+    "Immagine d'epoca non trovata per 'Sultan's Palace Zanzibar 1890s photograph' (usata una scritta)",
+    "Immagine d'epoca non trovata per 'Zanzibar royal yacht Glasgow sunk 1896' (usata una scritta)",
+    "Copione sotto la soglia: voto 7/10"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 79,
+   "tipi_diversi": 9,
+   "volume_lufs": -15.7,
+   "durata_s": 52.7,
+   "parole_al_secondo": 1.99,
+   "voto_copione": 7,
+   "voto_qualita": 83
+  },
+  "video_id": "8KeFodzve2k",
+  "pubblicazione": "subito",
+  "durata_totale_s": 680.0,
+  "claude": {
+   "input": 82244,
+   "output": 29392,
+   "ricerche_web": 5,
+   "chiamate": 5,
+   "costo_usd": 0.9668
+  }
  }
 ]

@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 12/12/2026 22:52_
+_Aggiornata: 13/12/2026 02:32_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 12/12/2026 22:52_
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
 | Video al giorno | 3 — orari: 12:30, 18:30, 21:00 |
 | Voce | edge (21m00Tcm4TlvDq8ikWAM) |
-| Argomenti in coda | 22 |
+| Argomenti in coda | 29 |
 
 ## Connessioni
 
@@ -24,14 +24,14 @@ _Aggiornata: 12/12/2026 22:52_
 
 ## 💰 Spesa Claude di 12/2026
 
-🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ **7%**
+🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ **8%**
 
 | | |
 |---|---|
-| Speso questo mese | **7.27 $** (video 7.27 $ + analisi 0.00 $) |
-| Rimane dei 100 $ | **92.73 $** |
-| Costo medio per video | 1.04 $ |
-| Previsione a fine mese | 67.84 $ ✅ dentro il budget |
+| Speso questo mese | **8.24 $** (video 8.24 $ + analisi 0.00 $) |
+| Rimane dei 100 $ | **91.76 $** |
+| Costo medio per video | 1.03 $ |
+| Previsione a fine mese | 65.13 $ ✅ dentro il budget |
 | Video ancora possibili col budget | ~89 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
@@ -40,21 +40,22 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | | |
 |---|---|
-| Video caricati | 3 |
-| Esecuzioni totali | 7 (errori: 0, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 7.1 min |
-| Costo Claude stimato | 7.27 $ totali — 1.04 $ a video |
+| Video caricati | 4 |
+| Esecuzioni totali | 8 (errori: 0, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 7.7 min |
+| Costo Claude stimato | 8.24 $ totali — 1.03 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 212 | 9 | 19 | 49 | 132 | 2 |
+| 218 | 11 | 19 | 69 | 135 | 2 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 13/12 02:20 | La guerra più breve della storia: 38 minuti | fatto singolo | 52.7 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/8KeFodzve2k) |
 | 12/12 22:42 | Pipì sui denti? I Romani ridevano… ma la tassavano | mito da sfatare | 51.8 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/-PIVrEC0TQU) |
 | 12/12 21:42 | La pipì a Roma si vendeva, e Vespasiano la tassava | mito da sfatare | 51.3 s | generato (non caricato) | — | — |
 | 12/12 21:29 | Cento unicorni d'oro in tasca a un inglese | fatto singolo | 52.2 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/So3tevIDiSc) |
@@ -65,50 +66,54 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 ## Dettaglio dell'ultimo video
 
-**Pipì sui denti? I Romani ridevano… ma la tassavano**
+**La guerra più breve della storia: 38 minuti**
 
-- Argomento: Gli antichi Romani usavano l'urina per sbiancare i denti, e Vespasiano la tassava
+- Argomento: La guerra più breve della storia: Gran Bretagna contro Zanzibar nel 1896, durata 38 minuti
 - Voce: edge · Clip: pixabay (14 clip)
-- Tempi: copione 328.6s, voce 8.5s, sottotitoli 19.0s, clip 133.6s, montaggio 83.9s, controllo qualità 5.0s, upload 2.3s
-- Claude: 7 chiamate, 6 ricerche web, ~1.24 $
+- Tempi: copione 258.9s, voce 26.2s, sottotitoli 19.7s, clip 205.2s, montaggio 155.9s, controllo qualità 5.8s, upload 1.6s
+- Claude: 5 chiamate, 5 ricerche web, ~0.97 $
 
-### 🩺 Controllo qualità automatico: **90/100**
+### 🩺 Controllo qualità automatico: **83/100**
 
-- Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 7/10 · Durata 51.8s · 2.01 parole/s · Volume -15.6 LUFS
+- Coerenza immagini: 79/100 (per scena: )
+- Voto copione: 7/10 · Durata 52.7s · 1.99 parole/s · Volume -15.7 LUFS
 
+- ⚠️ Immagine d'epoca non trovata per 'Khalid bin Barghash portrait' (usata una scritta)
+- ⚠️ Immagine d'epoca non trovata per 'Sultan's Palace Zanzibar 1890s photograph' (usata una scritta)
+- ⚠️ Immagine d'epoca non trovata per 'Zanzibar royal yacht Glasgow sunk 1896' (usata una scritta)
 - ⚠️ Copione sotto la soglia: voto 7/10
 
-![Anteprima scene](data/anteprime/20261212-2142-gli-antichi-romani-usavano-l-urina-per-sbiancare-i.jpg)
+![Anteprima scene](data/anteprime/20261213-0120-la-guerra-pi-breve-della-storia-gran-bretagna-cont.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Denti lavati con la pipì? I Romani ne ridevano... ma la tassavano. Lo facevano i Celtiberi, in Spagna. E il poeta Catullo li deride. Il bersaglio è Egnazio: più i suoi denti brillano, più pipì ha bevuto. Ma a Roma la pipì vale oro: i lavandai ci sbiancano le stoffe. Così, nel 70 circa, l'imperatore Vespasiano la tassa. Il figlio Tito protesta: che schifo! Vespasiano gli mette sotto il naso una moneta. «Puzza?» «No.» «Eppure viene dall'urina.» I Romani ridevano dei denti lavati con la pipì. Ma la pipì ha reso immortale Vespasiano: gli orinatoi si chiamano vespasiani. Seguimi per una curiosità al giorno.
+La guerra più breve della storia? Trentotto minuti. Agosto 1896, isola di Zanzibar. Muore all'improvviso il sultano amico degli inglesi. Il cugino Khalid occupa il palazzo e si proclama sultano. Ma senza il permesso inglese, obbligatorio per trattato. Gli inglesi danno un ultimatum: via dal palazzo entro le nove. Khalid resta. Alle nove e due, le navi inglesi aprono il fuoco. Zanzibar risponde con la sua unica nave: uno yacht reale. La mitragliatrice a bordo? Regalo della regina Vittoria. Affonda in pochi minuti. Verso le nove e quaranta la bandiera cade. La guerra più breve della storia è finita. Seguimi per una curiosità al giorno.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. roman marble bust
-2. stone fortress ruins
-3. parchment scroll candle
-4. washing cloth water
-5. roman marble statue
-6. ancient silver coins
-7. cast iron urinal
+1. old pocket watch
+2. tropical island coast
+3. ornate throne room
+4. old letter oil lamp
+5. cannon firing smoke
+6. old sailing ship
+7. flag pole wind
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Frase 1: 'ma la tassavano' crea ambiguità: sembra che tassassero il lavaggio dei denti, non l'urina in sé; il collegamento si chiarisce solo più avanti.
-- Frase 2: 'Celtiberi, in Spagna' va bene, ma non si dice che Catullo ne parla di seconda mano; non è un errore, però 'lo facevano' presentato come fatto certo si regge solo su fonti letterarie (si potrebbe citare Diodoro per rafforzarlo).
-- Frase 3: chi è Egnazio? Uno spettatore che non conosce l'argomento non capisce che è un celtibero a Roma; il passaggio da 'i Celtiberi' a 'Egnazio' è brusco. Manca il dettaglio forte del sorriso continuo, anche ai funerali, che renderebbe la battuta comprensibile.
-- Frase 4: 'vale oro' è un'iperbole accettabile, ma il salto da Catullo (I sec. a.C.) a Vespasiano (I sec. d.C.) avviene senza alcun segnale temporale: sembrano contemporanei.
-- Frase 5: 'nel 70 circa' senza 'dopo Cristo' è ambiguo all'ascolto. 'Tito protesta: che schifo!' è una drammatizzazione non presente nei fatti: Svetonio dice che Tito lo rimproverava, non cita quelle parole.
-- Frase 6: dialogo ricostruito liberamente ('Puzza?' 'No.'): fedele nella sostanza a Svetonio, ma 'Eppure viene dall'urina' andrebbe segnalato come la celebre frase latina; buona la resa, ma all'ascolto non è chiaro chi parla.
-- Frase 7: 'gli orinatoi si chiamano vespasiani' omette che è un calco dal francese 'vespasienne'; 'reso immortale' è un'esagerazione. Il finale ripete l'aggancio in modo circolare ma il filo celtiberi→Roma resta debole: sono due storie (denti dei Celtiberi e tassa di Vespasiano) cucite insieme, non una sola.
-- Struttura: la parte su Catullo occupa metà del video e poi sparisce; la storia vera e più forte è quella di Vespasiano. Il contrasto 'ne ridevano ma la tassavano' regge, ma non è un unico racconto.
+- Frase 1: aggancio efficace ma 'la guerra più breve della storia' è dato come assoluto; manca un 'circa' o 'secondo molti' (alcune fonti dicono 45 minuti).
+- Frase 3: 'Il cugino Khalid': la parentela non è presente nei fatti verificati, quindi è un'affermazione non supportata.
+- Frase 2: 'Muore all'improvviso' omette il sospetto sulla morte, che è l'elemento intrigante; e si perde il nome Hamad, va bene per semplicità ma la sospettosità renderebbe più forte il movente.
+- Frase 4: non si dice chi è assediato né quante persone ci sono nel palazzo (3.000) né la sproporzione delle forze; manca la tensione.
+- Frase 6: 'Affonda in pochi minuti' non è nei fatti; si sa solo che viene affondato. Inoltre manca il bersaglio (la St George) e i dettagli come gli alberi fuori dall'acqua.
+- Frase 6: 'Zanzibar risponde con la sua unica nave' è ambiguo all'ascolto: unica nave della marina del sultano, ok, ma la battuta sulla Gatling regalata dalla regina è il momento migliore e passa veloce.
+- Frase 7: 'la bandiera cade' non è nei fatti verificati; non c'è menzione della bandiera.
+- Frase 7: il finale ripete l'aggancio senza payoff: mancano le conseguenze (circa 500 vittime contro un solo ferito britannico, fuga di Khalid al consolato tedesco), che chiuderebbero con impatto.
+- Frase 7: la call-to-action 'Seguimi per una curiosità al giorno' smorza la chiusura.
 
 </details>
 
@@ -143,16 +148,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. La guerra più breve della storia: Gran Bretagna contro Zanzibar nel 1896, durata 38 minuti _( fatto singolo )_
-2. Nel 1952 Einstein rifiutò la presidenza di Israele _( storia di una scoperta )_
-3. Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo _( mito da sfatare )_
-4. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
-5. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
-6. Nell'antica Roma l'urina si comprava e si tassava _( fatto singolo )_
-7. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
-8. Napoleone non era basso _( mito da sfatare )_
-9. L'Università di Oxford è più antica dell'Impero azteco _( confronto di scale )_
-10. La Grande Guerra degli Emù: l'Australia del 1932 perde contro gli uccelli _( fatto singolo )_
+1. Nel 1952 Einstein rifiutò la presidenza di Israele _( storia di una scoperta )_
+2. Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo _( mito da sfatare )_
+3. Il primo selfie della storia è del 1839: Robert Cornelius si fotografò da solo restando fermo oltre un minuto _( fatto singolo )_
+4. La Torre Eiffel doveva essere smontata: costruita per l'Expo 1889, fu salvata perché utile come antenna radio _( fatto singolo )_
+5. Per gli Egizi il cuore del defunto veniva pesato contro la piuma della verità: se era più pesante, veniva divorato _( fatto singolo )_
+6. Napoleone fu attaccato da centinaia di conigli durante una battuta di caccia e dovette ritirarsi _( aneddoto )_
+7. Il primo 'bug' informatico era un vero insetto: nel 1947 a Harvard trovarono una falena nel computer _( fatto singolo )_
+8. I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa _( mito da sfatare )_
+9. La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione _( fatto singolo )_
+10. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.

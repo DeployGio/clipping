@@ -59,5 +59,23 @@
   "scena": "Ecco il detto: il denaro non puzza... nemmeno quello della pipì. Seguimi per una",
   "coerenza": 0,
   "tipo": "dipinto"
+ },
+ {
+  "query": "Khalid bin Barghash portrait",
+  "scena": "Il cugino Khalid occupa il palazzo e si proclama sultano. Ma senza il permesso i",
+  "coerenza": 0,
+  "tipo": "dipinto"
+ },
+ {
+  "query": "Sultan's Palace Zanzibar 1890s photograph",
+  "scena": "Gli inglesi danno un ultimatum: via dal palazzo entro le nove. Khalid resta.",
+  "coerenza": 0,
+  "tipo": "dipinto"
+ },
+ {
+  "query": "Zanzibar royal yacht Glasgow sunk 1896",
+  "scena": "Zanzibar risponde con la sua unica nave: uno yacht reale. La mitragliatrice a bo",
+  "coerenza": 0,
+  "tipo": "dipinto"
  }
 ]
