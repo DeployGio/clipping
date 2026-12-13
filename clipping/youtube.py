@@ -53,6 +53,32 @@ def next_publish_time(cfg: dict, slot: int) -> datetime | None:
     return when
 
 
+def free_slots(cfg: dict, horizon_hours: float = 24) -> list[datetime]:
+    """Orari di pubblicazione delle prossime `horizon_hours` ore ancora senza video (vedi data/storico.json).
+    Così il workflow può partire più volte al giorno senza fare doppioni."""
+    import json
+    from .config import DATA
+    v = cfg["video"]
+    tz = ZoneInfo(v["fuso_orario"])
+    now = datetime.now(tz)
+    taken = set()
+    try:
+        for h in json.loads((DATA / "storico.json").read_text(encoding="utf-8")):
+            if h.get("video_id") and h.get("pubblicazione"):
+                taken.add(datetime.fromisoformat(h["pubblicazione"]).astimezone(tz).strftime("%Y-%m-%d %H:%M"))
+    except Exception as e:
+        print(f"Storico non leggibile: {e}")
+    out = []
+    for day in (0, 1):
+        for hhmm in v["orari_pubblicazione"]:
+            hh, mm = map(int, hhmm.split(":"))
+            when = (now + timedelta(days=day)).replace(hour=hh, minute=mm, second=0, microsecond=0)
+            if now + timedelta(minutes=20) <= when <= now + timedelta(hours=horizon_hours) \
+                    and when.strftime("%Y-%m-%d %H:%M") not in taken:
+                out.append(when)
+    return sorted(out)
+
+
 def upload(cfg: dict, video: Path, script: dict, publish_at: datetime | None) -> str:
     v = cfg["video"]
     tags = list(dict.fromkeys(v["tag_base"] + script.get("tag", [])))[:30]

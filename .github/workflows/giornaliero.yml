@@ -2,7 +2,11 @@ name: Video giornaliero
 
 on:
   schedule:
-    - cron: "0 6 * * *"     # ogni giorno alle 06:00 UTC (07:00 / 08:00 in Italia)
+    # più partenze al giorno: GitHub a volte salta gli orari programmati. Ogni partenza riempie solo
+    # gli orari di pubblicazione ancora liberi, quindi niente doppioni.
+    - cron: "17 5 * * *"    # 06:17 Zurigo
+    - cron: "43 6 * * *"    # 07:43 Zurigo (riserva)
+    - cron: "11 9 * * *"    # 10:11 Zurigo (riserva)
   workflow_dispatch:
     inputs:
       no_upload:

@@ -54,7 +54,7 @@ def _month_spend(cfg: dict) -> float:
     return total
 
 
-def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False) -> None:
+def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=None) -> None:
     ready = topics.next_ready() if cfg.get("claude_qui", {}).get("copioni", True) else None
     if ready:
         ready_path, ready_doc = ready
@@ -162,7 +162,7 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False) -> N
         video_id, when = None, None
         if upload:
             from . import youtube
-            when = None if publish_now else youtube.next_publish_time(cfg, slot)
+            when = None if publish_now else (at or youtube.next_publish_time(cfg, slot))
             with run.step("upload"):
                 video_id = youtube.upload(cfg, video, sc, when)
             print(f"Caricato: https://youtube.com/shorts/{video_id} (uscita: {when or 'subito'})")
@@ -195,6 +195,14 @@ def main() -> int:
         return 0
     upload = not (args.no_upload or cfg.get("solo_test"))
     n = args.n or cfg["video"]["video_al_giorno"]
+    slots: list = []
+    if upload and not (args.n or args.subito or args.privato):
+        from . import youtube
+        slots = youtube.free_slots(cfg)  # solo gli orari ancora liberi: niente doppioni se il workflow parte più volte
+        n = len(slots)
+        print(f"Orari liberi da riempire: {[s.strftime('%d/%m %H:%M') for s in slots] or 'nessuno'}")
+        if not n:
+            return 0
 
     llm.reset_usage()
     added = topics.refill(cfg)
@@ -211,7 +219,7 @@ def main() -> int:
         try:
             if args.privato:
                 cfg["video"]["privacy"] = "private"
-            make_one(cfg, slot, upload, args.subito or args.privato)
+            make_one(cfg, slot, upload, args.subito or args.privato, slots[slot] if slot < len(slots) else None)
         except Exception:
             errors += 1
             traceback.print_exc()

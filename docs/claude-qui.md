@@ -76,4 +76,7 @@ report breve in `data/report/AAAA-MM-GG.md`.
 ### 6. Salvare
 Commit ("Claude qui: N copioni pronti, M idee, lezioni") e `git push origin main`
 (se rifiutato: `git pull --rebase` e riprova, fino a 4 volte).
+Poi fai partire il workflow dei video (riempie solo gli orari ancora liberi, quindi è sicuro):
+`gh api -X POST repos/DeployGio/clipping/actions/workflows/giornaliero.yml/dispatches -f ref=main`
+Controlla dopo un minuto che sia partito (`gh api "repos/DeployGio/clipping/actions/runs?per_page=1"`).
 Alla fine scrivi un riassunto di 3-4 righe: copioni scritti, idee aggiunte, lezioni imparate.
