@@ -98,6 +98,9 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
         (out / "copione.json").write_text(json.dumps(sc, ensure_ascii=False, indent=2))
         print(f"Titolo: {sc['titolo']}")
 
+        voce = tts.pick_voice(cfg)
+        run.set(voce_edge=voce)
+        print(f"Voce: {voce}")
         with run.step("voce"):
             voice, timed = tts.synthesize(cfg, sc["scene"], out)
         run.set(durata_video_s=round(timed[-1]["end"] + 0.6, 1))

@@ -36,6 +36,30 @@ def _decode_mp3(data: bytes) -> np.ndarray:
     return np.frombuffer(r.stdout, dtype=np.int16).astype(np.float32) / 32768.0
 
 
+def pick_voice(cfg: dict) -> str:
+    """Gio (13/12): voci che si alternano da un video all'altro (voce.rotazione in config).
+    Prende la voce successiva a quella dell'ultimo video (data/esecuzioni.json) e la mette in cfg["voce"]."""
+    import json
+    from .config import DATA
+    v = cfg["voce"]
+    rot = v.get("rotazione") or []
+    if not rot:
+        return v.get("edge_voce", "it-IT-DiegoNeural")
+    last = None
+    try:
+        for r in reversed(json.loads((DATA / "esecuzioni.json").read_text(encoding="utf-8"))):
+            if r.get("voce_edge"):
+                last = r["voce_edge"]; break
+    except Exception:
+        pass
+    names = [r["voce"] for r in rot]
+    i = (names.index(last) + 1) % len(rot) if last in names else 0
+    v["edge_voce"] = rot[i]["voce"]
+    v["edge_velocita"] = rot[i].get("velocita", "+5%")
+    v["edge_tono"] = rot[i].get("tono", "+0Hz")
+    return v["edge_voce"]
+
+
 def _edge_scene(cfg: dict, text: str) -> np.ndarray:
     """Voci neurali Microsoft (gratis): molto più naturali di Kokoro in italiano."""
     import edge_tts

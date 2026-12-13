@@ -50,6 +50,10 @@ voce:
   edge_voce: "it-IT-DiegoNeural"   # altre: it-IT-GiuseppeMultilingualNeural, it-IT-IsabellaNeural, it-IT-ElsaNeural
   edge_velocita: "+5%"
   edge_tono: "+0Hz"
+  rotazione:                   # Gio 13/12: si alternano video dopo video (in ordine)
+    - {voce: "it-IT-DiegoNeural", velocita: "+5%", tono: "+0Hz"}
+    - {voce: "it-IT-ElsaNeural", velocita: "+0%", tono: "-2Hz"}
+    - {voce: "it-IT-IsabellaNeural", velocita: "+0%", tono: "-2Hz"}
   kokoro_voce: "if_sara"       # it: if_sara, im_nicola | en: af_heart, am_michael
   kokoro_velocita: 1.1
   elevenlabs_voice_id: "21m00Tcm4TlvDq8ikWAM"
