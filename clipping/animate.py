@@ -26,18 +26,25 @@ W, H, FPS = 1080, 1920, 30
 UA = {"User-Agent": "clipping-shorts-bot/1.0 (educational history shorts)"}
 
 
+_WM_WAITED = [0.0]  # secondi già passati ad aspettare Wikimedia in questo video
+
+
 def _wm_get(url: str, **kw):
-    """GET verso Wikimedia con pausa e nuovi tentativi: con troppe richieste di fila risponde 429."""
+    """GET verso Wikimedia con pausa e pochi nuovi tentativi sugli errori 429 (troppe richieste).
+    Al massimo ~90 s di attesa per video: oltre, si rinuncia e si usa la riserva (il video non deve bloccarsi)."""
     import time
-    for attempt in range(5):
-        time.sleep(0.6)
+    for attempt in range(3):
+        time.sleep(0.4)
         r = requests.get(url, headers=UA, **kw)
         if r.status_code != 429:
             r.raise_for_status()
             return r
-        wait = float(r.headers.get("Retry-After") or 0) or 4 * (attempt + 1)
-        print(f"Wikimedia chiede di rallentare: aspetto {min(wait, 30):.0f} s")
-        time.sleep(min(wait, 30))
+        wait = min(float(r.headers.get("Retry-After") or 0) or 3 * (attempt + 1), 10)
+        if _WM_WAITED[0] + wait > 90:
+            break
+        _WM_WAITED[0] += wait
+        print(f"Wikimedia chiede di rallentare: aspetto {wait:.0f} s")
+        time.sleep(wait)
     r.raise_for_status()
     return r
 INK = (245, 233, 210)

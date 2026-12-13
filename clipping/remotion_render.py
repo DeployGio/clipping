@@ -163,6 +163,7 @@ def available() -> bool:
 def render(cfg: dict, timed: list[dict], words: list[dict], voice: Path, out: Path, browser: str | None = None):
     """Crea il video con Remotion. Restituisce (video, segmenti per anteprima, crediti, problemi)."""
     print(f"Tema colori: {animate.set_theme()}")
+    animate._WM_WAITED[0] = 0.0
     run = VIDEO / "public" / "run" / out.name
     shutil.rmtree(run, ignore_errors=True)
     run.mkdir(parents=True)
