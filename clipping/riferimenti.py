@@ -39,7 +39,7 @@ def _sheet(vid: str, out):
     return True
 
 
-def update(max_topics: int = 3) -> int:
+def update(max_topics: int = 3, extra: str = "") -> int:
     DIR.mkdir(parents=True, exist_ok=True)
     index = json.loads(INDEX.read_text(encoding="utf-8")) if INDEX.exists() else {}
     todo = []
@@ -48,6 +48,8 @@ def update(max_topics: int = 3) -> int:
         arg = d.get("argomento") or d.get("copione", {}).get("titolo")
         if arg and arg not in index:
             todo.append((f.stem, arg, d.get("copione", {}).get("titolo", "")))
+    if extra and extra not in index:
+        todo.insert(0, ("prova-" + re.sub(r"\W+", "-", extra.lower())[:30], extra, extra))
     if not todo:
         return 0
     yt = build("youtube", "v3", credentials=credentials(), cache_discovery=False)
@@ -79,4 +81,5 @@ def update(max_topics: int = 3) -> int:
 
 
 if __name__ == "__main__":
-    update()
+    import sys
+    update(extra=" ".join(sys.argv[1:]))
