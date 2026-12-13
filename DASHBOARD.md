@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 13/12/2026 15:56_
+_Aggiornata: 13/12/2026 16:18_
 
 ## Stato
 
@@ -30,9 +30,9 @@ _Aggiornata: 13/12/2026 15:56_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.60 $ |
-| Previsione a fine mese | 42.86 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~150 |
+| Costo medio per video | 0.56 $ |
+| Previsione a fine mese | 40.82 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~161 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -41,20 +41,21 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 6 |
-| Esecuzioni totali | 15 (errori: 5, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 8.3 min |
-| Costo Claude stimato | 9.04 $ totali — 0.60 $ a video |
+| Esecuzioni totali | 16 (errori: 5, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 8.5 min |
+| Costo Claude stimato | 9.04 $ totali — 0.56 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 195 | 13 | 18 | 69 | 135 | 2 |
+| 177 | 14 | 18 | 69 | 135 | 2 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 13/12 16:08 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | generato (non caricato) | — | — |
 | 13/12 15:43 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 14:18 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 14:08 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
@@ -77,7 +78,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 - Argomento: Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo
 - Voce: edge · Clip: pixabay (16 clip)
-- Tempi: copione 0.0s, voce 20.0s, sottotitoli 18.1s, remotion 699.4s, controllo qualità 8.5s, upload 0.5s
+- Tempi: copione 0.0s, voce 16.6s, sottotitoli 12.9s, remotion 555.5s, controllo qualità 6.6s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
@@ -87,7 +88,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 - ✅ Nessun problema trovato
 
-![Anteprima scene](data/anteprime/20261213-1443-le-carote-non-erano-arancioni-le-selezionarono-i-c.jpg)
+![Anteprima scene](data/anteprime/20261213-1508-le-carote-non-erano-arancioni-le-selezionarono-i-c.jpg)
 
 <details><summary>📝 Copione</summary>
 
@@ -114,8 +115,6 @@ Le carote, per migliaia di anni, non erano arancioni. Erano viola. Le prime caro
 - La leggenda reale raccontata come leggenda, senza smentite a metà
 
 </details>
-
-> ⚠️ Errore: `ResumableUploadError: <HttpError 400 when requesting None returned "The user has exceeded the number of videos they may upload.". Details: "[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]">`
 
 ## 🧠 Cosa pensa Claude
 
@@ -146,6 +145,8 @@ Le carote, per migliaia di anni, non erano arancioni. Erano viola. Le prime caro
 - Numeri sullo schermo = numeri detti dalla voce: se la voce dice "quattrocento chilometri" il contatore mostra 400, non 397; "trentotto minuti" -> 38, non 30. Se il numero preciso non si dice, non mostrarlo.
 - Mappa solo sul luogo che la frase nomina in quel momento (Madrid mostrata su "messaggi tedeschi" confonde): se la voce non dice il posto, usa un'immagine o un'animazione del soggetto.
 - I "dipinto" non trovati diventano clip a caso fuori tema (parabola moderna su "Eiffel ha un'idea", trono fantasy su "gli inglesi", pianoforte su "muore il sultano"): `cerca` corta e famosa (nome + parola chiave, es. "Gustave Eiffel", "Anubis papyrus"), e `righe` di riserva che ripetono la parola chiave della frase.
+- "video" stock solo per atmosfere senza tempo (pioggia, fuoco, mare, candele, cielo, rovine): mai per un oggetto di cui conta il colore, l'epoca o la forma. Nelle carote "purple carrots" ha mostrato carote arancioni proprio mentre la voce diceva "erano viola", e "contadini al lavoro" una macchina agricola moderna nel Cinquecento. Per questi casi usa "dipinto", "mappa_immagine" o un'animazione.
+- Il primo visual (aggancio) non è mai una clip stock: deve essere un'immagine d'epoca o un'animazione che dice subito il fatto.
 
 ### Ultima analisi settimanale
 
