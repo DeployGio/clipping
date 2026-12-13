@@ -2339,5 +2339,97 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-13T23:13:15.250060+00:00",
+  "argomento": "PROVA pulizia codice (da cancellare)",
+  "formato": "storia di una scoperta",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 16.8,
+   "sottotitoli": 14.7,
+   "remotion": 447.5,
+   "controllo qualità": 6.1
+  },
+  "esito": "generato (non caricato)",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il primo bug informatico era una falena vera",
+  "descrizione": "9 settembre 1947, Harvard: il calcolatore Mark II si blocca. Nel relè 70 c'è una falena. I tecnici la incollano nel registro: primo caso vero di bug. #storia #informatica #shorts",
+  "tag": [
+   "primo bug",
+   "falena",
+   "Harvard Mark II",
+   "1947",
+   "Grace Hopper",
+   "storia dell'informatica",
+   "computer",
+   "Smithsonian",
+   "curiosità storiche",
+   "storia"
+  ],
+  "testo": "Il primo bug informatico era un insetto vero. Una falena. 9 settembre 1947, Università di Harvard, vicino a Boston. Qui lavora il Mark II, un calcolatore enorme pieno di relè. Un pomeriggio la macchina si blocca. Nel relè 70 trovano una falena. La attaccano con lo scotch sul registro di bordo. E ci scrivono una battuta. Perché vero? Perché i guasti si chiamavano bug già dai tempi di Edison. Oggi quella falena è ancora lì, nel registro, al museo Smithsonian di Washington. Il primo bug? Un insetto vero, con le ali. Seguimi per una curiosità al giorno.",
+  "ricerche_clip": [
+   "moth near lamp",
+   "old university building",
+   "vintage electrical switches",
+   "old electrical panel",
+   "old notebook page",
+   "old light bulb",
+   "museum display case",
+   "moth wings macro"
+  ],
+  "correzioni_fatti": [
+   "Spiegato perché 'vero': la parola bug esisteva già (Edison), altrimenti la battuta non si capisce",
+   "Tolta Grace Hopper (non trovò lei la falena, e allungava)",
+   "Contatore 70 = 'relè 70' detto dalla voce; mappe solo su luoghi nominati (Harvard, Washington)",
+   "Accorciato da 127 a 96 parole"
+  ],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 48.7,
+  "tema": "pergamena",
+  "motore": "remotion",
+  "numero_clip": 16,
+  "tipi_visual": [
+   "titolo",
+   "dettaglio",
+   "titolo",
+   "mappa_immagine",
+   "titolo",
+   "pannello",
+   "orologio",
+   "pannello",
+   "dettaglio",
+   "telegramma",
+   "dipinto",
+   "pergamena",
+   "mappa_immagine",
+   "vetrina",
+   "falena",
+   "titolo"
+  ],
+  "anteprima": "data/anteprime/20261213-2313-prova-pulizia-codice-da-cancellare.jpg",
+  "qualita": {
+   "problemi": [],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 10,
+   "volume_lufs": -15.6,
+   "durata_s": 48.7,
+   "parole_al_secondo": 1.99,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "video_id": null,
+  "pubblicazione": null,
+  "durata_totale_s": 492.9,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]

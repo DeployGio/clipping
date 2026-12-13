@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 14/12/2026 00:02_
+_Aggiornata: 14/12/2026 00:21_
 
 ## Stato
 
@@ -9,8 +9,8 @@ _Aggiornata: 14/12/2026 00:02_
 | Modalità | 🚀 pubblicazione automatica |
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
 | Video al giorno | 5 — orari: 09:00, 12:30, 15:30, 18:30, 21:00 |
-| Voce | edge (21m00Tcm4TlvDq8ikWAM) |
-| Argomenti in coda | 22 |
+| Voce | Edge, a rotazione: Diego, Elsa, Isabella |
+| Argomenti in coda | 23 |
 
 ## Connessioni
 
@@ -18,7 +18,7 @@ _Aggiornata: 14/12/2026 00:02_
 |---|---|---|
 | Claude (Anthropic) | copioni, controllo fatti, analisi | ✅ |
 | Pixabay | clip video gratuite | ✅ |
-| Voce edge | narrazione | ❌ |
+| Voce Edge | narrazione (gratis) | ✅ |
 | YouTube | upload + statistiche | ✅ |
 | GitHub Actions | esecuzione giornaliera e settimanale | ✅ |
 
@@ -30,9 +30,9 @@ _Aggiornata: 14/12/2026 00:02_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.35 $ |
-| Previsione a fine mese | 39.80 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~261 |
+| Costo medio per video | 0.33 $ |
+| Previsione a fine mese | 38.70 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~271 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -41,20 +41,21 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 9 |
-| Esecuzioni totali | 26 (errori: 5, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 27 (errori: 5, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 8.5 min |
-| Costo Claude stimato | 9.04 $ totali — 0.35 $ a video |
+| Costo Claude stimato | 9.04 $ totali — 0.33 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 108 | 16 | 16 | 69 | 135 | 3 |
+| 103 | 16 | 16 | 69 | 135 | 3 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 14/12 00:13 | Il primo bug informatico era una falena vera | storia di una scoperta | 48.7 s | generato (non caricato) | — | — |
 | 13/12 23:55 | Il primo bug informatico era una falena vera | storia di una scoperta | 41.6 s | caricato | 14/12 09:00 | [▶️ guarda](https://youtube.com/shorts/MAIxj5-EgS8) |
 | 13/12 23:33 | Il primo bug informatico era una falena vera | storia di una scoperta | 47.1 s | generato (non caricato) | — | — |
 | 13/12 23:24 | Il primo bug informatico era una falena vera | storia di una scoperta | 48.7 s | generato (non caricato) | — | — |
@@ -74,25 +75,24 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 13/12 12:14 | Einstein presidente di Israele? Disse no | storia di una scoperta | 49.9 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/4Hvl-i8dFVg) |
 | 13/12 02:59 | La Torre Eiffel aveva una data di scadenza | fatto singolo | 53.2 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/y7diY4xOWsA) |
 | 13/12 02:20 | La guerra più breve della storia: 38 minuti | fatto singolo | 52.7 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/8KeFodzve2k) |
-| 12/12 22:42 | Pipì sui denti? I Romani ridevano… ma la tassavano | mito da sfatare | 51.8 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/-PIVrEC0TQU) |
 
 ## Dettaglio dell'ultimo video
 
 **Il primo bug informatico era una falena vera**
 
-- Argomento: Il primo 'bug' informatico era un vero insetto: nel 1947 a Harvard trovarono una falena nel computer
+- Argomento: PROVA pulizia codice (da cancellare)
 - Voce: edge · Clip: pixabay (16 clip)
-- Tempi: copione 0.0s, voce 14.3s, sottotitoli 12.1s, remotion 380.1s, controllo qualità 4.3s, upload 6.0s
+- Tempi: copione 0.0s, voce 16.8s, sottotitoli 14.7s, remotion 447.5s, controllo qualità 6.1s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 41.6s · 2.33 parole/s · Volume -15.4 LUFS
+- Voto copione: 8/10 · Durata 48.7s · 1.99 parole/s · Volume -15.6 LUFS
 
 - ✅ Nessun problema trovato
 
-![Anteprima scene](data/anteprime/20261213-2255-il-primo-bug-informatico-era-un-vero-insetto-nel-1.jpg)
+![Anteprima scene](data/anteprime/20261213-2313-prova-pulizia-codice-da-cancellare.jpg)
 
 <details><summary>📝 Copione</summary>
 
@@ -162,16 +162,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa _( mito da sfatare )_
-2. La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione _( fatto singolo )_
-3. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
-4. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
-5. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
-6. Nell'antica Roma l'urina si comprava e si tassava _( fatto singolo )_
-7. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
-8. Napoleone non era basso _( mito da sfatare )_
-9. L'Università di Oxford è più antica dell'Impero azteco _( confronto di scale )_
-10. La Grande Guerra degli Emù: l'Australia del 1932 perde contro gli uccelli _( fatto singolo )_
+1. PROVA pulizia codice (da cancellare) _( storia di una scoperta )_
+2. I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa _( mito da sfatare )_
+3. La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione _( fatto singolo )_
+4. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
+5. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
+6. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
+7. Nell'antica Roma l'urina si comprava e si tassava _( fatto singolo )_
+8. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
+9. Napoleone non era basso _( mito da sfatare )_
+10. L'Università di Oxford è più antica dell'Impero azteco _( confronto di scale )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.

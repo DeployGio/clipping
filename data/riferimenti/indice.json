@@ -40,5 +40,47 @@
     "foglio": "prova-il-primo-bug-informatico-era-u--SXfliCbeks.jpg"
    }
   ]
+ },
+ "PROVA pulizia codice (da cancellare)": {
+  "copione": "00000000-prova-pulizia",
+  "ricerca": "Il primo bug informatico era una falena vera #shorts",
+  "riferimenti": [
+   {
+    "id": "mEVL5lz1TTg",
+    "url": "https://youtube.com/shorts/mEVL5lz1TTg",
+    "titolo": "The Earliest Documented Computer Bug",
+    "canale": "Tanoshi",
+    "lingua": "en",
+    "visualizzazioni": 8108,
+    "like": 373,
+    "durata_s": 58,
+    "descrizione": "The first recorded ACTUAL computer bug was a moth! 🦋💻\n\nOn September 9, 1947, engineers working on the Harvard Mark II computer discovered a real moth trapped inside one of its electrical relays.\n\nThey removed the insect, taped it into their engineering logbook, and recorded the “first actual case of",
+    "foglio": "00000000-prova-pulizia-mEVL5lz1TTg.jpg"
+   },
+   {
+    "id": "XMI9fr6Z68E",
+    "url": "https://youtube.com/shorts/XMI9fr6Z68E",
+    "titolo": "The First Computer “Bug” Was an Actual Moth (Grace Hopper, 1947)",
+    "canale": "Build Right Now!",
+    "lingua": null,
+    "visualizzazioni": 1960,
+    "like": 47,
+    "durata_s": 52,
+    "descrizione": "In this edition of Build Origins, we reveal the real story behind why we call software errors “bugs.” On September 9th, 1947, Harvard’s Mark II computer grinds to a halt. Grace Hopper, a pioneer in computer science, leads the investigation.\n\nThe culprit? Not code, but a real moth trapped in a relay,",
+    "foglio": "00000000-prova-pulizia-XMI9fr6Z68E.jpg"
+   },
+   {
+    "id": "oZwKw7enjlE",
+    "url": "https://youtube.com/shorts/oZwKw7enjlE",
+    "titolo": "the first computer bug was a real moth | factora explains",
+    "canale": "factora explains",
+    "lingua": "en",
+    "visualizzazioni": 1685,
+    "like": 39,
+    "durata_s": 43,
+    "descrizione": "welcome to factora explains! 🌎\n\ndiscover how the world works through fascinating 3d animations, realistic simulations, technology, science, engineering, and unbelievable facts.\n\nfrom mind-blowing experiments to futuristic technology and hypothetical scenarios, explore something new with every video!",
+    "foglio": "00000000-prova-pulizia-oZwKw7enjlE.jpg"
+   }
+  ]
  }
 }
