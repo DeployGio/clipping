@@ -1,0 +1,27 @@
+name: Aggiungi musiche
+
+# Scarica musiche libere (pubblico dominio / CC0) da Wikimedia Commons in music/ e le salva nel repo.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  musiche:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install requests
+      - run: python scripts/musiche_commons.py 12
+      - name: Salva
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add music/
+          git commit -m "Musiche libere da Wikimedia Commons" || exit 0
+          git pull --rebase && git push
