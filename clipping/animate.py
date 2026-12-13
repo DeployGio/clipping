@@ -24,6 +24,22 @@ from .config import DATA, FONTS
 
 W, H, FPS = 1080, 1920, 30
 UA = {"User-Agent": "clipping-shorts-bot/1.0 (educational history shorts)"}
+
+
+def _wm_get(url: str, **kw):
+    """GET verso Wikimedia con pausa e nuovi tentativi: con troppe richieste di fila risponde 429."""
+    import time
+    for attempt in range(5):
+        time.sleep(0.6)
+        r = requests.get(url, headers=UA, **kw)
+        if r.status_code != 429:
+            r.raise_for_status()
+            return r
+        wait = float(r.headers.get("Retry-After") or 0) or 4 * (attempt + 1)
+        print(f"Wikimedia chiede di rallentare: aspetto {min(wait, 30):.0f} s")
+        time.sleep(min(wait, 30))
+    r.raise_for_status()
+    return r
 INK = (245, 233, 210)
 GOLD = (232, 178, 74)
 RED = (214, 58, 46)
@@ -281,7 +297,7 @@ def commons_image(query: str, max_year: int = 1950, check: str = "") -> tuple[Im
     scarta le foto moderne guardando la data dell'opera e, tra i candidati, sceglie con CLIP
     quello che somiglia di più a ciò che si deve vedere (scarta quelli fuori tema)."""
     try:
-        r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params={
+        r = _wm_get("https://commons.wikimedia.org/w/api.php", timeout=30, params={
             "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
             "gsrsearch": query, "gsrlimit": 12, "prop": "imageinfo",
             "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1600})
@@ -298,7 +314,7 @@ def commons_image(query: str, max_year: int = 1950, check: str = "") -> tuple[Im
             if (y is not None and y > max_year) or (y is None and "public domain" not in lic.lower()
                                                      and "pd" not in lic.lower()):
                 continue
-            img = requests.get(ii.get("thumburl") or ii["url"], headers=UA, timeout=60)
+            img = _wm_get(ii.get("thumburl") or ii["url"], timeout=60)
             img.raise_for_status()
             pic = Image.open(io.BytesIO(img.content)).convert("RGB")
             if pic.width < 1200:  # ingrandisce le immagini piccole con un filtro di qualità
