@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 13/12/2026 16:30_
+_Aggiornata: 13/12/2026 17:32_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 13/12/2026 16:30_
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
 | Video al giorno | 3 — orari: 12:30, 18:30, 21:00 |
 | Voce | edge (21m00Tcm4TlvDq8ikWAM) |
-| Argomenti in coda | 27 |
+| Argomenti in coda | 24 |
 
 ## Connessioni
 
@@ -30,9 +30,9 @@ _Aggiornata: 13/12/2026 16:30_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.56 $ |
-| Previsione a fine mese | 40.82 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~161 |
+| Costo medio per video | 0.48 $ |
+| Previsione a fine mese | 36.01 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~191 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -41,9 +41,9 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 6 |
-| Esecuzioni totali | 16 (errori: 5, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 19 (errori: 5, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 8.3 min |
-| Costo Claude stimato | 9.04 $ totali — 0.56 $ a video |
+| Costo Claude stimato | 9.04 $ totali — 0.48 $ a video |
 
 **Tempo medio per fase (secondi)**
 
@@ -55,6 +55,9 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 13/12 17:25 | Il tuo cuore pesato contro una piuma | fatto singolo | 47.5 s | da caricare | — | — |
+| 13/12 17:17 | Il primo selfie della storia è del 1839 | fatto singolo | 52.7 s | da caricare | — | — |
+| 13/12 17:09 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | da caricare | — | — |
 | 13/12 16:22 | Il primo selfie della storia è del 1839 | fatto singolo | 52.7 s | generato (non caricato) | — | — |
 | 13/12 15:43 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 14:18 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
@@ -74,47 +77,52 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 ## Dettaglio dell'ultimo video
 
-**Il primo selfie della storia è del 1839**
+**Il tuo cuore pesato contro una piuma**
 
-- Argomento: Il primo selfie della storia è del 1839: Robert Cornelius si fotografò da solo restando fermo oltre un minuto
+- Argomento: Per gli Egizi il cuore del defunto veniva pesato contro la piuma della verità: se era più pesante, veniva divorato
 - Voce: edge · Clip: pixabay (18 clip)
-- Tempi: copione 0.0s, voce 17.6s, sottotitoli 8.9s, remotion 468.8s, controllo qualità 6.5s
+- Tempi: copione 0.0s, voce 14.8s, sottotitoli 9.7s, remotion 389.6s, controllo qualità 5.1s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 52.7s · 1.94 parole/s · Volume -15.7 LUFS
+- Voto copione: 8/10 · Durata 47.5s · 2.19 parole/s · Volume -15.5 LUFS
 
 - ✅ Nessun problema trovato
 
-![Anteprima scene](data/anteprime/20261213-1522-il-primo-selfie-della-storia-del-1839-robert-corne.jpg)
+![Anteprima scene](data/anteprime/20261213-1625-per-gli-egizi-il-cuore-del-defunto-veniva-pesato-c.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Il primo selfie della storia ha quasi duecento anni. E richiedeva minuti. Estate 1839, Parigi: Daguerre presenta il dagherrotipo. La fotografia è appena nata. La notizia attraversa l'oceano e arriva a Filadelfia. Qui Robert Cornelius, trent'anni, lavora nell'azienda di lampade di famiglia. Un giorno, in cortile, toglie il tappo all'obiettivo e corre davanti. Poi resta immobile, fino a un quarto d'ora, senza muovere un muscolo. Il risultato? Capelli spettinati, braccia conserte, sguardo un po' di lato. E sul retro scrive: la prima immagine di luce mai scattata. Minuti di immobilità, per il primo selfie della storia. Seguimi per una curiosità al giorno.
+Nell'antico Egitto, dopo la morte, il tuo cuore veniva pesato contro una piuma. Tebe, più di tremila anni fa. Per gli Egizi, il cuore custodiva i ricordi. Restava perfino nella mummia. Anubi, il dio sciacallo, porta il defunto a una bilancia. Su un piatto il cuore, sull'altro la piuma della verità. Se il cuore pesa di più, arriva Ammit: coccodrillo, leone e ippopotamo insieme. Divora il cuore, e sparisci per sempre. Ma gli Egizi barano: sul cuore mettono uno scarabeo con scritto: cuore, non testimoniare contro di me! Un cuore contro una piuma... e uno scarabeo per barare. Seguimi per una curiosità al giorno.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. antique wooden camera
-2. antique wooden camera
-3. old sailing ship ocean
-4. antique oil lamp flame
-5. antique camera lens
-6. old clock ticking
-7. old photographs
-8. old handwritten letter
-9. vintage photographs
+1. egyptian hieroglyphs papyrus
+2. egyptian temple ruins
+3. egyptian sarcophagus
+4. antique balance scale
+5. white feather
+6. crocodile close up
+7. dark smoke
+8. scarab beetle
+9. scarab beetle
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Durata della posa presa dalla Library of Congress (10-15 minuti) invece di 'oltre un minuto'
+- Tolto 'il cervello buttato via' (dettaglio che distraeva dall'unica idea)
+- Svolta con lo scarabeo del cuore invece di finire sul mostro
+- Accorciato da 122 a 103 parole
+- Ogni visual segue la frase: Tebe solo dove la voce dice Tebe, contatore 3000 = 'tremila'
 
 </details>
+
+> ⚠️ Errore: `limite YouTube: video messo da parte`
 
 ## 🧠 Cosa pensa Claude
 
@@ -154,16 +162,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. Il primo selfie della storia è del 1839: Robert Cornelius si fotografò da solo restando fermo oltre un minuto _( fatto singolo )_
-2. Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo _( mito da sfatare )_
-3. Per gli Egizi il cuore del defunto veniva pesato contro la piuma della verità: se era più pesante, veniva divorato _( fatto singolo )_
-4. Napoleone fu attaccato da centinaia di conigli durante una battuta di caccia e dovette ritirarsi _( aneddoto )_
-5. Il primo 'bug' informatico era un vero insetto: nel 1947 a Harvard trovarono una falena nel computer _( fatto singolo )_
-6. I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa _( mito da sfatare )_
-7. La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione _( fatto singolo )_
-8. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
-9. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
-10. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
+1. Napoleone fu attaccato da centinaia di conigli durante una battuta di caccia e dovette ritirarsi _( aneddoto )_
+2. Il primo 'bug' informatico era un vero insetto: nel 1947 a Harvard trovarono una falena nel computer _( fatto singolo )_
+3. I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa _( mito da sfatare )_
+4. La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione _( fatto singolo )_
+5. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
+6. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
+7. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
+8. Nell'antica Roma l'urina si comprava e si tassava _( fatto singolo )_
+9. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
+10. Napoleone non era basso _( mito da sfatare )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
