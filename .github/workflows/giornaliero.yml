@@ -124,3 +124,19 @@ jobs:
             output/*/copione.json
           retention-days: 7
           if-no-files-found: ignore
+
+      - name: Anteprime guardabili (release "anteprime")
+        if: always() && steps.switch.outputs.on == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          shopt -s nullglob
+          files=()
+          for v in output/*/video.mp4; do
+            d=$(basename "$(dirname "$v")"); cp "$v" "/tmp/$d.mp4"; files+=("/tmp/$d.mp4")
+          done
+          [ ${#files[@]} -eq 0 ] && exit 0
+          gh release view anteprime >/dev/null 2>&1 || gh release create anteprime --title "Anteprime video" --notes "Video montati dalla pipeline (anche quelli non caricati). Si guardano dal telefono." --prerelease
+          gh release upload anteprime "${files[@]}" --clobber
+          # tiene solo le ultime 30 anteprime
+          gh release view anteprime --json assets --jq '.assets | sort_by(.createdAt) | reverse | .[30:] | .[].name' | while read -r n; do gh release delete-asset anteprime "$n" -y; done
