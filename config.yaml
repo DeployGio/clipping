@@ -32,6 +32,13 @@ budget:
   mensile_usd: 100             # credito API incluso nell'abbonamento Max
   avviso_percentuale: 80       # oltre questa soglia la dashboard mostra un avviso
 
+# Claude "qui" = le sessioni Claude dell'abbonamento (nessun credito API). L'API resta solo come riserva.
+claude_qui:
+  copioni: true          # usa i copioni già scritti da Claude qui (data/copioni_pronti/)
+  api_se_mancano: true   # se non c'è un copione pronto, lo scrive l'API (~1 $) per non saltare il video
+  argomenti: true        # nuove idee le aggiunge Claude qui; l'API solo se in coda ne restano meno di 3
+  statistiche: true      # l'analisi delle statistiche la fa Claude qui; il workflow salva solo i numeri
+
 copione:
   modello: "claude-opus-5-5"
   controllo_fatti: true        # seconda passata con ricerca web

@@ -55,7 +55,17 @@ def _month_spend(cfg: dict) -> float:
 
 
 def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False) -> None:
-    item = topics.pop()
+    ready = topics.next_ready() if cfg.get("claude_qui", {}).get("copioni", True) else None
+    if ready:
+        ready_path, ready_doc = ready
+        item = topics.take(ready_doc["argomento"]) or {k: ready_doc.get(k, "") for k in ("argomento", "angolo", "formato")}
+        print(f"Copione pronto scritto da Claude qui (0 crediti API): {ready_path.name}")
+    elif not cfg.get("claude_qui", {}).get("api_se_mancano", True):
+        print("Nessun copione pronto e API disattivata per i copioni: salto questo video")
+        return
+    else:
+        ready_path = None
+        item = topics.pop()
     print(f"\n=== Argomento: {item['argomento']}")
     out = OUTPUT / f"{datetime.now():%Y%m%d-%H%M}-{slug(item['argomento'])}"
     out.mkdir(parents=True, exist_ok=True)
@@ -63,7 +73,12 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False) -> N
     run = runlog.Run(item, cfg)
     try:
         with run.step("copione"):
-            sc = script.generate(cfg, item)
+            if ready_path:
+                sc = ready_doc["copione"]
+                sc.setdefault("affermazioni", sc.get("ricerca", {}).get("fatti", []))
+            else:
+                sc = script.generate(cfg, item)
+        run.set(fonte_copione="claude_qui" if ready_path else "api")
     except RuntimeError as e:  # copione bocciato dal controllo fatti: scarta l'argomento
         print(f"Argomento scartato: {e}")
         topics.record(item, {"titolo": f"[SCARTATO] {e}"[:200]}, None, None)
@@ -153,6 +168,8 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False) -> N
             print(f"Caricato: https://youtube.com/shorts/{video_id} (uscita: {when or 'subito'})")
         if video_id:
             topics.record(item, sc, video_id, when.isoformat() if when else None)
+            if ready_path:
+                ready_path.unlink(missing_ok=True)  # copione usato
         else:
             topics.push_front(item)  # video di prova: l'argomento resta disponibile per la pubblicazione
         run.set(video_id=video_id, pubblicazione=when.isoformat() if when else ("subito" if video_id else None))

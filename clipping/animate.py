@@ -741,7 +741,8 @@ def from_script(v: dict) -> dict:
     return {"tipo": "titolo", "righe": [r.upper() for r in righe[:2]] or [sotto.upper()], "sotto": sotto if righe else ""}
 
 
-def _stock(scene: dict, path: Path, dur: float, queries: list[str] | None = None) -> tuple[Path, float] | None:
+def _stock(scene: dict, path: Path, dur: float, queries: list[str] | None = None,
+           min_score: float = 0.08) -> tuple[Path, float] | None:
     """Clip stock Pixabay per la scena (tipo "video", o riserva quando manca un'immagine d'epoca).
     CLIP (gratis) confronta le anteprime con l'inquadratura voluta e scarta fantasy, 3D e fuori tema."""
     try:
@@ -767,10 +768,10 @@ def _stock(scene: dict, path: Path, dur: float, queries: list[str] | None = None
                 pass
             if sc > best_sc:
                 best, best_sc = v, sc
-        if best is not None and best_sc > 0.06:
+        if best is not None and best_sc > min_score:
             footage._download(footage._best_file(best)["link"], path)
             return path, float(best.get("duration", dur))
-        print(f"Nessuna clip stock abbastanza coerente per '{want}'")
+        print(f"Nessuna clip stock abbastanza coerente per '{want}' (migliore {best_sc:.2f} < {min_score})")
     except Exception as e:
         print(f"Clip di riserva non trovata: {e}")
     return None

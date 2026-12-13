@@ -1,0 +1,79 @@
+# Lavoro quotidiano di "Claude qui" (0 crediti API)
+
+Questa sessione gira ogni giorno con l'abbonamento di Gio, **non con l'API**. Fa tutto il lavoro
+"intelligente" della pipeline, così GitHub Actions deve solo montare e caricare.
+L'API (`ANTHROPIC_API_KEY`) resta solo come riserva automatica se qui qualcosa non viene fatto.
+
+## Regole fisse
+- Mai usare chiavi API, mai lanciare `python -m clipping.main` (spende crediti), mai spendere soldi.
+- Toccare solo il repo DeployGio/clipping. Lavorare su `main`, commit piccoli e chiari.
+- Lingua dei video: italiano. Stile "story time", nicchia curiosità di storia.
+
+## Passi (in quest'ordine)
+
+### 1. Aggiornarsi
+`git pull`, poi leggere: `data/regole.md`, `data/ispirazione.md`, `data/query_deboli.json`,
+le ultime 6 voci di `data/esecuzioni.json` (campo `qualita`), `data/statistiche.json` se esiste,
+e **guardare con Read le anteprime più recenti** in `data/anteprime/*.jpg` (fotogramma + frase per scena).
+
+### 2. Imparare dalle anteprime (coerenza testo-immagine)
+Per ogni anteprima nuova chiediti, scena per scena: l'immagine mostra **esattamente** ciò che dice
+la frase? Annota gli errori concreti (es. "frase su Eiffel -> parabola moderna: clip di riserva fuori
+tema", "Madrid mostrata ma la frase parla di messaggi tedeschi senza dire dove").
+Aggiungi in fondo a `data/regole.md`, sezione `## Lezioni dalle anteprime`, al massimo 3 lezioni
+nuove e generali (non ripetere quelle già scritte; tieni il file sotto 70 righe, unisci le simili).
+
+### 3. Copioni pronti
+Obiettivo: in `data/copioni_pronti/` ci devono essere almeno `video_al_giorno × 2` copioni
+(scorta di 2 giorni). Scrivi quelli che mancano, prendendo gli argomenti **in ordine** da
+`data/argomenti.json` (salta quelli che hanno già un copione pronto o sono in `data/storico.json`).
+
+Per ogni argomento:
+1. **Ricerca** con la ricerca web: 6-10 fatti precisi e verificati (date, luoghi, persone, numeri)
+   con gli URL delle fonti. Se la premessa è un mito, racconta la storia vera. Se non c'è una storia
+   vera interessante, salta l'argomento e toglilo dalla coda.
+2. **Scrittura**: segui alla lettera `WRITER` e il prompt di `write()` in `clipping/script.py`
+   (struttura aggancio -> contesto -> sviluppo -> svolta -> chiusura, limite parole, regole dei visuals),
+   più `data/regole.md`. Lo schema esatto è `SCRIPT_SCHEMA`/`VISUAL` nello stesso file: ogni visual ha
+   **tutti** i campi (quelli non usati: "" / 0 / [] / luogo con nome "" e coordinate 0).
+3. **Coerenza visiva** (il punto più importante):
+   - ogni visual deve illustrare la frase della sua scena, non l'argomento in generale;
+   - `dipinto` / `mappa_immagine`: `cerca` in inglese con nome proprio + anno + tipo
+     ("Gustave Eiffel 1888 photograph", "Exposition Universelle 1889 engraving"): scegli soggetti
+     che esistono davvero su Wikimedia Commons con immagini prima del 1950;
+   - `video` (stock Pixabay): soggetto concreto e fotografabile, niente nomi propri, niente cose
+     moderne se la scena è antica;
+   - `mappa`/`rotta`: il luogo nominato nella frase, coordinate vere;
+   - nei campi `righe` metti 1-2 parole di riserva che hanno senso con la frase (se l'immagine non
+     si trova, il video mostra quelle parole invece di una clip a caso).
+4. **Revisione**: rileggi come uno spettatore di 25 anni che ascolta una volta sola. Voto 1-10;
+   riscrivi finché è almeno 8. Metti voto e problemi corretti nel file.
+5. **Salva** come `data/copioni_pronti/AAAAMMGG-HHMM-slug.json`:
+   ```json
+   {"argomento": "...stesso testo della coda...", "angolo": "...", "formato": "...",
+    "scritto_da": "claude_qui", "data": "AAAA-MM-GG",
+    "copione": {"filo_narrativo": "...", "titolo": "...", "descrizione": "...", "tag": ["..."],
+                "scene": [{"testo": "...", "cosa_si_vede": "...", "ricerca_video": "...",
+                           "ricerche_alternative": ["...", "..."], "visuals": [{...}, {...}]}],
+                "voto_revisione": 8, "problemi_corretti": ["..."],
+                "ricerca": {"storia_vera": "...", "fatti": ["..."], "fonti": ["https://..."]}}}
+   ```
+6. **Controllo**: `python3 scripts/valida_copione.py data/copioni_pronti/*.json`
+   (se manca: `pip install pyyaml`). Correggi tutti gli ERRORI e quasi tutti gli avvisi.
+
+### 4. Idee nuove
+Se in `data/argomenti.json` restano meno di 15 argomenti, aggiungine fino ad averne 25:
+fatti specifici, sorprendenti e verificabili, epoche e luoghi vari, formati alternati
+(fatto singolo, mito da sfatare, storia di una scoperta, confronto di scale, "cosa succederebbe se"),
+al livello di `data/ispirazione.md`. Niente doppioni con coda e storico.
+Formato: `{"argomento": "...", "angolo": "...", "formato": "...", "aggiunto": "ISO data"}`.
+
+### 5. Statistiche (quando `data/statistiche.json` è cambiato)
+Confronta retention (`averageViewPercentage`), visualizzazioni e voti qualità dei video migliori e
+peggiori. Aggiorna `data/regole.md` (max 3 regole nuove, togli quelle smentite) e scrivi un
+report breve in `data/report/AAAA-MM-GG.md`.
+
+### 6. Salvare
+Commit ("Claude qui: N copioni pronti, M idee, lezioni") e `git push origin main`
+(se rifiutato: `git pull --rebase` e riprova, fino a 4 volte).
+Alla fine scrivi un riassunto di 3-4 righe: copioni scritti, idee aggiunte, lezioni imparate.

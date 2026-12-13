@@ -43,8 +43,9 @@ def _photo(v: dict, run: Path, name: str) -> tuple[str, str] | None:
     return None
 
 
-def _stock(scene: dict, run: Path, name: str, dur: float, queries: list[str] | None, rng: random.Random):
-    clip = animate._stock(scene, run / f"{name}.mp4", dur + 0.6, queries)
+def _stock(scene: dict, run: Path, name: str, dur: float, queries: list[str] | None, rng: random.Random,
+           min_score: float = 0.08):
+    clip = animate._stock(scene, run / f"{name}.mp4", dur + 0.6, queries, min_score)
     if not clip:
         return None
     length = clip[1]
@@ -118,9 +119,13 @@ def build_segments(timed: list[dict], run: Path) -> tuple[list[dict], list[str],
             if raw.get("tipo") == "dipinto" and not res:
                 issues.append({"tipo": "dipinto", "query": raw.get("cerca", ""), "scena": s["testo"][:80]})
             if not res and raw.get("tipo") in ("dipinto", "video"):
-                res = _stock(s, run, name + "_r", part, None, rng)  # riserva: clip stock coerente
+                # riserva: clip stock solo se CLIP la trova MOLTO coerente, altrimenti meglio una scritta giusta
+                res = _stock(s, run, name + "_r", part, [raw.get("cerca", "")], rng, min_score=0.13)
             if not res:
-                res = (_title_from(raw, s), "")
+                fb = dict(raw)
+                if not [r for r in raw.get("righe", []) if r] and raw.get("didascalia"):
+                    fb["righe"] = [raw["didascalia"]]
+                res = (_title_from(fb, s), "")
             seg, cred = res
             seg.update(start=round(s["start"] + j * part, 3), end=round(s["start"] + (j + 1) * part, 3))
             segs.append(seg)

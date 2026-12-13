@@ -43,6 +43,11 @@ def main() -> int:
         print("Nessuna statistica disponibile ancora.")
         return 0
 
+    (DATA / "statistiche.json").write_text(json.dumps({"dal": start.isoformat(), "al": end.isoformat(), "video": rows},
+                                                      ensure_ascii=False, indent=1), encoding="utf-8")
+    if cfg.get("claude_qui", {}).get("statistiche", True):
+        print("Statistiche salvate in data/statistiche.json: le analizza Claude qui (0 crediti API).")
+        return 0
     runs = json.loads((DATA / "esecuzioni.json").read_text()) if (DATA / "esecuzioni.json").exists() else []
     qual = [{"titolo": r.get("titolo"), "aggancio": (r.get("testo") or "")[:90], "tipi_visual": r.get("tipi_visual"),
              **{k: v for k, v in r.get("qualita", {}).items() if k != "coerenza_scene"}}

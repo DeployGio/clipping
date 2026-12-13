@@ -6,6 +6,7 @@ import re
 import unicodedata
 from datetime import datetime, timezone
 from difflib import SequenceMatcher
+from pathlib import Path
 
 from .config import DATA, read_rules
 from . import llm
@@ -68,6 +69,9 @@ def refill(cfg: dict) -> int:
     queue = _load(QUEUE)
     if len(queue) >= cfg["coda_argomenti"]["minimo_in_coda"]:
         return 0
+    if cfg.get("claude_qui", {}).get("argomenti") and len(queue) >= 3:
+        print(f"Coda corta ({len(queue)}): la riempie Claude qui (gratis), API solo se quasi vuota")
+        return 0
     seen = seen_topics()
     ch = cfg["canale"]
     prompt = f"""Genera {cfg['coda_argomenti']['nuovi_per_volta']} argomenti per YouTube Shorts.
@@ -106,6 +110,36 @@ def pop() -> dict:
     item = queue.pop(0)
     _save(QUEUE, queue)
     return item
+
+
+def take(argomento: str) -> dict | None:
+    """Toglie dalla coda l'argomento indicato (usato con i copioni scritti da Claude qui)."""
+    queue = _load(QUEUE)
+    for i, it in enumerate(queue):
+        if _norm(it["argomento"]) == _norm(argomento):
+            item = queue.pop(i)
+            _save(QUEUE, queue)
+            return item
+    return None
+
+
+READY = DATA / "copioni_pronti"
+
+
+def next_ready() -> tuple[Path, dict] | None:
+    """Il copione pronto più vecchio (scritto da Claude qui, senza crediti API), se c'è."""
+    seen = seen_topics()
+    for p in sorted(READY.glob("*.json")) if READY.exists() else []:
+        try:
+            d = json.loads(p.read_text(encoding="utf-8"))
+        except Exception as e:
+            print(f"Copione pronto illeggibile {p.name}: {e}")
+            continue
+        if is_duplicate(d.get("argomento", ""), seen, 0.9):
+            print(f"Copione pronto già usato, lo salto: {p.name}")
+            continue
+        return p, d
+    return None
 
 
 def push_front(item: dict) -> None:
