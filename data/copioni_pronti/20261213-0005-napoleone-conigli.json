@@ -439,12 +439,13 @@
             "ora_a": ""
           },
           {
-            "tipo": "video",
+            "tipo": "titolo",
             "righe": [
-              "IN FUGA"
+              "CONIGLI",
+              "IN CARROZZA"
             ],
-            "sotto": "",
-            "cerca": "horse drawn carriage",
+            "sotto": "con l'imperatore",
+            "cerca": "",
             "didascalia": "",
             "valore": 0,
             "luogo1": {
@@ -472,13 +473,14 @@
         ],
         "visuals": [
           {
-            "tipo": "dipinto",
+            "tipo": "titolo",
             "righe": [
-              "THIÉBAULT"
+              "LE MEMORIE",
+              "DI THIÉBAULT"
             ],
-            "sotto": "",
-            "cerca": "Paul Thiébault general portrait",
-            "didascalia": "Il generale Thiébault",
+            "sotto": "generale di Napoleone",
+            "cerca": "",
+            "didascalia": "",
             "valore": 0,
             "luogo1": {
               "nome": "",
@@ -529,18 +531,18 @@
         ],
         "visuals": [
           {
-            "tipo": "mappa",
+            "tipo": "dipinto",
             "righe": [
-              "EUROPA"
+              "NAPOLEONE"
             ],
             "sotto": "",
-            "cerca": "",
-            "didascalia": "",
+            "cerca": "Napoleon in His Study David",
+            "didascalia": "L'imperatore",
             "valore": 0,
             "luogo1": {
-              "nome": "EUROPA",
-              "lon": 10.0,
-              "lat": 50.0
+              "nome": "",
+              "lon": 0,
+              "lat": 0
             },
             "luogo2": {
               "nome": "",
