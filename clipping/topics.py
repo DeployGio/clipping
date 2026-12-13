@@ -128,7 +128,7 @@ READY = DATA / "copioni_pronti"
 
 def next_ready() -> tuple[Path, dict] | None:
     """Il copione pronto più vecchio (scritto da Claude qui, senza crediti API), se c'è."""
-    seen = seen_topics()
+    seen = [h["argomento"] for h in history()]  # solo quelli già fatti, non la coda
     for p in sorted(READY.glob("*.json")) if READY.exists() else []:
         try:
             d = json.loads(p.read_text(encoding="utf-8"))

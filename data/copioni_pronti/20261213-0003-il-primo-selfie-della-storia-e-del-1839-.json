@@ -1,0 +1,542 @@
+{
+  "argomento": "Il primo selfie della storia è del 1839: Robert Cornelius si fotografò da solo restando fermo oltre un minuto",
+  "angolo": "racconto in stile story time",
+  "formato": "fatto singolo",
+  "scritto_da": "claude_qui",
+  "data": "2026-12-13",
+  "copione": {
+    "filo_narrativo": "Pochi mesi dopo l'invenzione della fotografia, un giovane di Filadelfia si mette davanti al suo obiettivo e resta immobile per minuti: nasce il primo selfie.",
+    "titolo": "Il primo selfie della storia è del 1839",
+    "descrizione": "Nel 1839 Robert Cornelius tolse il tappo all'obiettivo, corse davanti alla macchina e restò immobile per minuti. Così nacque il primo selfie. #storia #fotografia #shorts",
+    "tag": [
+      "primo selfie",
+      "Robert Cornelius",
+      "1839",
+      "dagherrotipo",
+      "Daguerre",
+      "fotografia",
+      "storia della fotografia",
+      "Filadelfia",
+      "curiosità storiche",
+      "storia"
+    ],
+    "scene": [
+      {
+        "testo": "Il primo selfie della storia ha quasi duecento anni. E richiedeva minuti.",
+        "cosa_si_vede": "the 1839 daguerreotype self portrait of Robert Cornelius",
+        "ricerca_video": "antique wooden camera",
+        "ricerche_alternative": [
+          "old photographs",
+          "vintage camera"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "1839"
+            ],
+            "sotto": "",
+            "cerca": "Robert Cornelius self-portrait 1839",
+            "didascalia": "Robert Cornelius, 1839",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "titolo",
+            "righe": [
+              "1839"
+            ],
+            "sotto": "il primo selfie",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Estate 1839, Parigi: Daguerre presenta il dagherrotipo. La fotografia è appena nata.",
+        "cosa_si_vede": "map of Paris, portrait of Louis Daguerre",
+        "ricerca_video": "antique wooden camera",
+        "ricerche_alternative": [
+          "old camera lens",
+          "vintage photographs"
+        ],
+        "visuals": [
+          {
+            "tipo": "mappa_immagine",
+            "righe": [
+              "DAGUERRE"
+            ],
+            "sotto": "",
+            "cerca": "Louis Daguerre 1844 daguerreotype",
+            "didascalia": "Louis Daguerre",
+            "valore": 0,
+            "luogo1": {
+              "nome": "PARIGI",
+              "lon": 2.35,
+              "lat": 48.85
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "video",
+            "righe": [
+              "FOTOGRAFIA"
+            ],
+            "sotto": "",
+            "cerca": "antique wooden camera",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "La notizia attraversa l'oceano e arriva a Filadelfia.",
+        "cosa_si_vede": "route across the Atlantic, old ship on the ocean",
+        "ricerca_video": "old sailing ship ocean",
+        "ricerche_alternative": [
+          "ocean waves",
+          "sailing ship"
+        ],
+        "visuals": [
+          {
+            "tipo": "rotta",
+            "righe": [
+              "OCEANO"
+            ],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "PARIGI",
+              "lon": 2.35,
+              "lat": 48.85
+            },
+            "luogo2": {
+              "nome": "FILADELFIA",
+              "lon": -75.16,
+              "lat": 39.95
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "video",
+            "righe": [
+              "NOTIZIA"
+            ],
+            "sotto": "",
+            "cerca": "old sailing ship ocean",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Qui Robert Cornelius, trent'anni, lavora nell'azienda di lampade di famiglia.",
+        "cosa_si_vede": "engraving of Philadelphia around 1840, then an old oil lamp",
+        "ricerca_video": "antique oil lamp flame",
+        "ricerche_alternative": [
+          "candle flame dark",
+          "old lantern"
+        ],
+        "visuals": [
+          {
+            "tipo": "mappa_immagine",
+            "righe": [
+              "FILADELFIA"
+            ],
+            "sotto": "",
+            "cerca": "Philadelphia 1840 engraving",
+            "didascalia": "Filadelfia, 1840",
+            "valore": 0,
+            "luogo1": {
+              "nome": "FILADELFIA",
+              "lon": -75.16,
+              "lat": 39.95
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "video",
+            "righe": [
+              "LAMPADE"
+            ],
+            "sotto": "",
+            "cerca": "antique oil lamp flame",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Un giorno, in cortile, toglie il tappo all'obiettivo e corre davanti.",
+        "cosa_si_vede": "an early daguerreotype camera on a wooden box",
+        "ricerca_video": "antique camera lens",
+        "ricerche_alternative": [
+          "old camera lens",
+          "vintage camera"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "DAGHERROTIPO"
+            ],
+            "sotto": "",
+            "cerca": "Giroux daguerreotype camera 1839",
+            "didascalia": "Dagherrotipo, 1839",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "video",
+            "righe": [
+              "CLICK"
+            ],
+            "sotto": "",
+            "cerca": "antique camera lens close up",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Poi resta immobile, fino a un quarto d'ora, senza muovere un muscolo.",
+        "cosa_si_vede": "clock hands moving, minutes counting",
+        "ricerca_video": "old clock ticking",
+        "ricerche_alternative": [
+          "pocket watch",
+          "clock pendulum"
+        ],
+        "visuals": [
+          {
+            "tipo": "orologio",
+            "righe": [],
+            "sotto": "IN POSA",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "10:00",
+            "ora_a": "10:15"
+          },
+          {
+            "tipo": "contatore",
+            "righe": [
+              "MINUTI"
+            ],
+            "sotto": "MINUTI",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 15,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Il risultato? Capelli spettinati, braccia conserte, sguardo un po' di lato.",
+        "cosa_si_vede": "close up of Robert Cornelius self portrait, arms crossed, messy hair",
+        "ricerca_video": "old photographs",
+        "ricerche_alternative": [
+          "vintage photo album",
+          "old portrait"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "CORNELIUS"
+            ],
+            "sotto": "",
+            "cerca": "Robert Cornelius 1839 daguerreotype",
+            "didascalia": "Il primo selfie",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "video",
+            "righe": [
+              "RITRATTO"
+            ],
+            "sotto": "",
+            "cerca": "old photo album",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "E sul retro scrive: la prima immagine di luce mai scattata.",
+        "cosa_si_vede": "handwritten note on the back of an old photograph",
+        "ricerca_video": "old handwritten letter",
+        "ricerche_alternative": [
+          "vintage letter",
+          "fountain pen writing"
+        ],
+        "visuals": [
+          {
+            "tipo": "telegramma",
+            "righe": [
+              "THE FIRST LIGHT",
+              "PICTURE EVER",
+              "TAKEN. 1839"
+            ],
+            "sotto": "SUL RETRO",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "video",
+            "righe": [
+              "IL RETRO"
+            ],
+            "sotto": "",
+            "cerca": "fountain pen writing old paper",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Minuti di immobilità, per il primo selfie della storia. Seguimi per una curiosità al giorno.",
+        "cosa_si_vede": "gallery of early 1840s daguerreotype portraits",
+        "ricerca_video": "vintage photographs",
+        "ricerche_alternative": [
+          "old portrait",
+          "antique camera"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "RITRATTI"
+            ],
+            "sotto": "",
+            "cerca": "daguerreotype portrait 1840s",
+            "didascalia": "Ritratti, 1840",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "titolo",
+            "righe": [
+              "SELFIE"
+            ],
+            "sotto": "Robert Cornelius",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      }
+    ],
+    "voto_revisione": 8,
+    "problemi_corretti": [
+      "Durata della posa presa dalla Library of Congress (10-15 minuti) invece di 'oltre un minuto'"
+    ],
+    "ricerca": {
+      "storia_vera": "Nel 1839 Daguerre rende pubblico il dagherrotipo. A fine ottobre o inizio novembre 1839 Robert Cornelius, 30 anni, nel cortile dell'azienda di illuminazione a gas della famiglia a Filadelfia, si fotografa da solo restando fermo 10-15 minuti. Sul retro scrive 'The first light Picture ever taken. 1839'. Oggi è alla Library of Congress.",
+      "fatti": [
+        "Il dagherrotipo fu presentato pubblicamente a Parigi nell'agosto 1839",
+        "Robert Cornelius si fotografò a fine ottobre o inizio novembre 1839 a Filadelfia",
+        "Aveva 30 anni",
+        "La foto fu scattata nel cortile dell'azienda di illuminazione (lampade a gas) della famiglia",
+        "Dovette restare fermo e guardare avanti per 10-15 minuti",
+        "Sul retro c'è scritto 'The first light Picture ever taken. 1839'",
+        "È considerato il più antico ritratto fotografico esistente; la Library of Congress lo ha dal 1996"
+      ],
+      "fonti": [
+        "https://blogs.loc.gov/loc/2022/07/robert-cornelius-and-the-first-selfie/",
+        "https://en.wikipedia.org/wiki/Robert_Cornelius",
+        "https://www.smithsonianmag.com/smart-news/this-is-the-first-selfie-ever-180948114/"
+      ]
+    }
+  }
+}

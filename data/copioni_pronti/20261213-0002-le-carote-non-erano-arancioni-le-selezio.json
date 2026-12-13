@@ -1,0 +1,489 @@
+{
+  "argomento": "Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo",
+  "angolo": "racconto in stile story time",
+  "formato": "mito da sfatare",
+  "scritto_da": "claude_qui",
+  "data": "2026-12-13",
+  "copione": {
+    "filo_narrativo": "Le carote erano viola e gialle; gli olandesi nel 1500-1600 resero standard quelle arancioni perché crescevano meglio, non per onorare la casa d'Orange.",
+    "titolo": "Le carote erano viola: chi le ha fatte arancioni?",
+    "descrizione": "Per migliaia di anni le carote erano viola e gialle. Poi arrivarono i contadini olandesi... e una leggenda reale che nessuno ha mai provato. #storia #carote #shorts",
+    "tag": [
+      "carote",
+      "carote viola",
+      "Olanda",
+      "Guglielmo d'Orange",
+      "storia del cibo",
+      "mito",
+      "curiosità storiche",
+      "storia",
+      "agricoltura",
+      "Afghanistan"
+    ],
+    "scene": [
+      {
+        "testo": "Le carote, per migliaia di anni, non erano arancioni. Erano viola.",
+        "cosa_si_vede": "close up of purple carrots on a wooden table",
+        "ricerca_video": "purple carrots",
+        "ricerche_alternative": [
+          "carrots wooden table",
+          "vegetable garden"
+        ],
+        "visuals": [
+          {
+            "tipo": "video",
+            "righe": [
+              "VIOLA"
+            ],
+            "sotto": "",
+            "cerca": "purple carrots",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "titolo",
+            "righe": [
+              "VIOLA"
+            ],
+            "sotto": "il colore originale",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Le prime carote coltivate nascono in Asia centrale, nell'attuale Afghanistan: viola e gialle.",
+        "cosa_si_vede": "map of Afghanistan, botanical drawing of a carrot plant",
+        "ricerca_video": "yellow carrots harvest",
+        "ricerche_alternative": [
+          "carrot field",
+          "mountain valley farm"
+        ],
+        "visuals": [
+          {
+            "tipo": "mappa_immagine",
+            "righe": [
+              "CAROTA"
+            ],
+            "sotto": "",
+            "cerca": "Daucus carota botanical illustration",
+            "didascalia": "Carota, tavola botanica",
+            "valore": 0,
+            "luogo1": {
+              "nome": "AFGHANISTAN",
+              "lon": 66.0,
+              "lat": 34.0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "video",
+            "righe": [
+              "GIALLE"
+            ],
+            "sotto": "",
+            "cerca": "yellow carrots harvest",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Con i mercanti arrivano in Europa: in Spagna, nel Trecento, compaiono le prime arancioni.",
+        "cosa_si_vede": "trade route from Asia to Spain, medieval illustration of carrots",
+        "ricerca_video": "old trade caravan",
+        "ricerche_alternative": [
+          "desert caravan camels",
+          "old sailing ship"
+        ],
+        "visuals": [
+          {
+            "tipo": "rotta",
+            "righe": [
+              "VIAGGIO"
+            ],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "AFGHANISTAN",
+              "lon": 66.0,
+              "lat": 34.0
+            },
+            "luogo2": {
+              "nome": "SPAGNA",
+              "lon": -3.7,
+              "lat": 40.4
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "MEDIOEVO"
+            ],
+            "sotto": "",
+            "cerca": "Tacuinum sanitatis carrots",
+            "didascalia": "Tacuinum sanitatis, 1300",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Ma sono gli olandesi, tra Cinquecento e Seicento, a sceglierle e piantarle in massa.",
+        "cosa_si_vede": "16th century Dutch market painting full of vegetables",
+        "ricerca_video": "farmer field harvest",
+        "ricerche_alternative": [
+          "vegetable market",
+          "old farm field"
+        ],
+        "visuals": [
+          {
+            "tipo": "mappa_immagine",
+            "righe": [
+              "OLANDA"
+            ],
+            "sotto": "",
+            "cerca": "Joachim Beuckelaer market vegetables",
+            "didascalia": "Mercato olandese, 1500",
+            "valore": 0,
+            "luogo1": {
+              "nome": "PAESI BASSI",
+              "lon": 4.9,
+              "lat": 52.37
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "video",
+            "righe": [
+              "CAMPI"
+            ],
+            "sotto": "",
+            "cerca": "farmer harvesting carrots field",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Lì il clima umido le fa grosse e dolci, e i mercanti le esportano ovunque.",
+        "cosa_si_vede": "rain over green fields, then a Dutch market woman with vegetables",
+        "ricerca_video": "rain on green field",
+        "ricerche_alternative": [
+          "green field rain",
+          "windmill field"
+        ],
+        "visuals": [
+          {
+            "tipo": "video",
+            "righe": [
+              "PIOGGIA"
+            ],
+            "sotto": "",
+            "cerca": "rain on green field",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "MERCATO"
+            ],
+            "sotto": "",
+            "cerca": "Pieter Aertsen market woman vegetables",
+            "didascalia": "Pieter Aertsen, 1567",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "La leggenda dice: arancioni in onore di Guglielmo d'Orange, l'eroe della patria.",
+        "cosa_si_vede": "portrait of William the Silent, Prince of Orange",
+        "ricerca_video": "old royal portrait",
+        "ricerche_alternative": [
+          "old palace",
+          "vintage crown"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "ORANGE"
+            ],
+            "sotto": "",
+            "cerca": "William the Silent portrait",
+            "didascalia": "Guglielmo d'Orange",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "corona",
+            "righe": [
+              "ORANGE"
+            ],
+            "sotto": "Guglielmo d'Orange",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Ma nessun documento lo prova: le sceglievano solo perché crescevano meglio.",
+        "cosa_si_vede": "big fresh orange carrots pulled from the soil",
+        "ricerca_video": "fresh orange carrots",
+        "ricerche_alternative": [
+          "carrots soil harvest",
+          "vegetable garden"
+        ],
+        "visuals": [
+          {
+            "tipo": "titolo",
+            "righe": [
+              "NESSUNA",
+              "PROVA"
+            ],
+            "sotto": "per la leggenda reale",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "video",
+            "righe": [
+              "CAROTE"
+            ],
+            "sotto": "",
+            "cerca": "fresh orange carrots soil",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Ecco perché oggi le carote non sono più viola. Seguimi per una curiosità al giorno.",
+        "cosa_si_vede": "17th century still life painting with carrots, then carrots in a kitchen",
+        "ricerca_video": "carrots chopping kitchen",
+        "ricerche_alternative": [
+          "kitchen vegetables",
+          "cooking soup"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "NATURA MORTA"
+            ],
+            "sotto": "",
+            "cerca": "still life vegetables carrots 17th century painting",
+            "didascalia": "Natura morta, 1600",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "video",
+            "righe": [
+              "OGGI"
+            ],
+            "sotto": "",
+            "cerca": "chopping carrots kitchen",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      }
+    ],
+    "voto_revisione": 8,
+    "problemi_corretti": [
+      "Niente data precisa per l'arrivo dell'arancione: le fonti non concordano",
+      "La leggenda reale raccontata come leggenda, senza smentite a metà"
+    ],
+    "ricerca": {
+      "storia_vera": "Le carote selvatiche erano bianche o giallo pallido; quelle domesticate nell'altopiano persiano/Afghanistan erano viola e gialle. Carote arancioni compaiono già in documenti spagnoli del XIV secolo. Tra XVI e XVII secolo i contadini olandesi le coltivano in massa nel loro clima mite e umido e i mercanti le diffondono in Europa. Il legame con la casa d'Orange non ha prove documentali.",
+      "fatti": [
+        "Le carote selvatiche erano bianche o giallo pallido",
+        "Le prime carote domesticate, circa 5000 anni fa nell'area dell'altopiano persiano, erano viola e gialle",
+        "Documenti spagnoli mostrano carote arancioni e viola coltivate nel XIV secolo",
+        "Nel XVI secolo gli olandesi erano una potenza agricola e le carote arancioni crescevano bene nel loro clima mite e umido",
+        "I mercanti olandesi le diffusero in Francia, Germania e Inghilterra",
+        "Secondo il curatore del World Carrot Museum non c'è alcuna prova documentale che fossero create in onore della casa d'Orange",
+        "Guglielmo d'Orange guidò la rivolta olandese iniziata nel 1566"
+      ],
+      "fonti": [
+        "https://www.livescience.com/why-are-carrots-orange.html",
+        "https://dutchnews.nl/2016/05/90146-2",
+        "https://www.ebsco.com/research-starters/agriculture-and-agribusiness/carrot"
+      ]
+    }
+  }
+}
