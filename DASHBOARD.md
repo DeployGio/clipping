@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 13/12/2026 16:18_
+_Aggiornata: 13/12/2026 16:30_
 
 ## Stato
 
@@ -42,20 +42,20 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 |---|---|
 | Video caricati | 6 |
 | Esecuzioni totali | 16 (errori: 5, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 8.5 min |
+| Tempo medio per video | 8.3 min |
 | Costo Claude stimato | 9.04 $ totali — 0.56 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 177 | 14 | 18 | 69 | 135 | 2 |
+| 177 | 14 | 17 | 69 | 135 | 2 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
-| 13/12 16:08 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | generato (non caricato) | — | — |
+| 13/12 16:22 | Il primo selfie della storia è del 1839 | fatto singolo | 52.7 s | generato (non caricato) | — | — |
 | 13/12 15:43 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 14:18 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 14:08 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
@@ -74,45 +74,45 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 ## Dettaglio dell'ultimo video
 
-**Le carote erano viola: chi le ha fatte arancioni?**
+**Il primo selfie della storia è del 1839**
 
-- Argomento: Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo
-- Voce: edge · Clip: pixabay (16 clip)
-- Tempi: copione 0.0s, voce 16.6s, sottotitoli 12.9s, remotion 555.5s, controllo qualità 6.6s
+- Argomento: Il primo selfie della storia è del 1839: Robert Cornelius si fotografò da solo restando fermo oltre un minuto
+- Voce: edge · Clip: pixabay (18 clip)
+- Tempi: copione 0.0s, voce 17.6s, sottotitoli 8.9s, remotion 468.8s, controllo qualità 6.5s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 47.9s · 2.19 parole/s · Volume -15.6 LUFS
+- Voto copione: 8/10 · Durata 52.7s · 1.94 parole/s · Volume -15.7 LUFS
 
 - ✅ Nessun problema trovato
 
-![Anteprima scene](data/anteprime/20261213-1508-le-carote-non-erano-arancioni-le-selezionarono-i-c.jpg)
+![Anteprima scene](data/anteprime/20261213-1522-il-primo-selfie-della-storia-del-1839-robert-corne.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Le carote, per migliaia di anni, non erano arancioni. Erano viola. Le prime carote coltivate nascono in Asia centrale, nell'attuale Afghanistan: viola e gialle. Con i mercanti arrivano in Europa: in Spagna, nel Trecento, compaiono le prime arancioni. Ma sono gli olandesi, tra Cinquecento e Seicento, a sceglierle e piantarle in massa. Lì il clima umido le fa grosse e dolci, e i mercanti le esportano ovunque. La leggenda dice: arancioni in onore di Guglielmo d'Orange, l'eroe della patria. Ma nessun documento lo prova: le sceglievano solo perché crescevano meglio. Ecco perché oggi le carote non sono più viola. Seguimi per una curiosità al giorno.
+Il primo selfie della storia ha quasi duecento anni. E richiedeva minuti. Estate 1839, Parigi: Daguerre presenta il dagherrotipo. La fotografia è appena nata. La notizia attraversa l'oceano e arriva a Filadelfia. Qui Robert Cornelius, trent'anni, lavora nell'azienda di lampade di famiglia. Un giorno, in cortile, toglie il tappo all'obiettivo e corre davanti. Poi resta immobile, fino a un quarto d'ora, senza muovere un muscolo. Il risultato? Capelli spettinati, braccia conserte, sguardo un po' di lato. E sul retro scrive: la prima immagine di luce mai scattata. Minuti di immobilità, per il primo selfie della storia. Seguimi per una curiosità al giorno.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. purple carrots
-2. yellow carrots harvest
-3. old trade caravan
-4. farmer field harvest
-5. rain on green field
-6. old royal portrait
-7. fresh orange carrots
-8. carrots chopping kitchen
+1. antique wooden camera
+2. antique wooden camera
+3. old sailing ship ocean
+4. antique oil lamp flame
+5. antique camera lens
+6. old clock ticking
+7. old photographs
+8. old handwritten letter
+9. vintage photographs
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Niente data precisa per l'arrivo dell'arancione: le fonti non concordano
-- La leggenda reale raccontata come leggenda, senza smentite a metà
+- Durata della posa presa dalla Library of Congress (10-15 minuti) invece di 'oltre un minuto'
 
 </details>
 
@@ -154,8 +154,8 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo _( mito da sfatare )_
-2. Il primo selfie della storia è del 1839: Robert Cornelius si fotografò da solo restando fermo oltre un minuto _( fatto singolo )_
+1. Il primo selfie della storia è del 1839: Robert Cornelius si fotografò da solo restando fermo oltre un minuto _( fatto singolo )_
+2. Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo _( mito da sfatare )_
 3. Per gli Egizi il cuore del defunto veniva pesato contro la piuma della verità: se era più pesante, veniva divorato _( fatto singolo )_
 4. Napoleone fu attaccato da centinaia di conigli durante una battuta di caccia e dovette ritirarsi _( aneddoto )_
 5. Il primo 'bug' informatico era un vero insetto: nel 1947 a Harvard trovarono una falena nel computer _( fatto singolo )_
