@@ -9,7 +9,7 @@ import traceback
 from datetime import datetime
 
 from .config import DATA, OUTPUT, load_config
-from . import captions, footage, llm, render, runlog, script, topics, tts
+from . import captions, llm, render, runlog, script, topics, tts
 
 
 def slug(s: str) -> str:
@@ -107,10 +107,9 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
         with run.step("sottotitoli"):
             words = tts.word_timestamps(cfg, voice, timed)
             ass = captions.build_ass(cfg, words, out)
-        animato = cfg["montaggio"].get("stile", "animato") == "animato"
         problemi_visual = []
         video = None
-        if animato and cfg["montaggio"].get("motore") == "remotion":
+        if cfg["montaggio"].get("motore") == "remotion":
             from . import remotion_render
             if remotion_render.available():
                 try:
@@ -126,36 +125,32 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
                 print("Remotion non installato: uso il montaggio Python")
         if video is None:
             with run.step("clip"):
-                if animato:
-                    from . import animate
-                    cfg["montaggio"]["zoom_finale"] = 1.04  # spinta leggera e continua: niente fermi immagine
-                    segs, crediti, problemi_visual = animate.build_segments(timed, out)
-                    run.set(tema=animate.CURRENT_THEME)
-                    if crediti:
-                        sc["credits"] = crediti
-                else:
-                    segs = footage.download_for_scenes(timed, out, cfg.get("clip", {}).get("fonte", "pixabay"), cfg)
+                from . import animate
+                cfg["montaggio"]["zoom_finale"] = 1.04  # spinta leggera e continua: niente fermi immagine
+                segs, crediti, problemi_visual = animate.build_segments(timed, out)
+                run.set(tema=animate.CURRENT_THEME)
+                if crediti:
+                    sc["credits"] = crediti
             with run.step("montaggio"):
                 fx = None
-                if animato:
-                    try:
-                        from . import sfx
-                        fx = sfx.build(segs, timed[-1]["end"] + 0.6, out)
-                    except Exception as e:
-                        print(f"Effetti sonori non creati: {e}")
+                try:
+                    from . import sfx
+                    fx = sfx.build(segs, timed[-1]["end"] + 0.6, out)
+                except Exception as e:
+                    print(f"Effetti sonori non creati: {e}")
                 video = render.render(cfg, segs, voice, ass, out, fx)
-        run.set(numero_clip=len(segs), tipi_visual=[s["testo"].split("]")[0][1:] for s in segs if animato])
+        run.set(numero_clip=len(segs), tipi_visual=[s["testo"].split("]")[0][1:] for s in segs])
         print(f"Video pronto: {video}")
         try:
             from . import preview
-            prev = preview.build(video, segs if animato else timed, out.name)
+            prev = preview.build(video, segs, out.name)
             run.set(anteprima=str(prev.relative_to(prev.parents[2])))
         except Exception as e:  # l'anteprima non deve mai bloccare la pubblicazione
             print(f"Anteprima non creata: {e}")
         with run.step("controllo qualità"):
             try:
                 from . import quality
-                qc = quality.check(cfg, video, timed, sc, segs if animato else None, problemi_visual)
+                qc = quality.check(cfg, video, timed, sc, segs, problemi_visual)
                 run.set(qualita=qc)
                 print(f"Qualità: {qc['voto_qualita']}/100 · problemi: {qc['problemi']}")
             except Exception as e:

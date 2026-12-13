@@ -1,54 +1,41 @@
 # Clipping
 
-Canale YouTube Shorts "faceless" completamente automatico.
+Canale YouTube Shorts "faceless" automatico: curiosità di storia raccontate in stile "story time",
+con animazioni fatte apposta e immagini d'epoca. 5 video al giorno (09:00, 12:30, 15:30, 18:30, 21:00).
 
-Ogni giorno GitHub Actions:
-1. prende un argomento dalla coda (`data/argomenti.json`), e se la coda è corta ne fa generare altri a Claude evitando quelli già usati (`data/storico.json`);
-2. scrive il copione con Claude (aggancio iniziale, scene, titolo, descrizione, tag);
-3. controlla i fatti con una seconda passata di Claude con ricerca web e corregge o scarta;
-4. genera la voce (Kokoro gratis, oppure ElevenLabs) e i tempi di ogni parola;
-5. scarica clip gratuite da Pixabay (o Pexels), monta in 9:16 con ffmpeg, aggiunge sottotitoli animati e musica;
-6. carica su YouTube con orario di pubblicazione programmato;
-7. salva storico e coda nel repo.
+## Come funziona
 
-Ogni lunedì un secondo workflow legge le statistiche di YouTube Analytics e riscrive `data/regole.md`, le regole di stile usate per i copioni successivi. Il report finisce in `data/report/`.
+1. **Di notte (04:41), Claude in abbonamento** (0 crediti API) segue `docs/claude-qui.md`: guarda le anteprime
+   dei video del giorno, impara (`data/regole.md`), confronta con reel simili (`data/riferimenti/`,
+   `data/miglioramenti.md`), scrive i copioni in `data/copioni_pronti/` sul modello `docs/copione_modello.json`,
+   crea le animazioni che servono (`video/src/Scenes.tsx`, catalogo in `docs/animazioni.md`), aggiunge idee
+   (`data/argomenti.json`) e fa partire il workflow.
+2. **GitHub Actions ("Video giornaliero")** per ogni orario libero: prende un copione pronto, genera la voce
+   (Edge, 3 voci a rotazione), i tempi delle parole (Whisper), cerca le immagini d'epoca su Wikimedia Commons,
+   monta con Remotion (`video/`), crea la copertina, carica su YouTube già programmato.
+3. Se YouTube rifiuta (limite di caricamenti) il video resta da parte (release `da-caricare`) e parte al primo
+   orario libero. Tutti i video montati si possono guardare nella release `anteprime`.
+
+Riserve: se manca un copione pronto lo scrive l'API di Claude (~1 $, tetto mensile in `config.yaml`);
+se Remotion non funziona, monta il vecchio motore Python (`clipping/animate.py` + `render.py`).
 
 ## Comandi principali
 
 | Cosa | Dove |
 |---|---|
 | **Fermare tutto** | `config.yaml` → `attivo: false` |
-| Generare senza caricare | `config.yaml` → `solo_test: true`, oppure Actions → "Video giornaliero" → Run workflow → spunta "Solo test" |
-| Nicchia, tono, durata, voce, orari, video al giorno | `config.yaml` |
-| Aggiungere argomenti a mano | `data/argomenti.json` |
+| Orari, video al giorno, voci, budget | `config.yaml` |
+| Provare un copione senza caricare | Actions → "Video giornaliero" → Run workflow → "no_upload" + "copione" |
+| Stato, spesa, ultimi video | `DASHBOARD.md` |
 | Regole di stile | `data/regole.md` |
-| Musica | file mp3 in `music/` |
-| Video generati | Actions → esecuzione → Artifacts (7 giorni) |
+| Musiche | `music/` (workflow "Aggiungi musiche") |
+| Ricollegare YouTube | workflow "Collega YouTube" |
 
-## Secrets da impostare (Settings → Secrets and variables → Actions)
+## Cartelle
 
-| Nome | Da dove |
-|---|---|
-| `ANTHROPIC_API_KEY` | console.anthropic.com → API Keys |
-| `PIXABAY_API_KEY` | pixabay.com/api/docs (dopo l'accesso) |
-| `PEXELS_API_KEY` | opzionale, se `clip.fonte: pexels` |
-| `ELEVENLABS_API_KEY` | solo se `voce.motore: elevenlabs` |
-| `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` | `python scripts/ottieni_refresh_token.py` (vedi sotto) |
+- `clipping/` pipeline Python · `video/` animazioni Remotion (React) · `scripts/` strumenti (validatore copioni, musiche)
+- `data/` coda argomenti, storico, copioni pronti, regole, statistiche, anteprime · `docs/` istruzioni per la sessione notturna
 
-## Autorizzazione YouTube (una volta)
+## Secrets (Settings → Secrets and variables → Actions)
 
-1. Google Cloud Console → nuovo progetto → abilita **YouTube Data API v3** e **YouTube Analytics API**.
-2. Schermata consenso OAuth: tipo "Esterno", aggiungi la tua email come utente di test, poi **Pubblica l'app** (in modalità "Test" il token scade dopo 7 giorni).
-3. Credenziali → Crea ID client OAuth → tipo **App desktop** → scarica il JSON come `scripts/client_secret.json`.
-4. Sul tuo computer: `pip install google-auth-oauthlib` e `python scripts/ottieni_refresh_token.py`, accedi con l'account del canale, copia i tre valori nei Secrets.
-
-**Importante:** i progetti API non verificati caricano i video solo come *privati*. Per la pubblicazione automatica pubblica serve l'audit gratuito di Google: modulo https://support.google.com/youtube/contact/yt_api_form . Finché non è approvato, i video arrivano privati e vanno resi pubblici a mano da YouTube Studio.
-
-## Test in locale
-
-```bash
-sudo apt install ffmpeg espeak-ng
-pip install -r requirements.txt
-export ANTHROPIC_API_KEY=... PIXABAY_API_KEY=...
-python -m clipping.main --no-upload --n 1
-```
+`ANTHROPIC_API_KEY` (solo riserva), `PIXABAY_API_KEY`, `YT_CLIENT_ID`, `YT_CLIENT_SECRET`.

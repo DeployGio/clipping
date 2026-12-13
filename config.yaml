@@ -46,7 +46,7 @@ copione:
   max_tentativi: 2
 
 voce:
-  motore: "edge"               # edge (gratis, naturale) | kokoro (gratis, robotica) | elevenlabs (a pagamento)
+  motore: "edge"               # voci neurali Edge, gratis
   edge_voce: "it-IT-DiegoNeural"   # altre: it-IT-GiuseppeMultilingualNeural, it-IT-IsabellaNeural, it-IT-ElsaNeural
   edge_velocita: "+5%"
   edge_tono: "+0Hz"
@@ -54,17 +54,11 @@ voce:
     - {voce: "it-IT-DiegoNeural", velocita: "+5%", tono: "+0Hz"}
     - {voce: "it-IT-ElsaNeural", velocita: "+0%", tono: "-2Hz"}
     - {voce: "it-IT-IsabellaNeural", velocita: "+0%", tono: "-2Hz"}
-  kokoro_voce: "if_sara"       # it: if_sara, im_nicola | en: af_heart, am_michael
-  kokoro_velocita: 1.1
-  elevenlabs_voice_id: "21m00Tcm4TlvDq8ikWAM"
-  elevenlabs_modello: "eleven_multilingual_v2"
 
 clip:
-  fonte: "pixabay"             # pixabay (chiave PIXABAY_API_KEY) oppure pexels (PEXELS_API_KEY)
-  scelta: "clip"               # clip = modello gratuito CLIP (0 $) · claude = Claude guarda le anteprime (costa)
+  fonte: "pixabay"             # clip d'atmosfera (chiave PIXABAY_API_KEY), scelte dal modello gratuito CLIP
 
 montaggio:
-  stile: "animato"             # animato = mappe, titoli, immagini d'epoca (gratis) · stock = clip Pixabay
   motore: "remotion"           # remotion = animazioni React fluide (gratis, video/) · python = vecchio montaggio ffmpeg
   larghezza: 1080
   altezza: 1920

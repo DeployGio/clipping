@@ -58,7 +58,7 @@ def build() -> str:
           f"| Modalità | {'🧪 solo test (non carica)' if cfg.get('solo_test') else '🚀 pubblicazione automatica'} |",
           f"| Nicchia | {cfg['canale']['nicchia']} |",
           f"| Video al giorno | {cfg['video']['video_al_giorno']} — orari: {', '.join(cfg['video']['orari_pubblicazione'][:cfg['video']['video_al_giorno']])} |",
-          f"| Voce | {voce} ({cfg['voce']['kokoro_voce'] if voce == 'kokoro' else cfg['voce']['elevenlabs_voice_id']}) |",
+          f"| Voce | Edge, a rotazione: {', '.join(r['voce'].replace('it-IT-', '').replace('Neural', '') for r in cfg['voce'].get('rotazione', [])) or cfg['voce'].get('edge_voce', '')} |",
           f"| Argomenti in coda | {len(queue)} |", ""]
 
     # ------------------------------------------------------------ connessioni
@@ -66,7 +66,7 @@ def build() -> str:
           "| Servizio | A cosa serve | Stato |", "|---|---|---|",
           f"| Claude (Anthropic) | copioni, controllo fatti, analisi | {_ok(has('ANTHROPIC_API_KEY'))} |",
           f"| {fonte.capitalize()} | clip video gratuite | {_ok(has(fonte.upper() + '_API_KEY'))} |",
-          f"| Voce {voce} | narrazione | {_ok(voce == 'kokoro' or has('ELEVENLABS_API_KEY'))} |",
+          "| Voce Edge | narrazione (gratis) | ✅ |",
           f"| YouTube | upload + statistiche | {_ok(yt and has('YT_CLIENT_SECRET'))} |",
           "| GitHub Actions | esecuzione giornaliera e settimanale | ✅ |", ""]
 

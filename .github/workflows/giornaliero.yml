@@ -57,7 +57,7 @@ jobs:
 
       - name: Dipendenze di sistema
         if: steps.switch.outputs.on == 'true'
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
 
       - name: Dipendenze Python
         if: steps.switch.outputs.on == 'true'
@@ -76,7 +76,7 @@ jobs:
         working-directory: video
         run: npm ci --no-audit --no-fund && npx remotion browser ensure
 
-      - name: Cache modelli (Kokoro, Whisper)
+      - name: Cache modelli (Whisper, CLIP)
         if: steps.switch.outputs.on == 'true'
         uses: actions/cache@v4
         with:
@@ -88,8 +88,6 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
-          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
@@ -109,8 +107,6 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
-          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python -m clipping.dashboard

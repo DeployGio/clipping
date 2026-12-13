@@ -1,4 +1,4 @@
-"""Voce (Kokoro gratis o ElevenLabs) + tempi delle parole per i sottotitoli."""
+"""Voce (Edge neurale, gratis, a rotazione) + tempi delle parole per i sottotitoli."""
 from __future__ import annotations
 
 import re
@@ -6,28 +6,11 @@ from difflib import SequenceMatcher
 from pathlib import Path
 
 import numpy as np
-import requests
 import soundfile as sf
 
-from .config import env
 
 SR = 24000
 PAUSE = 0.18  # secondi di silenzio tra le scene
-
-_kokoro = None
-
-
-def _kokoro_scene(cfg: dict, text: str) -> np.ndarray:
-    global _kokoro
-    from kokoro import KPipeline
-    lang = cfg["canale"]["lingua"]
-    if _kokoro is None:
-        _kokoro = KPipeline(lang_code={"it": "i", "en": "a"}.get(lang, "a"))
-    v = cfg["voce"]
-    parts = [np.asarray(audio, dtype=np.float32)
-             for _, _, audio in _kokoro(text, voice=v["kokoro_voce"], speed=v["kokoro_velocita"])]
-    return np.concatenate(parts) if parts else np.zeros(0, dtype=np.float32)
-
 
 def _decode_mp3(data: bytes) -> np.ndarray:
     import subprocess
@@ -61,27 +44,13 @@ def pick_voice(cfg: dict) -> str:
 
 
 def _edge_scene(cfg: dict, text: str) -> np.ndarray:
-    """Voci neurali Microsoft (gratis): molto più naturali di Kokoro in italiano."""
+    """Voci neurali Microsoft (gratis): naturali in italiano."""
     import edge_tts
     v = cfg["voce"]
     com = edge_tts.Communicate(text, v.get("edge_voce", "it-IT-DiegoNeural"),
                                rate=v.get("edge_velocita", "+5%"), pitch=v.get("edge_tono", "+0Hz"))
     audio = b"".join(c["data"] for c in com.stream_sync() if c["type"] == "audio")
     return _decode_mp3(audio)
-
-
-def _elevenlabs_scene(cfg: dict, text: str, previous: str, following: str) -> np.ndarray:
-    v = cfg["voce"]
-    r = requests.post(
-        f"https://api.elevenlabs.io/v1/text-to-speech/{v['elevenlabs_voice_id']}",
-        params={"output_format": "pcm_24000"},
-        headers={"xi-api-key": env("ELEVENLABS_API_KEY")},
-        json={"text": text, "model_id": v["elevenlabs_modello"],
-              "previous_text": previous, "next_text": following},
-        timeout=120,
-    )
-    r.raise_for_status()
-    return np.frombuffer(r.content, dtype=np.int16).astype(np.float32) / 32768.0
 
 
 def _heard_words(cfg: dict, audio: Path) -> list[dict]:
@@ -126,22 +95,15 @@ def _synthesize_continuous(cfg: dict, scenes: list[dict], out: Path) -> tuple[Pa
 
 def synthesize(cfg: dict, scenes: list[dict], out: Path) -> tuple[Path, list[dict]]:
     """Crea voce.wav e restituisce le scene con start/end in secondi."""
-    if cfg["voce"]["motore"] == "edge" and cfg["voce"].get("continua", True):
+    if cfg["voce"].get("continua", True):
         try:
             return _synthesize_continuous(cfg, scenes, out)
         except Exception as e:
             print(f"Voce continua non riuscita ({e}): uso la voce frase per frase")
     chunks, timed, t = [], [], 0.0
     silence = np.zeros(int(PAUSE * SR), dtype=np.float32)
-    texts = [s["testo"] for s in scenes]
     for i, scene in enumerate(scenes):
-        engine = cfg["voce"]["motore"]
-        if engine == "elevenlabs":
-            audio = _elevenlabs_scene(cfg, scene["testo"], " ".join(texts[:i]), " ".join(texts[i + 1:]))
-        elif engine == "edge":
-            audio = _edge_scene(cfg, scene["testo"])
-        else:
-            audio = _kokoro_scene(cfg, scene["testo"])
+        audio = _edge_scene(cfg, scene["testo"])
         dur = len(audio) / SR
         timed.append({**scene, "start": t, "end": t + dur})
         chunks += [audio, silence]
