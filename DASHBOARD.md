@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 13/12/2026 12:24_
+_Aggiornata: 13/12/2026 13:52_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 13/12/2026 12:24_
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
 | Video al giorno | 3 — orari: 12:30, 18:30, 21:00 |
 | Voce | edge (21m00Tcm4TlvDq8ikWAM) |
-| Argomenti in coda | 27 |
+| Argomenti in coda | 26 |
 
 ## Connessioni
 
@@ -30,9 +30,9 @@ _Aggiornata: 13/12/2026 12:24_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.90 $ |
-| Previsione a fine mese | 59.12 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~100 |
+| Costo medio per video | 0.82 $ |
+| Previsione a fine mese | 54.69 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~110 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -41,9 +41,9 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 6 |
-| Esecuzioni totali | 10 (errori: 0, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 11 (errori: 1, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 8.3 min |
-| Costo Claude stimato | 9.04 $ totali — 0.90 $ a video |
+| Costo Claude stimato | 9.04 $ totali — 0.82 $ a video |
 
 **Tempo medio per fase (secondi)**
 
@@ -55,6 +55,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 13/12 12:30 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 12:14 | Einstein presidente di Israele? Disse no | storia di una scoperta | 49.9 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/4Hvl-i8dFVg) |
 | 13/12 02:59 | La Torre Eiffel aveva una data di scadenza | fatto singolo | 53.2 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/y7diY4xOWsA) |
 | 13/12 02:20 | La guerra più breve della storia: 38 minuti | fatto singolo | 52.7 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/8KeFodzve2k) |
@@ -68,48 +69,51 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 ## Dettaglio dell'ultimo video
 
-**Einstein presidente di Israele? Disse no**
+**Le carote erano viola: chi le ha fatte arancioni?**
 
-- Argomento: Nel 1952 Einstein rifiutò la presidenza di Israele
-- Voce: edge · Clip: pixabay (18 clip)
-- Tempi: copione 0.0s, voce 19.8s, sottotitoli 11.9s, remotion 533.6s, controllo qualità 5.9s, upload 2.6s
+- Argomento: Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo
+- Voce: edge · Clip: pixabay (16 clip)
+- Tempi: copione 0.0s, voce 24.6s, sottotitoli 19.0s, remotion 2663.7s, controllo qualità 8.9s, upload 0.4s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
-### 🩺 Controllo qualità automatico: **91/100**
+### 🩺 Controllo qualità automatico: **87/100**
 
-- Coerenza immagini: 94/100 (per scena: )
-- Voto copione: 8/10 · Durata 49.9s · 2.08 parole/s · Volume -15.9 LUFS
+- Coerenza immagini: 81/100 (per scena: )
+- Voto copione: 8/10 · Durata 47.9s · 2.19 parole/s · Volume -15.6 LUFS
 
-- ⚠️ Immagine d'epoca non trovata per 'Chaim Weizmann photograph' (usata una scritta)
+- ⚠️ Immagine d'epoca non trovata per 'Tacuinum sanitatis carrots' (usata una scritta)
+- ⚠️ Immagine d'epoca non trovata per 'Pieter Aertsen market woman vegetables' (usata una scritta)
+- ⚠️ Immagine d'epoca non trovata per 'William the Silent portrait' (usata una scritta)
 
-![Anteprima scene](data/anteprime/20261213-1114-nel-1952-einstein-rifiut-la-presidenza-di-israele.jpg)
+![Anteprima scene](data/anteprime/20261213-1130-le-carote-non-erano-arancioni-le-selezionarono-i-c.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Nel 1952 offrono ad Einstein un lavoro incredibile: presidente di Israele. Novembre: muore Chaim Weizmann, il primo presidente del nuovo Stato. Il premier Ben Gurion cerca il nome più famoso del mondo ebraico. Il nome è Einstein, che vive in America, a Princeton. L'ambasciatore Abba Eban gli scrive da Washington una lettera ufficiale. Einstein ha 73 anni. E il giorno dopo risponde: no, grazie. Scrive: ho studiato la natura tutta la vita, non so trattare con le persone. Ben Gurion, in privato, confessa: se diceva sì, erano guai. Così Einstein disse no al potere, per restare uno scienziato. Seguimi per una curiosità al giorno.
+Le carote, per migliaia di anni, non erano arancioni. Erano viola. Le prime carote coltivate nascono in Asia centrale, nell'attuale Afghanistan: viola e gialle. Con i mercanti arrivano in Europa: in Spagna, nel Trecento, compaiono le prime arancioni. Ma sono gli olandesi, tra Cinquecento e Seicento, a sceglierle e piantarle in massa. Lì il clima umido le fa grosse e dolci, e i mercanti le esportano ovunque. La leggenda dice: arancioni in onore di Guglielmo d'Orange, l'eroe della patria. Ma nessun documento lo prova: le sceglievano solo perché crescevano meglio. Ecco perché oggi le carote non sono più viola. Seguimi per una curiosità al giorno.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. old black and white portrait
-2. old portrait photograph
-3. old black and white portrait
-4. old university campus
-5. old handwritten letter
-6. old man writing letter
-7. chalk blackboard equations
-8. old city stone walls
-9. starry night sky
+1. purple carrots
+2. yellow carrots harvest
+3. old trade caravan
+4. farmer field harvest
+5. rain on green field
+6. old royal portrait
+7. fresh orange carrots
+8. carrots chopping kitchen
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Tolte le date del 17 e 18 novembre: massimo 2 date
-- Aggancio con la domanda diretta sul lavoro offerto
+- Niente data precisa per l'arrivo dell'arancione: le fonti non concordano
+- La leggenda reale raccontata come leggenda, senza smentite a metà
 
 </details>
+
+> ⚠️ Errore: `ResumableUploadError: <HttpError 400 when requesting None returned "The user has exceeded the number of videos they may upload.". Details: "[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]">`
 
 ## 🧠 Cosa pensa Claude
 
@@ -147,16 +151,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. Le carote non erano arancioni: le selezionarono i coltivatori olandesi nel XVII secolo _( mito da sfatare )_
-2. Il primo selfie della storia è del 1839: Robert Cornelius si fotografò da solo restando fermo oltre un minuto _( fatto singolo )_
-3. Per gli Egizi il cuore del defunto veniva pesato contro la piuma della verità: se era più pesante, veniva divorato _( fatto singolo )_
-4. Napoleone fu attaccato da centinaia di conigli durante una battuta di caccia e dovette ritirarsi _( aneddoto )_
-5. Il primo 'bug' informatico era un vero insetto: nel 1947 a Harvard trovarono una falena nel computer _( fatto singolo )_
-6. I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa _( mito da sfatare )_
-7. La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione _( fatto singolo )_
-8. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
-9. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
-10. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
+1. Il primo selfie della storia è del 1839: Robert Cornelius si fotografò da solo restando fermo oltre un minuto _( fatto singolo )_
+2. Per gli Egizi il cuore del defunto veniva pesato contro la piuma della verità: se era più pesante, veniva divorato _( fatto singolo )_
+3. Napoleone fu attaccato da centinaia di conigli durante una battuta di caccia e dovette ritirarsi _( aneddoto )_
+4. Il primo 'bug' informatico era un vero insetto: nel 1947 a Harvard trovarono una falena nel computer _( fatto singolo )_
+5. I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa _( mito da sfatare )_
+6. La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione _( fatto singolo )_
+7. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
+8. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
+9. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
+10. Nell'antica Roma l'urina si comprava e si tassava _( fatto singolo )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
