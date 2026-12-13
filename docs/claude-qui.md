@@ -96,6 +96,19 @@ Per ognuna:
 4. usala in almeno uno dei copioni pronti, dove la frase la giustifica.
 Puoi anche migliorare un'animazione esistente invece di crearne una (se le anteprime mostrano un difetto).
 
+### 3c. Qualità prima della quantità (Gio 13/12: "passa più tempo a perfezionare")
+Meglio 1 video curatissimo che 3 approssimativi. Per ogni copione e ogni animazione:
+- **Animazioni dettagliate:** almeno 3 livelli che si muovono (sfondo con texture o luce, soggetto principale,
+  dettagli: particelle, ombre, etichette, freccia o cerchio che indica il punto di cui parla la voce). Movimenti con
+  `spring`, entrate scaglionate, niente forme piatte e vuote. Il soggetto si riconosce al primo sguardo, senza leggere.
+- **Prova sempre a fotogrammi:** per ogni animazione nuova o usata in un copione, render di 3 still (inizio, metà,
+  fine: `--frame=5`, `--frame=45`, `--frame=85`) con i props di quel copione; guardali con Read e correggi finché sono
+  belli e coerenti con la frase. Al massimo 3 giri di correzioni per animazione.
+- **Revisione finale del copione:** rileggi tutte le coppie frase-visual come se fossi lo spettatore; ogni visual
+  deve mostrare il soggetto esatto della frase (persona, oggetto, luogo, numero detto dalla voce).
+- **Se il tempo non basta:** finisci bene i copioni dei prossimi orari e lascia gli altri alla notte dopo (la
+  pipeline usa l'API solo se la scorta è vuota). Non consegnare mai un copione con avvisi di coerenza non risolti.
+
 ### 4. Idee nuove
 Se in `data/argomenti.json` restano meno di 15 argomenti, aggiungine fino ad averne 25:
 fatti specifici, sorprendenti e verificabili, epoche e luoghi vari, formati alternati
