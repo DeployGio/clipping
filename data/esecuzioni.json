@@ -1682,5 +1682,102 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-13T16:53:49.727426+00:00",
+  "argomento": "Napoleone fu attaccato da centinaia di conigli durante una battuta di caccia e dovette ritirarsi",
+  "formato": "aneddoto",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 17.6,
+   "sottotitoli": 13.1,
+   "remotion": 585.5,
+   "controllo qualità": 6.7
+  },
+  "esito": "generato (non caricato)",
+  "fonte_copione": "claude_qui",
+  "titolo": "Napoleone sconfitto dai conigli",
+  "descrizione": "Luglio 1807: per festeggiare la pace, Berthier organizza una caccia al coniglio. Ma i conigli sono d'allevamento e affamati, e assaltano Napoleone. #storia #napoleone #shorts",
+  "tag": [
+   "Napoleone",
+   "conigli",
+   "Berthier",
+   "Tilsit",
+   "1807",
+   "Thiébault",
+   "caccia",
+   "curiosità storiche",
+   "storia",
+   "aneddoti storici"
+  ],
+  "testo": "Napoleone ha battuto mezza Europa. Ma un giorno ha perso contro dei conigli. Luglio 1807, a Tilsit: ha appena fatto la pace con lo zar. Per festeggiare, il maresciallo Berthier organizza una caccia al coniglio. Ma compra conigli d'allevamento dai contadini. Centinaia, forse tremila. E quel giorno nessuno li ha nutriti. Aprono le gabbie... e i conigli corrono tutti verso Napoleone. Lo scambiano per chi porta da mangiare, e gli saltano addosso. L'imperatore fugge in carrozza. Alcuni conigli saltano dentro con lui. Lo racconta il generale Thiébault nelle sue memorie. Mezza Europa... ma non i conigli. Seguimi per una curiosità al giorno.",
+  "ricerche_clip": [
+   "rabbits running grass",
+   "old river raft",
+   "hunting horn",
+   "domestic rabbits farm",
+   "rabbits in cage",
+   "rabbits running",
+   "rabbit eating",
+   "horse drawn carriage",
+   "old book pages",
+   "rabbit grass"
+  ],
+  "correzioni_fatti": [
+   "Citata la fonte (memorie di Thiébault): è un aneddoto, non un fatto documentato altrove",
+   "Numero dei conigli detto come incerto ('centinaia, forse tremila') e contatore uguale al numero detto",
+   "Tilsit nominato dalla voce, così la mappa ha senso",
+   "Accorciato da 123 a 104 parole"
+  ],
+  "durata_video_s": 50.9,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 20,
+  "tipi_visual": [
+   "dipinto",
+   "video",
+   "mappa_immagine",
+   "corona",
+   "dipinto",
+   "titolo",
+   "video",
+   "contatore",
+   "video",
+   "dipinto",
+   "video",
+   "dipinto",
+   "video",
+   "video",
+   "dipinto",
+   "video",
+   "dipinto",
+   "pergamena",
+   "mappa",
+   "confronto"
+  ],
+  "anteprima": "data/anteprime/20261213-1653-napoleone-fu-attaccato-da-centinaia-di-conigli-dur.jpg",
+  "qualita": {
+   "problemi": [],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 9,
+   "volume_lufs": -15.7,
+   "durata_s": 50.9,
+   "parole_al_secondo": 2.0,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "video_id": null,
+  "pubblicazione": null,
+  "durata_totale_s": 632.6,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]

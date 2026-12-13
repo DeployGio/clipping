@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 13/12/2026 17:32_
+_Aggiornata: 13/12/2026 18:04_
 
 ## Stato
 
@@ -30,9 +30,9 @@ _Aggiornata: 13/12/2026 17:32_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.48 $ |
-| Previsione a fine mese | 36.01 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~191 |
+| Costo medio per video | 0.45 $ |
+| Previsione a fine mese | 34.72 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~201 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -41,20 +41,21 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 6 |
-| Esecuzioni totali | 19 (errori: 5, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 8.3 min |
-| Costo Claude stimato | 9.04 $ totali — 0.48 $ a video |
+| Esecuzioni totali | 20 (errori: 5, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 8.5 min |
+| Costo Claude stimato | 9.04 $ totali — 0.45 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 177 | 14 | 17 | 69 | 135 | 2 |
+| 163 | 14 | 17 | 69 | 135 | 2 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 13/12 17:53 | Napoleone sconfitto dai conigli | aneddoto | 50.9 s | generato (non caricato) | — | — |
 | 13/12 17:25 | Il tuo cuore pesato contro una piuma | fatto singolo | 47.5 s | da caricare | — | — |
 | 13/12 17:17 | Il primo selfie della storia è del 1839 | fatto singolo | 52.7 s | da caricare | — | — |
 | 13/12 17:09 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | da caricare | — | — |
@@ -77,52 +78,51 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 ## Dettaglio dell'ultimo video
 
-**Il tuo cuore pesato contro una piuma**
+**Napoleone sconfitto dai conigli**
 
-- Argomento: Per gli Egizi il cuore del defunto veniva pesato contro la piuma della verità: se era più pesante, veniva divorato
-- Voce: edge · Clip: pixabay (18 clip)
-- Tempi: copione 0.0s, voce 14.8s, sottotitoli 9.7s, remotion 389.6s, controllo qualità 5.1s
+- Argomento: Napoleone fu attaccato da centinaia di conigli durante una battuta di caccia e dovette ritirarsi
+- Voce: edge · Clip: pixabay (20 clip)
+- Tempi: copione 0.0s, voce 17.6s, sottotitoli 13.1s, remotion 585.5s, controllo qualità 6.7s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 47.5s · 2.19 parole/s · Volume -15.5 LUFS
+- Voto copione: 8/10 · Durata 50.9s · 2.0 parole/s · Volume -15.7 LUFS
 
 - ✅ Nessun problema trovato
 
-![Anteprima scene](data/anteprime/20261213-1625-per-gli-egizi-il-cuore-del-defunto-veniva-pesato-c.jpg)
+![Anteprima scene](data/anteprime/20261213-1653-napoleone-fu-attaccato-da-centinaia-di-conigli-dur.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Nell'antico Egitto, dopo la morte, il tuo cuore veniva pesato contro una piuma. Tebe, più di tremila anni fa. Per gli Egizi, il cuore custodiva i ricordi. Restava perfino nella mummia. Anubi, il dio sciacallo, porta il defunto a una bilancia. Su un piatto il cuore, sull'altro la piuma della verità. Se il cuore pesa di più, arriva Ammit: coccodrillo, leone e ippopotamo insieme. Divora il cuore, e sparisci per sempre. Ma gli Egizi barano: sul cuore mettono uno scarabeo con scritto: cuore, non testimoniare contro di me! Un cuore contro una piuma... e uno scarabeo per barare. Seguimi per una curiosità al giorno.
+Napoleone ha battuto mezza Europa. Ma un giorno ha perso contro dei conigli. Luglio 1807, a Tilsit: ha appena fatto la pace con lo zar. Per festeggiare, il maresciallo Berthier organizza una caccia al coniglio. Ma compra conigli d'allevamento dai contadini. Centinaia, forse tremila. E quel giorno nessuno li ha nutriti. Aprono le gabbie... e i conigli corrono tutti verso Napoleone. Lo scambiano per chi porta da mangiare, e gli saltano addosso. L'imperatore fugge in carrozza. Alcuni conigli saltano dentro con lui. Lo racconta il generale Thiébault nelle sue memorie. Mezza Europa... ma non i conigli. Seguimi per una curiosità al giorno.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. egyptian hieroglyphs papyrus
-2. egyptian temple ruins
-3. egyptian sarcophagus
-4. antique balance scale
-5. white feather
-6. crocodile close up
-7. dark smoke
-8. scarab beetle
-9. scarab beetle
+1. rabbits running grass
+2. old river raft
+3. hunting horn
+4. domestic rabbits farm
+5. rabbits in cage
+6. rabbits running
+7. rabbit eating
+8. horse drawn carriage
+9. old book pages
+10. rabbit grass
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Tolto 'il cervello buttato via' (dettaglio che distraeva dall'unica idea)
-- Svolta con lo scarabeo del cuore invece di finire sul mostro
-- Accorciato da 122 a 103 parole
-- Ogni visual segue la frase: Tebe solo dove la voce dice Tebe, contatore 3000 = 'tremila'
+- Citata la fonte (memorie di Thiébault): è un aneddoto, non un fatto documentato altrove
+- Numero dei conigli detto come incerto ('centinaia, forse tremila') e contatore uguale al numero detto
+- Tilsit nominato dalla voce, così la mappa ha senso
+- Accorciato da 123 a 104 parole
 
 </details>
-
-> ⚠️ Errore: `limite YouTube: video messo da parte`
 
 ## 🧠 Cosa pensa Claude
 
