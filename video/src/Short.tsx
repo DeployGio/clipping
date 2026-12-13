@@ -5,7 +5,7 @@ import {
 } from 'remotion';
 import {Captions, CaptionGroup} from './Captions';
 import {MapScene, RouteScene} from './MapScene';
-import {PhotoScene, VideoScene, TitleScene, CounterScene, TelegramScene} from './Scenes';
+import {PhotoScene, VideoScene, TitleScene, CounterScene, TelegramScene, TimelineScene, CompareScene, ScrollScene} from './Scenes';
 
 export type Theme = {ink: string; gold: string; red: string; sea: string; land: string; landEdge: string; bg: string};
 
@@ -38,11 +38,11 @@ export const XF = 0.4; // secondi di dissolvenza tra un visual e il successivo
 const useFont = () => {
   const [handle] = useState(() => delayRender('font'));
   useEffect(() => {
-    const f = new FontFace('Montserrat', `url(${staticFile('fonts/Montserrat-ExtraBold.ttf')})`, {weight: '800'});
-    f.load().then((loaded) => {
-      (document.fonts as any).add(loaded);
-      continueRender(handle);
-    }).catch(() => continueRender(handle));
+    const fonts = [
+      new FontFace('Montserrat', `url(${staticFile('fonts/Montserrat-ExtraBold.ttf')})`, {weight: '800'}),
+      new FontFace('Caveat', `url(${staticFile('fonts/Caveat.ttf')})`, {weight: '400 700'}),
+    ];
+    Promise.all(fonts.map((f) => f.load().then((l) => (document.fonts as any).add(l)))).then(() => continueRender(handle)).catch(() => continueRender(handle));
   }, [handle]);
 };
 
@@ -66,6 +66,9 @@ const Scene: React.FC<{seg: Segment; theme: Theme; countries: string}> = ({seg, 
     case 'video': return <VideoScene seg={seg} />;
     case 'counter': return <CounterScene seg={seg} theme={theme} />;
     case 'telegram': return <TelegramScene seg={seg} theme={theme} />;
+    case 'timeline': return <TimelineScene seg={seg} theme={theme} />;
+    case 'compare': return <CompareScene seg={seg} theme={theme} />;
+    case 'scroll': return <ScrollScene seg={seg} theme={theme} />;
     default: return <TitleScene seg={seg} theme={theme} />;
   }
 };

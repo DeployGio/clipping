@@ -494,16 +494,15 @@
             "ora_a": ""
           },
           {
-            "tipo": "telegramma",
+            "tipo": "pergamena",
             "righe": [
-              "L'UOMO DI BERTHIER",
-              "CREDEVA CHE I",
-              "CONIGLI FOSSERO",
-              "TUTTI UGUALI"
+              "L'uomo di Berthier",
+              "credeva che i conigli",
+              "fossero tutti uguali..."
             ],
-            "sotto": "MEMORIE DI THIÉBAULT",
+            "sotto": "Memorie di Thiébault",
             "cerca": "",
-            "didascalia": "",
+            "didascalia": "Thiébault",
             "valore": 0,
             "luogo1": {
               "nome": "",
@@ -552,12 +551,12 @@
             "ora_a": ""
           },
           {
-            "tipo": "titolo",
+            "tipo": "confronto",
             "righe": [
-              "NAPOLEONE 0",
-              "CONIGLI 1"
+              "NAPOLEONE",
+              "CONIGLI"
             ],
-            "sotto": "luglio 1807",
+            "sotto": "Chi ha vinto?",
             "cerca": "",
             "didascalia": "",
             "valore": 0,

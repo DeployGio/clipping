@@ -13,7 +13,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 TYPES = {"video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
-         "dipinto", "navi", "fuoco", "bandiera"}
+         "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena"}
 VISUAL_KEYS = ["tipo", "righe", "sotto", "cerca", "didascalia", "valore", "luogo1", "luogo2", "ora_da", "ora_a"]
 SCENE_KEYS = ["testo", "cosa_si_vede", "ricerca_video", "ricerche_alternative", "visuals"]
 TOP_KEYS = ["filo_narrativo", "titolo", "descrizione", "tag", "scene"]
@@ -80,6 +80,10 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
                 warn.append(f"{where}: didascalia lunga ({len(v['didascalia'])} > 30)")
             if t == "titolo" and any(len(r) > 14 for r in v.get("righe", [])):
                 warn.append(f"{where}: riga del titolo oltre 14 caratteri")
+            if t in ("linea_tempo", "confronto") and len([r for r in v.get("righe", []) if r]) < 2:
+                err.append(f"{where}: {t} vuole 2 righe (inizio/fine oppure sinistra/destra)")
+            if t == "pergamena" and not [r for r in v.get("righe", []) if r]:
+                err.append(f"{where}: pergamena senza righe di testo")
             if t == "contatore" and not v.get("valore"):
                 err.append(f"{where}: contatore senza valore")
             if t == "orologio" and not (v.get("ora_da") and v.get("ora_a")):
@@ -93,8 +97,8 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
         warn.append("meno di 3 dipinto")
     if c.get("video", 0) < 2:
         warn.append("meno di 2 video")
-    if c.get("titolo", 0) + c.get("telegramma", 0) > 3:
-        warn.append("più di 3 visual solo testo (titolo/telegramma)")
+    if c.get("titolo", 0) + c.get("telegramma", 0) + c.get("pergamena", 0) > 3:
+        warn.append("più di 3 visual solo testo (titolo/telegramma/pergamena)")
     if len(c) < 5:
         warn.append(f"solo {len(c)} tipi diversi (minimo 5)")
     for a, b in zip(tipi, tipi[1:]):

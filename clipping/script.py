@@ -15,7 +15,7 @@ _PLACE = {"type": "object", "properties": {"nome": {"type": "string"}, "lon": {"
           "required": ["nome", "lon", "lat"], "additionalProperties": False}
 
 VISUAL_TYPES = ["video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
-                "dipinto", "navi", "fuoco", "bandiera"]
+                "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena"]
 
 VISUAL = {
     "type": "object",
@@ -163,6 +163,12 @@ luogo con nome "" e coordinate 0):
 - "telegramma": lettera/messaggio/ordine scritto a macchina: "sotto" = intestazione, "righe" = 3-4 righe brevi
   (max 24 caratteri l'una), parafrasi fedele del messaggio vero.
 - "corona": potere, re, trono, eredità: "righe"[0] = titolo, "sotto" = nome.
+- "linea_tempo": linea del tempo animata da "righe"[0] a "righe"[1] (es. "3000 a.C.", "1600"), "sotto" = di cosa.
+  Perfetta per "per secoli", "duemila anni dopo", salti nel tempo.
+- "confronto": due riquadri che si scontrano con "VS": "righe"[0] contro "righe"[1] (max 10 caratteri l'uno),
+  "sotto" = domanda o titolo. Per prima/dopo, mito/realtà, due rivali.
+- "pergamena": pergamena antica che si srotola con testo scritto a mano e sigillo: "sotto" = intestazione,
+  "righe" = 3-4 righe brevi (max 22 caratteri), "didascalia" = firma. Per lettere, decreti, trattati, diari.
 - "navi": flotta che spara (battaglie navali). "fuoco": edificio in fiamme. "bandiera": bandiera
   che viene abbattuta ("sotto" = titolo).
 IL VIDEO DEVE INTRATTENERE, non sembrare una presentazione di scritte: almeno 2 "mappa_immagine", almeno 3 "dipinto"

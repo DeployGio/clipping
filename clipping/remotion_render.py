@@ -92,6 +92,15 @@ def _visual(raw: dict, scene: dict, run: Path, name: str, dur: float, seed: int,
         righe = [r for r in raw.get("righe", []) if r]
         return {"type": "telegram", "header": (raw.get("sotto") or "MESSAGGIO").upper(),
                 "lines": [r.upper() for r in righe[:5]] or [raw.get("sotto", "")]}, ""
+    if t == "linea_tempo":
+        r = [x for x in raw.get("righe", []) if x] + ["", ""]
+        return {"type": "timeline", "from": r[0], "to": r[1], "title": raw.get("sotto", "")}, ""
+    if t == "confronto":
+        r = [x for x in raw.get("righe", []) if x] + ["", ""]
+        return {"type": "compare", "left": r[0].upper(), "right": r[1].upper(), "title": raw.get("sotto", "")}, ""
+    if t == "pergamena":
+        return {"type": "scroll", "header": raw.get("sotto", ""), "lines": [x for x in raw.get("righe", []) if x][:5],
+                "sign": raw.get("didascalia", ""), "seal": (raw.get("didascalia") or "★")[:1].upper()}, ""
     if t in SIMPLE:
         p = run / f"{name}.mp4"
         res = animate.make(v, p, dur + 0.6, seed)

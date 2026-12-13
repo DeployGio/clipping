@@ -86,3 +86,6 @@ Alla fine scrivi un riassunto di 3-4 righe: copioni scritti, idee aggiunte, lezi
   usale solo per atmosfere senza tempo e preferisci sempre "dipinto"/"mappa_immagine" quando la frase parla di
   una persona, un oggetto o un luogo preciso. Per le query Commons usa opere famose e specifiche
   ("Boulevard du Temple Daguerre 1838", "Pieter Bruegel The Harvesters 1565").
+- Animazioni nuove (13/12): "linea_tempo" (righe = inizio, fine), "confronto" (righe = sinistra, destra, con VS),
+  "pergamena" (sotto = intestazione, righe = testo scritto a mano, didascalia = firma). Usale quando la frase parla
+  di un salto nel tempo, di un prima/dopo o di una lettera/decreto: sono più belle di un "titolo".
