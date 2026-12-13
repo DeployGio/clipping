@@ -7,6 +7,8 @@ on:
     - cron: "17 5 * * *"    # 06:17 Zurigo
     - cron: "43 6 * * *"    # 07:43 Zurigo (riserva)
     - cron: "11 9 * * *"    # 10:11 Zurigo (riserva)
+    - cron: "29 13 * * *"   # 14:29 Zurigo: carica i video rimasti da parte
+    - cron: "37 16 * * *"   # 17:37 Zurigo: idem
   workflow_dispatch:
     inputs:
       no_upload:
