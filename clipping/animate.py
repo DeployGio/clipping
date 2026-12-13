@@ -562,7 +562,7 @@ def counter(path: Path, dur: float, valore: int, etichetta: str, icone: bool = F
         img = bg.copy()
         d = ImageDraw.Draw(img)
         v = int(round(valore * p))
-        _text_center(d, 230, f"{v:,}".replace(",", "."), big, GOLD, stroke=4)
+        _text_center(d, 230, (str(v) if 1000 <= v <= 2100 and v % 100 else f"{v:,}".replace(",", ".")), big, GOLD, stroke=4)
         _text_center(d, 470, etichetta, lab, INK, _ease(f / 15))
         if icone:
             shown = int(cols * rows * p)

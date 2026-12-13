@@ -164,13 +164,16 @@ export const CounterScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme
   const {fps} = useVideoConfig();
   const dur = (seg.end - seg.start) * fps;
   const p = interpolate(frame, [0, dur * 0.7], [0, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
-  const v = Math.round((seg.value ?? 0) * p);
-  const icons = seg.icons ? Math.round(120 * p) : 0;
+  const target = seg.value ?? 0;
+  // un anno (es. 1947) non è una quantità: niente punto delle migliaia, niente omini, conta dagli ultimi 50 anni
+  const isYear = target >= 1000 && target <= 2100 && target % 100 !== 0;
+  const v = isYear ? Math.round(target - 50 * (1 - p)) : Math.round(target * p);
+  const icons = seg.icons && !isYear ? Math.round(120 * p) : 0;
   return (
     <AbsoluteFill>
       <Backdrop theme={theme} />
       <div style={{position: 'absolute', top: 230, width: '100%', textAlign: 'center'}}>
-        <div style={{fontSize: 230, fontWeight: 800, color: theme.gold, textShadow: '0 12px 30px rgba(0,0,0,0.5)'}}>{String(v).replace(/\B(?=(\d{3})+(?!\d))/g, '.')}</div>
+        <div style={{fontSize: 230, fontWeight: 800, color: theme.gold, textShadow: '0 12px 30px rgba(0,0,0,0.5)'}}>{isYear ? String(v) : String(v).replace(/\B(?=(\d{3})+(?!\d))/g, '.')}</div>
         <div style={{fontSize: 76, fontWeight: 800, color: theme.ink, marginTop: -10}}>{seg.label}</div>
       </div>
       {icons > 0 ? (
