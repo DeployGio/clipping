@@ -5,7 +5,7 @@ import {
 } from 'remotion';
 import {Captions, CaptionGroup} from './Captions';
 import {MapScene, RouteScene} from './MapScene';
-import {PhotoScene, VideoScene, TitleScene, CounterScene, TelegramScene, TimelineScene, CompareScene, ScrollScene, PanelScene, DetailScene, ShowcaseScene} from './Scenes';
+import {PhotoScene, VideoScene, TitleScene, CounterScene, TelegramScene, TimelineScene, CompareScene, ScrollScene, PanelScene, DetailScene, ShowcaseScene, MothScene} from './Scenes';
 
 export type Theme = {ink: string; gold: string; red: string; sea: string; land: string; landEdge: string; bg: string};
 
@@ -72,6 +72,7 @@ const Scene: React.FC<{seg: Segment; theme: Theme; countries: string}> = ({seg, 
     case 'panel': return <PanelScene seg={seg} theme={theme} />;
     case 'detail': return <DetailScene seg={seg} theme={theme} />;
     case 'showcase': return <ShowcaseScene seg={seg} theme={theme} />;
+    case 'moth': return <MothScene seg={seg} theme={theme} />;
     default: return <TitleScene seg={seg} theme={theme} />;
   }
 };

@@ -20,3 +20,4 @@ Ogni notte "Claude qui" ne aggiunge di nuove quando i copioni ne hanno bisogno (
 | vetrina | oggetto in teca da museo con faretto e targhetta | cerca, righe[0]=museo, didascalia, sotto | ShowcaseScene |
 | video | clip stock (solo atmosfere senza tempo) | cerca | VideoScene |
 | orologio, corona, navi, fuoco, bandiera | animazioni Python pre-renderizzate | vari | animate.py |
+| falena | falena disegnata che vola intorno a una lampadina accesa, polvere nella luce | righe | MothScene |

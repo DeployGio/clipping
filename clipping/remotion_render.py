@@ -124,6 +124,9 @@ def _visual(raw: dict, scene: dict, run: Path, name: str, dur: float, seed: int,
     if t == "confronto":
         r = [x for x in raw.get("righe", []) if x] + ["", ""]
         return {"type": "compare", "left": r[0].upper(), "right": r[1].upper(), "title": raw.get("sotto", "")}, ""
+    if t == "falena":
+        r = [x for x in raw.get("righe", []) if x]
+        return {"type": "moth", "title": " ".join(r[:2]).upper()}, ""
     if t == "pannello":
         r = [x for x in raw.get("righe", []) if x]
         bug = any(k in (raw.get("didascalia") or "").lower() for k in ("falena", "insetto", "moth", "bug"))

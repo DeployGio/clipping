@@ -15,7 +15,7 @@ _PLACE = {"type": "object", "properties": {"nome": {"type": "string"}, "lon": {"
           "required": ["nome", "lon", "lat"], "additionalProperties": False}
 
 VISUAL_TYPES = ["video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
-                "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina"]
+                "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena"]
 
 VISUAL = {
     "type": "object",
@@ -177,6 +177,7 @@ luogo con nome "" e coordinate 0):
   "luogo1" = {"nome": etichetta, "lon": x in % da sinistra, "lat": y in % dall'alto}. Per "guarda qui", firme, oggetti.
 - "vetrina": oggetto ("cerca" = foto dell'oggetto) in una teca da museo con faretto: "righe"[0] = museo,
   "didascalia" = nome dell'oggetto, "sotto" = data. Per "oggi è conservato al museo...".
+- "falena": una falena disegnata vola intorno a una lampadina accesa: "righe" = scritta breve. Per insetti, luce, notte.
 - "navi": flotta che spara (battaglie navali). "fuoco": edificio in fiamme. "bandiera": bandiera
   che viene abbattuta ("sotto" = titolo).
 IL VIDEO DEVE INTRATTENERE, non sembrare una presentazione di scritte: almeno 2 "mappa_immagine", almeno 3 "dipinto"

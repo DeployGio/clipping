@@ -419,7 +419,7 @@ export const DetailScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme}
   const w = aspect >= 0.6 ? 1000 : 1250 * aspect, h = w / aspect;
   const left = (W - w) / 2, top = 860 - h / 2;
   const px = left + w * (seg.x ?? 50) / 100, py = top + h * (seg.y ?? 50) / 100;
-  const zoom = interpolate(frame, [dur * 0.15, dur * 0.8], [1, 1.35], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)});
+  const zoom = interpolate(frame, [dur * 0.15, dur * 0.8], [aspect > 1.2 ? 1.25 : 1, aspect > 1.2 ? 2.3 : 1.35], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)});
   const ring = spring({frame: frame - 8, fps, config: {damping: 11, stiffness: 120}});
   const arrow = spring({frame: frame - 16, fps, config: {damping: 13}});
   const lab = spring({frame: frame - 22, fps, config: {damping: 14}});
@@ -495,8 +495,42 @@ export const ShowcaseScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, them
         {seg.sub ? <div style={{fontSize: 32, fontWeight: 800, color: '#4A3A20', marginTop: 4}}>{seg.sub}</div> : null}
       </div>
       {seg.museum ? (
-        <div style={{position: 'absolute', top: 140, width: '100%', textAlign: 'center', fontSize: 58, fontWeight: 800, color: theme.gold, letterSpacing: 3, opacity: light,
+        <div style={{position: 'absolute', top: 140, width: '100%', textAlign: 'center', fontSize: 58, fontWeight: 800, color: '#E8C877', letterSpacing: 3, opacity: light,
           textShadow: '0 6px 20px #000'}}>{seg.museum}</div>
+      ) : null}
+    </AbsoluteFill>
+  );
+};
+
+// ---------- "falena": una falena disegnata vola verso una lampada accesa (insetti, "con le ali") ----------
+export const MothScene: React.FC<{seg: Segment; theme: Theme}> = ({seg}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const dur = (seg.end - seg.start) * fps;
+  const p = interpolate(frame, [0, dur], [0, 1], {extrapolateRight: 'clamp'});
+  const a = p * Math.PI * 3.2, rad = 330 * (1 - 0.55 * p);
+  const x = W / 2 + Math.cos(a) * rad, y = 760 + Math.sin(a) * rad * 0.7 + 120 * (1 - p);
+  const rot = (a * 180) / Math.PI + 90;
+  const glow = 0.85 + 0.15 * Math.sin(frame / 3);
+  const lab = spring({frame: frame - 10, fps, config: {damping: 14}});
+  return (
+    <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 38%, #3A2C14 0%, #120D08 60%, #070504 100%)', overflow: 'hidden'}}>
+      <div style={{position: 'absolute', left: W / 2 - 450, top: 310, width: 900, height: 900, borderRadius: 450, opacity: 0.55 * glow,
+        background: 'radial-gradient(circle, rgba(255,214,120,0.9) 0%, rgba(255,190,80,0.25) 35%, rgba(255,190,80,0) 70%)'}} />
+      {/* lampadina */}
+      <div style={{position: 'absolute', left: W / 2 - 8, top: 0, width: 16, height: 620, background: '#2A221A'}} />
+      <div style={{position: 'absolute', left: W / 2 - 60, top: 600, width: 120, height: 80, background: 'linear-gradient(#8A7A5A, #4A4030)', borderRadius: 8}} />
+      <div style={{position: 'absolute', left: W / 2 - 95, top: 665, width: 190, height: 220, borderRadius: '45% 45% 50% 50%',
+        background: `radial-gradient(circle at 50% 45%, #FFF6D8 0%, #FFD46A 45%, #E09A2A 100%)`, boxShadow: `0 0 ${120 * glow}px ${50 * glow}px rgba(255,200,90,0.75)`}} />
+      {/* polvere nella luce */}
+      {Array.from({length: 26}).map((_, i) => {
+        const px = (i * 173) % W, py = 300 + ((i * 331 + frame * (1 + (i % 3))) % 1100);
+        return <div key={i} style={{position: 'absolute', left: px, top: py, width: 6, height: 6, borderRadius: 3, background: '#FFE7A8', opacity: 0.12 + 0.2 * Math.abs(Math.sin(frame / 9 + i))}} />;
+      })}
+      <div style={{position: 'absolute', left: x - 170, top: y - 170, transform: `rotate(${rot}deg)`}}><Moth size={340} flap={frame / 1.6} color="#A8845A" /></div>
+      {seg.title ? (
+        <div style={{position: 'absolute', top: 1090, width: '100%', textAlign: 'center', fontSize: 92, fontWeight: 800, color: '#FFE2A0', letterSpacing: 3,
+          opacity: lab, transform: `translateY(${(1 - lab) * 30}px)`, textShadow: '0 8px 30px #000'}}>{seg.title}</div>
       ) : null}
     </AbsoluteFill>
   );
