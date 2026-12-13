@@ -214,14 +214,14 @@ def main() -> int:
     n = args.n or cfg["video"]["video_al_giorno"]
     slots: list = []
     limit = False
-    if upload and not (args.n or args.subito or args.privato):
+    if upload and not (args.subito or args.privato):
         from . import youtube
         slots = youtube.free_slots(cfg)  # solo gli orari ancora liberi: niente doppioni se il workflow parte più volte
         print(f"Orari liberi da riempire: {[s.strftime('%d/%m %H:%M') for s in slots] or 'nessuno'}")
         from . import pending
         slots, limit = pending.upload_pending(cfg, slots)  # prima i video già pronti e messi da parte
         waiting = len(pending.load())  # i video già da parte sono destinati a questi orari
-        n = max(0, min(len(slots) - waiting, pending.MAX - waiting))
+        n = max(0, min(len(slots) - waiting, pending.MAX - waiting, args.n or 99))
         if not n:
             return 0
 
