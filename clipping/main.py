@@ -89,7 +89,7 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False) -> N
         with run.step("clip"):
             if animato:
                 from . import animate
-                cfg["montaggio"]["zoom_lento"] = False  # le animazioni hanno già il loro movimento
+                cfg["montaggio"]["zoom_finale"] = 1.04  # spinta leggera e continua: niente fermi immagine
                 segs, crediti, problemi_visual = animate.build_segments(timed, out)
                 run.set(tema=animate.CURRENT_THEME)
                 if crediti:

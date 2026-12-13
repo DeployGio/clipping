@@ -60,8 +60,53 @@ def _elevenlabs_scene(cfg: dict, text: str, previous: str, following: str) -> np
     return np.frombuffer(r.content, dtype=np.int16).astype(np.float32) / 32768.0
 
 
+def _heard_words(cfg: dict, audio: Path) -> list[dict]:
+    from faster_whisper import WhisperModel
+    model = WhisperModel("small", device="cpu", compute_type="int8")
+    segments, _ = model.transcribe(str(audio), language=cfg["canale"]["lingua"], word_timestamps=True)
+    return [{"w": w.word.strip(), "start": w.start, "end": w.end} for s in segments for w in s.words]
+
+
+def _synthesize_continuous(cfg: dict, scenes: list[dict], out: Path) -> tuple[Path, list[dict]]:
+    """Voce letta tutta di fila (intonazione naturale, niente pause artificiali tra le frasi).
+    I confini delle scene si ricavano poi dai tempi delle parole sentite da Whisper."""
+    full = " ".join(s["testo"].strip() for s in scenes)
+    audio = _edge_scene(cfg, full)
+    path = out / "voce.wav"
+    sf.write(path, audio, SR)
+    total = len(audio) / SR
+    heard = _heard_words(cfg, path)
+    script, owner = [], []
+    for i, s in enumerate(scenes):
+        for w in s["testo"].split():
+            script.append(w)
+            owner.append(i)
+    times: list = [None] * len(script)
+    sm = SequenceMatcher(None, [_tok(w) for w in script], [_tok(h["w"]) for h in heard], autojunk=False)
+    for a, b, size in sm.get_matching_blocks():
+        for k in range(size):
+            times[a + k] = (heard[b + k]["start"], heard[b + k]["end"])
+    words = _fill_gaps(script, times, 0.0, total)
+    timed = []
+    for i, s in enumerate(scenes):
+        ws = [w for w, o in zip(words, owner) if o == i]
+        timed.append({**s, "start": ws[0]["start"] if ws else 0.0, "end": ws[-1]["end"] if ws else 0.0})
+    # le scene si toccano: ogni scena inizia dove finisce la precedente (niente buchi)
+    timed[0]["start"] = 0.0
+    for a, b in zip(timed, timed[1:]):
+        mid = (a["end"] + b["start"]) / 2
+        a["end"], b["start"] = mid, mid
+    timed[-1]["end"] = total
+    return path, timed
+
+
 def synthesize(cfg: dict, scenes: list[dict], out: Path) -> tuple[Path, list[dict]]:
     """Crea voce.wav e restituisce le scene con start/end in secondi."""
+    if cfg["voce"]["motore"] == "edge" and cfg["voce"].get("continua", True):
+        try:
+            return _synthesize_continuous(cfg, scenes, out)
+        except Exception as e:
+            print(f"Voce continua non riuscita ({e}): uso la voce frase per frase")
     chunks, timed, t = [], [], 0.0
     silence = np.zeros(int(PAUSE * SR), dtype=np.float32)
     texts = [s["testo"] for s in scenes]

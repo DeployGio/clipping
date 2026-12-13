@@ -300,7 +300,11 @@ def commons_image(query: str, max_year: int = 1950, check: str = "") -> tuple[Im
                 continue
             img = requests.get(ii.get("thumburl") or ii["url"], headers=UA, timeout=60)
             img.raise_for_status()
-            cands.append((Image.open(io.BytesIO(img.content)).convert("RGB"), f"{pg['title']} ({lic})"))
+            pic = Image.open(io.BytesIO(img.content)).convert("RGB")
+            if pic.width < 1200:  # ingrandisce le immagini piccole con un filtro di qualità
+                pic = pic.resize((1200, int(pic.height * 1200 / pic.width)), Image.LANCZOS)
+            pic = pic.filter(ImageFilter.UnsharpMask(radius=2, percent=70, threshold=3))
+            cands.append((pic, f"{pg['title']} ({lic})"))
             if len(cands) >= 4:
                 break
         if not cands:
@@ -359,7 +363,7 @@ def painting(path: Path, dur: float, img: Image.Image, didascalia: str = "", see
         z = 1.0 + 0.12 * (p if zoom_in else 1 - p)
         cw, ch = int(fw * z), int(fh * z)
         frame = bg.copy()
-        piece = fg.resize((cw, ch), Image.BILINEAR)
+        piece = fg.resize((cw, ch), Image.BICUBIC)
         x = (W - cw) // 2 + int(pan * (p - 0.5))
         y = int(H * 0.40 - ch / 2) if fh < H * 0.7 else (H - ch) // 2
         frame.paste(piece, (x, y))
@@ -764,22 +768,23 @@ def build_segments(scenes: list[dict], out: Path) -> tuple[list[dict], list[str]
         for j, raw in enumerate(visuals):
             v = from_script(raw) if "luogo1" in raw else raw
             p = out / f"anim_{i:02d}_{j}.mp4"
+            extra = 0.5  # margine per la dissolvenza verso il visual successivo
             if v.get("tipo") == "video":
-                clip = _stock(s, p, part, [v.get("cerca", "")])
-                res = (clip, "Video: Pixabay") if clip else make(v.get("riserva") or {"tipo": "titolo", "righe": ["…"]}, p, part + 0.1, i)
+                clip = _stock(s, p, part + extra, [v.get("cerca", "")])
+                res = (clip, "Video: Pixabay") if clip else make(v.get("riserva") or {"tipo": "titolo", "righe": ["…"]}, p, part + extra, i)
             else:
-                res = make(v, p, part + 0.1, seed=i * 10 + j)
+                res = make(v, p, part + extra, seed=i * 10 + j)
             if v.get("tipo") == "dipinto" and (not res or "Commons" not in res[1]):
                 issues.append({"tipo": "dipinto", "query": v.get("cerca", ""), "scena": s["testo"][:80]})
             if not res or (v.get("tipo") == "dipinto" and "Commons" not in res[1]):
-                clip = _stock(s, p.with_name(p.stem + "_stock.mp4"), part)  # riserva: clip stock coerente
+                clip = _stock(s, p.with_name(p.stem + "_stock.mp4"), part + extra)  # riserva: clip stock coerente
                 if clip:
                     res = (clip, "Video: Pixabay")
             if not res:
-                res = make({"tipo": "titolo", "righe": [w.upper() for w in s["testo"].split()[:2]]}, p, part + 0.1, i)
+                res = make({"tipo": "titolo", "righe": [w.upper() for w in s["testo"].split()[:2]]}, p, part + extra, i)
             if res[1]:
                 credits.append(res[1])
-            segs.append({"path": res[0], "duration": part, "clip_len": part + 0.1,
+            segs.append({"path": res[0], "duration": part, "clip_len": part + extra,
                          "start": s["start"] + j * part, "end": s["start"] + (j + 1) * part,
                          "testo": f"[{v.get('tipo')}] {s['testo']}" if j == 0 else f"[{v.get('tipo')}]"})
             print(f"Scena {i + 1}.{j + 1}: {v.get('tipo')} {res[1]}")
@@ -833,69 +838,67 @@ def _country_at(lon: float, lat: float) -> str | None:
 
 def _draw_world(lon: float, lat: float, span: float, cy: int, highlight: set[str], t: float) -> Image.Image:
     """Disegna il mondo centrato su (lon, lat) con `span` gradi di larghezza: mare sfumato,
-    reticolo, ombra delle terre, confini, paesi evidenziati e nomi dei paesi."""
-    scale = W / span
+    reticolo, ombra delle terre, confini, paesi evidenziati e nomi dei paesi.
+    Disegnato al doppio della risoluzione e poi rimpicciolito: bordi lisci, niente scalini."""
+    S = 2
+    WW, HH = W * S, H * S
+    scale = WW / span
     k = 1 / math.cos(math.radians(max(-70, min(70, lat))))
-    lat_span = H / scale / k
+    lat_span = HH / scale / k
     lat_top = lat + (cy / H) * lat_span
     lat_bot = lat_top - lat_span
     lon_min, lon_max = lon - span / 2, lon + span / 2
+    cys = cy * S
 
     def xy(x, y):
-        return ((x - lon) * scale + W / 2, cy - (y - lat) * scale * k)
+        return ((x - lon) * scale + WW / 2, cys - (y - lat) * scale * k)
 
-    # mare con sfumatura radiale
     sea = Image.new("RGB", (W // 8, H // 8), SEA)
     sd = ImageDraw.Draw(sea)
     light = tuple(min(255, c + 22) for c in SEA)
     sd.ellipse((-W // 16, cy // 8 - H // 14, W // 8 + W // 16, cy // 8 + H // 14), fill=light)
-    img = sea.filter(ImageFilter.GaussianBlur(14)).resize((W, H), Image.BICUBIC)
+    img = sea.filter(ImageFilter.GaussianBlur(14)).resize((WW, HH), Image.BICUBIC)
     d = ImageDraw.Draw(img)
-    # reticolo leggero (meridiani e paralleli)
     step = 10 if span > 30 else (5 if span > 10 else 1)
     grid = tuple(min(255, c + 14) for c in SEA)
     for gx in range(int(lon_min // step) * step, int(lon_max) + step, step):
         x0, _ = xy(gx, 0)
-        d.line((x0, 0, x0, H), fill=grid, width=1)
+        d.line((x0, 0, x0, HH), fill=grid, width=S)
     for gy in range(int(lat_bot // step) * step, int(lat_top) + step, step):
         _, y0 = xy(0, gy)
-        d.line((0, y0, W, y0), fill=grid, width=1)
+        d.line((0, y0, WW, y0), fill=grid, width=S)
 
     visible = [c for c in _countries() if not (c["bbox"][2] < lon_min or c["bbox"][0] > lon_max
                                                  or c["bbox"][3] < lat_bot or c["bbox"][1] > lat_top)]
-    # ombra delle terre
-    mask = Image.new("L", (W, H), 0)
+    mask = Image.new("L", (W, H), 0)  # l'ombra va bene anche a risoluzione normale (è sfocata)
     md = ImageDraw.Draw(mask)
     for c in visible:
         for r in c["rings"]:
-            md.polygon([xy(*p) for p in r], fill=255)
-    shadow = mask.filter(ImageFilter.GaussianBlur(14))
-    img.paste((0, 0, 0), (12, 16), Image.eval(shadow, lambda v: int(v * 0.55)))
+            md.polygon([(x / S, y / S) for x, y in (xy(*p) for p in r)], fill=255)
+    shadow = mask.filter(ImageFilter.GaussianBlur(14)).resize((WW, HH), Image.BILINEAR)
+    img.paste((0, 0, 0), (12 * S, 16 * S), Image.eval(shadow, lambda v: int(v * 0.55)))
     d = ImageDraw.Draw(img)
-    hl = tuple(min(255, int(c * 1.0)) for c in GOLD)
+    for c in visible:
+        on = c["nome"] in highlight
+        for r in c["rings"]:
+            d.polygon([xy(*p) for p in r], fill=GOLD if on else LAND)
     for c in visible:
         on = c["nome"] in highlight
         for r in c["rings"]:
             pts = [xy(*p) for p in r]
-            d.polygon(pts, fill=hl if on else LAND)
-    for c in visible:  # confini sopra i riempimenti
-        on = c["nome"] in highlight
-        for r in c["rings"]:
-            pts = [xy(*p) for p in r]
-            d.line(pts + pts[:1], fill=INK if on else LAND_EDGE, width=5 if on else 2)
-    # nomi dei paesi (solo quelli abbastanza grandi per lo zoom attuale)
-    lab = _font(34 if span > 25 else 44)
+            d.line(pts + pts[:1], fill=INK if on else LAND_EDGE, width=(5 if on else 2) * S, joint="curve")
+    lab = _font((34 if span > 25 else 44) * S)
     for c in visible:
         lx, ly = c["label"]
         if lx is None or c["nome"] in highlight:
             continue
-        w_px = (c["bbox"][2] - c["bbox"][0]) * scale
-        if w_px < 180:
+        if (c["bbox"][2] - c["bbox"][0]) * scale < 180 * S:
             continue
         x0, y0 = xy(lx, ly)
-        if 40 < x0 < W - 40 and 60 < y0 < H * 0.6:
+        if 40 * S < x0 < WW - 40 * S and 60 * S < y0 < HH * 0.6:
             tw = d.textlength(c["nome"].upper(), font=lab)
-            d.text((x0 - tw / 2, y0 - 20), c["nome"].upper(), font=lab, fill=LAND_EDGE)
+            d.text((x0 - tw / 2, y0 - 20 * S), c["nome"].upper(), font=lab, fill=LAND_EDGE)
+    img = img.resize((W, H), Image.LANCZOS)
     return _vignette(img, 0.45)
 
 
