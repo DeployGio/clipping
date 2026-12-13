@@ -43,7 +43,13 @@ def add(video: Path, item: dict, sc: dict) -> bool:
             "--notes", "Video montati che YouTube non ha ancora accettato: partono alla prossima occasione.")
     tmp = Path(tempfile.gettempdir()) / name
     tmp.write_bytes(video.read_bytes())
-    r = _gh("release", "upload", TAG, str(tmp), "--clobber")
+    files = [str(tmp)]
+    cov = video.parent / "copertina.jpg"
+    if cov.exists():
+        ctmp = Path(tempfile.gettempdir()) / f"{video.parent.name}.jpg"
+        ctmp.write_bytes(cov.read_bytes())
+        files.append(str(ctmp))
+    r = _gh("release", "upload", TAG, *files, "--clobber")
     if r.returncode != 0:
         print(f"Non riesco a mettere da parte il video: {r.stderr[-300:]}")
         return False
@@ -76,8 +82,10 @@ def upload_pending(cfg: dict, slots: list) -> tuple[list, bool]:
                 print(f"Video da parte non trovato ({it['file']}): lo tolgo dalla coda")
                 continue
             when = slots[0]
+            cov = Path(d) / it["file"].replace(".mp4", ".jpg")
+            _gh("release", "download", TAG, "-p", cov.name, "-D", d, "--clobber")
             try:
-                vid = youtube.upload(cfg, path, it["copione"], when)
+                vid = youtube.upload(cfg, path, it["copione"], when, cov if cov.exists() else None)
             except Exception as e:
                 if is_limit(e):
                     print("YouTube ha ancora il limite di caricamenti: riprovo alla prossima partenza")
@@ -90,6 +98,7 @@ def upload_pending(cfg: dict, slots: list) -> tuple[list, bool]:
             slots.pop(0)
             topics.record(it["item"], it["copione"], vid, when.isoformat())
             _gh("release", "delete-asset", TAG, it["file"], "-y")
+            _gh("release", "delete-asset", TAG, cov.name, "-y")
             print(f"Caricato video da parte: https://youtube.com/shorts/{vid} (uscita: {when})")
     _save(left)
     return slots, limit

@@ -79,7 +79,7 @@ def free_slots(cfg: dict, horizon_hours: float = 24) -> list[datetime]:
     return sorted(out)
 
 
-def upload(cfg: dict, video: Path, script: dict, publish_at: datetime | None) -> str:
+def upload(cfg: dict, video: Path, script: dict, publish_at: datetime | None, cover: Path | None = None) -> str:
     v = cfg["video"]
     tags = list(dict.fromkeys(v["tag_base"] + script.get("tag", [])))[:30]
     status = {
@@ -108,6 +108,13 @@ def upload(cfg: dict, video: Path, script: dict, publish_at: datetime | None) ->
     resp = None
     while resp is None:
         _, resp = req.next_chunk()
+    cover = cover or video.parent / "copertina.jpg"
+    if cover.exists():
+        try:  # funziona solo se il canale è verificato col telefono; altrimenti YouTube usa un fotogramma
+            yt.thumbnails().set(videoId=resp["id"], media_body=MediaFileUpload(str(cover), mimetype="image/jpeg")).execute()
+            print("Copertina impostata")
+        except Exception as e:
+            print(f"Copertina non accettata da YouTube (serve il canale verificato?): {str(e)[:200]}")
     return resp["id"]
 
 

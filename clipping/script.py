@@ -40,6 +40,7 @@ SCRIPT_SCHEMA = {
     "properties": {
         "filo_narrativo": {"type": "string"},
         "titolo": {"type": "string"},
+        "copertina": {"type": "array", "items": {"type": "string"}},
         "descrizione": {"type": "string"},
         "tag": {"type": "array", "items": {"type": "string"}},
         "scene": {
@@ -58,7 +59,7 @@ SCRIPT_SCHEMA = {
             },
         },
     },
-    "required": ["filo_narrativo", "titolo", "descrizione", "tag", "scene"],
+    "required": ["filo_narrativo", "titolo", "copertina", "descrizione", "tag", "scene"],
     "additionalProperties": False,
 }
 
@@ -187,6 +188,8 @@ Scritte brevissime: lo spettatore le legge in 2 secondi.
   Mai nomi di città o luoghi famosi da soli (danno riprese moderne): descrivi invece
   come appariva all'epoca ("medieval stone college", "gothic church interior").
   "ricerche_alternative": 2 query più generiche ma coerenti con l'atmosfera (riserva).
+- "copertina": 2 righe brevissime (max 12 caratteri l'una) per la copertina, che fanno venire voglia di
+  guardare: il paradosso o la promessa del video (es. ["LE CAROTE", "ERANO VIOLA"]). Mai uguali al titolo.
 - Titolo: max 60 caratteri, specifico, senza #. Descrizione: 2-3 frasi + 3 hashtag (incluso #shorts). Tag: 8-12.
 
 Regole di stile del canale (aggiornate in base alle statistiche):

@@ -112,7 +112,7 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
             if remotion_render.available():
                 try:
                     with run.step("remotion"):
-                        video, segs, crediti, problemi_visual = remotion_render.render(cfg, timed, words, voice, out)
+                        video, segs, crediti, problemi_visual = remotion_render.render(cfg, timed, words, voice, out, cover_lines=sc.get("copertina") or sc["titolo"].upper().split(":")[0].split()[:4])
                     run.set(tema=remotion_render.animate.CURRENT_THEME, motore="remotion")
                     if crediti:
                         sc["credits"] = crediti
@@ -217,7 +217,8 @@ def main() -> int:
         print(f"Orari liberi da riempire: {[s.strftime('%d/%m %H:%M') for s in slots] or 'nessuno'}")
         from . import pending
         slots, limit = pending.upload_pending(cfg, slots)  # prima i video già pronti e messi da parte
-        n = min(len(slots), max(0, pending.MAX - len(pending.load())))
+        waiting = len(pending.load())  # i video già da parte sono destinati a questi orari
+        n = max(0, min(len(slots) - waiting, pending.MAX - waiting))
         if not n:
             return 0
 

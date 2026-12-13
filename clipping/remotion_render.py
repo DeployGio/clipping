@@ -168,11 +168,33 @@ def caption_groups(words: list[dict], max_words: int = 3, max_chars: int = 20) -
     return out
 
 
+def cover(segs: list[dict], lines: list[str], out: Path, browser: str | None = None) -> Path:
+    """Copertina 9:16: la prima immagine d'epoca del video + 2 righe enormi. Salvata in out/copertina.jpg."""
+    img = next((s["src"] for s in segs if s["type"] == "photo"), None) or \
+        next((s["photo"] for s in segs if s.get("photo")), "")
+    lines = [l for l in lines if l] or ["STORIA", "VERA"]
+    if len(lines) > 2:  # parole sciolte (dal titolo): due righe bilanciate
+        h = (len(lines) + 1) // 2
+        lines = [" ".join(lines[:h]), " ".join(lines[h:])]
+    props = {"image": img, "lines": lines, "tag": "STORIA VERA", "theme": _theme()}
+    pfile = out / "cover_props.json"
+    pfile.write_text(json.dumps(props, ensure_ascii=False))
+    path = out / "copertina.jpg"
+    cmd = ["npx", "remotion", "still", "src/index.ts", "Cover", str(path.resolve()), f"--props={pfile.resolve()}",
+           "--jpeg-quality=85", "--log=warn"]
+    if browser:
+        cmd.append(f"--browser-executable={browser}")
+    subprocess.run(cmd, cwd=VIDEO, check=True, timeout=300)
+    print(f"Copertina creata: {path}")
+    return path
+
+
 def available() -> bool:
     return (VIDEO / "node_modules" / "@remotion" / "cli").exists() and shutil.which("npx") is not None
 
 
-def render(cfg: dict, timed: list[dict], words: list[dict], voice: Path, out: Path, browser: str | None = None):
+def render(cfg: dict, timed: list[dict], words: list[dict], voice: Path, out: Path, browser: str | None = None,
+           cover_lines: list[str] | None = None):
     """Crea il video con Remotion. Restituisce (video, segmenti per anteprima, crediti, problemi)."""
     print(f"Tema colori: {animate.set_theme()}")
     animate._WM_WAITED[0] = 0.0
@@ -203,6 +225,10 @@ def render(cfg: dict, timed: list[dict], words: list[dict], voice: Path, out: Pa
         if browser:
             cmd.append(f"--browser-executable={browser}")
         subprocess.run(cmd, cwd=VIDEO, check=True, timeout=60 * 40)
+        try:
+            cover(segs, cover_lines or [], out, browser)
+        except Exception as e:  # la copertina non deve mai bloccare il video
+            print(f"Copertina non creata: {e}")
         return video, plain, credits, issues
     finally:
         shutil.rmtree(run, ignore_errors=True)
