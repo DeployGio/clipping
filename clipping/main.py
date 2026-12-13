@@ -70,6 +70,11 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False) -> N
         run.set(errore=str(e)[:500])
         run.save("scartato dal controllo fatti")
         return
+    except Exception as e:  # errore tecnico nel copione: l'argomento torna in coda
+        topics.push_front(item)
+        run.set(errore=str(e)[:500])
+        run.save("errore")
+        raise
     run.set(titolo=sc["titolo"], descrizione=sc["descrizione"], tag=sc["tag"],
             testo=" ".join(s["testo"] for s in sc["scene"]),
             ricerche_clip=[s["ricerca_video"] for s in sc["scene"]],
