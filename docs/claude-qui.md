@@ -105,3 +105,6 @@ Alla fine scrivi un riassunto di 3-4 righe: copioni scritti, idee aggiunte, lezi
 - Animazioni nuove (13/12): "linea_tempo" (righe = inizio, fine), "confronto" (righe = sinistra, destra, con VS),
   "pergamena" (sotto = intestazione, righe = testo scritto a mano, didascalia = firma). Usale quando la frase parla
   di un salto nel tempo, di un prima/dopo o di una lettera/decreto: sono più belle di un "titolo".
+- Copertina (13/12): ogni copione ha "copertina" = 2 righe brevissime (max 12 caratteri) che fanno venire voglia
+  di guardare (paradosso/promessa, mai uguali al titolo). Il montaggio crea la copertina con la prima immagine
+  d'epoca del video; YouTube la usa solo se il canale è verificato col telefono.
