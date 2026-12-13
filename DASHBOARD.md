@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 13/12/2026 18:07_
+_Aggiornata: 13/12/2026 19:57_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 13/12/2026 18:07_
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
 | Video al giorno | 3 — orari: 12:30, 18:30, 21:00 |
 | Voce | edge (21m00Tcm4TlvDq8ikWAM) |
-| Argomenti in coda | 24 |
+| Argomenti in coda | 23 |
 
 ## Connessioni
 
@@ -30,9 +30,9 @@ _Aggiornata: 13/12/2026 18:07_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.45 $ |
-| Previsione a fine mese | 34.72 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~201 |
+| Costo medio per video | 0.43 $ |
+| Previsione a fine mese | 33.56 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~211 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -40,21 +40,22 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | | |
 |---|---|
-| Video caricati | 6 |
-| Esecuzioni totali | 20 (errori: 5, scartati dal controllo fatti: 0) |
+| Video caricati | 7 |
+| Esecuzioni totali | 21 (errori: 5, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 8.5 min |
-| Costo Claude stimato | 9.04 $ totali — 0.45 $ a video |
+| Costo Claude stimato | 9.04 $ totali — 0.43 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 163 | 14 | 17 | 69 | 135 | 2 |
+| 150 | 14 | 17 | 69 | 135 | 2 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 13/12 19:49 | Napoleone sconfitto dai conigli | aneddoto | 50.9 s | caricato | 14/12 18:30 | [▶️ guarda](https://youtube.com/shorts/PKrom0iuLeQ) |
 | 13/12 17:53 | Napoleone sconfitto dai conigli | aneddoto | 50.9 s | generato (non caricato) | — | — |
 | 13/12 17:25 | Il tuo cuore pesato contro una piuma | fatto singolo | 47.5 s | da caricare | — | — |
 | 13/12 17:17 | Il primo selfie della storia è del 1839 | fatto singolo | 52.7 s | da caricare | — | — |
@@ -74,7 +75,6 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 12/12 20:43 | Oxford faceva lezione prima che nascesse Tenochtitlan | confronto di scale | 64.1 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/yPp9jTOFziU) |
 | 12/12 20:31 | Oxford è più antica della capitale degli Aztechi | confronto di scale | 67.4 s | generato (non caricato) | — | — |
 | 12/12 20:04 | Miele di tremila anni ancora buono: il perché | fatto singolo | 62.9 s | generato (non caricato) | — | — |
-| 12/12 19:51 | Miele di 3.000 anni ancora commestibile: perché? | fatto singolo | 61.6 s | generato (non caricato) | — | — |
 
 ## Dettaglio dell'ultimo video
 
@@ -82,17 +82,17 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 - Argomento: Napoleone fu attaccato da centinaia di conigli durante una battuta di caccia e dovette ritirarsi
 - Voce: edge · Clip: pixabay (20 clip)
-- Tempi: copione 0.0s, voce 17.6s, sottotitoli 13.1s, remotion 585.5s, controllo qualità 6.7s
+- Tempi: copione 0.0s, voce 11.9s, sottotitoli 9.8s, remotion 440.8s, controllo qualità 5.1s, upload 4.4s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 50.9s · 2.0 parole/s · Volume -15.7 LUFS
+- Voto copione: 8/10 · Durata 50.9s · 2.0 parole/s · Volume -15.6 LUFS
 
 - ✅ Nessun problema trovato
 
-![Anteprima scene](data/anteprime/20261213-1653-napoleone-fu-attaccato-da-centinaia-di-conigli-dur.jpg)
+![Anteprima scene](data/anteprime/20261213-1849-napoleone-fu-attaccato-da-centinaia-di-conigli-dur.jpg)
 
 <details><summary>📝 Copione</summary>
 
@@ -155,6 +155,7 @@ Napoleone ha battuto mezza Europa. Ma un giorno ha perso contro dei conigli. Lug
 - I "dipinto" non trovati diventano clip a caso fuori tema (parabola moderna su "Eiffel ha un'idea", trono fantasy su "gli inglesi", pianoforte su "muore il sultano"): `cerca` corta e famosa (nome + parola chiave, es. "Gustave Eiffel", "Anubis papyrus"), e `righe` di riserva che ripetono la parola chiave della frase.
 - "video" stock solo per atmosfere senza tempo (pioggia, fuoco, mare, candele, cielo, rovine): mai per un oggetto di cui conta il colore, l'epoca o la forma. Nelle carote "purple carrots" ha mostrato carote arancioni proprio mentre la voce diceva "erano viola", e "contadini al lavoro" una macchina agricola moderna nel Cinquecento. Per questi casi usa "dipinto", "mappa_immagine" o un'animazione.
 - Il primo visual (aggancio) non è mai una clip stock: deve essere un'immagine d'epoca o un'animazione che dice subito il fatto.
+- Niente clip stock per veicoli, edifici o folle di un'epoca (carrozza 1807 -> cavalli di una parata moderna davanti a villette): usa "dipinto" o "titolo". Non usare "dipinto" per persone poco famose (ritratto di Thiébault sbagliato): meglio un "titolo" col nome. "mappa" solo su una città o un paese, mai su "Europa" (zooma sulla Germania).
 
 ### Ultima analisi settimanale
 
@@ -162,16 +163,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. Napoleone fu attaccato da centinaia di conigli durante una battuta di caccia e dovette ritirarsi _( aneddoto )_
-2. Il primo 'bug' informatico era un vero insetto: nel 1947 a Harvard trovarono una falena nel computer _( fatto singolo )_
-3. I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa _( mito da sfatare )_
-4. La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione _( fatto singolo )_
-5. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
-6. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
-7. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
-8. Nell'antica Roma l'urina si comprava e si tassava _( fatto singolo )_
-9. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
-10. Napoleone non era basso _( mito da sfatare )_
+1. Il primo 'bug' informatico era un vero insetto: nel 1947 a Harvard trovarono una falena nel computer _( fatto singolo )_
+2. I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa _( mito da sfatare )_
+3. La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione _( fatto singolo )_
+4. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
+5. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
+6. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
+7. Nell'antica Roma l'urina si comprava e si tassava _( fatto singolo )_
+8. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
+9. Napoleone non era basso _( mito da sfatare )_
+10. L'Università di Oxford è più antica dell'Impero azteco _( confronto di scale )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
