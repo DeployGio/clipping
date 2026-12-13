@@ -770,7 +770,7 @@ def _stock(scene: dict, path: Path, dur: float, queries: list[str] | None = None
     CLIP (gratis) confronta le anteprime con l'inquadratura voluta e scarta fantasy, 3D e fuori tema."""
     try:
         from . import footage
-        want = scene.get("cosa_si_vede") or scene.get("ricerca_video", "")
+        want = next((q for q in (queries or []) if q), "") or scene.get("cosa_si_vede") or scene.get("ricerca_video", "")  # CLIP confronta con ciò che QUESTO visual deve mostrare
         cands = []
         for q in (queries or []) + [scene.get("ricerca_video", "")] + list(scene.get("ricerche_alternative", [])):
             for v in footage._search("pixabay", q)[:4] if q else []:

@@ -108,13 +108,13 @@
             "ora_a": ""
           },
           {
-            "tipo": "video",
+            "tipo": "dipinto",
             "righe": [
-              "FOTOGRAFIA"
+              "PARIGI"
             ],
             "sotto": "",
-            "cerca": "antique wooden camera",
-            "didascalia": "",
+            "cerca": "Boulevard du Temple Daguerre 1838",
+            "didascalia": "Parigi, 1838",
             "valore": 0,
             "luogo1": {
               "nome": "",
@@ -201,7 +201,7 @@
               "FILADELFIA"
             ],
             "sotto": "",
-            "cerca": "Philadelphia 1840 engraving",
+            "cerca": "Philadelphia 1840 lithograph view",
             "didascalia": "Filadelfia, 1840",
             "valore": 0,
             "luogo1": {
@@ -223,7 +223,7 @@
               "LAMPADE"
             ],
             "sotto": "",
-            "cerca": "antique oil lamp flame",
+            "cerca": "candle flame close up dark",
             "didascalia": "",
             "valore": 0,
             "luogo1": {
@@ -275,10 +275,10 @@
           {
             "tipo": "video",
             "righe": [
-              "CLICK"
+              "CORTILE"
             ],
             "sotto": "",
-            "cerca": "antique camera lens close up",
+            "cerca": "sunlight through trees garden",
             "didascalia": "",
             "valore": 0,
             "luogo1": {
@@ -381,13 +381,13 @@
             "ora_a": ""
           },
           {
-            "tipo": "video",
+            "tipo": "dipinto",
             "righe": [
-              "RITRATTO"
+              "CORNELIUS"
             ],
             "sotto": "",
-            "cerca": "old photo album",
-            "didascalia": "",
+            "cerca": "Robert Cornelius self portrait Library of Congress",
+            "didascalia": "Braccia conserte",
             "valore": 0,
             "luogo1": {
               "nome": "",

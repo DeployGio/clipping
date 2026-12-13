@@ -80,3 +80,9 @@ Poi fai partire il workflow dei video (riempie solo gli orari ancora liberi, qui
 `gh api -X POST repos/DeployGio/clipping/actions/workflows/giornaliero.yml/dispatches -f ref=main`
 Controlla dopo un minuto che sia partito (`gh api "repos/DeployGio/clipping/actions/runs?per_page=1"`).
 Alla fine scrivi un riassunto di 3-4 righe: copioni scritti, idee aggiunte, lezioni imparate.
+
+## Promemoria qualità (dalle prove del 13/12)
+- Le clip stock "video" sbagliano spesso (cimitero per "antique wooden camera", lampada del genio, cucina moderna):
+  usale solo per atmosfere senza tempo e preferisci sempre "dipinto"/"mappa_immagine" quando la frase parla di
+  una persona, un oggetto o un luogo preciso. Per le query Commons usa opere famose e specifiche
+  ("Boulevard du Temple Daguerre 1838", "Pieter Bruegel The Harvesters 1565").
