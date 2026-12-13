@@ -16,6 +16,27 @@ def slug(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:50]
 
 
+def _hashtag(t: str) -> str:
+    t = re.sub(r"[^\w]", "", t.replace(" ", ""), flags=re.UNICODE)
+    return f"#{t}" if t else ""
+
+
+def _with_hashtags(sc: dict) -> str:
+    """Descrizione + 5-8 hashtag (fissi del canale + dai tag del video) + crediti in fondo."""
+    desc = re.sub(r"(\s*#\w+)+\s*$", "", sc["descrizione"].strip())  # toglie hashtag finali già presenti
+    tags = ["shorts", "storia", "curiosità"] + [t for t in sc.get("tag", []) if len(t) <= 25]
+    seen, hs = set(), []
+    for t in tags:
+        h = _hashtag(t)
+        if h and h.lower() not in seen:
+            seen.add(h.lower())
+            hs.append(h)
+    out = desc + "\n\n" + " ".join(hs[:8])
+    if sc.get("credits"):
+        out += "\n\nCrediti immagini:\n" + "\n".join(sc["credits"])
+    return out[:4900]
+
+
 def _month_spend(cfg: dict) -> float:
     """Spesa Claude del mese corrente (video + analisi), dai registri in data/."""
     from zoneinfo import ZoneInfo
@@ -72,7 +93,7 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False) -> N
                 segs, crediti, problemi_visual = animate.build_segments(timed, out)
                 run.set(tema=animate.CURRENT_THEME)
                 if crediti:
-                    sc["descrizione"] = sc["descrizione"] + "\n\nCrediti immagini:\n" + "\n".join(crediti)
+                    sc["credits"] = crediti
             else:
                 segs = footage.download_for_scenes(timed, out, cfg.get("clip", {}).get("fonte", "pixabay"), cfg)
         run.set(numero_clip=len(segs), tipi_visual=[s["testo"].split("]")[0][1:] for s in segs if animato])
@@ -101,6 +122,7 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False) -> N
             except Exception as e:
                 print(f"Controllo qualità non riuscito: {e}")
 
+        sc["descrizione"] = _with_hashtags(sc)
         video_id, when = None, None
         if upload:
             from . import youtube
