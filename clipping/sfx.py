@@ -31,14 +31,72 @@ def _pop(dur: float = 0.09) -> np.ndarray:
     return wave * np.exp(-t * 45)
 
 
-POP_TYPES = {"mappa", "mappa_immagine", "rotta", "contatore", "corona", "dipinto"}
+def _tick(freq: float = 2400, dur: float = 0.025) -> np.ndarray:
+    t = np.linspace(0, dur, int(SR * dur), endpoint=False)
+    return np.sin(2 * np.pi * freq * t) * np.exp(-t * 180)
+
+
+def _key(rng: np.random.Generator) -> np.ndarray:
+    """Tasto di macchina da scrivere / pennino: clic secco con un po' di rumore."""
+    n = int(SR * 0.035)
+    t = np.arange(n) / SR
+    return (0.6 * rng.standard_normal(n) * np.exp(-t * 260) + 0.5 * np.sin(2 * np.pi * 1500 * t) * np.exp(-t * 200))
+
+
+def _boom(dur: float = 0.7) -> np.ndarray:
+    """Colpo profondo da trailer: per titoli e colpi di scena."""
+    t = np.linspace(0, dur, int(SR * dur), endpoint=False)
+    freq = 95 * np.exp(-t * 5) + 38
+    return np.sin(2 * np.pi * np.cumsum(freq) / SR) * np.exp(-t * 5.5)
+
+
+def _riser(rng: np.random.Generator, dur: float = 0.6) -> np.ndarray:
+    """Salita d'aria che prepara il colpo."""
+    n = int(SR * dur)
+    x = np.linspace(0, 1, n)
+    tone = np.sin(2 * np.pi * np.cumsum(200 + 900 * x ** 2) / SR)
+    return (0.5 * tone + 0.3 * rng.standard_normal(n)) * x ** 2.5
+
+
+def _chime(base: float = 880) -> np.ndarray:
+    """Campanellino a due note: scoperta, dettaglio indicato, oggetto in vetrina."""
+    dur = 0.9
+    t = np.linspace(0, dur, int(SR * dur), endpoint=False)
+    out = np.zeros_like(t)
+    for k, (f, d) in enumerate(((base, 0.0), (base * 1.5, 0.09))):
+        tt = np.clip(t - d, 0, None)
+        out += (t >= d) * (np.sin(2 * np.pi * f * tt) + 0.35 * np.sin(2 * np.pi * 2.01 * f * tt)) * np.exp(-tt * 6)
+    return out / np.abs(out).max()
+
+
+def _relay(rng: np.random.Generator) -> np.ndarray:
+    """Scatto elettrico metallico (relè, interruttori)."""
+    n = int(SR * 0.05)
+    t = np.arange(n) / SR
+    return (np.sin(2 * np.pi * 3200 * t) * np.exp(-t * 150) + 0.4 * rng.standard_normal(n) * np.exp(-t * 300))
+
+
+def _flutter(rng: np.random.Generator, dur: float = 1.2) -> np.ndarray:
+    """Battito d'ali leggero."""
+    n = int(SR * dur)
+    t = np.arange(n) / SR
+    noise = np.convolve(rng.standard_normal(n), np.ones(40) / 40, mode="same")
+    return noise * (0.5 + 0.5 * np.sin(2 * np.pi * 22 * t)) ** 4 * np.sin(np.pi * t / dur) * 6
+
+
+POP_TYPES = {"mappa", "mappa_immagine", "rotta", "corona", "dipinto", "confronto"}
+BOOM_TYPES = {"titolo", "bandiera", "fuoco", "navi"}
+TYPE_TYPES = {"telegramma", "pergamena"}
+TICK_TYPES = {"contatore", "orologio", "linea_tempo"}
+CHIME_TYPES = {"dettaglio", "vetrina"}
 
 
 def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
+    """Un suono pensato per ogni tipo di visual, così l'audio segue ciò che si vede."""
     rng = np.random.default_rng(seed)
     track = np.zeros(int(SR * (total + 1)))
     whoosh = [_whoosh(rng) for _ in range(3)]
-    pop = _pop()
+    pop, boom, chime, tick = _pop(), _boom(), _chime(), _tick()
 
     def add(sound: np.ndarray, at: float, vol: float) -> None:
         i = int(at * SR)
@@ -48,11 +106,33 @@ def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
 
     for k, s in enumerate(segs):
         tipo = s.get("testo", "").split("]")[0].lstrip("[")
+        t0, dur = s["start"], s["end"] - s["start"]
         if k > 0:
-            add(whoosh[k % 3], max(0, s["start"] - 0.2), 0.35)
-        if tipo in POP_TYPES:
-            delay = 0.45 * (s["end"] - s["start"]) if tipo.startswith("mappa") else 0.25
-            add(pop, s["start"] + delay, 0.5)
+            add(whoosh[k % 3], max(0, t0 - 0.2), 0.3)
+        if tipo in BOOM_TYPES:
+            if k > 0:
+                add(_riser(rng), max(0, t0 - 0.55), 0.22)
+            add(boom, t0 + 0.05, 0.7 if k == 0 else 0.5)
+        elif tipo in TYPE_TYPES:  # battitura per tutta la scrittura
+            t = t0 + 0.35
+            while t < t0 + dur * 0.7:
+                add(_key(rng), t, 0.22)
+                t += float(rng.uniform(0.05, 0.11))
+        elif tipo in TICK_TYPES:  # ticchettio che accelera mentre il numero sale
+            for x in np.linspace(0, 1, 14) ** 0.6:
+                add(tick, t0 + 0.1 + x * dur * 0.65, 0.3)
+            add(pop, t0 + dur * 0.72, 0.5)
+        elif tipo in CHIME_TYPES:
+            add(chime, t0 + 0.3, 0.3)
+        elif tipo == "pannello":
+            for _ in range(int(dur * 9)):
+                add(_relay(rng), t0 + float(rng.uniform(0, dur * 0.55)), 0.16)
+            add(_boom(0.5), t0 + dur * 0.58, 0.45)  # la macchina si ferma sul pezzo evidenziato
+        elif tipo == "falena":
+            add(_flutter(rng, min(dur, 1.6)), t0 + 0.1, 0.35)
+        elif tipo in POP_TYPES:
+            delay = 0.45 * dur if tipo.startswith("mappa") else 0.25
+            add(pop, t0 + delay, 0.5)
     path = out / "sfx.wav"
     sf.write(str(path), np.clip(track, -1, 1).astype(np.float32), SR)
     return path

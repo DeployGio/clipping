@@ -134,6 +134,14 @@ Per ognuna:
 4. usala in almeno uno dei copioni pronti, dove la frase la giustifica.
 Puoi anche migliorare un'animazione esistente invece di crearne una (se le anteprime mostrano un difetto).
 
+**Indicazione di Gio (14/12, notte), vale per tutti i video:** restiamo sulle **storie e i fatti storici** (non
+spiegazioni di matematica), ma il lavoro di ogni video si concentra sulla **complessità delle animazioni**: una
+animazione principale ricca e a tappe fatta per quella storia. Le **immagini d'epoca entrano solo come pop-up**
+(cartolina che salta fuori per 1-2 secondi sopra l'animazione o tra due tappe), mai come sfondo o come scena lunga:
+al massimo 3 "dipinto"/"mappa_immagine" per copione. **Effetti sonori:** `clipping/sfx.py` dà un suono a ogni tipo
+(colpo per i titoli, battitura per telegramma/pergamena, ticchettio per contatori, campanellino per dettaglio/vetrina,
+scatti di relè per pannello); quando crei un'animazione nuova aggiungi lì il suo suono.
+
 ### 3c. Qualità prima della quantità (Gio 13/12: "passa più tempo a perfezionare")
 Meglio 1 video curatissimo che 3 approssimativi. Per ogni copione e ogni animazione:
 - **Animazioni dettagliate:** almeno 3 livelli che si muovono (sfondo con texture o luce, soggetto principale,

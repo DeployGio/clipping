@@ -19,10 +19,10 @@ canale:
 
 video:
   durata_secondi: [35, 50]     # durata target del parlato (min, max)
-  video_al_giorno: 5
+  video_al_giorno: 3
   # Orari di pubblicazione (ora italiana). Ne usa i primi `video_al_giorno`.
-  orari_pubblicazione: ["09:00", "12:30", "15:30", "18:30", "21:00"]
-  orari_extra: ["2026-12-13 22:00"]   # orari una tantum in più (data ora, fuso sotto)
+  orari_pubblicazione: ["12:30", "18:30", "21:00"]
+  orari_extra: []   # orari una tantum in più (data ora, fuso sotto)
   fuso_orario: "Europe/Rome"
   privacy: "public"            # public / unlisted / private
   categoria_youtube: 27        # 27 = Istruzione, 28 = Scienza e tecnologia

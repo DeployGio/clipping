@@ -104,7 +104,7 @@ def _visual(raw: dict, scene: dict, run: Path, name: str, dur: float, seed: int,
         if ph:
             aspect = _aspect(run / f"{name}.jpg")
             # immagini molto larghe (papiri, battaglie, panorami): scorrono a tutta altezza invece di restare una striscia
-            variant = "panorama" if aspect >= 1.6 else ("card" if rng.random() < 0.4 else "kenburns")
+            variant = "panorama" if aspect >= 2.2 else "card"  # Gio 14/12: immagini solo come cartoline che saltano fuori
             return {"type": "photo", "src": ph[0], "caption": raw.get("didascalia", ""),
                     "variant": variant, "aspect": round(aspect, 3), "seed": seed}, ph[1]
         return None
