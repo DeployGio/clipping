@@ -43,10 +43,50 @@ def pick_voice(cfg: dict) -> str:
     return v["edge_voce"]
 
 
+_ORD = ["", "primo", "secondo", "terzo", "quarto", "quinto", "sesto", "settimo", "ottavo", "nono", "decimo",
+        "undicesimo", "dodicesimo", "tredicesimo", "quattordicesimo", "quindicesimo", "sedicesimo",
+        "diciassettesimo", "diciottesimo", "diciannovesimo", "ventesimo"]
+_ROMAN = {"I": 1, "V": 5, "X": 10}
+
+
+def _roman(r: str) -> int:
+    n = 0
+    for a, b in zip(r, r[1:] + " "):
+        v = _ROMAN[a]
+        n += -v if b != " " and _ROMAN[b] > v else v
+    return n
+
+
+def speakable(text: str, extra: dict | None = None) -> str:
+    """Gio 14/12: "errori di dizione". Il testo dei sottotitoli resta quello del copione; alla voce si passa
+    una versione scritta come si pronuncia: nomi stranieri (data/pronuncia.json + campo copione "pronuncia"),
+    numeri romani dopo un nome ("Gregorio XIII" -> "Gregorio tredicesimo"), sigle e simboli."""
+    import json
+    from .config import DATA
+    words: dict = {}
+    try:
+        words.update(json.loads((DATA / "pronuncia.json").read_text(encoding="utf-8")))
+    except Exception:
+        pass
+    words.update(extra or {})
+    for k in sorted(words, key=len, reverse=True):
+        if not k.startswith("_"):
+            text = re.sub(rf"(?<!\w){re.escape(k)}(?!\w)", words[k], text)
+    def _ord(m):
+        n = _roman(m.group(2))
+        return f"{m.group(1)} {_ORD[n]}" if 0 < n <= 20 else m.group(0)
+    text = re.sub(r"\b([A-Z][a-zà-ù]+) (X{0,2}(?:IX|IV|V?I{0,3}))(?![\w])", _ord, text)
+    for a, b in ((r"\ba\.C\.", "avanti Cristo"), (r"\bd\.C\.", "dopo Cristo"), (r"(\d)\s?%", r"\1 per cento"),
+                 (r"(\d)\s?km\b", r"\1 chilometri"), (r"\bca\.", "circa"), (r"\bkm\b", "chilometri")):
+        text = re.sub(a, b, text)
+    return text
+
+
 def _edge_scene(cfg: dict, text: str) -> np.ndarray:
     """Voci neurali Microsoft (gratis): naturali in italiano."""
     import edge_tts
     v = cfg["voce"]
+    text = speakable(text, cfg.get("_pronuncia"))
     com = edge_tts.Communicate(text, v.get("edge_voce", "it-IT-DiegoNeural"),
                                rate=v.get("edge_velocita", "+5%"), pitch=v.get("edge_tono", "+0Hz"))
     audio = b"".join(c["data"] for c in com.stream_sync() if c["type"] == "audio")
