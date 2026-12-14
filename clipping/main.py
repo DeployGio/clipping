@@ -9,7 +9,7 @@ import traceback
 from datetime import datetime
 
 from .config import DATA, OUTPUT, load_config
-from . import captions, llm, render, runlog, script, topics, tts
+from . import captions, llm, render, runlog, script, topics, tts, uscita
 
 
 def slug(s: str) -> str:
@@ -159,6 +159,17 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
 
         sc["descrizione"] = _with_hashtags(sc)
         video_id, when = None, None
+        if upload and not publish_now and uscita.diretta(cfg):
+            # Gio 14/12: niente programmazione su YouTube; il video aspetta montato e esce pubblico all'ora giusta
+            from . import youtube
+            when = at or youtube.next_publish_time(cfg, slot)
+            if not uscita.hold(video, item, sc, when):
+                raise RuntimeError("video non messo da parte per l'orario")
+            if ready_path:
+                ready_path.unlink(missing_ok=True)  # il copione ora vive nel video in attesa
+            run.set(pubblicazione=when.isoformat())
+            run.save("in uscita " + when.strftime("%d/%m %H:%M"))
+            return "ok"
         if upload:
             from . import pending, youtube
             when = None if publish_now else (at or youtube.next_publish_time(cfg, slot))
@@ -199,11 +210,15 @@ def main() -> int:
     ap.add_argument("--subito", action="store_true", help="pubblica subito invece che all'orario")
     ap.add_argument("--copione", default="", help="usa solo il copione pronto il cui nome contiene questo testo")
     ap.add_argument("--privato", action="store_true", help="carica subito come video privato (prova)")
+    ap.add_argument("--pubblica-ora", action="store_true", help="pubblica i video montati il cui orario è arrivato")
     args = ap.parse_args()
 
     cfg = load_config()
     if not cfg.get("attivo", False):
         print("Interruttore spento (attivo: false). Nessuna azione.")
+        return 0
+    if args.pubblica_ora:
+        uscita.publish_due(cfg)
         return 0
     cfg["_solo_copione"] = args.copione
     upload = not (args.no_upload or cfg.get("solo_test"))

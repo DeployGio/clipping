@@ -22,6 +22,9 @@ video:
   video_al_giorno: 3
   # Orari di pubblicazione (ora italiana). Ne usa i primi `video_al_giorno`.
   orari_pubblicazione: ["12:30", "18:30", "21:00"]
+  # "diretta" (Gio 14/12): i video si montano la mattina e escono su YouTube già pubblici all'orario esatto
+  # (workflow "Pubblica all'orario"); "programmata": caricati subito e programmati con publishAt.
+  pubblicazione: "diretta"
   orari_extra: []   # orari una tantum in più (data ora, fuso sotto)
   fuso_orario: "Europe/Rome"
   privacy: "public"            # public / unlisted / private

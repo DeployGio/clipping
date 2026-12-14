@@ -68,6 +68,11 @@ def free_slots(cfg: dict, horizon_hours: float = 24) -> list[datetime]:
                 taken.add(datetime.fromisoformat(h["pubblicazione"]).astimezone(tz).strftime("%Y-%m-%d %H:%M"))
     except Exception as e:
         print(f"Storico non leggibile: {e}")
+    try:  # video già montati che aspettano il loro orario (pubblicazione diretta)
+        from . import uscita
+        taken |= uscita.taken()
+    except Exception as e:
+        print(f"Video in uscita non leggibili: {e}")
     out = []
     for day in (0, 1):
         for hhmm in v["orari_pubblicazione"]:

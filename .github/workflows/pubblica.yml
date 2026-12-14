@@ -1,0 +1,75 @@
+name: Pubblica all'orario
+
+# Gio 14/12: niente programmazione su YouTube. I video montati la mattina aspettano nella release privata
+# "in-uscita" (data/in_uscita.json) e questo workflow li carica GIÀ PUBBLICI all'orario esatto.
+# Orari in UTC = ora italiana d'inverno meno 1 (12:30, 18:30, 21:00). Con l'ora legale (fine marzo) togliere 1 ora.
+# Ogni orario ha una partenza principale (3 minuti prima: GitHub di solito parte con qualche minuto di ritardo)
+# e una di riserva 15 minuti dopo, nel caso GitHub salti la prima. Se non c'è niente da pubblicare finisce subito.
+on:
+  schedule:
+    - cron: "27 11 * * *"   # 12:30 Italia
+    - cron: "42 11 * * *"   # riserva
+    - cron: "27 17 * * *"   # 18:30 Italia
+    - cron: "42 17 * * *"   # riserva
+    - cron: "57 19 * * *"   # 21:00 Italia
+    - cron: "12 20 * * *"   # riserva
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pubblica
+  cancel-in-progress: false
+
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: C'è un video da pubblicare?
+        id: due
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, re
+          from datetime import datetime, timedelta, timezone
+          on = re.search(r'^attivo:\s*true', open("config.yaml").read(), re.M)
+          items = json.load(open("data/in_uscita.json")) if os.path.exists("data/in_uscita.json") else []
+          now = datetime.now(timezone.utc)
+          due = [i for i in items if datetime.fromisoformat(i["ora"]) - timedelta(minutes=6) <= now]
+          print("go=" + ("true" if on and due else "false"))
+          PY
+          cat "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        if: steps.due.outputs.go == 'true'
+        with:
+          python-version: "3.11"
+
+      - name: Dipendenze (solo quelle per caricare)
+        if: steps.due.outputs.go == 'true'
+        run: pip install anthropic pyyaml requests google-api-python-client google-auth google-auth-oauthlib cryptography
+
+      - name: Pubblica su YouTube
+        if: steps.due.outputs.go == 'true'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: python -m clipping.uscita
+
+      - name: Salva storico
+        if: always() && steps.due.outputs.go == 'true'
+        run: |
+          git config user.name "clipping-bot"
+          git config user.email "clipping-bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Video pubblicato all'orario"
+          for i in 1 2 3 4; do
+            git pull --rebase -X theirs -q && git push && exit 0
+            git rebase --abort 2>/dev/null; sleep $((i*5))
+          done
+          exit 1
