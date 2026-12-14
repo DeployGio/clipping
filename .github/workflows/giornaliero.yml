@@ -101,6 +101,14 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python -m clipping.riferimenti
+      - name: Statistiche YouTube (per la sessione notturna, 0 crediti)
+        if: steps.switch.outputs.on == 'true'
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python -m clipping.analytics
 
       - name: Aggiorna dashboard
         if: always() && steps.switch.outputs.on == 'true'

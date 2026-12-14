@@ -12,7 +12,7 @@ L'API (`ANTHROPIC_API_KEY`) resta solo come riserva automatica se qui qualcosa n
 ## Passi (in quest'ordine)
 
 ### 1. Aggiornarsi
-`git pull`, poi leggere: `data/regole.md`, `data/ispirazione.md`, `data/query_deboli.json`,
+`git pull`, poi leggere per prima cosa `data/prossima_notte.md` (lavoro preparato dalla notte prima) e l'ultimo rapporto in `data/rapporti/`; poi: `data/regole.md`, `data/ispirazione.md`, `data/query_deboli.json`,
 le ultime 6 voci di `data/esecuzioni.json` (campo `qualita`), `data/statistiche.json` se esiste,
 e **guardare con Read le anteprime più recenti** in `data/anteprime/*.jpg` (fotogramma + frase per scena).
 
@@ -206,10 +206,31 @@ fatti specifici, sorprendenti e verificabili, epoche e luoghi vari, formati alte
 al livello di `data/ispirazione.md`. Niente doppioni con coda e storico.
 Formato: `{"argomento": "...", "angolo": "...", "formato": "...", "aggiunto": "ISO data"}`.
 
-### 5. Statistiche (quando `data/statistiche.json` è cambiato)
-Confronta retention (`averageViewPercentage`), visualizzazioni e voti qualità dei video migliori e
-peggiori. Aggiorna `data/regole.md` (max 3 regole nuove, togli quelle smentite) e scrivi un
-report breve in `data/report/AAAA-MM-GG.md`.
+### 5. Statistiche (ogni notte)
+`data/statistiche.json` ora si aggiorna a ogni partenza del workflow giornaliero (visualizzazioni, retention
+`averageViewPercentage`, like per video, ultimi 28 giorni). Leggilo ogni notte insieme a `data/storico.json`
+e ai voti `qualita` di `data/esecuzioni.json`. **Finché i video hanno pochi giorni e poche visualizzazioni
+(meno di ~200 per video) i numeri non dicono niente: annotali nel rapporto ma non cambiare le regole per loro**
+(Gio: "per il momento dobbiamo pazientare"). Quando ci sono dati veri: confronta i 3 migliori e i 3 peggiori
+(aggancio, struttura, durata, voce, musica, tipi di animazione, orario), aggiorna `data/regole.md` (max 3 regole
+nuove, togli quelle smentite) e scegli le prossime idee in base a ciò che funziona.
+
+### 5b. Ricerca per migliorarsi (ogni notte, 10 minuti)
+Una ricerca web mirata su UN tema alla volta, a rotazione (aggancio nei primi 2 secondi, retention degli Shorts,
+titoli e copertine, uso del suono, ritmo del montaggio, cosa pubblicano i canali di storia che crescono). Cerca fonti
+recenti, tieni 1-2 consigli concreti e applicabili, provali su un copione della notte e annotali nel rapporto con la fonte.
+
+### 5c. Rapporto della notte e lavoro per la notte dopo
+Alla fine scrivi `data/rapporti/AAAA-MM-GG.md` (breve, in italiano semplice: lo legge Gio):
+- **Fatto stanotte:** copioni scritti (titoli), animazioni e suoni nuovi, musica scelta per ognuno.
+- **Aggiunto di mia iniziativa:** il miglioramento non richiesto e perché.
+- **Punti deboli che vedo:** 3-5 cose ancora da migliorare secondo te, in ordine di importanza, con l'anteprima
+  o il dato che lo mostra.
+- **Statistiche:** i numeri del giorno e cosa (non) si può ancora concludere.
+- **Dalla ricerca:** il consiglio trovato e la fonte.
+Poi aggiorna `data/prossima_notte.md`: la lista di lavoro per la sessione successiva (punti deboli da attaccare per
+primi, animazioni da costruire, idee da sviluppare, prove lasciate a metà). La sessione successiva la legge al passo 1
+e parte da lì; togli dalla lista ciò che è stato fatto.
 
 ### 6. Salvare
 Commit ("Claude qui: N copioni pronti, M idee, lezioni") e `git push origin main`
