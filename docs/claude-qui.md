@@ -23,6 +23,13 @@ tema", "Madrid mostrata ma la frase parla di messaggi tedeschi senza dire dove")
 Aggiungi in fondo a `data/regole.md`, sezione `## Lezioni dalle anteprime`, al massimo 3 lezioni
 nuove e generali (non ripetere quelle già scritte; tieni il file sotto 70 righe, unisci le simili).
 
+**Autocontrollo sul video vero (Gio 14/12: "dimmi se riesci a migliorarti da solo"):** ogni notte scarica l'ultimo
+mp4 montato dalla release "anteprime" (`gh api repos/DeployGio/clipping/releases/tags/anteprime`, poi l'asset con
+`Accept: application/octet-stream`), estrai 1 fotogramma al secondo (`ffmpeg -i v.mp4 -vf fps=1,scale=270:-1 f%02d.jpg`,
+poi un foglio unico con PIL) e guardalo con Read. Dai un voto 1-5 a ogni secondo (si muove? si capisce il soggetto?
+è piatto?). Ogni secondo con voto ≤2 è un difetto da correggere nel codice quella notte stessa, senza aspettare Gio.
+Scrivi i voti nel rapporto.
+
 ### 3. Copioni pronti
 Obiettivo: in `data/copioni_pronti/` ci devono essere almeno `video_al_giorno × 2` copioni
 (scorta di 2 giorni). Scrivi quelli che mancano, prendendo gli argomenti **in ordine** da
