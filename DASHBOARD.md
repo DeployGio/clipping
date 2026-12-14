@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 14/12/2026 23:27_
+_Aggiornata: 14/12/2026 23:49_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 14/12/2026 23:27_
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
 | Video al giorno | 3 — orari: 12:30, 18:30, 21:00 |
 | Voce | Edge, a rotazione: Diego, Elsa, Isabella |
-| Argomenti in coda | 19 |
+| Argomenti in coda | 18 |
 
 ## Connessioni
 
@@ -30,9 +30,9 @@ _Aggiornata: 14/12/2026 23:27_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.30 $ |
-| Previsione a fine mese | 25.61 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~301 |
+| Costo medio per video | 0.29 $ |
+| Previsione a fine mese | 25.12 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~312 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -40,21 +40,22 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | | |
 |---|---|
-| Video caricati | 12 |
-| Esecuzioni totali | 30 (errori: 5, scartati dal controllo fatti: 0) |
+| Video caricati | 13 |
+| Esecuzioni totali | 31 (errori: 5, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 8.5 min |
-| Costo Claude stimato | 9.04 $ totali — 0.30 $ a video |
+| Costo Claude stimato | 9.04 $ totali — 0.29 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 89 | 17 | 16 | 69 | 135 | 12 |
+| 85 | 18 | 16 | 69 | 135 | 20 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 14/12 23:41 | La Statua della Libertà non era verde | fatto singolo | 60.3 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/33b_EAGtzF0) |
 | 14/12 23:17 | Il computer di 2000 anni fa uscito dal mare | storia di una scoperta | 45.6 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/a8_btGuKmQc) |
 | 14/12 08:00 | I samurai vincevano col fucile, non con la spada | storia di una scoperta | 62.5 s | caricato | 14/12 21:00 | [▶️ guarda](https://youtube.com/shorts/aH4WYyYJhaI) |
 | 14/12 05:02 | I samurai vincevano col fucile, non con la spada | mito da sfatare | 58.3 s | caricato | 14/12 21:00 | [▶️ guarda](https://youtube.com/shorts/xz8-ugO6Mdw) |
@@ -74,53 +75,54 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 13/12 14:18 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 14:08 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 13:57 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
-| 13/12 12:30 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 
 ## Dettaglio dell'ultimo video
 
-**Il computer di 2000 anni fa uscito dal mare**
+**La Statua della Libertà non era verde**
 
-- Argomento: La scoperta del meccanismo di Anticitera
-- Voce: edge · Clip: pixabay (18 clip)
-- Tempi: copione 0.0s, voce 29.0s, sottotitoli 17.9s, remotion 434.3s, controllo qualità 5.7s, upload 108.0s
+- Argomento: La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione
+- Voce: edge · Clip: pixabay (10 clip)
+- Tempi: copione 0.0s, voce 36.4s, sottotitoli 26.7s, remotion 298.4s, controllo qualità 4.0s, upload 108.6s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
-### 🩺 Controllo qualità automatico: **90/100**
+### 🩺 Controllo qualità automatico: **80/100**
 
-- Coerenza immagini: 89/100 (per scena: )
-- Voto copione: 8/10 · Durata 45.6s · 2.1 parole/s · Volume -15.5 LUFS
+- Coerenza immagini: 100/100 (per scena: )
+- Voto copione: 8/10 · Durata 60.3s · 1.92 parole/s · Volume -15.5 LUFS
 
-- ⚠️ Immagine d'epoca non trovata per 'Antikythera mechanism fragment' (usata una scritta)
-- ⚠️ Immagine d'epoca non trovata per 'Olympia stadium entrance ruins' (usata una scritta)
+- ⚠️ Poca varietà: solo 1 tipi di animazione
+- ⚠️ Durata 60s fuori dall'obiettivo 35-50s
 
-![Anteprima scene](data/anteprime/20261214-2217-la-scoperta-del-meccanismo-di-anticitera.jpg)
+![Anteprima scene](data/anteprime/20261214-2241-la-statua-della-libert-era-color-rame-il-verde-arr.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Nel 1901 dal mare esce un blocco di bronzo corroso. Dentro c'è un computer. Lo trovano pescatori di spugne, in una nave romana affondata vicino ad Anticitera. Finisce al museo di Atene. Nel 1902 qualcuno nota una ruota dentata che spunta dalla pietra. I raggi X rivelano almeno trenta ingranaggi di bronzo. Girando una manovella mostrava le fasi della Luna e prevedeva le eclissi. Segnava perfino il ciclo delle Olimpiadi. Ha più di duemila anni. Per oltre mille, niente di simile. Il primo computer della storia è uscito dal mare. Seguimi per una curiosità al giorno.
+Guarda bene questa statua. Nel 1886 non era verde: brillava come una moneta nuova. Trecento lastre di rame, sottili come due monete. Ed è proprio lì il problema. Pioggia, salsedine, fumo di carbone: il porto di New York la attacca giorno e notte. Il rame si scurisce, quasi marrone. Sembra rovinata. Nel 1906 il governo decide: riverniciamola. E stanzia sessantaduemila dollari. Ma i newyorkesi insorgono. Un giornale lo chiama sacrilegio. E se avessero avuto ragione loro? Quel verde è uno scudo: una pellicola sottile che protegge il rame sotto. Verso il 1920 è tutta verde. E da allora si protegge da sola. Quello che vedi è la sua armatura. Sotto, è ancora la statua del 1886.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. underwater sea
-2. underwater sea
-3. museum
-4. ancient ruins
-5. dark sky stars
-6. moon night sky
-7. ancient ruins
-8. ancient ruins
-9. sea waves
+1. 
+2. 
+3. 
+4. 
+5. 
+6. 
+7. 
+8. 
+9. 
+10. 
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Filo visivo: animazione 'ingranaggi' a tappe in 6 visual (blocco corroso -> ruota che affiora -> raggi X -> ruote che girano -> quadrante Sole e Luna)
-- Numero sicuro: 'almeno trenta' ingranaggi (30 visibili, 35 ipotizzati), detto e mostrato uguale
-- Niente pianeti (ancora discussi tra gli studiosi): solo Luna, eclissi e Olimpiadi
-- Mappe solo su Anticitera e Atene, nominate dalla voce; accorciato da 114 a 96 parole
+- Filo visivo unico: l'animazione 'statua' torna in 5 visual e diventa verde tappa dopo tappa, con la barra RAME -> VERDE
+- Anni a schermo solo quando li dice la voce (1886, 1906, 1920); tolto il 1903 che la voce non dice
+- Aggiunto il colpo di scena del 1906 (volevano ridipingerla) per dare una svolta a metà
+- Il 'perché' spiegato in 3 passi: porto umido -> rame che reagisce -> verde che protegge
+- Stock solo pioggia sul mare (atmosfera), immagini d'epoca solo 3 pop-up
 
 </details>
 
@@ -174,16 +176,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione _( fatto singolo )_
-2. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
-3. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
-4. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
-5. Napoleone non era basso _( mito da sfatare )_
-6. L'Università di Oxford è più antica dell'Impero azteco _( confronto di scale )_
-7. La Grande Guerra degli Emù: l'Australia del 1932 perde contro gli uccelli _( fatto singolo )_
-8. La scoperta dell'Esercito di terracotta _( storia di una scoperta )_
-9. Nel Medioevo le persone colte sapevano che la Terra è rotonda _( mito da sfatare )_
-10. Andare dal medico nell'antico Egitto _( cosa succederebbe se )_
+1. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
+2. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
+3. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
+4. Napoleone non era basso _( mito da sfatare )_
+5. L'Università di Oxford è più antica dell'Impero azteco _( confronto di scale )_
+6. La Grande Guerra degli Emù: l'Australia del 1932 perde contro gli uccelli _( fatto singolo )_
+7. La scoperta dell'Esercito di terracotta _( storia di una scoperta )_
+8. Nel Medioevo le persone colte sapevano che la Terra è rotonda _( mito da sfatare )_
+9. Andare dal medico nell'antico Egitto _( cosa succederebbe se )_
+10. Mansa Musa, il re del Mali che fece crollare il prezzo dell'oro _( confronto di scale )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
