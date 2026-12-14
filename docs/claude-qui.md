@@ -221,6 +221,16 @@ Cosa rende quel montaggio incredibile, da applicare (e superare) dove la storia 
   meglio del modello e cosa ancora no.
 Fotogrammi del modello: `data/riferimenti/gio-cartografo-fotogrammi-1/2.jpg`.
 
+### 3e. Zero errori in ciò che diciamo e mostriamo (Gio 14/12: "cerca di non fare errori")
+Prima di consegnare ogni copione e dopo l'autocontrollo a 1 fps del video:
+- **Fatti:** ogni data, numero, nome e citazione detti dalla voce va controllato su almeno 2 fonti serie (enciclopedie,
+  musei, università). Se le fonti non concordano, dire la versione prudente ("circa", "secondo la tradizione") o togliere.
+- **Immagini:** ogni pop-up deve mostrare davvero chi/cosa dice la didascalia, e dell'epoca giusta. Prima del 1839 mai
+  fotografie (solo dipinti, stampe, rotoli). Niente ritratti "di fantasia" spacciati per veri. Nel foglio 1 fps
+  controllare che ogni volto, mappa e oggetto corrisponda alla frase; se il dubbio resta, sostituire con un'animazione.
+- **Mappe:** confini e nomi di oggi vanno bene solo se la frase parla di un luogo, non di uno stato storico diverso.
+- Annotare ogni errore trovato (anche corretto) nel rapporto della notte, sezione "Errori evitati".
+
 ### 4. Idee nuove
 Se in `data/argomenti.json` restano meno di 15 argomenti, aggiungine fino ad averne 25:
 fatti specifici, sorprendenti e verificabili, epoche e luoghi vari, formati alternati
