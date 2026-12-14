@@ -134,6 +134,27 @@ Per ognuna:
 4. usala in almeno uno dei copioni pronti, dove la frase la giustifica.
 Puoi anche migliorare un'animazione esistente invece di crearne una (se le anteprime mostrano un difetto).
 
+**Come è scritto il testo del modello** (trascrizione in `data/riferimenti/gio-zAMKLg2iOKw.txt`; Gio: "scritto meglio e
+più intrattenente"). Regole di scrittura per ogni copione, da applicare alle nostre storie di fatti storici:
+1. **Parla di chi guarda, col "tu":** "Perché TU esista ci sono voluti due genitori...". Il fatto storico va agganciato
+   a chi guarda (tu, la tua città, quello che fai ogni giorno, quello che avresti fatto tu al posto loro).
+2. **Si parte da una cosa ovvia e la si spinge finché si rompe:** 2, 4, 8... "ma se continui, arrivi a un problema
+   impossibile". L'aggancio non è un titolo: è una tensione che nasce nei primi 7 secondi.
+3. **Promessa esplicita subito dopo l'aggancio:** "Resta fino alla fine. La soluzione rischia di metterti un po' a disagio."
+4. **Scalata a gradini regolari, ogni gradino con un numero concreto e un'immagine:** "250 anni fa... 500 anni fa,
+   nel Rinascimento... 750 anni fa, al tempo dei castelli...". Stessa costruzione ripetuta, numeri sempre più grandi.
+5. **Il confronto che fa scattare l'assurdo:** "Solo che a quell'epoca non c'erano nemmeno 400 milioni di umani."
+6. **Domanda di svolta, cortissima:** "Allora, dov'è l'errore?" Poi la risposta in una frase semplice.
+7. **Un nome da portarsi a casa:** "Si chiama implesso."
+8. **Una conseguenza che tocca chi guarda:** "Se hai origini europee, discendi quasi certamente da Carlo Magno."
+9. **Chiusura che allarga e include:** "Tu, io e tutti quelli che guardano questo video siamo della stessa famiglia",
+   e l'ultima frase ricomincia la prima (loop).
+Stile: frasi di 6-12 parole, verbi al presente, zero aggettivi inutili, connettivi parlati ("solo che", "e se",
+"allora"), una sola idea per frase. Circa 190 parole in 79 secondi. Niente "Seguimi per..." appiccicato in fondo se
+rompe il loop: la chiamata può stare nel pannello o nella descrizione.
+Prima di salvare un copione, controlla che abbia: il "tu" nell'aggancio, la promessa, almeno 3 gradini, il confronto,
+la domanda di svolta, il nome/idea finale, la conseguenza per chi guarda, il loop.
+
 **Indicazione di Gio (14/12, notte), vale per tutti i video:** restiamo sulle **storie e i fatti storici** (non
 spiegazioni di matematica), ma il lavoro di ogni video si concentra sulla **complessità delle animazioni**: una
 animazione principale ricca e a tappe fatta per quella storia. Le **immagini d'epoca entrano solo come pop-up**
