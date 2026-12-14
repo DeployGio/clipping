@@ -16,3 +16,6 @@
 - Prossimi copioni dalla coda: Napoleone non era basso, Oxford più antica degli Aztechi, Guerra degli Emù. Idee di animazione a tappe:
   "metro" (statura in pollici francesi vs inglesi), "linea dei secoli" a confronto, "emù" che corrono e mitragliatrici.
 - Usare "giro" quando la storia tocca più paesi e provare passaggi senza stacco (zoom dentro una foto che diventa la scena dopo).
+- ERRORE nel samurai v2 (visto alle 8:50): il pop-up "Oda Nobunaga" è una FOTOGRAFIA dell'Ottocento, ma Oda è morto nel 1582
+  (prima della fotografia). Regola: per chi è vissuto prima del 1839 mai foto, solo dipinti/stampe d'epoca; aggiungere al
+  "cerca" la parola "painting" o "portrait scroll" e controllare il fotogramma prima di consegnare.
