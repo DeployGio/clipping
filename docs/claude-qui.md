@@ -29,6 +29,17 @@ migliori tutti i video, niente analisi lunghe; l'autocontrollo 1 fps solo sull'u
 - Punteggiatura per respirare: punto dove la voce deve fermarsi, due punti prima della sorpresa. Niente frasi
   con 3 virgole. Ogni scena = 1-2 frasi (la voce ora legge scena per scena con una pausa vera tra le scene).
 - Prima di salvare: rileggi il testo ad alta voce "nella testa" a velocità normale; se una frase si inciampa, riscrivila.
+**Italiano corretto (Gio 14/12: "il testo ha sempre errori di grammatica e di dizione").** Le cause trovate: frasi
+"telegramma" senza verbo ("Ferro, calotta tonda, maschera per gli occhi.", "Un teatro: Bayreuth, 1876."), articoli
+mancanti ("Lo trovano pescatori di spugne"), tempi mescolati (presente e imperfetto nella stessa storia), modi di dire
+forzati ("la cresce a numeri", "il porto è pioggia"), e nomi stranieri letti all'italiana dalla voce. Regole:
+- Ogni frase è una frase completa con soggetto e verbo, come la direbbe un italiano a voce. Niente elenchi di nomi.
+- Un solo tempo per tutto il racconto: il presente storico. Passato prossimo solo per ciò che vale ancora oggi.
+- Articoli sempre ("dei pescatori", "una nave"). Niente espressioni inventate: se non la diresti a un amico, cambiala.
+- Nomi stranieri: il meno possibile. Per ognuno che resta, aggiungi nel copione `"pronuncia": {"Bayreuth": "Bàiroit"}`
+  (solo la voce lo legge così, i sottotitoli restano giusti); se il nome tornerà, mettilo in `data/pronuncia.json`.
+  Numeri romani dopo i nomi ("Gregorio XIII") e sigle (a.C., %, km) li converte già il codice.
+- Il validatore ora avvisa per frasi senza verbo e parole straniere senza pronuncia: correggi ogni avviso prima di salvare.
 
 ## Passi (in quest'ordine)
 

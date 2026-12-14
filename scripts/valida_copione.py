@@ -23,6 +23,10 @@ ATMOSFERE = {"rain", "fire", "flames", "candle", "candles", "sea", "ocean", "wav
 # animazioni nate per storie specifiche (passo 3b): aggiornare quando se ne aggiunge una
 NUOVE = {"linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro", "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio", "liberta", "torre_pisa"}
 # animazioni a tappe: due di fila sono la stessa scena che si trasforma, non una ripetizione
+# desinenze e forme verbali comuni (euristica: serve solo a segnalare le frasi "telegramma")
+VERBO = (r"^(è|ha|hanno|ho|sono|era|erano|fu|sta|stanno|va|vanno|fa|fanno|c'è|può|deve|vuole|sa|dà|dice)$|"
+         r"(ina|iste|ensi|nge|uore|uole|iene|ene|ive|ede|ende|ince|onde|ume|ette|ise|ase|ose|are|ere|ire|ato|ata|ati|ate|uto|uta|ito|ita|ava|avano|eva|evano|iva|ivano|ano|ono|isce|iscono|ò|ì|à)$|"
+         r"^(si|ci|lo|la|li|le|gli|ne)$")
 CONTINUI = {"liberta", "torre_pisa"}  # animazioni continue per tutto il video (video/src/Continuo.tsx): 1 visual per scena
 TAPPE = {"statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio", "liberta", "torre_pisa"}
 SCENE_KEYS = ["testo", "cosa_si_vede", "ricerca_video", "ricerche_alternative", "visuals"]
@@ -121,6 +125,25 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
                 err.append(f"{where}: contatore senza valore")
             if t == "orologio" and not (v.get("ora_da") and v.get("ora_a")):
                 err.append(f"{where}: orologio senza ora_da/ora_a")
+    # Gio 14/12: "errori di dizione": ogni parola straniera deve avere la sua pronuncia (solo per la voce)
+    import json as _js
+    try:
+        pron = set(_js.loads((ROOT / "data/pronuncia.json").read_text(encoding="utf-8")))
+    except Exception:
+        pron = set()
+    pron |= set(sc.get("pronuncia") or {})
+    testo = " ".join(s.get("testo", "") for s in sc["scene"])
+    strane = sorted({w for w in re.findall(r"[A-Za-zÀ-ÿ]+", testo)
+                     if (re.search(r"[kwyjKWYJ]|th|sh|ck|ou|ee|oo|ä|ö|ü|ß", w) or (w[0].isupper() and len(w) > 3 and re.search(r"[bcdfghmnprst]$", w))) and w not in pron
+                     and not any(w in k.split() for k in pron)})
+    if strane:
+        warn.append("parole che sembrano straniere senza pronuncia (aggiungile al campo \"pronuncia\" o a "
+                    f"data/pronuncia.json se la voce le sbaglia): {', '.join(strane)}")
+    # frasi senza verbo, tipo telegramma ("Ferro, calotta tonda, maschera per gli occhi."): in italiano suonano sbagliate
+    for f in re.split(r"(?<=[.!?])\s+", testo):
+        parole = re.findall(r"[a-zà-ù']+", f.lower())
+        if len(parole) >= 3 and not any(re.search(VERBO, p) for p in parole):
+            warn.append(f"frase forse senza verbo (scrivila completa): \"{f.strip()}\"")
     if tipi and tipi[0] == "video":
         err.append("il primo visual (aggancio) non può essere una clip stock 'video'")
     c = {t: tipi.count(t) for t in set(tipi)}

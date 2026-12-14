@@ -100,6 +100,7 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
 
         render.WANTED[0] = sc.get("musica", "") or ""  # musica adatta alla storia, scelta da chi scrive il copione
         voce = tts.pick_voice(cfg)
+        cfg["_pronuncia"] = sc.get("pronuncia") or {}  # parole straniere scritte come si dicono (solo per la voce)
         if isinstance(sc.get("voce"), dict) and sc["voce"].get("voce"):  # il copione può scegliere la voce adatta alla storia
             cfg["voce"].update(edge_voce=sc["voce"]["voce"], edge_velocita=sc["voce"].get("velocita", "+0%"),
                                edge_tono=sc["voce"].get("tono", "+0Hz"))
