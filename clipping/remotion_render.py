@@ -99,6 +99,12 @@ def _visual(raw: dict, scene: dict, run: Path, name: str, dur: float, seed: int,
                 "a": {"lon": l1.get("lon", 0), "lat": l1.get("lat", 0), "label": (l1.get("nome") or "").upper()},
                 "b": {"lon": l2.get("lon", 0), "lat": l2.get("lat", 0), "label": (l2.get("nome") or "").upper()}}, \
             "Mappa: Natural Earth (pubblico dominio)"
+    if t == "giro":
+        stops = []
+        for r in [x for x in raw.get("righe", []) if x][:5]:
+            nome, _, nota = r.partition(":")
+            stops.append({"name": nome.strip(), "note": nota.strip().upper()})
+        return {"type": "tour", "stops": stops, "seed": seed % 8}, "Mappa: Natural Earth (pubblico dominio)"
     if t == "dipinto":
         ph = _photo(v, run, name)
         if ph:
@@ -187,7 +193,7 @@ def build_segments(timed: list[dict], run: Path) -> tuple[list[dict], list[str],
             segs.append(seg)
             if cred:
                 credits.append(cred)
-            plain.append({"start": seg["start"], "end": seg["end"], "duration": part,
+            plain.append({"start": seg["start"], "end": seg["end"], "duration": part, "stops": seg.get("stops"),
                           "testo": f"[{raw.get('tipo')}] {s['testo']}" if j == 0 else f"[{raw.get('tipo')}]"})
             print(f"Scena {i + 1}.{j + 1}: {raw.get('tipo')} -> {seg['type']} {cred}")
     return segs, list(dict.fromkeys(credits)), issues, plain

@@ -199,6 +199,21 @@ Meglio 1 video curatissimo che 3 approssimativi. Per ogni copione e ogni animazi
 - **Se il tempo non basta:** finisci bene i copioni dei prossimi orari e lascia gli altri alla notte dopo (la
   pipeline usa l'API solo se la scorta è vuota). Non consegnare mai un copione con avvisi di coerenza non risolti.
 
+### 3d. Montaggio "banger": flusso continuo (Gio 14/12, secondo modello @LeCartographe_Fr)
+Gio: "fai sempre meglio degli esempi, non copiarli". Il nostro vantaggio è animazione + contenuto vero.
+Cosa rende quel montaggio incredibile, da applicare (e superare) dove la storia lo permette:
+- **Una sola camera che non si stacca:** passare da un luogo all'altro con un volo continuo, non con un taglio.
+  Per storie con più paesi usare `giro` (righe "Paese: nota", 2-5 tappe, ≥2 s ciascuna): mappa in rilievo vera,
+  paese acceso in colore vivo, nome scritto grande sul paese, nota che salta fuori, scia del volo.
+- **Le cose compaiono sul posto:** nome, data, numero, oggetto escono SOPRA il luogo di cui parla la voce, nel
+  momento esatto in cui la voce lo dice, uno alla volta (non tutto insieme).
+- **Ritmo:** un cambio visivo ogni 1,5-2,5 s; ogni cambio ha il suo suono (volo = whoosh, comparsa = pop).
+- **Una parola chiave ferma in basso** per tutta la sequenza (i sottotitoli fanno già questo: non coprirli).
+- **Dove facciamo meglio di loro:** loro mostrano solo loghi su una mappa; noi raccontiamo una storia vera con
+  immagini d'epoca a pop-up, un perché, una chiusura che sorprende. Ogni notte nel rapporto: cosa abbiamo fatto
+  meglio del modello e cosa ancora no.
+Fotogrammi del modello: `data/riferimenti/gio-cartografo-fotogrammi-1/2.jpg`.
+
 ### 4. Idee nuove
 Se in `data/argomenti.json` restano meno di 15 argomenti, aggiungine fino ad averne 25:
 fatti specifici, sorprendenti e verificabili, epoche e luoghi vari, formati alternati

@@ -14,14 +14,14 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 TYPES = {"video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
-         "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena"}
+         "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro"}
 VISUAL_KEYS = ["tipo", "righe", "sotto", "cerca", "didascalia", "valore", "luogo1", "luogo2", "ora_da", "ora_a"]
 ATMOSFERE = {"rain", "fire", "flames", "candle", "candles", "sea", "ocean", "waves", "sky", "clouds", "storm", "fog", "mist",
              "smoke", "ruins", "snow", "night", "stars", "sunset", "sunrise", "forest", "desert", "river", "lightning",
              "dust", "embers", "torch", "water", "wind", "moon", "grass", "field", "mountains", "rabbit", "rabbits",
              "birds", "insect", "moth", "butterfly", "flower", "flowers"}
 # animazioni nate per storie specifiche (passo 3b): aggiornare quando se ne aggiunge una
-NUOVE = {"linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena"}
+NUOVE = {"linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro"}
 SCENE_KEYS = ["testo", "cosa_si_vede", "ricerca_video", "ricerche_alternative", "visuals"]
 TOP_KEYS = ["filo_narrativo", "titolo", "descrizione", "tag", "scene"]
 
@@ -99,6 +99,17 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
                 warn.append(f"{where}: riga del titolo oltre 14 caratteri")
             if t in ("linea_tempo", "confronto") and len([r for r in v.get("righe", []) if r]) < 2:
                 err.append(f"{where}: {t} vuole 2 righe (inizio/fine oppure sinistra/destra)")
+            if t == "giro":
+                import json as _j
+                noti = {f["properties"]["n"].lower() for f in _j.loads(
+                    (Path(__file__).resolve().parent.parent / "video/public/countries.json").read_text())["features"]}
+                noti |= {"stati uniti", "rd congo", "emirati"}
+                paesi = [r.split(":")[0].strip() for r in v.get("righe", []) if r]
+                if not 2 <= len(paesi) <= 5:
+                    err.append(f"{where}: giro vuole da 2 a 5 righe 'Paese: nota'")
+                for pz in paesi:
+                    if pz.lower() not in noti:
+                        err.append(f"{where}: giro, paese sconosciuto '{pz}' (nome italiano di uno stato di oggi, es. Francia, Regno Unito, Stati Uniti)")
             if t == "pergamena" and not [r for r in v.get("righe", []) if r]:
                 err.append(f"{where}: pergamena senza righe di testo")
             if t == "contatore" and not v.get("valore"):

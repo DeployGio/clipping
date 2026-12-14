@@ -15,7 +15,7 @@ _PLACE = {"type": "object", "properties": {"nome": {"type": "string"}, "lon": {"
           "required": ["nome", "lon", "lat"], "additionalProperties": False}
 
 VISUAL_TYPES = ["video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
-                "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena"]
+                "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro"]
 
 VISUAL = {
     "type": "object",
@@ -164,6 +164,9 @@ luogo con nome "" e coordinate 0):
 - "telegramma": lettera/messaggio/ordine scritto a macchina: "sotto" = intestazione, "righe" = 3-4 righe brevi
   (max 24 caratteri l'una), parafrasi fedele del messaggio vero.
 - "corona": potere, re, trono, eredità: "righe"[0] = titolo, "sotto" = nome.
+- "giro": la camera vola sulla mappa in rilievo da un paese all'altro senza stacchi; ogni paese si accende di un colore
+  vivo, il nome compare scritto sopra e sotto salta fuori una nota. "righe" = da 2 a 5 voci "Paese: nota" con il nome
+  italiano di uno stato di oggi e una nota di max 10 caratteri (es. "Francia: 1789", "Egitto: 1798"). Almeno 2 s per paese.
 - "linea_tempo": linea del tempo animata da "righe"[0] a "righe"[1] (es. "3000 a.C.", "1600"), "sotto" = di cosa.
   Perfetta per "per secoli", "duemila anni dopo", salti nel tempo.
 - "confronto": due riquadri che si scontrano con "VS": "righe"[0] contro "righe"[1] (max 10 caratteri l'uno),

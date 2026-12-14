@@ -763,6 +763,8 @@ def from_script(v: dict) -> dict:
         return {"tipo": t}
     if t == "pergamena":  # riserva Python (senza Remotion): come telegramma
         return {"tipo": "telegramma", "intestazione": (sotto or "LETTERA").upper(), "righe": righe[:5] or [sotto]}
+    if t == "giro":  # riserva Python: titolo con i paesi
+        return {"tipo": "titolo", "righe": [r.split(":")[0].upper()[:14] for r in righe[:2]], "sotto": sotto}
     if t in ("linea_tempo", "confronto"):
         return {"tipo": "titolo", "righe": [" → ".join(righe[:2]).upper()[:14]] if t == "linea_tempo" else [r.upper() for r in righe[:2]],
                 "sotto": sotto}

@@ -128,6 +128,12 @@ def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
             for _ in range(int(dur * 9)):
                 add(_relay(rng), t0 + float(rng.uniform(0, dur * 0.55)), 0.16)
             add(_boom(0.5), t0 + dur * 0.58, 0.45)  # la macchina si ferma sul pezzo evidenziato
+        elif tipo == "giro":  # un colpo d'aria per ogni volo e uno scatto quando il paese si accende
+            n = max(1, len(s.get("stops") or []) or 3)
+            for q in range(n):
+                if q:
+                    add(whoosh[q % 3], t0 + q * dur / n, 0.28)
+                add(pop, t0 + (q + 0.4) * dur / n, 0.5)
         elif tipo == "falena":
             add(_flutter(rng, min(dur, 1.6)), t0 + 0.1, 0.35)
         elif tipo in POP_TYPES:

@@ -9,3 +9,5 @@
 - "mappa_immagine" Harvard ha preso una foto moderna a colori: preferire foto in bianco e nero / prima del 1950.
 - Intestazione fissa con barra di avanzamento (come nel modello "ancêtres"): provarla in `video/src/Short.tsx`.
 - Effetti sonori nuovi di `clipping/sfx.py` mai ascoltati da nessuno: chiedere a Gio un parere nel rapporto.
+- Nuovo (14/12 notte): `giro` + mappe in rilievo (passo 3d). Usarlo nei copioni con più paesi, e provare a rendere
+  anche gli altri passaggi "senza stacco" (es. zoom dentro una foto che diventa la scena dopo). Fare meglio del modello.

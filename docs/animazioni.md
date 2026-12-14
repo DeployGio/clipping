@@ -21,3 +21,7 @@ Ogni notte "Claude qui" ne aggiunge di nuove quando i copioni ne hanno bisogno (
 | video | clip stock (solo atmosfere senza tempo) | cerca | VideoScene |
 | orologio, corona, navi, fuoco, bandiera | animazioni Python pre-renderizzate | vari | animate.py |
 | falena | falena disegnata che vola intorno a una lampadina accesa, polvere nella luce | righe | MothScene |
+| giro | volo continuo sulla mappa in rilievo da un paese all'altro: paese acceso in colore vivo, nome grande sopra, nota pop-up, scia del volo | righe = "Paese: nota" (2-5) | TourScene |
+
+Dal 14/12 tutte le mappe (mappa, mappa_immagine, rotta, giro) usano il rilievo ombreggiato Natural Earth II
+(pubblico dominio, `video/public/relief.jpg`, rifatto con `scripts/rilievo_mappa.py`) e il paese in colore vivo con il nome scritto sopra (font Anton).
