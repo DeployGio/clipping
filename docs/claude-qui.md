@@ -167,6 +167,25 @@ al massimo 3 "dipinto"/"mappa_immagine" per copione. **Effetti sonori:** `clippi
 (colpo per i titoli, battitura per telegramma/pergamena, ticchettio per contatori, campanellino per dettaglio/vetrina,
 scatti di relè per pannello); quando crei un'animazione nuova aggiungi lì il suo suono.
 
+**Ogni video curato in ogni aspetto (Gio, 14/12):** 3 video al giorno, fatti come si deve. Per ciascun copione:
+- **Animazioni** costruite attorno a QUELLA storia, esatte e coerenti, e poi **salvate nel repertorio**
+  (`docs/animazioni.md`, tipo nuovo in tutti i punti del passo 3b) per riusarle quando servono davvero.
+- **Musica adatta alla storia:** ascoltare non si può, ma si sceglie per carattere. Campo `"musica"` nel copione
+  (accanto a "titolo") = parte del nome di un file in `music/`: es. "Danse-macabre" o "Bald-Mountain" per storie cupe
+  o di paura, "Mountain-King" per inseguimenti e suspense, "Gymnopedie"/"Gnossienne"/"Nocturne" per storie intime o
+  malinconiche, "Morning-Mood" per scoperte e inizi, "Sarabande"/"Albinoni" per storie solenni o tragiche, "Air-on-the-G"
+  per storie eleganti. Se manca il pezzo giusto, aggiungine uno libero (PD/CC0) con `scripts/musiche_commons.py`
+  (workflow "Aggiungi musiche") e annotalo in `music/CREDITI.md`.
+- **Suoni adatti:** ogni animazione nuova ha il suo effetto in `clipping/sfx.py`, pensato per ciò che si vede
+  (zoccoli, onde, campana, folla, vento...), sintetizzato col codice.
+- **Voce:** la rotazione resta, ma se una voce sta chiaramente meglio a una storia si può scambiare l'ordine.
+
+**Iniziativa propria (Gio: "non devo sempre darti input io, ma tutti e due"):** ogni notte, oltre ad applicare le
+regole più aggiornate, proponi e realizza TU almeno un miglioramento che Gio non ha chiesto (un difetto visto nelle
+anteprime, un'idea presa da un reel, un suono, una transizione, un modo di scrivere), provalo a fotogrammi, e scrivilo
+in `data/miglioramenti.md` con data e motivo. Le regole valide sono sempre quelle più recenti di questo file e di
+`data/regole.md`: se due si contraddicono vince la più nuova, e la vecchia va tolta.
+
 ### 3c. Qualità prima della quantità (Gio 13/12: "passa più tempo a perfezionare")
 Meglio 1 video curatissimo che 3 approssimativi. Per ogni copione e ogni animazione:
 - **Animazioni dettagliate:** almeno 3 livelli che si muovono (sfondo con texture o luce, soggetto principale,

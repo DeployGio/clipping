@@ -38,8 +38,15 @@ def _segment(cfg: dict, seg: dict, out: Path, idx: int) -> Path:
     return path
 
 
+WANTED = [""]  # musica scelta dal copione (campo "musica" = parte del nome del file), impostata da main
+
+
 def _pick_music() -> Path | None:
     tracks = [p for p in MUSIC.glob("*") if p.suffix.lower() in {".mp3", ".wav", ".m4a", ".ogg"}]
+    want = [p for p in tracks if WANTED[0] and WANTED[0].lower() in p.name.lower()]
+    if want:
+        print(f"Musica scelta dal copione: {want[0].name}")
+        return want[0]
     return random.choice(tracks) if tracks else None
 
 

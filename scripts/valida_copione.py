@@ -43,6 +43,11 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
         err.append("copione.ricerca.fatti: servono almeno 5 fatti verificati (con le fonti in ricerca.fonti)")
     if not sc.get("ricerca", {}).get("fonti"):
         warn.append("copione.ricerca.fonti vuoto: aggiungi gli URL usati")
+    mus = sc.get("musica", "")
+    if not mus:
+        warn.append('manca "musica" (parte del nome di un file in music/ adatto alla storia)')
+    elif not any(mus.lower() in p.name.lower() for p in (ROOT / "music").glob("*")):
+        warn.append(f'musica "{mus}" non trovata in music/')
     cop = [r for r in sc.get("copertina", []) if r]
     if len(cop) != 2:
         warn.append("copertina: servono 2 righe brevi (es. [\"LE CAROTE\", \"ERANO VIOLA\"])")
