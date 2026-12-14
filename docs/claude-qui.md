@@ -67,6 +67,21 @@ Ogni copione nuovo deve avere la stessa cura: zero clip a caso, il documento o l
 la citazione su "pergamena", l'oggetto al museo in "vetrina", e un finale animato che riprende l'aggancio.
 Leggilo prima di scrivere e confronta ogni copione con lui prima di salvarlo.
 
+**Secondo modello, per la coerenza visiva (Gio, 14/12):** lo Short "Pourquoi ton nombre d'ancêtres est impossible"
+(youtube.com/shorts/zAMKLg2iOKw, 1,2 milioni di visualizzazioni, 79 s; fotogrammi in `data/riferimenti/gio-zAMKLg2iOKw.jpg`).
+Cosa fa e cosa dobbiamo fare anche noi:
+- **Un solo mondo visivo per tutto il video:** stesso sfondo, stessi colori, stessi elementi (lì: puntini e linee di un
+  albero genealogico) dall'inizio alla fine. Da noi: scegli per ogni copione 1 filo visivo (l'oggetto o lo schema
+  centrale della storia) e fallo tornare in almeno metà delle scene, invece di saltare tra 8 tipi diversi.
+- **L'animazione È la spiegazione:** lo schema si costruisce passo dopo passo insieme alla voce (2 genitori, poi 4,
+  poi l'albero che si richiude su se stesso). Ogni frase aggiunge un pezzo allo stesso disegno. Da noi: quando la
+  storia ha un meccanismo (come funziona, perché è successo), crea un'animazione a tappe che lo mostra, e riusala
+  in più scene con stati diversi (campo "valore" o "righe" per la tappa).
+- **Spiega bene, non solo racconta:** una domanda chiara all'inizio, la risposta costruita in 3-4 passaggi logici,
+  e alla fine un nome o un'idea da portarsi a casa ("si chiama implesso"). Ogni copione deve rispondere a un "perché".
+- **Poche parole a schermo, grandi, che dicono il concetto della frase** (non la ripetono parola per parola).
+- Durata: se serve per spiegare bene si può arrivare a 60-75 s (config `durata_secondi` resta la norma).
+
 ### 3a. Un reel simile fa meglio? (ogni copione, richiesta di Gio 13/12)
 Per ogni copione pronto, prima che venga usato, guarda un video simile che funziona:
 - `data/riferimenti/indice.json` (chiave = argomento): gli Shorts più visti sullo stesso tema, con titolo,
