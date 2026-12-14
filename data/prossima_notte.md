@@ -2,6 +2,7 @@
 
 (La sessione notturna aggiorna questo file alla fine; quella dopo parte da qui.)
 
+- Gio (14/12 mattina): "ci siamo quasi" ma vuole animazioni più dettagliate in OGNI video. Nei copioni nuovi: al massimo 2 schede (titolo/contatore/confronto/linea_tempo) per video, il resto animazione a tappe della storia, mappe e pop-up. Corona solo per re e regine europei (rifatta in Remotion).
 - Guardare le anteprime dei primi video con le animazioni nuove (schieramento, statua, elmo) e correggere quello che non va
   (tempi delle tappe, scritte coperte dai sottotitoli, ritmo). Poi le altre tre (ingranaggi, macchina_analitica, calendario).
 - macchina_analitica: schede perforate più grandi e più visibili; ingranaggi tappa 1: il blocco corroso si vede poco dietro la scansione.
