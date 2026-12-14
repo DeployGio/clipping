@@ -1,0 +1,317 @@
+{
+  "argomento": "La Grande Muraglia cinese non si vede dallo spazio",
+  "angolo": "mito da sfatare",
+  "formato": "mito da sfatare",
+  "scritto_da": "claude_qui",
+  "data": "2026-12-15",
+  "copione": {
+    "filo_narrativo": "Un'unica camera che sale: dal muro visto da vicino all'orbita a 400 km; la larghezza del muro sullo schermo è calcolata davvero e scompare salendo; 2003 l'astronauta non la trova; la leggenda del 1932; di notte si vedono le città; loop.",
+    "titolo": "La Grande Muraglia NON si vede dallo spazio",
+    "descrizione": "La Grande Muraglia è lunghissima ma larga meno di 6 metri: dalla Stazione spaziale, a 400 km, è come cercare un cavo di 2 cm a mezzo chilometro. Nel 2003 Yang Liwei non la trovò. #storia #cina #shorts",
+    "tag": [
+      "Grande Muraglia",
+      "Cina",
+      "spazio",
+      "Yang Liwei",
+      "miti",
+      "Stazione spaziale",
+      "curiosità storiche",
+      "storia",
+      "astronauti",
+      "leggende"
+    ],
+    "scene": [
+      {
+        "testo": "Dicono che la Grande Muraglia cinese si vede dallo spazio. Non è vero.",
+        "cosa_si_vede": "la Terra dall'orbita, cerchio vuoto, SI VEDE?",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "muraglia",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "È lunghissima, e attraversa montagne e deserti.",
+        "cosa_si_vede": "il muro che serpeggia sulle montagne, torri",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "muraglia",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 1,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Ma quasi dappertutto è larga meno di sei metri, come una strada.",
+        "cosa_si_vede": "zoom sul muro, auto rossa per misura, quota gialla",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "muraglia",
+            "righe": [
+              "MENO DI 6 M"
+            ],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 2,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "La Stazione spaziale vola a quattrocento chilometri d'altezza.",
+        "cosa_si_vede": "la camera sale fino a 400 km, il muro scompare, SI VEDE? NO",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "muraglia",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 3,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Da lassù, cercarla è come cercare un cavo di due centimetri a mezzo chilometro di distanza.",
+        "cosa_si_vede": "lente con un cavo sottilissimo",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "muraglia",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 4,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Nel 2003 il primo astronauta cinese, Yang Liwei, guarda giù. E non la trova.",
+        "cosa_si_vede": "oblò della capsula",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "muraglia",
+            "righe": [
+              "NON LA TROVA"
+            ],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 5,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Eppure la leggenda nasce nel 1932, quando nessuno era ancora andato nello spazio.",
+        "cosa_si_vede": "foglio d'epoca 1932 con timbro LEGGENDA",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "muraglia",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 6,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Dallo spazio, di notte, si vedono le luci delle città.",
+        "cosa_si_vede": "la Terra di notte con le città accese",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "muraglia",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 7,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "La Muraglia invece no: è lunghissima, ma è troppo stretta.",
+        "cosa_si_vede": "come il primo fotogramma, TROPPO STRETTA (loop)",
+        "ricerca_video": "",
+        "ricerche_alternative": [],
+        "visuals": [
+          {
+            "tipo": "muraglia",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 8,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      }
+    ],
+    "musica": "Morning-Mood",
+    "voce": {
+      "voce": "it-IT-DiegoNeural",
+      "velocita": "+0%",
+      "tono": "+0Hz"
+    },
+    "pronuncia": {
+      "Yang Liwei": "Iang Li Uèi"
+    },
+    "copertina": [
+      "NON SI VEDE",
+      "DALLO SPAZIO"
+    ],
+    "durata_max": 60,
+    "voto_revisione": 9,
+    "problemi_corretti": [
+      "confronto col capello vale dalla Luna: usato quello del cavo di 2 cm a mezzo km (orbita bassa)",
+      "larghezza: 'meno di 6 m' quasi dappertutto (alcuni tratti più larghi)"
+    ],
+    "ricerca": {
+      "fatti": [
+        "Quasi tutta la muraglia è larga meno di 6 metri (Live Science)",
+        "La Stazione spaziale orbita a circa 400 km (Scientific American)",
+        "Vederla dall'orbita è come vedere un cavo di 2 cm da circa mezzo chilometro (López-Gil, Univ. Murcia, via Live Science)",
+        "Yang Liwei, primo astronauta cinese, nel 2003 disse di non averla vista (Al Jazeera, Live Science)",
+        "Il mito compare in una vignetta di Ripley's Believe It or Not del 1932: visibile dalla Luna",
+        "Dall'orbita si vedono città, autostrade, aeroporti e le luci delle città di notte (NASA, via Live Science)"
+      ],
+      "fonti": [
+        "https://www.livescience.com/34212-great-wall-of-china-only-manmade-object-visible-from-space.html",
+        "https://www.scientificamerican.com/article/no-you-cant-see-the-great-wall-of-china-from-space/",
+        "https://www.aljazeera.com/news/2003/10/17/chinas-spaceman-shatters-a-myth"
+      ]
+    }
+  },
+  "note": "Prova Gio 15/12: correzioni di dizione e grammatica (PR 3)."
+}

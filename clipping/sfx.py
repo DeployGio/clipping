@@ -115,7 +115,7 @@ def _hoof(rng: np.random.Generator) -> np.ndarray:
     return np.sin(2 * np.pi * 160 * t) * np.exp(-t * 60) + 0.3 * rng.standard_normal(n) * np.exp(-t * 120)
 
 
-CONTINUI = {"liberta", "torre_pisa"}
+CONTINUI = {"liberta", "torre_pisa", "muraglia"}
 
 
 def _liberta(add, st: int, t0: float, dur: float, rng, whoosh, pop, boom, chime, tick) -> None:
@@ -232,7 +232,23 @@ def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
         same, prev = (tipo == prev and tipo in CONTINUI), tipo
         if k > 0 and not same:  # nelle animazioni continue non c'è taglio, quindi niente whoosh tra le tappe
             add(whoosh[k % 3], max(0, t0 - 0.2), 0.3)
-        if tipo == "torre_pisa":
+        if tipo == "muraglia":
+            st = s.get("stage") or 0
+            if st == 3:
+                add(_riser(rng, min(2.5, dur * 0.8)), t0 + 0.2, 0.22)  # la salita verso l'orbita
+            elif st in (4, 7):
+                add(chime, t0 + 0.35, 0.28)
+            elif st == 5:
+                add(_clang(300), t0 + 0.25, 0.2)  # l'oblò che si chiude
+                add(_boom(0.5), t0 + 1.2, 0.35)
+            elif st == 6:
+                add(whoosh[0], t0 + 0.1, 0.3)
+                add(_boom(0.4), t0 + 1.2, 0.5)  # timbro LEGGENDA
+            elif st == 8:
+                add(boom, t0 + 0.5, 0.45)
+            else:
+                add(pop, t0 + 0.6, 0.4)
+        elif tipo == "torre_pisa":
             _pisa(add, s.get("stage") or 0, t0, dur, rng, whoosh, pop, boom, chime, tick)
         elif tipo == "liberta":
             _liberta(add, s.get("stage") or 0, t0, dur, rng, whoosh, pop, boom, chime, tick)

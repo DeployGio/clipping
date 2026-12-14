@@ -609,4 +609,194 @@ export const PisaStory: React.FC<ContinuousProps> = ({keys, theme, t0}) => {
   );
 };
 
-export const CONTINUOUS: Record<string, React.FC<ContinuousProps>> = {liberty: LibertyStory, pisa: PisaStory};
+// ------------------------------------------------------------------ GRANDE MURAGLIA: si vede dallo spazio?
+// Una sola camera che sale: dal muro visto da vicino fino all'orbita. La larghezza del muro sullo schermo è
+// calcolata davvero (metri -> pixel), così quando si sale scompare da sola.
+// stage: 0 orbita, "si vede?" · 1 il muro sulle montagne · 2 da vicino: larga meno di 6 m, un'auto per misura ·
+// 3 la camera sale a 400 km · 4 lente: un cavo di 2 cm a mezzo km · 5 2003, oblò, l'astronauta non la trova ·
+// 6 1932: la leggenda (foglio d'epoca) · 7 notte: si vedono le luci delle città · 8 come 0 + NO (loop)
+const M_ALT = [400, 1.2, 0.03, 400, 400, 400, 400, 400, 400]; // km
+const M_NIGHT = [0, 0, 0, 0, 0, 0, 0, 1, 0];
+const WALL = Array.from({length: 121}, (_, i) => {
+  const x = -6000 + i * 100;
+  return [x, 260 * Math.sin(x / 700) + 90 * Math.sin(x / 210)] as [number, number];
+});
+const RIDGES = Array.from({length: 7}, (_, r) => Array.from({length: 61}, (_, i) => {
+  const x = -9000 + i * 300;
+  return [x, -1400 + r * 480 + 260 * Math.sin(x / (900 + r * 170) + r) + 120 * Math.sin(x / 260 + r * 2)] as [number, number];
+}));
+const STARS = Array.from({length: 90}, (_, i) => ({x: rnd(i, 1.7) * 1080, y: rnd(i, 2.9) * 900, r: 1 + 2 * rnd(i, 4.1)}));
+const CITY = Array.from({length: 140}, (_, i) => {
+  const c = i % 4;
+  const cx = [380, 640, 520, 820][c], cy = [1080, 1010, 1180, 1120][c];
+  return {x: cx + (rnd(i, 3.3) - 0.5) * 220 * (1 - rnd(i, 7.7) * 0.6), y: cy + (rnd(i, 5.1) - 0.5) * 120, r: 1.5 + 3 * rnd(i, 8.3)};
+});
+
+export const MuragliaStory: React.FC<ContinuousProps> = ({keys, theme, t0}) => {
+  const c = useStageClock(keys, t0);
+  const {frame, k, local, len, sp} = c;
+  const st = (s: Segment) => Math.max(0, Math.min(8, s.stage ?? 0));
+  const stage = st(c.cur);
+  const total = keys[keys.length - 1].end - keys[0].start;
+  // l'altezza si muove in scala logaritmica: la salita a 400 km dura quasi tutta la tappa 3
+  const logA = c.blend((s) => Math.log10(M_ALT[st(s)]), stage === 3 ? Math.max(1, len * 0.85) : 1.4, Easing.inOut(Easing.cubic));
+  const alt = Math.pow(10, logA); // km
+  const viewM = alt * 1000 * 1.25; // metri inquadrati in larghezza
+  const pxm = 1080 / viewM;
+  const wallPx = 6 * pxm;
+  const space = interpolate(logA, [0.3, 1.6], [0, 1], clamp); // 0 = cielo, 1 = spazio nero
+  const terrainOp = interpolate(logA, [1.2, 2.2], [1, 0], clamp);
+  const earth = interpolate(logA, [0.8, 2.0], [0, 1], clamp);
+  const night = c.blend((s) => M_NIGHT[st(s)], 1.0);
+  const drift = Math.sin(frame / 80) * 4;
+  const path = (pts: [number, number][]) => pts.map((p, i) => `${i ? 'L' : 'M'}${p[0]} ${p[1]}`).join(' ');
+  const altTxt = alt >= 10 ? `${Math.round(alt)} KM` : alt >= 1 ? `${alt.toFixed(1).replace('.', ',')} KM` : `${Math.round(alt * 1000)} M`;
+  const visible = wallPx >= 1.5;
+  const porthole = stage === 5 ? sp(0.2, {damping: 15, stiffness: 90}) : 0;
+
+  return (
+    <AbsoluteFill style={{background: `linear-gradient(${mix('#5E95C8', '#02040A', space)} 0%, ${mix('#CFE2EE', '#0A1020', space)} 60%)`, overflow: 'hidden'}}>
+      {/* stelle quando siamo nello spazio */}
+      <svg width={W} height={1920} style={{position: 'absolute', top: 0, opacity: space}}>
+        {STARS.map((s, i) => <circle key={i} cx={s.x} cy={s.y} r={s.r} fill="#FFFFFF" opacity={0.4 + 0.5 * Math.abs(Math.sin(frame / 20 + i))} />)}
+      </svg>
+      {/* la Terra vista dall'orbita: orizzonte curvo, atmosfera, nuvole */}
+      <svg width={W} height={1920} style={{position: 'absolute', top: 0, opacity: earth}}>
+        <defs>
+          <radialGradient id="earthG" cx="50%" cy="20%" r="70%">
+            <stop offset="0" stopColor={mix('#6E8F5A', '#0B1220', night)} />
+            <stop offset="0.5" stopColor={mix('#A08A62', '#070C16', night)} />
+            <stop offset="1" stopColor={mix('#3C5A78', '#04070E', night)} />
+          </radialGradient>
+        </defs>
+        <ellipse cx={540} cy={2350 + drift} rx={1900} ry={1700} fill="#7FC4FF" opacity={0.35 * (1 - night * 0.5)} />
+        <ellipse cx={540} cy={2370 + drift} rx={1880} ry={1680} fill="url(#earthG)" />
+        {[0, 1, 2, 3, 4].map((i) => (
+          <ellipse key={i} cx={((frame * 0.7 + i * 260) % 1500) - 200} cy={820 + i * 90 + drift} rx={160} ry={26} fill="#FFFFFF" opacity={0.35 * (1 - night)} />
+        ))}
+        {/* luci delle città di notte (7) */}
+        {CITY.map((p, i) => <circle key={i} cx={p.x} cy={p.y + drift} r={p.r} fill="#FFD27A" opacity={night * (0.5 + 0.5 * Math.abs(Math.sin(frame / 9 + i)))} />)}
+        {night > 0.05 ? CITY.filter((_, i) => i % 9 === 0).map((p, i) => <circle key={'g' + i} cx={p.x} cy={p.y + drift} r={28} fill="#FFB347" opacity={0.12 * night} />) : null}
+        {/* dov'è il muro? un cerchio tratteggiato vuoto */}
+        {[0, 3, 4, 8].includes(stage) && earth > 0.9 ? (
+          <g opacity={sp(0.5)}>
+            <circle cx={540} cy={1000 + drift} r={70 + 6 * Math.sin(frame / 6)} stroke="#FFD54A" strokeWidth={6} strokeDasharray="16 12" fill="none" />
+          </g>
+        ) : null}
+      </svg>
+
+      {/* il terreno con il muro: disegnato in METRI e scalato davvero */}
+      <svg width={W} height={1920} style={{position: 'absolute', top: 0, opacity: terrainOp}}>
+        <defs>
+          <linearGradient id="ridgeG" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#8A9A62" /><stop offset="1" stopColor="#4E5E36" /></linearGradient>
+          <pattern id="bricks" width="1.2" height="0.6" patternUnits="userSpaceOnUse">
+            <rect width="1.2" height="0.6" fill="#A89478" /><path d="M0 0.3 H1.2 M0.6 0 V0.3 M0 0.3 V0.6" stroke="#6E5E48" strokeWidth={0.05} />
+          </pattern>
+        </defs>
+        <g transform={`translate(540 ${1000 + drift}) scale(${pxm})`}>
+          <rect x={-20000} y={-20000} width={40000} height={40000} fill="#6F7F48" />
+          {RIDGES.map((r, i) => (
+            <g key={i}>
+              <path d={path(r) + ` L9000 9000 L-9000 9000 Z`} fill={['#8C9A60', '#7E8C52', '#B9A26E', '#768848', '#C4AD78', '#6E8044', '#A8955E'][i]} />
+              <path d={path(r)} stroke="#E8E0C0" strokeOpacity={0.5} strokeWidth={18} fill="none" />
+              <path d={path(r.map(([x, y]) => [x, y + 60] as [number, number]))} stroke="#000" strokeOpacity={0.12} strokeWidth={90} fill="none" />
+            </g>
+          ))}
+          {/* il muro: corpo, camminamento, merli */}
+          <path d={path(WALL)} stroke="#000" strokeOpacity={0.35} strokeWidth={9} fill="none" strokeLinejoin="round" transform="translate(3 4)" />
+          <path d={path(WALL)} stroke="#5E5040" strokeWidth={7.4} fill="none" strokeLinejoin="round" strokeLinecap="round" />
+          <path d={path(WALL)} stroke={wallPx > 40 ? 'url(#bricks)' : '#E6D6B4'} strokeWidth={6} fill="none" strokeLinejoin="round" />
+          <path d={path(WALL)} stroke="#8E7C60" strokeWidth={4.2} fill="none" strokeLinejoin="round" />
+          <path d={path(WALL)} stroke="#5E5040" strokeWidth={0.9} strokeDasharray="0.6 0.6" fill="none" transform="translate(0 -2.6)" />
+          {WALL.filter((_, i) => i % 4 === 2).map((p, i) => <rect key={i} x={p[0] - 7} y={p[1] - 7} width={14} height={14} fill="#EADBB8" stroke="#5E5040" strokeWidth={2} />)}
+          {/* un'auto sul camminamento per far capire la misura (2): 4,5 m */}
+          {stage === 2 || stage === 1 ? (
+            <g transform={`translate(${WALL[60][0] - 2.2} ${WALL[60][1] - 0.9})`} opacity={sp(0.6)}>
+              <rect x={0} y={0} width={4.5} height={1.8} rx={0.5} fill="#C8262C" />
+              <rect x={1.2} y={0.25} width={2.0} height={1.3} rx={0.3} fill="#7FB0D8" />
+            </g>
+          ) : null}
+        </g>
+      </svg>
+      {/* (2) quota della larghezza */}
+      {stage === 2 ? (() => {
+        const s = sp(0.9);
+        const h = Math.min(700, wallPx);
+        return (
+          <svg width={W} height={1920} style={{position: 'absolute', top: 0, opacity: s}}>
+            <line x1={170} y1={1000 - h / 2 + drift} x2={170} y2={1000 + h / 2 + drift} stroke="#FFD54A" strokeWidth={8} />
+            <line x1={140} y1={1000 - h / 2 + drift} x2={200} y2={1000 - h / 2 + drift} stroke="#FFD54A" strokeWidth={8} />
+            <line x1={140} y1={1000 + h / 2 + drift} x2={200} y2={1000 + h / 2 + drift} stroke="#FFD54A" strokeWidth={8} />
+          </svg>
+        );
+      })() : null}
+      {stage === 2 ? <Chip text={c.cur.title || 'MENO DI 6 M'} x={540} y={430} s={sp(1.0)} color="#FFD54A" size={70} /> : null}
+      {stage === 1 ? <Chip text={c.cur.title || 'MONTAGNE E DESERTI'} x={540} y={380} s={sp(0.5)} color="#F5E9D2" /> : null}
+
+      {/* (4) lente: un cavo di 2 cm visto da mezzo chilometro */}
+      {stage === 4 ? (() => {
+        const s = sp(0.3, {damping: 13, stiffness: 110});
+        return (
+          <svg width={W} height={1920} style={{position: 'absolute', top: 0}}>
+            <g transform={`translate(540 560) scale(${s})`}>
+              <circle r={250} fill="#0D1418" stroke="#F5E9D2" strokeWidth={12} />
+              <path d={`M-230 40 C -120 ${20 + 10 * Math.sin(frame / 10)} 0 60 230 30`} stroke="#B8B8B8" strokeWidth={1.4} fill="none" />
+              <text y={-120} textAnchor="middle" fontFamily="Anton" fontSize={54} fill="#F5E9D2">CAVO DI 2 CM</text>
+              <text y={150} textAnchor="middle" fontFamily="Anton" fontSize={54} fill="#FFD54A">A MEZZO KM</text>
+            </g>
+          </svg>
+        );
+      })() : null}
+
+      {/* (5) oblò della capsula: l'astronauta guarda giù */}
+      {porthole > 0.01 ? (
+        <svg width={W} height={1920} style={{position: 'absolute', top: 0}}>
+          <defs><mask id="hole"><rect width={W} height={1920} fill="#FFF" /><circle cx={540} cy={900} r={1400 - 1000 * porthole} fill="#000" /></mask></defs>
+          <rect width={W} height={1920} fill="#2A2E33" mask="url(#hole)" />
+          <circle cx={540} cy={900} r={1400 - 1000 * porthole} stroke="#8A9098" strokeWidth={40} fill="none" />
+          {Array.from({length: 16}).map((_, i) => {
+            const a = (i / 16) * Math.PI * 2, r = 1400 - 1000 * porthole + 28;
+            return <circle key={i} cx={540 + Math.cos(a) * r} cy={900 + Math.sin(a) * r} r={10} fill="#5A6068" />;
+          })}
+        </svg>
+      ) : null}
+      {stage === 5 ? <Chip text={c.cur.title || 'NON LA TROVA'} x={540} y={300} s={sp(1.2)} color="#FF8A6A" size={64} /> : null}
+
+      {/* (6) la leggenda del 1932: un foglio d'epoca */}
+      {stage === 6 ? (() => {
+        const s = sp(0.2, {damping: 12, stiffness: 100});
+        return (
+          <div style={{position: 'absolute', left: 140, top: 330 + (1 - s) * 1200, width: 800, height: 600, transform: `rotate(${-4 + 2 * Math.sin(frame / 30)}deg)`,
+            background: 'linear-gradient(#EADBB8, #D2BC8E)', boxShadow: '0 20px 50px rgba(0,0,0,0.6)', padding: 40, boxSizing: 'border-box', fontFamily: 'Caveat'}}>
+            <div style={{fontFamily: 'Anton', fontSize: 90, color: '#3A2A1A', textAlign: 'center'}}>1932</div>
+            <div style={{fontSize: 64, color: '#3A2A1A', textAlign: 'center', lineHeight: 1.1}}>«Si vede dalla Luna!»</div>
+            <svg width={720} height={150} style={{marginTop: 20}}><path d="M10 120 Q 180 20 360 90 T 710 60" stroke="#5E4A30" strokeWidth={10} fill="none" />
+              {Array.from({length: 9}).map((_, i) => <rect key={i} x={20 + i * 78} y={70 + 30 * Math.sin(i)} width={16} height={22} fill="#5E4A30" />)}</svg>
+            <div style={{position: 'absolute', right: 40, bottom: 40, transform: `rotate(-14deg) scale(${sp(1.2, {damping: 8, stiffness: 200})})`,
+              border: '8px solid #C8262C', color: '#C8262C', fontFamily: 'Anton', fontSize: 80, padding: '0 20px'}}>LEGGENDA</div>
+          </div>
+        );
+      })() : null}
+      {stage === 7 ? <Chip text={c.cur.title || 'LE LUCI DELLE CITTÀ'} x={540} y={430} s={sp(0.6)} color="#FFD27A" /> : null}
+      {/* (0) e (8): si vede? / NO */}
+      {stage === 0 ? <Chip text={c.cur.title || 'SI VEDE?'} x={540} y={760} s={sp(0.6)} color="#FFD54A" size={70} /> : null}
+      {stage === 8 ? <Chip text={c.cur.title || 'TROPPO STRETTA'} x={540} y={760} s={sp(0.5)} color="#FF6A5A" size={64} /> : null}
+
+      {/* pannello fisso in basso: altezza + "si vede il muro?" */}
+      <div style={{position: 'absolute', top: 0, left: 0, height: 10, width: W * Math.min(1, (c.t - keys[0].start) / total), background: theme.gold}} />
+      <div style={{position: 'absolute', top: 1420, left: 0, width: W, height: 500, background: 'linear-gradient(rgba(5,6,10,0), rgba(5,6,10,0.8) 30%, rgba(5,6,10,0.95))'}} />
+      <div style={{position: 'absolute', top: 1520, left: 0, width: W, display: 'flex', justifyContent: 'center', gap: 70, alignItems: 'center'}}>
+        <div style={{textAlign: 'center'}}>
+          <div style={{fontSize: 30, fontWeight: 800, color: '#BFD8E6', letterSpacing: 3}}>ALTEZZA</div>
+          <div style={{fontFamily: 'Anton', fontSize: 104, color: '#F5E9D2', lineHeight: 1}}>{altTxt}</div>
+        </div>
+        <div style={{textAlign: 'center'}}>
+          <div style={{fontSize: 30, fontWeight: 800, color: '#BFD8E6', letterSpacing: 3}}>IL MURO SI VEDE?</div>
+          <div style={{fontFamily: 'Anton', fontSize: 104, color: visible ? '#7EE08A' : '#FF6A5A', lineHeight: 1}}>{visible ? 'SÌ' : 'NO'}</div>
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const CONTINUOUS: Record<string, React.FC<ContinuousProps>> = {liberty: LibertyStory, pisa: PisaStory, muraglia: MuragliaStory};
