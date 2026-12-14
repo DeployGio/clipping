@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 14/12/2026 23:49_
+_Aggiornata: 15/12/2026 00:10_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 14/12/2026 23:49_
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
 | Video al giorno | 3 — orari: 12:30, 18:30, 21:00 |
 | Voce | Edge, a rotazione: Diego, Elsa, Isabella |
-| Argomenti in coda | 18 |
+| Argomenti in coda | 16 |
 
 ## Connessioni
 
@@ -30,9 +30,9 @@ _Aggiornata: 14/12/2026 23:49_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.29 $ |
-| Previsione a fine mese | 25.12 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~312 |
+| Costo medio per video | 0.27 $ |
+| Previsione a fine mese | 23.32 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~332 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -40,10 +40,10 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | | |
 |---|---|
-| Video caricati | 13 |
-| Esecuzioni totali | 31 (errori: 5, scartati dal controllo fatti: 0) |
+| Video caricati | 12 |
+| Esecuzioni totali | 33 (errori: 5, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 8.5 min |
-| Costo Claude stimato | 9.04 $ totali — 0.29 $ a video |
+| Costo Claude stimato | 9.04 $ totali — 0.27 $ a video |
 
 **Tempo medio per fase (secondi)**
 
@@ -55,7 +55,9 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
-| 14/12 23:41 | La Statua della Libertà non era verde | fatto singolo | 60.3 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/33b_EAGtzF0) |
+| 15/12 00:05 | Il primo programma è del 1843, scritto da una donna | storia di una scoperta | 48.7 s | in uscita 15/12 21:00 | 15/12 21:00 | — |
+| 14/12 23:59 | I vichinghi non avevano le corna: colpa di un'opera | mito da sfatare | 52.2 s | in uscita 15/12 18:30 | 15/12 18:30 | — |
+| 14/12 23:53 | La Statua della Libertà era color rame | fatto singolo | 46.5 s | in uscita 15/12 12:30 | 15/12 12:30 | — |
 | 14/12 23:17 | Il computer di 2000 anni fa uscito dal mare | storia di una scoperta | 45.6 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/a8_btGuKmQc) |
 | 14/12 08:00 | I samurai vincevano col fucile, non con la spada | storia di una scoperta | 62.5 s | caricato | 14/12 21:00 | [▶️ guarda](https://youtube.com/shorts/aH4WYyYJhaI) |
 | 14/12 05:02 | I samurai vincevano col fucile, non con la spada | mito da sfatare | 58.3 s | caricato | 14/12 21:00 | [▶️ guarda](https://youtube.com/shorts/xz8-ugO6Mdw) |
@@ -73,56 +75,52 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 13/12 16:22 | Il primo selfie della storia è del 1839 | fatto singolo | 52.7 s | generato (non caricato) | — | — |
 | 13/12 15:43 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 14:18 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
-| 13/12 14:08 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
-| 13/12 13:57 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 
 ## Dettaglio dell'ultimo video
 
-**La Statua della Libertà non era verde**
+**Il primo programma è del 1843, scritto da una donna**
 
-- Argomento: La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione
-- Voce: edge · Clip: pixabay (10 clip)
-- Tempi: copione 0.0s, voce 36.4s, sottotitoli 26.7s, remotion 298.4s, controllo qualità 4.0s, upload 108.6s
+- Argomento: Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843
+- Voce: edge · Clip: pixabay (18 clip)
+- Tempi: copione 0.0s, voce 15.1s, sottotitoli 8.8s, remotion 297.0s, controllo qualità 3.9s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
-### 🩺 Controllo qualità automatico: **80/100**
+### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 60.3s · 1.92 parole/s · Volume -15.5 LUFS
+- Voto copione: 8/10 · Durata 48.7s · 2.07 parole/s · Volume -15.5 LUFS
 
-- ⚠️ Poca varietà: solo 1 tipi di animazione
-- ⚠️ Durata 60s fuori dall'obiettivo 35-50s
+- ✅ Nessun problema trovato
 
-![Anteprima scene](data/anteprime/20261214-2241-la-statua-della-libert-era-color-rame-il-verde-arr.jpg)
+![Anteprima scene](data/anteprime/20261214-2305-ada-lovelace-scrisse-il-primo-algoritmo-per-una-ma.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Guarda bene questa statua. Nel 1886 non era verde: brillava come una moneta nuova. Trecento lastre di rame, sottili come due monete. Ed è proprio lì il problema. Pioggia, salsedine, fumo di carbone: il porto di New York la attacca giorno e notte. Il rame si scurisce, quasi marrone. Sembra rovinata. Nel 1906 il governo decide: riverniciamola. E stanzia sessantaduemila dollari. Ma i newyorkesi insorgono. Un giornale lo chiama sacrilegio. E se avessero avuto ragione loro? Quel verde è uno scudo: una pellicola sottile che protegge il rame sotto. Verso il 1920 è tutta verde. E da allora si protegge da sola. Quello che vedi è la sua armatura. Sotto, è ancora la statua del 1886.
+Il primo programma per computer lo scrive una donna, nel 1843. Per una macchina che non esiste. Si chiama Ada, ed è la figlia del poeta Lord Byron. La madre la cresce a numeri, lontano dalla poesia. A diciassette anni, a Londra, conosce l'inventore Charles Babbage. Lui progetta una macchina di ruote d'ottone, guidata da schede perforate. Ada ne scrive la spiegazione e aggiunge note lunghissime. Nella nota G mette i passi per farle calcolare numeri difficilissimi. E immagina oltre: un giorno potrà perfino comporre musica. La macchina non sarà mai costruita. Il programma sì. Seguimi per una curiosità al giorno.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
-7. 
-8. 
-9. 
-10. 
+1. brass gears
+2. old portrait
+3. candle dark room
+4. victorian london
+5. brass gears
+6. old paper writing
+7. old paper
+8. piano keys
+9. brass gears
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Filo visivo unico: l'animazione 'statua' torna in 5 visual e diventa verde tappa dopo tappa, con la barra RAME -> VERDE
-- Anni a schermo solo quando li dice la voce (1886, 1906, 1920); tolto il 1903 che la voce non dice
-- Aggiunto il colpo di scena del 1906 (volevano ridipingerla) per dare una svolta a metà
-- Il 'perché' spiegato in 3 passi: porto umido -> rame che reagisce -> verde che protegge
-- Stock solo pioggia sul mare (atmosfera), immagini d'epoca solo 3 pop-up
+- Aggancio con il paradosso (programma per una macchina che non esiste) invece della data da sola
+- Detto 'primo programma pubblicato' in modo prudente: niente 'prima programmatrice' (gli storici ne discutono, Babbage scrisse programmi prima)
+- La musica è un'ipotesi di Ada ('potrà'), non un fatto
+- Filo visivo: la 'macchina_analitica' a tappe in 5 visual (gira, schede, risultati, note musicali, mai costruita)
+- Accorciato da 121 a 102 parole; mappa solo su Londra, nominata dalla voce
 
 </details>
 
@@ -176,16 +174,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
-2. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
-3. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
-4. Napoleone non era basso _( mito da sfatare )_
-5. L'Università di Oxford è più antica dell'Impero azteco _( confronto di scale )_
-6. La Grande Guerra degli Emù: l'Australia del 1932 perde contro gli uccelli _( fatto singolo )_
-7. La scoperta dell'Esercito di terracotta _( storia di una scoperta )_
-8. Nel Medioevo le persone colte sapevano che la Terra è rotonda _( mito da sfatare )_
-9. Andare dal medico nell'antico Egitto _( cosa succederebbe se )_
-10. Mansa Musa, il re del Mali che fece crollare il prezzo dell'oro _( confronto di scale )_
+1. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
+2. Napoleone non era basso _( mito da sfatare )_
+3. L'Università di Oxford è più antica dell'Impero azteco _( confronto di scale )_
+4. La Grande Guerra degli Emù: l'Australia del 1932 perde contro gli uccelli _( fatto singolo )_
+5. La scoperta dell'Esercito di terracotta _( storia di una scoperta )_
+6. Nel Medioevo le persone colte sapevano che la Terra è rotonda _( mito da sfatare )_
+7. Andare dal medico nell'antico Egitto _( cosa succederebbe se )_
+8. Mansa Musa, il re del Mali che fece crollare il prezzo dell'oro _( confronto di scale )_
+9. La Stele di Rosetta trovata dai soldati di Napoleone _( storia di una scoperta )_
+10. La tassa sulla barba di Pietro il Grande _( fatto singolo )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
