@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 15/12/2026 00:26_
+_Aggiornata: 15/12/2026 00:10_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 15/12/2026 00:26_
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
 | Video al giorno | 3 — orari: 12:30, 18:30, 21:00 |
 | Voce | Edge, a rotazione: Diego, Elsa, Isabella |
-| Argomenti in coda | 18 |
+| Argomenti in coda | 16 |
 
 ## Connessioni
 
@@ -30,9 +30,9 @@ _Aggiornata: 15/12/2026 00:26_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.28 $ |
-| Previsione a fine mese | 23.74 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~322 |
+| Costo medio per video | 0.27 $ |
+| Previsione a fine mese | 23.32 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~332 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -40,23 +40,24 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | | |
 |---|---|
-| Video caricati | 14 |
-| Esecuzioni totali | 32 (errori: 5, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 8.6 min |
-| Costo Claude stimato | 9.04 $ totali — 0.28 $ a video |
+| Video caricati | 12 |
+| Esecuzioni totali | 33 (errori: 5, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 8.5 min |
+| Costo Claude stimato | 9.04 $ totali — 0.27 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 81 | 17 | 17 | 69 | 135 | 26 |
+| 85 | 18 | 16 | 69 | 135 | 20 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
-| 15/12 00:13 | Perché la Torre di Pisa pende (e non cade) | storia di una scoperta | 78.3 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/feEXeNr02bU) |
-| 14/12 23:41 | La Statua della Libertà non era verde | fatto singolo | 60.3 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/33b_EAGtzF0) |
+| 15/12 00:05 | Il primo programma è del 1843, scritto da una donna | storia di una scoperta | 48.7 s | in uscita 15/12 21:00 | 15/12 21:00 | — |
+| 14/12 23:59 | I vichinghi non avevano le corna: colpa di un'opera | mito da sfatare | 52.2 s | in uscita 15/12 18:30 | 15/12 18:30 | — |
+| 14/12 23:53 | La Statua della Libertà era color rame | fatto singolo | 46.5 s | in uscita 15/12 12:30 | 15/12 12:30 | — |
 | 14/12 23:17 | Il computer di 2000 anni fa uscito dal mare | storia di una scoperta | 45.6 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/a8_btGuKmQc) |
 | 14/12 08:00 | I samurai vincevano col fucile, non con la spada | storia di una scoperta | 62.5 s | caricato | 14/12 21:00 | [▶️ guarda](https://youtube.com/shorts/aH4WYyYJhaI) |
 | 14/12 05:02 | I samurai vincevano col fucile, non con la spada | mito da sfatare | 58.3 s | caricato | 14/12 21:00 | [▶️ guarda](https://youtube.com/shorts/xz8-ugO6Mdw) |
@@ -74,53 +75,52 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 13/12 16:22 | Il primo selfie della storia è del 1839 | fatto singolo | 52.7 s | generato (non caricato) | — | — |
 | 13/12 15:43 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 14:18 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
-| 13/12 14:08 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 
 ## Dettaglio dell'ultimo video
 
-**Perché la Torre di Pisa pende (e non cade)**
+**Il primo programma è del 1843, scritto da una donna**
 
-- Argomento: Perché la Torre di Pisa pende e non è mai caduta
-- Voce: edge · Clip: pixabay (11 clip)
-- Tempi: copione 0.0s, voce 11.0s, sottotitoli 25.5s, remotion 604.6s, controllo qualità 8.4s, upload 106.5s
+- Argomento: Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843
+- Voce: edge · Clip: pixabay (18 clip)
+- Tempi: copione 0.0s, voce 15.1s, sottotitoli 8.8s, remotion 297.0s, controllo qualità 3.9s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
-### 🩺 Controllo qualità automatico: **83/100**
+### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 9/10 · Durata 78.3s · 1.7 parole/s · Volume -15.9 LUFS
+- Voto copione: 8/10 · Durata 48.7s · 2.07 parole/s · Volume -15.5 LUFS
 
-- ⚠️ Poca varietà: solo 1 tipi di animazione
-- ⚠️ Durata 78s fuori dall'obiettivo 35-50s
+- ✅ Nessun problema trovato
 
-![Anteprima scene](data/anteprime/20261214-2313-perch-la-torre-di-pisa-pende-e-non-mai-caduta.jpg)
+![Anteprima scene](data/anteprime/20261214-2305-ada-lovelace-scrisse-il-primo-algoritmo-per-una-ma.jpg)
 
 <details><summary>📝 Copione</summary>
 
-La Torre di Pisa doveva essere dritta. Allora, perché pende? Pisa, 1173. La costruiscono un piano alla volta. Cinque anni dopo, al secondo piano, comincia a pendere. Sotto c'è terra morbida. Poi arriva la guerra. I lavori si fermano per quasi cent'anni. Ed è la sua fortuna: intanto il terreno si assesta. Senza quella pausa, sarebbe caduta. Quando ripartono, fanno i piani alti più alti da un lato. La torre diventa un po' curva. Nel 1372 è finita. Ma continua a pendere, anno dopo anno. Nel 1990 supera i cinque gradi. La chiudono: rischia di cadere. Gli ingegneri mettono piombo da un lato, e tolgono un po' di terra dall'altro. La torre si raddrizza di quasi quaranta centimetri. Nel 2001 riapre. Pende ancora, apposta. Una Torre di Pisa dritta, chi verrebbe a vederla?
+Il primo programma per computer lo scrive una donna, nel 1843. Per una macchina che non esiste. Si chiama Ada, ed è la figlia del poeta Lord Byron. La madre la cresce a numeri, lontano dalla poesia. A diciassette anni, a Londra, conosce l'inventore Charles Babbage. Lui progetta una macchina di ruote d'ottone, guidata da schede perforate. Ada ne scrive la spiegazione e aggiunge note lunghissime. Nella nota G mette i passi per farle calcolare numeri difficilissimi. E immagina oltre: un giorno potrà perfino comporre musica. La macchina non sarà mai costruita. Il programma sì. Seguimi per una curiosità al giorno.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
-7. 
-8. 
-9. 
-10. 
-11. 
+1. brass gears
+2. old portrait
+3. candle dark room
+4. victorian london
+5. brass gears
+6. old paper writing
+7. old paper
+8. piano keys
+9. brass gears
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- 38-45 cm secondo le fonti: detto 'quasi quaranta'
-- inizio inclinazione: secondo o terzo piano secondo le fonti: scelto 'secondo piano' (Wikipedia, ICE)
+- Aggancio con il paradosso (programma per una macchina che non esiste) invece della data da sola
+- Detto 'primo programma pubblicato' in modo prudente: niente 'prima programmatrice' (gli storici ne discutono, Babbage scrisse programmi prima)
+- La musica è un'ipotesi di Ada ('potrà'), non un fatto
+- Filo visivo: la 'macchina_analitica' a tappe in 5 visual (gira, schede, risultati, note musicali, mai costruita)
+- Accorciato da 121 a 102 parole; mappa solo su Londra, nominata dalla voce
 
 </details>
 
@@ -174,16 +174,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
-2. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
-3. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
-4. Napoleone non era basso _( mito da sfatare )_
-5. L'Università di Oxford è più antica dell'Impero azteco _( confronto di scale )_
-6. La Grande Guerra degli Emù: l'Australia del 1932 perde contro gli uccelli _( fatto singolo )_
-7. La scoperta dell'Esercito di terracotta _( storia di una scoperta )_
-8. Nel Medioevo le persone colte sapevano che la Terra è rotonda _( mito da sfatare )_
-9. Andare dal medico nell'antico Egitto _( cosa succederebbe se )_
-10. Mansa Musa, il re del Mali che fece crollare il prezzo dell'oro _( confronto di scale )_
+1. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
+2. Napoleone non era basso _( mito da sfatare )_
+3. L'Università di Oxford è più antica dell'Impero azteco _( confronto di scale )_
+4. La Grande Guerra degli Emù: l'Australia del 1932 perde contro gli uccelli _( fatto singolo )_
+5. La scoperta dell'Esercito di terracotta _( storia di una scoperta )_
+6. Nel Medioevo le persone colte sapevano che la Terra è rotonda _( mito da sfatare )_
+7. Andare dal medico nell'antico Egitto _( cosa succederebbe se )_
+8. Mansa Musa, il re del Mali che fece crollare il prezzo dell'oro _( confronto di scale )_
+9. La Stele di Rosetta trovata dai soldati di Napoleone _( storia di una scoperta )_
+10. La tassa sulla barba di Pietro il Grande _( fatto singolo )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
