@@ -2735,5 +2735,98 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-14T22:41:26.613044+00:00",
+  "argomento": "La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione",
+  "formato": "fatto singolo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 36.4,
+   "sottotitoli": 26.7,
+   "remotion": 298.4,
+   "controllo qualità": 4.0,
+   "upload": 108.6
+  },
+  "esito": "caricato",
+  "fonte_copione": "claude_qui",
+  "titolo": "La Statua della Libertà non era verde",
+  "descrizione": "Nel 1886 la Statua della Libertà era color rame. Pioggia, salsedine e fumo di carbone l'hanno fatta diventare verde, e quel verde la protegge. Nel 1906 volevano riverniciarla: i newyorkesi si opposero. #storia #statuadellaliberta #shorts",
+  "tag": [
+   "Statua della Libertà",
+   "New York",
+   "rame",
+   "verderame",
+   "1886",
+   "curiosità storiche",
+   "storia",
+   "Stati Uniti",
+   "ossidazione",
+   "Bartholdi"
+  ],
+  "testo": "Guarda bene questa statua. Nel 1886 non era verde: brillava come una moneta nuova. Trecento lastre di rame, sottili come due monete. Ed è proprio lì il problema. Pioggia, salsedine, fumo di carbone: il porto di New York la attacca giorno e notte. Il rame si scurisce, quasi marrone. Sembra rovinata. Nel 1906 il governo decide: riverniciamola. E stanzia sessantaduemila dollari. Ma i newyorkesi insorgono. Un giornale lo chiama sacrilegio. E se avessero avuto ragione loro? Quel verde è uno scudo: una pellicola sottile che protegge il rame sotto. Verso il 1920 è tutta verde. E da allora si protegge da sola. Quello che vedi è la sua armatura. Sotto, è ancora la statua del 1886.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "Filo visivo unico: l'animazione 'statua' torna in 5 visual e diventa verde tappa dopo tappa, con la barra RAME -> VERDE",
+   "Anni a schermo solo quando li dice la voce (1886, 1906, 1920); tolto il 1903 che la voce non dice",
+   "Aggiunto il colpo di scena del 1906 (volevano ridipingerla) per dare una svolta a metà",
+   "Il 'perché' spiegato in 3 passi: porto umido -> rame che reagisce -> verde che protegge",
+   "Stock solo pioggia sul mare (atmosfera), immagini d'epoca solo 3 pop-up"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 60.3,
+  "tema": "inchiostro",
+  "motore": "remotion",
+  "numero_clip": 10,
+  "tipi_visual": [
+   "liberta",
+   "liberta",
+   "liberta",
+   "liberta",
+   "liberta",
+   "liberta",
+   "liberta",
+   "liberta",
+   "liberta",
+   "liberta"
+  ],
+  "anteprima": "data/anteprime/20261214-2241-la-statua-della-libert-era-color-rame-il-verde-arr.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione",
+    "Durata 60s fuori dall'obiettivo 35-50s"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.5,
+   "durata_s": 60.3,
+   "parole_al_secondo": 1.92,
+   "voto_copione": 8,
+   "voto_qualita": 80
+  },
+  "video_id": "33b_EAGtzF0",
+  "pubblicazione": "subito",
+  "durata_totale_s": 477.7,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]

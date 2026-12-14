@@ -16,7 +16,7 @@ _PLACE = {"type": "object", "properties": {"nome": {"type": "string"}, "lon": {"
 
 VISUAL_TYPES = ["video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
                 "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro",
-                "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio"]
+                "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio", "liberta"]
 
 VISUAL = {
     "type": "object",
