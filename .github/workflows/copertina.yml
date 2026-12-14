@@ -1,0 +1,38 @@
+name: Rimetti copertina
+
+# Rimette su YouTube la copertina di un video già caricato, presa dalla release "anteprime".
+on:
+  workflow_dispatch:
+    inputs:
+      video_id:
+        description: "ID del video YouTube (es. aH4WYyYJhaI)"
+        required: true
+      asset:
+        description: "Nome del file .jpg nella release anteprime"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  copertina:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pyyaml requests google-api-python-client google-auth google-auth-oauthlib cryptography
+      - name: Scarica copertina
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ASSET: ${{ inputs.asset }}
+        run: gh release download anteprime -R "${{ github.repository }}" -p "$ASSET" -O cover.jpg
+      - name: Imposta copertina
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          VIDEO_ID: ${{ inputs.video_id }}
+        run: python -m clipping.youtube copertina "$VIDEO_ID" cover.jpg

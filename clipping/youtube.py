@@ -121,12 +121,47 @@ def upload(cfg: dict, video: Path, script: dict, publish_at: datetime | None, co
         _, resp = req.next_chunk()
     cover = cover or video.parent / "copertina.jpg"
     if cover.exists():
-        try:  # funziona solo se il canale è verificato col telefono; altrimenti YouTube usa un fotogramma
-            yt.thumbnails().set(videoId=resp["id"], media_body=MediaFileUpload(str(cover), mimetype="image/jpeg")).execute()
-            print("Copertina impostata")
-        except Exception as e:
-            print(f"Copertina non accettata da YouTube (serve il canale verificato?): {str(e)[:200]}")
+        set_cover(resp["id"], cover, yt)
     return resp["id"]
+
+
+def set_cover(video_id: str, cover: Path, yt=None, wait_s: int = 600) -> bool:
+    """Gio 14/12: la copertina messa subito dopo il caricamento veniva ignorata (Studio mostrava un fotogramma).
+    YouTube la sovrascrive quando finisce di elaborare il video: quindi aspettiamo la fine dell'elaborazione,
+    poi la mettiamo, e la rimettiamo una seconda volta dopo un minuto."""
+    import time
+    yt = yt or build("youtube", "v3", credentials=credentials(), cache_discovery=False)
+    t0 = time.time()
+    while time.time() - t0 < wait_s:
+        try:
+            it = yt.videos().list(part="processingDetails,status", id=video_id).execute().get("items", [])
+            st = (it[0].get("processingDetails") or {}).get("processingStatus") if it else None
+            up = (it[0].get("status") or {}).get("uploadStatus") if it else None
+        except Exception as e:
+            print(f"Stato elaborazione non letto: {str(e)[:120]}")
+            st = up = None
+        print(f"Elaborazione YouTube: {st or '?'} / {up or '?'}")
+        if st in ("succeeded", "failed", "terminated") or up == "processed":
+            break
+        time.sleep(20)
+    ok = False
+    for attempt in range(2):
+        try:
+            r = yt.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(str(cover), mimetype="image/jpeg")).execute()
+            url = ((r.get("items") or [{}])[0].get("maxres") or (r.get("items") or [{}])[0].get("high") or {}).get("url", "")
+            print(f"Copertina impostata (tentativo {attempt + 1}) {url}")
+            ok = True
+        except Exception as e:
+            print(f"Copertina non accettata da YouTube: {str(e)[:200]}")
+        if attempt == 0:
+            time.sleep(60)
+    return ok
+
+
+if __name__ == "__main__":  # python -m clipping.youtube copertina VIDEO_ID file.jpg
+    import sys
+    if len(sys.argv) == 4 and sys.argv[1] == "copertina":
+        sys.exit(0 if set_cover(sys.argv[2], Path(sys.argv[3]), wait_s=60) else 1)
 
 
 def video_stats(video_ids: list[str], start: str, end: str) -> list[dict]:

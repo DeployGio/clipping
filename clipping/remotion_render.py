@@ -231,9 +231,38 @@ def caption_groups(words: list[dict], max_words: int = 3, max_chars: int = 20) -
     return out
 
 
+_GENERIC = {"title", "counter", "compare", "timeline", "telegram", "video", "photo", "flag", "parchment"}
+
+
+def _cover_frame(segs: list[dict], out: Path, browser: str | None) -> str:
+    """Gio 14/12: la copertina deve mostrare il soggetto del titolo. Sfondo = un fotogramma dell'animazione
+    principale della storia (la più lunga fra quelle su misura), senza sottotitoli."""
+    story = [s for s in segs if s["type"] not in _GENERIC]
+    if not story:
+        return ""
+    seg = max(story, key=lambda s: s["end"] - s["start"])
+    t = seg["start"] + 0.75 * (seg["end"] - seg["start"])
+    rel = f"run/{out.name}/cover_bg.jpg"  # dentro public/, così Cover la legge con staticFile
+    props = json.loads((out / "props.json").read_text())
+    props["captions"] = []
+    pf = out / "cover_bg_props.json"
+    pf.write_text(json.dumps(props, ensure_ascii=False))
+    cmd = ["npx", "remotion", "still", "src/index.ts", "Short", str((VIDEO / "public" / rel).resolve()),
+           f"--props={pf.resolve()}", f"--frame={int(t * 30)}", "--jpeg-quality=90", "--log=warn"]
+    if browser:
+        cmd.append(f"--browser-executable={browser}")
+    try:
+        subprocess.run(cmd, cwd=VIDEO, check=True, timeout=300)
+        print(f"Sfondo copertina: {seg['type']} a {t:.1f} s")
+        return rel
+    except Exception as e:
+        print(f"Sfondo copertina dall'animazione non riuscito: {e}")
+        return ""
+
+
 def cover(segs: list[dict], lines: list[str], out: Path, browser: str | None = None) -> Path:
     """Copertina 9:16: la prima immagine d'epoca del video + 2 righe enormi. Salvata in out/copertina.jpg."""
-    img = next((s["src"] for s in segs if s["type"] == "photo"), None) or \
+    img = _cover_frame(segs, out, browser) or next((s["src"] for s in segs if s["type"] == "photo"), None) or \
         next((s["photo"] for s in segs if s.get("photo")), "")
     lines = [l for l in lines if l] or ["STORIA", "VERA"]
     if len(lines) > 2:  # parole sciolte (dal titolo): due righe bilanciate
