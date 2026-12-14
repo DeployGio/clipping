@@ -1,0 +1,599 @@
+{
+  "argomento": "Samurai e archibugi, rifatto senza ritratto: dalla tempesta di Tanegashima alla battaglia di Nagashino",
+  "angolo": "da due fucili portati da una tempesta alla battaglia vinta col fuoco (versione 2)",
+  "formato": "storia di una scoperta",
+  "scritto_da": "claude_qui",
+  "data": "2026-12-14",
+  "copione": {
+    "filo_narrativo": "Nel 1543 una tempesta porta due portoghesi con gli archibugi a Tanegashima; il signore dell'isola, quindicenne, ne compra due e li fa copiare al fabbro, che dopo un anno risolve la vite della culatta; il Giappone ne produce migliaia e nel 1575 a Nagashino Oda Nobunaga schiera tremila archibugieri che sparano a ondate e fermano la cavalleria Takeda.",
+    "titolo": "I samurai vincevano col fucile, non con la spada",
+    "musica": "Bald-Mountain",
+    "durata_max": 72,
+    "copertina": [
+      "SAMURAI",
+      "COL FUCILE"
+    ],
+    "descrizione": "1543: una tempesta porta in Giappone due archibugi portoghesi. Un ragazzo li compra, un fabbro li copia, e trent'anni dopo a Nagashino tremila archibugieri fermano la cavalleria più temuta del Giappone. #storia #samurai #giappone #shorts",
+    "tag": [
+      "samurai",
+      "Nagashino",
+      "Oda Nobunaga",
+      "Tanegashima",
+      "archibugio",
+      "Giappone",
+      "storia del Giappone",
+      "curiosità storiche",
+      "storia",
+      "1575"
+    ],
+    "scene": [
+      {
+        "testo": "Quando pensi ai samurai, pensi alle spade. Ma a cambiare la loro storia sono stati i fucili.",
+        "cosa_si_vede": "a katana gleaming, then a matchlock gun firing",
+        "ricerca_video": "gun smoke",
+        "ricerche_alternative": [
+          "smoke",
+          "fire"
+        ],
+        "visuals": [
+          {
+            "tipo": "archibugio",
+            "righe": [
+              "LA SPADA"
+            ],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "archibugio",
+            "righe": [
+              "IL FUCILE"
+            ],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 1,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Nel 1543 una tempesta spinge una nave sull'isola giapponese di Tanegashima.",
+        "cosa_si_vede": "storm pushing a ship onto a Japanese island",
+        "ricerca_video": "stormy sea waves",
+        "ricerche_alternative": [
+          "storm ocean",
+          "rough sea"
+        ],
+        "visuals": [
+          {
+            "tipo": "video",
+            "righe": [],
+            "sotto": "",
+            "cerca": "stormy sea waves",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "mappa",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "TANEGASHIMA",
+              "lon": 130.98,
+              "lat": 30.6
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "A bordo, due portoghesi hanno un'arma mai vista in Giappone, l'archibugio.",
+        "cosa_si_vede": "Portuguese merchants in Japan with matchlock guns",
+        "ricerca_video": "old sailing ship",
+        "ricerche_alternative": [
+          "galleon",
+          "wooden ship"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "PORTOGHESI"
+            ],
+            "sotto": "",
+            "cerca": "Nanban byobu Portuguese",
+            "didascalia": "Portoghesi in Giappone",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "archibugio",
+            "righe": [
+              "ARCHIBUGIO"
+            ],
+            "sotto": "mai visto in Giappone",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 1,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Il signore dell'isola, un ragazzo di quindici anni, li vede sparare e ne compra due.",
+        "cosa_si_vede": "young lord buying two guns",
+        "ricerca_video": "gold coins",
+        "ricerche_alternative": [
+          "old coins",
+          "treasure"
+        ],
+        "visuals": [
+          {
+            "tipo": "contatore",
+            "righe": [],
+            "sotto": "ANNI",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 15,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "titolo",
+            "righe": [
+              "2 ARCHIBUGI"
+            ],
+            "sotto": "comprati subito",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Poi ordina al fabbro di copiarli. Il pezzo più difficile è la vite che chiude la canna.",
+        "cosa_si_vede": "blacksmith copying a matchlock, close up of the breech screw",
+        "ricerca_video": "blacksmith forge fire",
+        "ricerche_alternative": [
+          "forge sparks",
+          "anvil"
+        ],
+        "visuals": [
+          {
+            "tipo": "archibugio",
+            "righe": [
+              "COPIALI"
+            ],
+            "sotto": "l'ordine al fabbro",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 2,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "archibugio",
+            "righe": [
+              "LA VITE"
+            ],
+            "sotto": "che chiude la canna",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 3,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Ci vuole un anno, ma ci riesce. E il Giappone ne fabbrica migliaia.",
+        "cosa_si_vede": "rows of matchlock guns made in Japan",
+        "ricerca_video": "blacksmith forge fire",
+        "ricerche_alternative": [
+          "forge sparks",
+          "metal work"
+        ],
+        "visuals": [
+          {
+            "tipo": "linea_tempo",
+            "righe": [
+              "1543",
+              "1544"
+            ],
+            "sotto": "un anno di prove",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "archibugio",
+            "righe": [
+              "MIGLIAIA"
+            ],
+            "sotto": "fatti in Giappone",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 4,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Nel 1575, a Nagashino, Oda Nobunaga schiera tremila archibugieri.",
+        "cosa_si_vede": "map of Nagashino and portrait of Oda Nobunaga",
+        "ricerca_video": "japanese castle",
+        "ricerche_alternative": [
+          "samurai armor",
+          "japanese temple"
+        ],
+        "visuals": [
+          {
+            "tipo": "mappa",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "NAGASHINO",
+              "lon": 137.55,
+              "lat": 34.92
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "schieramento",
+            "righe": [
+              "3000"
+            ],
+            "sotto": "archibugieri di Nobunaga",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 1,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Ricaricare è lento, così li fa sparare a ondate, mille alla volta.",
+        "cosa_si_vede": "rows of musketeers firing in turns behind a palisade",
+        "ricerca_video": "gun smoke",
+        "ricerche_alternative": [
+          "smoke",
+          "fire"
+        ],
+        "visuals": [
+          {
+            "tipo": "archibugio",
+            "righe": [
+              "LENTO"
+            ],
+            "sotto": "un colpo, poi si ricarica",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 1,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "schieramento",
+            "righe": [
+              "1000"
+            ],
+            "sotto": "colpi alla volta",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 2,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "La cavalleria più temuta del Giappone carica, e viene fermata.",
+        "cosa_si_vede": "cavalry charge stopped by musket fire",
+        "ricerca_video": "horses galloping dust",
+        "ricerche_alternative": [
+          "cavalry charge",
+          "dust"
+        ],
+        "visuals": [
+          {
+            "tipo": "schieramento",
+            "righe": [],
+            "sotto": "la carica",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 3,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "NAGASHINO"
+            ],
+            "sotto": "",
+            "cerca": "Battle of Nagashino screen",
+            "didascalia": "Nagashino, 1575",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Due fucili, portati da una tempesta, hanno cambiato i samurai. Seguimi per una curiosità al giorno.",
+        "cosa_si_vede": "matchlock gun firing, then the katana",
+        "ricerca_video": "gun smoke",
+        "ricerche_alternative": [
+          "smoke",
+          "fire"
+        ],
+        "visuals": [
+          {
+            "tipo": "archibugio",
+            "righe": [
+              "2 FUCILI"
+            ],
+            "sotto": "e una tempesta",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 1,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "archibugio",
+            "righe": [
+              "LA SPADA"
+            ],
+            "sotto": "non basta più",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      }
+    ],
+    "voto_revisione": 8,
+    "problemi_corretti": [
+      "Versione 2, rifatta su richiesta di Gio: la prima non si capiva bene e aveva intonazioni sbagliate",
+      "Aggancio chiaro, una frase completa che dice cosa vuoi dire (spade -> fucili), non domande vaghe ('Pensi alla spada?')",
+      "Frasi complete invece di frammenti telegrafici ('1543:', 'quindici anni,', 'Il problema:'): la voce sintetica legge male i due punti e le frasi senza verbo",
+      "Spiegato il perché della vittoria: ricaricare è lento, quindi ondate di mille colpi",
+      "Nuova animazione 'archibugio' a tappe (spada, sparo, copia del fabbro, zoom sulla vite, archibugi che si moltiplicano) come filo visivo; battaglia ingrandita",
+      "Via la corona (sbagliata per un signore giapponese) e le schede piatte di fila",
+      "Versione 3: tolto il ritratto di Oda Nobunaga da Commons, che sembrava una foto dell'Ottocento (impossibile: morto nel 1582)"
+    ],
+    "ricerca": {
+      "storia_vera": "Nel 1543 una giunca cinese con a bordo avventurieri portoghesi, spinta da una tempesta, approda a Tanegashima. Il signore dell'isola, Tanegashima Tokitaka (nato nel 1528), compra due archibugi a miccia per 2000 ryō e li fa copiare al fabbro Yaita Kinbei; la vite di chiusura della culatta è il problema più difficile, risolto l'anno dopo. Il Giappone ne produce in gran numero; a Nagashino (1575) Oda Nobunaga schiera circa 3000 archibugieri che sparano a salve di mille e fermano la cavalleria Takeda.",
+      "fatti": [
+        "1543: una nave cinese con portoghesi spinta da una tempesta approda a Tanegashima",
+        "Tanegashima Tokitaka (1528-1579) compra due archibugi a miccia per 2000 ryō",
+        "Il fabbro Yaita Kinbei li copia; la vite elicoidale della culatta era una tecnica sconosciuta in Giappone, risolta l'anno dopo",
+        "1549: Oda Nobunaga ordina già 500 archibugi",
+        "1575, Nagashino: circa 3000 archibugieri dietro palizzate, salve di mille alla volta, contro la cavalleria Takeda",
+        "1584, Numajiri: più di 8600 archibugi usati in una sola battaglia"
+      ],
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Tanegashima_(gun)",
+        "https://en.wikipedia.org/wiki/Firearms_of_Japan",
+        "https://www.japanesewiki.com/person/Tokitaka%20TANEGASHIMA.html"
+      ]
+    }
+  }
+}
