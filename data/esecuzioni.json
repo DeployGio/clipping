@@ -2533,5 +2533,108 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-14T07:00:21.289893+00:00",
+  "argomento": "I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa",
+  "formato": "storia di una scoperta",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 20.1,
+   "sottotitoli": 12.2,
+   "remotion": 379.4,
+   "controllo qualità": 5.4,
+   "upload": 5.6
+  },
+  "esito": "caricato",
+  "fonte_copione": "claude_qui",
+  "titolo": "I samurai vincevano col fucile, non con la spada",
+  "descrizione": "1543: una tempesta porta in Giappone due archibugi portoghesi. Un ragazzo li compra, un fabbro li copia, e trent'anni dopo a Nagashino tremila archibugieri fermano la cavalleria più temuta del Giappone. #storia #samurai #giappone #shorts",
+  "tag": [
+   "samurai",
+   "Nagashino",
+   "Oda Nobunaga",
+   "Tanegashima",
+   "archibugio",
+   "Giappone",
+   "storia del Giappone",
+   "curiosità storiche",
+   "storia",
+   "1575"
+  ],
+  "testo": "Quando pensi ai samurai, pensi alle spade. Ma a cambiare la loro storia sono stati i fucili. Nel 1543 una tempesta spinge una nave sull'isola giapponese di Tanegashima. A bordo, due portoghesi hanno un'arma mai vista in Giappone, l'archibugio. Il signore dell'isola, un ragazzo di quindici anni, li vede sparare e ne compra due. Poi ordina al fabbro di copiarli. Il pezzo più difficile è la vite che chiude la canna. Ci vuole un anno, ma ci riesce. E il Giappone ne fabbrica migliaia. Nel 1575, a Nagashino, Oda Nobunaga schiera tremila archibugieri. Ricaricare è lento, così li fa sparare a ondate, mille alla volta. La cavalleria più temuta del Giappone carica, e viene fermata. Due fucili, portati da una tempesta, hanno cambiato i samurai. Seguimi per una curiosità al giorno.",
+  "ricerche_clip": [
+   "gun smoke",
+   "stormy sea waves",
+   "old sailing ship",
+   "gold coins",
+   "blacksmith forge fire",
+   "blacksmith forge fire",
+   "japanese castle",
+   "gun smoke",
+   "horses galloping dust",
+   "gun smoke"
+  ],
+  "correzioni_fatti": [
+   "Versione 2, rifatta su richiesta di Gio: la prima non si capiva bene e aveva intonazioni sbagliate",
+   "Aggancio chiaro, una frase completa che dice cosa vuoi dire (spade -> fucili), non domande vaghe ('Pensi alla spada?')",
+   "Frasi complete invece di frammenti telegrafici ('1543:', 'quindici anni,', 'Il problema:'): la voce sintetica legge male i due punti e le frasi senza verbo",
+   "Spiegato il perché della vittoria: ricaricare è lento, quindi ondate di mille colpi",
+   "Nuova animazione 'archibugio' a tappe (spada, sparo, copia del fabbro, zoom sulla vite, archibugi che si moltiplicano) come filo visivo; battaglia ingrandita",
+   "Via la corona (sbagliata per un signore giapponese) e le schede piatte di fila"
+  ],
+  "voce_edge": "it-IT-ElsaNeural",
+  "durata_video_s": 62.5,
+  "tema": "pergamena",
+  "motore": "remotion",
+  "numero_clip": 20,
+  "tipi_visual": [
+   "archibugio",
+   "archibugio",
+   "video",
+   "mappa",
+   "dipinto",
+   "archibugio",
+   "contatore",
+   "titolo",
+   "archibugio",
+   "archibugio",
+   "linea_tempo",
+   "archibugio",
+   "mappa",
+   "dipinto",
+   "schieramento",
+   "schieramento",
+   "schieramento",
+   "dipinto",
+   "archibugio",
+   "archibugio"
+  ],
+  "anteprima": "data/anteprime/20261214-0700-i-samurai-usavano-le-armi-da-fuoco-gi-nel-1500-il-.jpg",
+  "qualita": {
+   "problemi": [
+    "Durata 62s fuori dall'obiettivo 35-50s"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 8,
+   "volume_lufs": -15.5,
+   "durata_s": 62.5,
+   "parole_al_secondo": 2.1,
+   "voto_copione": 8,
+   "voto_qualita": 80
+  },
+  "video_id": "aH4WYyYJhaI",
+  "pubblicazione": "2026-12-14T21:00:00+01:00",
+  "durata_totale_s": 429.2,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]

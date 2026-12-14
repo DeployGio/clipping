@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 14/12/2026 07:45_
+_Aggiornata: 14/12/2026 08:07_
 
 ## Stato
 
@@ -30,9 +30,9 @@ _Aggiornata: 14/12/2026 07:45_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.32 $ |
-| Previsione a fine mese | 26.71 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~281 |
+| Costo medio per video | 0.31 $ |
+| Previsione a fine mese | 26.14 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~291 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -40,21 +40,22 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | | |
 |---|---|
-| Video caricati | 10 |
-| Esecuzioni totali | 28 (errori: 5, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 8.5 min |
-| Costo Claude stimato | 9.04 $ totali — 0.32 $ a video |
+| Video caricati | 11 |
+| Esecuzioni totali | 29 (errori: 5, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 8.4 min |
+| Costo Claude stimato | 9.04 $ totali — 0.31 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 98 | 16 | 16 | 69 | 135 | 3 |
+| 93 | 16 | 16 | 69 | 135 | 3 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 14/12 08:00 | I samurai vincevano col fucile, non con la spada | storia di una scoperta | 62.5 s | caricato | 14/12 21:00 | [▶️ guarda](https://youtube.com/shorts/aH4WYyYJhaI) |
 | 14/12 05:02 | I samurai vincevano col fucile, non con la spada | mito da sfatare | 58.3 s | caricato | 14/12 21:00 | [▶️ guarda](https://youtube.com/shorts/xz8-ugO6Mdw) |
 | 14/12 00:13 | Il primo bug informatico era una falena vera | storia di una scoperta | 48.7 s | generato (non caricato) | — | — |
 | 13/12 23:55 | Il primo bug informatico era una falena vera | storia di una scoperta | 41.6 s | caricato | 14/12 09:00 | [▶️ guarda](https://youtube.com/shorts/MAIxj5-EgS8) |
@@ -74,7 +75,6 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 13/12 13:57 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 12:30 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 12:14 | Einstein presidente di Israele? Disse no | storia di una scoperta | 49.9 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/4Hvl-i8dFVg) |
-| 13/12 02:59 | La Torre Eiffel aveva una data di scadenza | fatto singolo | 53.2 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/y7diY4xOWsA) |
 
 ## Dettaglio dell'ultimo video
 
@@ -82,46 +82,47 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 - Argomento: I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa
 - Voce: edge · Clip: pixabay (20 clip)
-- Tempi: copione 0.0s, voce 20.0s, sottotitoli 15.7s, remotion 464.1s, controllo qualità 5.4s, upload 5.4s
+- Tempi: copione 0.0s, voce 20.1s, sottotitoli 12.2s, remotion 379.4s, controllo qualità 5.4s, upload 5.6s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **80/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 58.3s · 1.77 parole/s · Volume -15.7 LUFS
+- Voto copione: 8/10 · Durata 62.5s · 2.1 parole/s · Volume -15.5 LUFS
 
-- ⚠️ Durata 58s fuori dall'obiettivo 35-50s
+- ⚠️ Durata 62s fuori dall'obiettivo 35-50s
 
-![Anteprima scene](data/anteprime/20261214-0402-i-samurai-usavano-le-armi-da-fuoco-gi-nel-1500-il-.jpg)
+![Anteprima scene](data/anteprime/20261214-0700-i-samurai-usavano-le-armi-da-fuoco-gi-nel-1500-il-.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Immagina un samurai. Pensi alla spada? Nel 1575 vince col fucile. 1543: una tempesta spinge una nave sull'isola di Tanegashima. A bordo, due portoghesi con due archibugi. Il signore dell'isola, quindici anni, li compra per duemila monete d'oro. Poi ordina al fabbro: copiali. Il problema: la vite che chiude la canna. Un anno dopo, ci riescono. Nel 1549 un signore ne ordina già cinquecento: Oda Nobunaga. Nel 1575, a Nagashino, schiera tremila archibugieri dietro una palizzata. Sparano a ondate. La cavalleria Takeda carica... e si spezza. Due fucili comprati da un ragazzo cambiano i samurai per sempre. Seguimi per una curiosità al giorno.
+Quando pensi ai samurai, pensi alle spade. Ma a cambiare la loro storia sono stati i fucili. Nel 1543 una tempesta spinge una nave sull'isola giapponese di Tanegashima. A bordo, due portoghesi hanno un'arma mai vista in Giappone, l'archibugio. Il signore dell'isola, un ragazzo di quindici anni, li vede sparare e ne compra due. Poi ordina al fabbro di copiarli. Il pezzo più difficile è la vite che chiude la canna. Ci vuole un anno, ma ci riesce. E il Giappone ne fabbrica migliaia. Nel 1575, a Nagashino, Oda Nobunaga schiera tremila archibugieri. Ricaricare è lento, così li fa sparare a ondate, mille alla volta. La cavalleria più temuta del Giappone carica, e viene fermata. Due fucili, portati da una tempesta, hanno cambiato i samurai. Seguimi per una curiosità al giorno.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. matchlock gun smoke
+1. gun smoke
 2. stormy sea waves
 3. old sailing ship
 4. gold coins
 5. blacksmith forge fire
 6. blacksmith forge fire
 7. japanese castle
-8. wooden fence field
+8. gun smoke
 9. horses galloping dust
-10. samurai armor
+10. gun smoke
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Premessa corretta: non 'nel 1500' generico ma la storia precisa 1543 -> 1575, con un perché (come due fucili arrivano in Giappone e cambiano la guerra)
-- Tolta la leggenda della figlia del fabbro data in sposa ai portoghesi (non verificata)
-- Numeri a schermo = numeri detti (2000 monete, 500 archibugi, 3000 archibugieri); gli anni con linea_tempo e titoli, mai contatore
-- Animazione su misura 'schieramento' a tappe come filo visivo (4 scene); immagini d'epoca solo 3 pop-up
-- Accorciato da 128 a 104 parole
+- Versione 2, rifatta su richiesta di Gio: la prima non si capiva bene e aveva intonazioni sbagliate
+- Aggancio chiaro, una frase completa che dice cosa vuoi dire (spade -> fucili), non domande vaghe ('Pensi alla spada?')
+- Frasi complete invece di frammenti telegrafici ('1543:', 'quindici anni,', 'Il problema:'): la voce sintetica legge male i due punti e le frasi senza verbo
+- Spiegato il perché della vittoria: ricaricare è lento, quindi ondate di mille colpi
+- Nuova animazione 'archibugio' a tappe (spada, sparo, copia del fabbro, zoom sulla vite, archibugi che si moltiplicano) come filo visivo; battaglia ingrandita
+- Via la corona (sbagliata per un signore giapponese) e le schede piatte di fila
 
 </details>
 
@@ -163,6 +164,9 @@ Immagina un samurai. Pensi alla spada? Nel 1575 vince col fucile. 1543: una temp
 - Il secondo visual aggiunge sempre un'informazione nuova: niente "titolo" o etichetta che ripete il nome già scritto dall'animazione accanto (titolo "IL MARK II" e subito il pannello "MARK II"; mappa "NAGASHINO" e battaglia intitolata "NAGASHINO"). Al posto del nome: un numero detto, una conseguenza, un dettaglio.
 - Un ritratto compare solo quando la voce dice quel nome (Edison mostrato su "perché i guasti", prima di essere nominato): se il nome arriva a fine frase, il ritratto è il secondo visual della scena.
 - Loop visivo: il finale riusa il disegno dell'aggancio (falena e lampadina all'inizio e alla fine del bug). Con un'animazione a tappe, l'ultimo visual è la stessa animazione in una tappa che richiama la prima.
+- Aggancio chiaro (Gio 14/12, samurai rifatto): la prima frase dice esattamente il contrasto, in modo affermativo ("Quando pensi ai samurai, pensi alle spade. Ma a cambiare la loro storia sono stati i fucili."). Niente domande vaghe tipo "Pensi alla spada?": chi ascolta una volta sola non capisce dove vuoi arrivare.
+- Scrivere per la voce sintetica: frasi complete con il verbo, niente frasi che sono solo un numero o una data ("1543:"), niente due punti né puntini di sospensione, niente elenchi telegrafici ("Il signore dell'isola, quindici anni,"). La voce le legge con l'intonazione sbagliata.
+- La storia deve filare: ogni scena nasce dalla precedente (quindi, così, poi) e il colpo di scena ha il suo perché detto a voce ("ricaricare è lento, così sparano a ondate"). Se serve per capire, meglio 65-70 s chiari che 50 s confusi (campo "durata_max" nel copione, massimo 75).
 
 ### Ultima analisi settimanale
 
