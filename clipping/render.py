@@ -128,17 +128,22 @@ def mix_audio(cfg: dict, voice: Path, out: Path, sfx: Path | None = None) -> tup
     music = _pick_music()
     vol = cfg["montaggio"]["volume_musica"]
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(voice)]
+    # Gio 14/12: "non si capisce" -> la voce resta sempre davanti: musica ED effetti si abbassano mentre parla
+    keys = 1 + bool(music) + bool(sfx)
+    af = f"[0:a]aresample=48000,loudnorm=I=-15:TP=-1.5:LRA=7,apad,asplit={keys}" + "".join(f"[v{i}]" for i in range(keys)) + ";"
+    mixes, idx = ["[v0]"], 1
     if music:
         cmd += ["-stream_loop", "-1", "-i", str(music)]
-        af = (f"[0:a]aresample=48000,loudnorm=I=-15:TP=-1.5:LRA=7,apad[voice];[voice]asplit=2[vmix][vkey];"
-              f"[1:a]aresample=48000,loudnorm=I=-20,volume={vol * 4:.2f},afade=t=in:d=0.8[mus];"
-              f"[mus][vkey]sidechaincompress=threshold=0.015:ratio=12:attack=15:release=350:makeup=1[duck];"
-              f"[vmix][duck]amix=inputs=2:duration=first:normalize=0,afade=t=out:st={total - 0.6:.2f}:d=0.6[a]")
-    else:
-        af = "[0:a]aresample=48000,loudnorm=I=-15:TP=-1.5:LRA=7,apad[a]"
+        af += (f"[{idx}:a]aresample=48000,loudnorm=I=-20,volume={vol * 4:.2f},afade=t=in:d=0.8[mus];"
+               f"[mus][v{len(mixes)}]sidechaincompress=threshold=0.015:ratio=12:attack=15:release=350:makeup=1[duck];")
+        mixes.append("[duck]")
+        idx += 1
     if sfx:
         cmd += ["-i", str(sfx)]
-        af = af[:-3] + "[pre]" + f";[{2 if music else 1}:a]aresample=48000,volume=0.55[fx];[pre][fx]amix=inputs=2:duration=first:normalize=0[a]"
+        af += (f"[{idx}:a]aresample=48000,volume=0.5[fx];"
+               f"[fx][v{len(mixes)}]sidechaincompress=threshold=0.02:ratio=4:attack=10:release=250:makeup=1[fxd];")
+        mixes.append("[fxd]")
+    af += "".join(mixes) + f"amix=inputs={len(mixes)}:duration=first:normalize=0,afade=t=out:st={total - 0.6:.2f}:d=0.6[a]"
     path = out / "audio.wav"
     cmd += ["-filter_complex", af, "-map", "[a]", "-t", f"{total:.2f}", "-ar", "48000", str(path)]
     _run(cmd)

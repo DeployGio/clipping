@@ -55,3 +55,4 @@ Nel copione basta **1 visual per scena** dello stesso tipo, con "valore" = tappa
 Per una storia nuova: copia lo schema di `LibertyStory` (tabelle per tappa: colore, camera, anno, meteo + eventi
 `stage === n`), aggiungi il tipo a `CONTINUOUS`, `TAPPE` in remotion_render.py, `CONTINUI` in valida_copione.py e sfx.py.
 Copione campo `"voce": {"voce": "it-IT-DiegoNeural", "velocita": "+4%", "tono": "-2Hz"}` = voce scelta per la storia.
+| torre_pisa | Torre di Pisa dal cantiere del 1173 a oggi: anno + goniometro con i gradi fissi in basso; 0 oggi "?" · 1 cantiere · 2 inclina, terra morbida · 3 guerra, lavori fermi (seppia) · 4 terreno che si assesta · 5 piani alti corretti (lato giallo) · 6 1372 campane · 7 1990 rosso, nastro CHIUSA · 8 piombo + trivelle · 9 −40 cm, 2001 · 10 oggi, turisti (loop) | valore = tappa 0-10, righe[0] = cartellino | PisaStory |

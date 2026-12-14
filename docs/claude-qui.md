@@ -9,6 +9,27 @@ L'API (`ANTHROPIC_API_KEY`) resta solo come riserva automatica se qui qualcosa n
 - Toccare solo il repo DeployGio/clipping. Lavorare su `main`, commit piccoli e chiari.
 - Lingua dei video: italiano. Stile "story time", nicchia curiosità di storia.
 
+## Novità Gio 14/12 notte (valgono sopra le regole più vecchie)
+**Ogni giorno: 1 video "ricercato" + 2 video come prima.** Dei 3 copioni del giorno, UNO è fatto con un'animazione
+principale continua costruita apposta per quella storia (`video/src/Continuo.tsx`: un solo mondo per tutto il video,
+tabelle per tappa per camera/colori/numeri, eventi `stage === n`, intestazione fissa con un numero che scorre, finale
+che torna al primo fotogramma; esempi `liberta` e `torre_pisa`, vedi docs/animazioni.md). Prova a fotogrammi come al 3c.
+Gli altri 2 seguono le regole di prima (animazione su misura a tappe + pop-up). Nel nome del file del copione
+ricercato metti `-ricercato` così si riconosce nel rapporto.
+**Risparmio (Gio: "senza usare troppi token per la fase miglioramento"):** il grosso dello sforzo va nel video
+ricercato. Per i passi 2, 3a, 5, 5b: al massimo UN miglioramento generale per notte, scelto fra quelli che rendono
+migliori tutti i video, niente analisi lunghe; l'autocontrollo 1 fps solo sull'ultimo video, foglio unico.
+**Scrivere per l'orecchio (Gio: "migliora dizione, cadenza e parole, sennò non si capisce"):**
+- Frasi di 5-12 parole, UNA idea per frase, soggetto + verbo + cosa. Mai due subordinate di fila.
+- Parole comuni e facili da pronunciare; evita parole lunghe o rare quando ne esiste una semplice
+  ("salsedine" -> "sale del mare", "riverniciarla" -> "dipingerla di nuovo"), sigle, nomi stranieri difficili (se
+  servono, una volta sola e poi "lui", "la città").
+- Numeri: al massimo uno per frase; anni scritti in cifre (1173), altri numeri grandi in lettere arrotondati
+  ("quasi quaranta centimetri", non "38,7 cm"). Niente due numeri vicini.
+- Punteggiatura per respirare: punto dove la voce deve fermarsi, due punti prima della sorpresa. Niente frasi
+  con 3 virgole. Ogni scena = 1-2 frasi (la voce ora legge scena per scena con una pausa vera tra le scene).
+- Prima di salvare: rileggi il testo ad alta voce "nella testa" a velocità normale; se una frase si inciampa, riscrivila.
+
 ## Passi (in quest'ordine)
 
 ### 1. Aggiornarsi
