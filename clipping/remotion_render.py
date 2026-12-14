@@ -20,7 +20,7 @@ VIDEO = ROOT / "video"
 
 TAPPE = {"statua": "statue", "elmo": "helmet", "schieramento": "battle", "ingranaggi": "gears",
          "macchina_analitica": "engine", "calendario": "calendar"}
-SIMPLE = {"orologio", "corona", "navi", "fuoco", "bandiera"}  # restano animazioni Python, passate come clip
+SIMPLE = {"orologio", "navi", "fuoco", "bandiera"}  # restano animazioni Python, passate come clip
 
 
 def _hex(rgb) -> str:
@@ -132,6 +132,9 @@ def _visual(raw: dict, scene: dict, run: Path, name: str, dur: float, seed: int,
     if t == "confronto":
         r = [x for x in raw.get("righe", []) if x] + ["", ""]
         return {"type": "compare", "left": r[0].upper(), "right": r[1].upper(), "title": raw.get("sotto", "")}, ""
+    if t == "corona":  # rifatta in Remotion (14/12, Gio: la vecchia corona piatta non piaceva)
+        r = [x for x in raw.get("righe", []) if x]
+        return {"type": "crown", "title": (r[0] if r else "").upper(), "sub": raw.get("sotto", "")}, ""
     if t in TAPPE:  # animazioni a tappe (14/12): "valore" = tappa
         r = [x for x in raw.get("righe", []) if x]
         did = (raw.get("didascalia") or "")

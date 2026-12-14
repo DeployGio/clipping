@@ -267,3 +267,103 @@ export const CalendarScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, them
     </AbsoluteFill>
   );
 };
+
+// ---------------------------------------------------------------- CORONA (rifatta il 14/12 su richiesta di Gio)
+// Sala del trono al buio: tende di velluto, raggi di luce, polvere. La corona d'oro scende dall'alto ruotando piano,
+// si posa su un cuscino rosso con nappe, le gemme scintillano e una lama di luce la attraversa; sotto, il nome su un nastro.
+export const CrownScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const dur = Math.max(1, (seg.end - seg.start) * fps);
+  const land = spring({frame: frame - 4, fps, config: {damping: 11, stiffness: 70}});
+  const turn = Math.sin(frame / 22) * 0.18;          // la corona gira un poco su se stessa
+  const cx = W / 2, cy = 690 + (1 - land) * -460;
+  const sweep = interpolate(frame, [dur * 0.35, dur * 0.75], [-260, 260], clamp);
+  const ribbon = spring({frame: frame - 14, fps, config: {damping: 14}});
+  const glow = 0.6 + 0.25 * Math.sin(frame / 7);
+  const gems = [{x: -150, y: -30, c: '#D6283A'}, {x: 0, y: -40, c: '#2A6BD6'}, {x: 150, y: -30, c: '#1E9E5A'}, {x: -75, y: -32, c: '#E8E0FF'}, {x: 75, y: -32, c: '#E8E0FF'}];
+  const pts = [-210, -105, 0, 105, 210];
+  return (
+    <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 38%, #3A1626 0%, #1A0A12 55%, #0B0408 100%)', overflow: 'hidden'}}>
+      {/* tende di velluto ai lati */}
+      {[0, 1].map((side) => Array.from({length: 4}).map((_, i) => (
+        <div key={`${side}-${i}`} style={{position: 'absolute', top: 0, height: 1920, width: 90, left: side ? W - 90 * (i + 1) + 20 * i : 90 * i - 20 * i,
+          background: 'linear-gradient(to right, #3A0612, #7A1428 50%, #2A040C)', opacity: 1 - i * 0.22,
+          transform: `skewX(${(side ? -1 : 1) * (2 + Math.sin(frame / 30 + i) * 0.6)}deg)`}} />
+      )))}
+      {/* raggi di luce dall'alto */}
+      {[-1, 0, 1].map((k) => (
+        <div key={k} style={{position: 'absolute', left: cx - 160 + k * 170, top: -100, width: 320, height: 1300, opacity: 0.1 + 0.05 * Math.sin(frame / 11 + k),
+          background: 'linear-gradient(rgba(255,226,150,0.9), rgba(255,226,150,0))', transform: `rotate(${k * 9}deg)`, transformOrigin: '50% 0'}} />
+      ))}
+      {/* polvere dorata */}
+      {Array.from({length: 30}).map((_, i) => {
+        const x = (i * 157) % W, y = 200 + ((i * 263 + frame * (0.8 + (i % 3) * 0.5)) % 1000);
+        return <div key={i} style={{position: 'absolute', left: x, top: y, width: 5, height: 5, borderRadius: 3, background: '#FFE3A0', opacity: 0.15 + 0.25 * Math.abs(Math.sin(frame / 8 + i))}} />;
+      })}
+      <svg width={W} height={1920} style={{position: 'absolute', top: 0, left: 0}}>
+        <defs>
+          <linearGradient id="gold" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0" stopColor="#FFF1B8" />
+            <stop offset="0.35" stopColor="#F2C14E" />
+            <stop offset="0.7" stopColor="#B07A1E" />
+            <stop offset="1" stopColor="#6E4810" />
+          </linearGradient>
+          <linearGradient id="velvet" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0" stopColor="#B0203A" />
+            <stop offset="1" stopColor="#5A0A1A" />
+          </linearGradient>
+          <clipPath id="crownclip">
+            <path d="M-230 60 L-250 -120 L-165 -40 L-105 -170 L-40 -50 L0 -200 L40 -50 L105 -170 L165 -40 L250 -120 L230 60 Z" />
+          </clipPath>
+        </defs>
+        {/* cuscino */}
+        <ellipse cx={cx} cy={930} rx={330} ry={40} fill="#000" opacity={0.45} />
+        <path d={`M${cx - 320} 860 C ${cx - 340} 790 ${cx - 200} 760 ${cx} 762 C ${cx + 200} 760 ${cx + 340} 790 ${cx + 320} 860 C ${cx + 300} 920 ${cx - 300} 920 ${cx - 320} 860 Z`} fill="url(#velvet)" />
+        <path d={`M${cx - 300} 815 C ${cx - 100} 790 ${cx + 100} 790 ${cx + 300} 815`} stroke="#E8B24A" strokeWidth={6} fill="none" opacity={0.7} />
+        {[-1, 1].map((s) => (
+          <g key={s} transform={`translate(${cx + s * 318} 850) rotate(${Math.sin(frame / 15 + s) * 6})`}>
+            <line x1={0} y1={0} x2={0} y2={60} stroke="#E8B24A" strokeWidth={6} />
+            <path d="M-16 60 L16 60 L22 110 L-22 110 Z" fill="#E8B24A" />
+          </g>
+        ))}
+        {/* alone */}
+        <ellipse cx={cx} cy={cy - 40} rx={300} ry={220} fill="#FFD27A" opacity={0.07 * glow * land} style={{filter: "blur(30px)"}} />
+        {/* corona */}
+        <g transform={`translate(${cx} ${cy}) scale(${1 - Math.abs(turn) * 0.5} 1)`}>
+          <path d="M-230 60 L-250 -120 L-165 -40 L-105 -170 L-40 -50 L0 -200 L40 -50 L105 -170 L165 -40 L250 -120 L230 60 Z"
+            fill="url(#gold)" stroke="#5A3A08" strokeWidth={6} strokeLinejoin="round" />
+          <rect x={-236} y={20} width={472} height={70} rx={12} fill="url(#gold)" stroke="#5A3A08" strokeWidth={6} />
+          {Array.from({length: 9}).map((_, i) => <circle key={i} cx={-200 + i * 50} cy={55} r={9} fill="#FFF6D0" stroke="#8A5E14" strokeWidth={3} />)}
+          {pts.map((x, i) => {
+            const y = i % 2 ? -170 : i === 2 ? -200 : -120;
+            return <circle key={i} cx={x * (i === 0 || i === 4 ? 1.19 : 1)} cy={y} r={16} fill="#FFF1B8" stroke="#8A5E14" strokeWidth={4} />;
+          })}
+          {gems.map((g, i) => (
+            <g key={i}>
+              <path d={`M${g.x} ${g.y - 26} L${g.x + 20} ${g.y} L${g.x} ${g.y + 26} L${g.x - 20} ${g.y} Z`} fill={g.c} stroke="#5A3A08" strokeWidth={4} />
+              <path d={`M${g.x - 6} ${g.y - 12} L${g.x + 4} ${g.y - 4}`} stroke="#FFF" strokeWidth={4} opacity={0.8} />
+            </g>
+          ))}
+          {/* lama di luce che attraversa l'oro */}
+          <g clipPath="url(#crownclip)">
+            <rect x={sweep} y={-220} width={60} height={320} fill="#FFFFFF" opacity={0.55} transform="skewX(-20)" />
+          </g>
+          {/* scintille sulle gemme */}
+          {gems.map((g, i) => {
+            const tw = Math.max(0, Math.sin(frame / 5 + i * 1.9));
+            return <path key={i} d={`M${g.x + 14} ${g.y - 40 - 22 * tw} L${g.x + 18} ${g.y - 44} L${g.x + 14 + 22 * tw} ${g.y - 40} L${g.x + 18} ${g.y - 36} Z`} fill="#FFF" opacity={tw * land} />;
+          })}
+        </g>
+      </svg>
+      {/* nastro col nome */}
+      {seg.title ? (
+        <div style={{position: 'absolute', top: 1010, width: '100%', textAlign: 'center', opacity: ribbon, transform: `scaleX(${0.4 + 0.6 * ribbon})`}}>
+          <span style={{display: 'inline-block', fontFamily: 'Anton', fontSize: 86, letterSpacing: 4, color: '#FFF3DA', padding: '6px 60px',
+            background: 'linear-gradient(#B0203A, #6A0C1E)', clipPath: 'polygon(0 0, 100% 0, 96% 50%, 100% 100%, 0 100%, 4% 50%)', textShadow: '0 4px 12px #000'}}>{seg.title}</span>
+          {seg.sub ? <div style={{fontSize: 42, fontWeight: 800, color: theme.gold, marginTop: 14, textShadow: '0 4px 14px #000'}}>{seg.sub}</div> : null}
+        </div>
+      ) : null}
+    </AbsoluteFill>
+  );
+};

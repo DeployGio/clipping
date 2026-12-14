@@ -164,7 +164,9 @@ luogo con nome "" e coordinate 0):
 - "orologio": ore che scorrono da "ora_da" a "ora_a" (HH:MM), "sotto" = titolo. Solo se l'ora conta.
 - "telegramma": lettera/messaggio/ordine scritto a macchina: "sotto" = intestazione, "righe" = 3-4 righe brevi
   (max 24 caratteri l'una), parafrasi fedele del messaggio vero.
-- "corona": potere, re, trono, eredità: "righe"[0] = titolo, "sotto" = nome.
+- "corona": corona d'oro che scende su un cuscino di velluto in una sala del trono, nome su un nastro rosso:
+  "righe"[0] = nome breve, "sotto" = titolo/anno. SOLO per re e regine europei (incoronazioni, eredità al trono);
+  per signori di altre culture (samurai, faraoni, sultani...) usa un'animazione adatta o un "titolo".
 - "giro": la camera vola sulla mappa in rilievo da un paese all'altro senza stacchi; ogni paese si accende di un colore
   vivo, il nome compare scritto sopra e sotto salta fuori una nota. "righe" = da 2 a 5 voci "Paese: nota" con il nome
   italiano di uno stato di oggi e una nota di max 10 caratteri (es. "Francia: 1789", "Egitto: 1798"). Almeno 2 s per paese.

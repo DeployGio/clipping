@@ -19,7 +19,8 @@ Ogni notte "Claude qui" ne aggiunge di nuove quando i copioni ne hanno bisogno (
 | dettaglio | foto d'epoca con cerchio rosso, freccia ed etichetta su un punto (x,y in %) | cerca, luogo1{nome,lon=x,lat=y} | DetailScene |
 | vetrina | oggetto in teca da museo con faretto e targhetta | cerca, righe[0]=museo, didascalia, sotto | ShowcaseScene |
 | video | clip stock (solo atmosfere senza tempo) | cerca | VideoScene |
-| orologio, corona, navi, fuoco, bandiera | animazioni Python pre-renderizzate | vari | animate.py |
+| corona | sala del trono con tende di velluto e raggi di luce; corona d'oro con gemme che scintillano scende su un cuscino; nome su nastro rosso (rifatta il 14/12). Solo re e regine europei | righe[0], sotto | CrownScene (Story2.tsx) |
+| orologio, navi, fuoco, bandiera | animazioni Python pre-renderizzate | vari | animate.py |
 | falena | falena disegnata che vola intorno a una lampadina accesa, polvere nella luce | righe | MothScene |
 | giro | volo continuo sulla mappa in rilievo da un paese all'altro: paese acceso in colore vivo, nome grande sopra, nota pop-up, scia del volo | righe = "Paese: nota" (2-5) | TourScene |
 
