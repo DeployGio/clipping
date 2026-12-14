@@ -10,7 +10,7 @@ L'API (`ANTHROPIC_API_KEY`) resta solo come riserva automatica se qui qualcosa n
 - Lingua dei video: italiano. Stile "story time", nicchia curiosità di storia.
 
 ## Novità Gio 14/12 notte (valgono sopra le regole più vecchie)
-**Ogni giorno: 1 video "ricercato" + 3 video come prima (Gio 15/12: 4 video al giorno, 09:00, 12:30, 18:30, 21:00).** Dei 4 copioni del giorno, UNO è fatto con un'animazione
+**Ogni giorno: 1 video "ricercato" + 3 video come prima (Gio 15/12: 4 video al giorno, 09:00, 12:30, 18:30, 21:00).** La scorta è quindi di **8 copioni** (2 giorni × 4), anche se il testo dell'attività notturna dice ancora 6. Dei 4 copioni del giorno, UNO è fatto con un'animazione
 principale continua costruita apposta per quella storia (`video/src/Continuo.tsx`: un solo mondo per tutto il video,
 tabelle per tappa per camera/colori/numeri, eventi `stage === n`, intestazione fissa con un numero che scorre, finale
 che torna al primo fotogramma; esempi `liberta` e `torre_pisa`, vedi docs/animazioni.md). Prova a fotogrammi come al 3c.
