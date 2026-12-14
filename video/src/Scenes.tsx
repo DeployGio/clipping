@@ -7,13 +7,52 @@ import {PhotoCard} from './MapScene';
 
 const W = 1080;
 
+// Sfondo vivo (14/12, Gio: "animazioni più dettagliate"): luce che si muove, griglia da carta nautica che ruota piano,
+// raggi di luce, polvere che fluttua, vignetta. Lo usano titolo, contatore, telegramma, linea del tempo, confronto, pergamena.
 const Backdrop: React.FC<{theme: Theme}> = ({theme}) => {
   const frame = useCurrentFrame();
   const x = 50 + 12 * Math.sin(frame / 50);
   return (
-    <AbsoluteFill style={{
-      background: `radial-gradient(circle at ${x}% 30%, ${theme.gold}22 0%, ${theme.bg} 55%), ${theme.bg}`,
-    }} />
+    <AbsoluteFill style={{overflow: 'hidden'}}>
+      <AbsoluteFill style={{background: `radial-gradient(circle at ${x}% 30%, ${theme.gold}2E 0%, ${theme.bg} 58%), ${theme.bg}`}} />
+      <svg width={W} height={1920} style={{position: 'absolute', top: 0, left: 0, opacity: 0.09}}>
+        <g transform={`rotate(${frame * 0.04} 540 760)`} stroke={theme.ink} fill="none">
+          {[160, 300, 440, 580, 720].map((r) => <circle key={r} cx={540} cy={760} r={r} strokeWidth={2} />)}
+          {Array.from({length: 16}).map((_, i) => {
+            const a = (i * 22.5 * Math.PI) / 180;
+            return <line key={i} x1={540} y1={760} x2={540 + 900 * Math.cos(a)} y2={760 + 900 * Math.sin(a)} strokeWidth={i % 4 === 0 ? 3 : 1} />;
+          })}
+        </g>
+      </svg>
+      {[-1, 0, 1].map((k) => (
+        <div key={k} style={{position: 'absolute', left: 380 + k * 260 + 40 * Math.sin(frame / 40 + k), top: -200, width: 260, height: 1500,
+          background: `linear-gradient(${theme.gold}22, ${theme.gold}00)`, transform: `rotate(${k * 14 + 3 * Math.sin(frame / 60)}deg)`, transformOrigin: '50% 0'}} />
+      ))}
+      {Array.from({length: 34}).map((_, i) => {
+        const px = (i * 157 + 20 * Math.sin(frame / 30 + i)) % W, py = 1500 - ((i * 263 + frame * (0.6 + (i % 4) * 0.35)) % 1600);
+        const sz = 3 + (i % 4) * 2;
+        return <div key={i} style={{position: 'absolute', left: px, top: py, width: sz, height: sz, borderRadius: sz, background: theme.gold,
+          opacity: 0.1 + 0.25 * Math.abs(Math.sin(frame / 10 + i))}} />;
+      })}
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 40%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.5) 100%)'}} />
+    </AbsoluteFill>
+  );
+};
+
+// scintille che esplodono da un punto (titoli e contatori quando arrivano)
+const Burst: React.FC<{x: number; y: number; at: number; color: string; n?: number}> = ({x, y, at, color, n = 18}) => {
+  const frame = useCurrentFrame();
+  const t = frame - at;
+  if (t < 0 || t > 28) return null;
+  const p = t / 28;
+  return (
+    <svg width={W} height={1920} style={{position: 'absolute', top: 0, left: 0}}>
+      {Array.from({length: n}).map((_, i) => {
+        const a = (i / n) * Math.PI * 2 + i;
+        const d = (120 + (i % 5) * 50) * Easing.out(Easing.cubic)(p);
+        return <circle key={i} cx={x + Math.cos(a) * d * 1.6} cy={y + Math.sin(a) * d} r={(6 - 5 * p) + (i % 3)} fill={color} opacity={1 - p} />;
+      })}
+    </svg>
   );
 };
 
@@ -126,6 +165,29 @@ export const VideoScene: React.FC<{seg: Segment}> = ({seg}) => {
   );
 };
 
+// cornice del titolo: due filetti d'oro che si allungano con un rombo al centro, angoli che si chiudono, lama di luce
+const TitleOrnament: React.FC<{theme: Theme; top: number; h: number}> = ({theme, top, h}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const s = spring({frame: frame - 2, fps, config: {damping: 18, stiffness: 90}});
+  const y0 = top - 70, y1 = top + h + 40;
+  const half = 430 * s;
+  const sweep = ((frame * 14) % 1800) - 400;
+  return (
+    <svg width={W} height={1920} style={{position: 'absolute', top: 0, left: 0}}>
+      {[y0, y1].map((y, k) => (
+        <g key={k} opacity={s}>
+          <line x1={W / 2 - half} y1={y} x2={W / 2 + half} y2={y} stroke={theme.gold} strokeWidth={4} />
+          <rect x={W / 2 - 13} y={y - 13} width={26} height={26} fill={theme.gold} transform={`rotate(45 ${W / 2} ${y})`} />
+          <circle cx={W / 2 - half} cy={y} r={7} fill={theme.gold} />
+          <circle cx={W / 2 + half} cy={y} r={7} fill={theme.gold} />
+        </g>
+      ))}
+      <rect x={sweep} y={y0} width={90} height={y1 - y0} fill="#FFFFFF" opacity={0.06} transform={`skewX(-20)`} />
+    </svg>
+  );
+};
+
 export const TitleScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -134,6 +196,8 @@ export const TitleScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme})
   return (
     <AbsoluteFill>
       <Backdrop theme={theme} />
+      <TitleOrnament theme={theme} top={430 - 90 * (lines.length - 1)} h={lines.length * size * 1.15 + (seg.sub ? 120 : 0)} />
+      <Burst x={W / 2} y={430 - 90 * (lines.length - 1) + size * 0.6} at={(lines.length - 1) * 6 + 6} color={theme.gold} />
       <div style={{position: 'absolute', top: 430 - 90 * (lines.length - 1), width: '100%', textAlign: 'center'}}>
         {lines.map((l, i) => {
           const s = spring({frame: frame - i * 6, fps, config: {damping: 13, stiffness: 140}});
@@ -169,11 +233,16 @@ export const CounterScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme
   const isYear = target >= 1000 && target <= 2100 && target % 100 !== 0;
   const v = isYear ? Math.round(target - 50 * (1 - p)) : Math.round(target * p);
   const icons = seg.icons && !isYear ? Math.round(120 * p) : 0;
+  const done = dur * 0.7;
+  const pulse = frame > done ? spring({frame: frame - done, fps, config: {damping: 8, stiffness: 160}}) : 0;
   return (
     <AbsoluteFill>
       <Backdrop theme={theme} />
+      <div style={{position: 'absolute', left: W / 2 - 380, top: 230, width: 760, height: 330, borderRadius: 40,
+        background: `radial-gradient(ellipse, ${theme.gold}33 0%, ${theme.gold}00 70%)`, transform: `scale(${1 + 0.15 * pulse})`}} />
+      <Burst x={W / 2} y={350} at={Math.round(done)} color={theme.gold} n={24} />
       <div style={{position: 'absolute', top: 230, width: '100%', textAlign: 'center'}}>
-        <div style={{fontSize: 230, fontWeight: 800, color: theme.gold, textShadow: '0 12px 30px rgba(0,0,0,0.5)'}}>{isYear ? String(v) : String(v).replace(/\B(?=(\d{3})+(?!\d))/g, '.')}</div>
+        <div style={{fontSize: 230, fontWeight: 800, color: theme.gold, textShadow: `0 12px 30px rgba(0,0,0,0.5), 0 0 ${30 * pulse}px ${theme.gold}`, transform: `scale(${1 + 0.08 * Math.sin(Math.PI * Math.min(1, pulse))})`}}>{isYear ? String(v) : String(v).replace(/\B(?=(\d{3})+(?!\d))/g, '.')}</div>
         <div style={{fontSize: 76, fontWeight: 800, color: theme.ink, marginTop: -10}}>{seg.label}</div>
       </div>
       {icons > 0 ? (
@@ -243,6 +312,9 @@ export const TimelineScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, them
           return <line key={i} x1={tx} y1={y - (i % 6 === 0 ? 34 : 18)} x2={tx} y2={y + (i % 6 === 0 ? 34 : 18)}
             stroke={on ? theme.gold : theme.ink} strokeOpacity={on ? 1 : 0.3 * enter} strokeWidth={i % 6 === 0 ? 6 : 3} />;
         })}
+        {Array.from({length: 12}).map((_, i) => (
+          <circle key={`t${i}`} cx={x - i * 14 - 4 * Math.sin(frame / 3 + i)} cy={y + 10 * Math.sin(frame / 4 + i * 1.3)} r={8 - i * 0.5} fill={theme.gold} opacity={(1 - i / 12) * 0.5 * (p > 0.01 && p < 0.99 ? 1 : 0)} />
+        ))}
         <circle cx={x} cy={y} r={30 + 6 * Math.sin(frame / 4)} fill={theme.gold} opacity={0.25} />
         <circle cx={x} cy={y} r={20} fill={theme.gold} stroke={theme.bg} strokeWidth={6} />
       </svg>
@@ -268,7 +340,8 @@ export const CompareScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme
   const box = (txt: string, color: string, p: number, side: number): React.ReactNode => (
     <div style={{position: 'absolute', top: 360, height: 760, width: 470, left: side ? 560 : 50,
       transform: `translateX(${(1 - p) * (side ? 600 : -600)}px) rotate(${(side ? 2 : -2) * p}deg)`,
-      background: color, borderRadius: 30, boxShadow: '0 30px 60px rgba(0,0,0,0.5)',
+      background: `repeating-linear-gradient(135deg, rgba(255,255,255,0.06) 0 18px, rgba(0,0,0,0) 18px 36px), linear-gradient(160deg, ${color} 0%, ${color} 55%, rgba(0,0,0,0.35) 140%), ${color}`,
+      borderRadius: 30, boxShadow: `0 30px 60px rgba(0,0,0,0.5), inset 0 0 0 10px rgba(255,255,255,0.12), inset 0 -120px 120px rgba(0,0,0,0.25)`,
       display: 'flex', alignItems: 'flex-start', justifyContent: 'center', padding: '120px 24px 30px'}}>
       <div style={{fontSize: Math.min(88, Math.floor(640 / Math.max(txt.length, 1))), fontWeight: 800, color: '#FFFFFF', textAlign: 'center', lineHeight: 1.1,
         textShadow: '0 6px 20px rgba(0,0,0,0.4)'}}>{txt}</div>
@@ -280,6 +353,11 @@ export const CompareScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme
       {seg.title ? <div style={{position: 'absolute', top: 210, width: '100%', textAlign: 'center', fontSize: 60, fontWeight: 800, color: theme.ink, opacity: l}}>{seg.title}</div> : null}
       {box(left, seg.leftColor ?? '#6B3FA0', l, 0)}
       {box(right, seg.rightColor ?? theme.red, r, 1)}
+      <svg width={W} height={1920} style={{position: 'absolute', top: 0, left: 0}} opacity={vs}>
+        <path d={`M560 360 L500 620 L585 640 L505 1120`} stroke="#FFF6D0" strokeWidth={10 + 4 * Math.sin(frame / 2)} fill="none" strokeLinejoin="bevel"
+          strokeDasharray="1600" strokeDashoffset={1600 * (1 - vs)} style={{filter: `drop-shadow(0 0 18px ${theme.gold})`}} />
+      </svg>
+      <Burst x={540} y={750} at={22} color="#FFF6D0" n={22} />
       <div style={{position: 'absolute', top: 650, left: 440, width: 200, height: 200, borderRadius: 100, background: theme.bg,
         border: `8px solid ${theme.gold}`, display: 'flex', alignItems: 'center', justifyContent: 'center',
         transform: `scale(${vs * (1 + 0.05 * Math.sin(frame / 5))})`, fontSize: 84, fontWeight: 800, color: theme.gold}}>VS</div>
