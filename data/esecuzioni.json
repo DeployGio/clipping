@@ -2431,5 +2431,107 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-14T04:02:46.402604+00:00",
+  "argomento": "I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa",
+  "formato": "mito da sfatare",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 20.0,
+   "sottotitoli": 15.7,
+   "remotion": 464.1,
+   "controllo qualità": 5.4,
+   "upload": 5.4
+  },
+  "esito": "caricato",
+  "fonte_copione": "claude_qui",
+  "titolo": "I samurai vincevano col fucile, non con la spada",
+  "descrizione": "1543: una tempesta porta due archibugi portoghesi in Giappone. Trent'anni dopo, a Nagashino, Oda Nobunaga vince con tremila archibugieri. #storia #samurai #giappone #shorts",
+  "tag": [
+   "samurai",
+   "Nagashino",
+   "Oda Nobunaga",
+   "Tanegashima",
+   "archibugio",
+   "Giappone",
+   "storia del Giappone",
+   "curiosità storiche",
+   "storia",
+   "1575"
+  ],
+  "testo": "Immagina un samurai. Pensi alla spada? Nel 1575 vince col fucile. 1543: una tempesta spinge una nave sull'isola di Tanegashima. A bordo, due portoghesi con due archibugi. Il signore dell'isola, quindici anni, li compra per duemila monete d'oro. Poi ordina al fabbro: copiali. Il problema: la vite che chiude la canna. Un anno dopo, ci riescono. Nel 1549 un signore ne ordina già cinquecento: Oda Nobunaga. Nel 1575, a Nagashino, schiera tremila archibugieri dietro una palizzata. Sparano a ondate. La cavalleria Takeda carica... e si spezza. Due fucili comprati da un ragazzo cambiano i samurai per sempre. Seguimi per una curiosità al giorno.",
+  "ricerche_clip": [
+   "matchlock gun smoke",
+   "stormy sea waves",
+   "old sailing ship",
+   "gold coins",
+   "blacksmith forge fire",
+   "blacksmith forge fire",
+   "japanese castle",
+   "wooden fence field",
+   "horses galloping dust",
+   "samurai armor"
+  ],
+  "correzioni_fatti": [
+   "Premessa corretta: non 'nel 1500' generico ma la storia precisa 1543 -> 1575, con un perché (come due fucili arrivano in Giappone e cambiano la guerra)",
+   "Tolta la leggenda della figlia del fabbro data in sposa ai portoghesi (non verificata)",
+   "Numeri a schermo = numeri detti (2000 monete, 500 archibugi, 3000 archibugieri); gli anni con linea_tempo e titoli, mai contatore",
+   "Animazione su misura 'schieramento' a tappe come filo visivo (4 scene); immagini d'epoca solo 3 pop-up",
+   "Accorciato da 128 a 104 parole"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 58.3,
+  "tema": "notte_blu",
+  "motore": "remotion",
+  "numero_clip": 20,
+  "tipi_visual": [
+   "schieramento",
+   "dipinto",
+   "video",
+   "mappa",
+   "dipinto",
+   "titolo",
+   "corona",
+   "contatore",
+   "confronto",
+   "titolo",
+   "linea_tempo",
+   "titolo",
+   "contatore",
+   "dipinto",
+   "mappa",
+   "schieramento",
+   "schieramento",
+   "bandiera",
+   "confronto",
+   "schieramento"
+  ],
+  "anteprima": "data/anteprime/20261214-0402-i-samurai-usavano-le-armi-da-fuoco-gi-nel-1500-il-.jpg",
+  "qualita": {
+   "problemi": [
+    "Durata 58s fuori dall'obiettivo 35-50s"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 10,
+   "volume_lufs": -15.7,
+   "durata_s": 58.3,
+   "parole_al_secondo": 1.77,
+   "voto_copione": 8,
+   "voto_qualita": 80
+  },
+  "video_id": "xz8-ugO6Mdw",
+  "pubblicazione": "2026-12-14T21:00:00+01:00",
+  "durata_totale_s": 517.9,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
