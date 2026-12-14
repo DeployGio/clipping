@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 VIDEO = ROOT / "video"
 
 TAPPE = {"statua": "statue", "elmo": "helmet", "schieramento": "battle", "ingranaggi": "gears",
-         "macchina_analitica": "engine", "calendario": "calendar"}
+         "macchina_analitica": "engine", "calendario": "calendar", "archibugio": "matchlock"}
 SIMPLE = {"orologio", "navi", "fuoco", "bandiera"}  # restano animazioni Python, passate come clip
 
 

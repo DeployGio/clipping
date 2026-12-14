@@ -41,3 +41,4 @@ Suoni (clipping/sfx.py): statua = pioggia; elmo = colpo di ferro / colpo di teat
 | calendario | pagina OTTOBRE 1582: 1 = mese normale; 2 = dal 5 al 14 barrati e cadono; 3 = giovedì 4 -> venerdì 15 | valore = tappa, righe[0], sotto | CalendarScene |
 
 Suoni: ingranaggi/macchina = scatti di ruote; raggi X = salita; calendario = tratti di penna, giorni che cadono, pop.
+| archibugio | bottega del fabbro con forgia e scintille: 0 = katana che luccica; 1 = l'archibugio spara (lampo, fumo, rinculo); 2 = il fabbro disegna la copia sotto l'originale; 3 = zoom sulla vite della canna; 4 = archibugi che si moltiplicano | valore = tappa, righe[0], sotto | MatchlockScene (Story.tsx) |

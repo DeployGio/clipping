@@ -16,7 +16,7 @@ _PLACE = {"type": "object", "properties": {"nome": {"type": "string"}, "lon": {"
 
 VISUAL_TYPES = ["video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
                 "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro",
-                "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario"]
+                "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio"]
 
 VISUAL = {
     "type": "object",
@@ -201,6 +201,8 @@ luogo con nome "" e coordinate 0):
   "didascalia" contiene "musica"). "righe"[0] = titolo, "sotto".
 - "calendario": pagina di OTTOBRE 1582. "valore" = tappa: 1 = il mese normale; 2 = i giorni dal 5 al 14 vengono barrati
   e cadono; 3 = il calendario vero: giovedì 4 e subito venerdì 15, con freccia. "righe"[0] = titolo, "sotto".
+- "archibugio": bottega del fabbro. "valore" = tappa: 0 = katana che luccica; 1 = archibugio che spara; 2 = la copia
+  disegnata sotto l'originale; 3 = zoom sulla vite che chiude la canna; 4 = archibugi che si moltiplicano. "righe"[0], "sotto".
 - "navi": flotta che spara (battaglie navali). "fuoco": edificio in fiamme. "bandiera": bandiera
   che viene abbattuta ("sotto" = titolo).
 IL VIDEO DEVE INTRATTENERE, non sembrare una presentazione di scritte: un'animazione principale a tappe fatta per

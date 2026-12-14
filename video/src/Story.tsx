@@ -263,12 +263,12 @@ export const BattleScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme}
   const front = st >= 2 ? Math.floor(((frame - 6) / (period / 3))) % 3 : -1;
   const charge = st >= 3 ? interpolate(frame, [0, dur * 0.6], [-420, fenceX - 140], {...clamp, easing: Easing.out(Easing.quad)}) : -999;
   const fall = st >= 3 ? interpolate(frame, [dur * 0.55, dur * 0.75], [0, 1], clamp) : 0;
-  const cam = 1.32 + 0.06 * frame / dur;
+  const cam = 1.75 + 0.08 * frame / dur;
   return (
     <AbsoluteFill style={{background: 'linear-gradient(#C9B07A 0%, #E3CFA0 40%, #B8A06C 62%)', overflow: 'hidden'}}>
       {/* sole e monti lontani in stile stampa giapponese */}
       <div style={{position: 'absolute', left: 700, top: 330, width: 210, height: 210, borderRadius: 105, background: '#C23B22', opacity: 0.85}} />
-      <svg width={W} height={1920} style={{position: 'absolute', top: 0, left: 0, transform: `scale(${cam})`, transformOrigin: '57% 53%'}}>
+      <svg width={W} height={1920} style={{position: 'absolute', top: 0, left: 0, transform: `scale(${cam})`, transformOrigin: '66% 52%'}}>
         <path d="M0 760 L140 610 L260 700 L420 560 L600 720 L760 600 L940 690 L1080 620 L1080 900 L0 900 Z" fill="#7E8C7A" opacity={0.55} />
         <path d="M0 860 L200 760 L380 830 L560 750 L760 840 L1080 770 L1080 960 L0 960 Z" fill="#5E6E58" opacity={0.7} />
         <rect x={0} y={ground} width={W} height={900} fill="#6E7C45" />
@@ -314,6 +314,123 @@ export const BattleScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme}
         )) : null}
       </svg>
       <Header title={seg.title} sub={seg.sub} color={theme.red} sub2="#2A1E12" />
+    </AbsoluteFill>
+  );
+};
+
+// ---------------------------------------------------------------- ARCHIBUGIO (samurai, rifatto il 14/12 su richiesta di Gio)
+// seg.stage: 0 = katana che luccica (cosa immagini); 1 = l'archibugio spara (lampo, fumo, rinculo);
+// 2 = il fabbro lo copia: sotto l'originale si disegna la copia a linee di progetto; 3 = zoom sul fondo della canna,
+// la vite gira dentro un cerchio rosso; 4 = gli archibugi si moltiplicano a file sulla rastrelliera.
+const GunShape: React.FC<{x: number; y: number; s?: number; draw?: number; dashed?: boolean; frame: number; smoke?: boolean}> = ({x, y, s = 1, draw = 1, dashed, frame, smoke = true}) => {
+  const st = dashed ? {strokeDasharray: 2600, strokeDashoffset: 2600 * (1 - draw)} : {};
+  const fill = (c: string) => (dashed ? (draw > 0.85 ? c : 'none') : c);
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      {/* calcio di legno */}
+      <path d="M-420 -10 L-200 -34 L-120 -30 L-120 26 L-210 30 L-420 64 Z" fill={fill('#7A4A22')} stroke="#3A2210" strokeWidth={5} {...st} />
+      <path d="M-400 6 L-210 -16" stroke="#A8743E" strokeWidth={6} opacity={dashed && draw < 0.85 ? 0 : 0.7} />
+      {/* canna */}
+      <rect x={-130} y={-24} width={560} height={30} rx={6} fill={fill('#3C3C40')} stroke="#141416" strokeWidth={5} {...st} />
+      {[-60, 80, 220, 360].map((bx) => <rect key={bx} x={bx} y={-28} width={16} height={38} fill={fill('#C9A227')} stroke="#5A4510" strokeWidth={3} {...st} />)}
+      <rect x={420} y={-30} width={22} height={42} rx={4} fill={fill('#2A2A2E')} stroke="#141416" strokeWidth={4} {...st} />
+      {/* serpentina con la miccia */}
+      <path d="M-150 26 C-170 60 -120 70 -110 40 C-100 10 -140 -10 -120 -46" stroke={dashed && draw < 0.85 ? '#9EE7FF' : '#C9A227'} strokeWidth={10} fill="none" strokeLinecap="round" {...st} />
+      <circle cx={-120} cy={-50} r={7} fill={dashed ? 'none' : '#FF8A3A'} />
+      {smoke && !dashed ? Array.from({length: 6}).map((_, i) => {
+        const a = (frame + i * 9) % 54;
+        return <circle key={i} cx={-120 + 10 * Math.sin(a / 6 + i)} cy={-60 - a * 2.4} r={6 + a * 0.35} fill="#DDD" opacity={0.35 * (1 - a / 54)} />;
+      }) : null}
+    </g>
+  );
+};
+
+export const MatchlockScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const dur = Math.max(1, (seg.end - seg.start) * fps);
+  const st: number = seg.stage ?? 1;
+  const enter = spring({frame, fps, config: {damping: 14}});
+  const fireAt = dur * 0.35;
+  const f = frame - fireAt;
+  const flash = st === 1 && f >= 0 && f < 6 ? 1 - f / 6 : 0;
+  const recoil = st === 1 && f >= 0 ? 24 * Math.exp(-f / 4) : 0;
+  const shake = flash * 12 * Math.sin(frame * 3);
+  const cy = 700;
+  const zoom = st === 3 ? interpolate(frame, [dur * 0.05, dur * 0.5], [1, 2.6], {...clamp, easing: Easing.inOut(Easing.cubic)}) : 1;
+  const ring = st === 3 ? spring({frame: frame - dur * 0.5, fps, config: {damping: 11}}) : 0;
+  const copy = st === 2 ? interpolate(frame, [dur * 0.15, dur * 0.85], [0, 1], clamp) : 0;
+  const nGuns = st === 4 ? Math.floor(interpolate(frame, [4, dur * 0.8], [1, 30], clamp)) : 0;
+  const forge = 0.55 + 0.2 * Math.sin(frame / 4) + 0.1 * Math.sin(frame / 1.7);
+  return (
+    <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 95%, #8A3A12 0%, #3A1A0C 35%, #140A06 75%)', overflow: 'hidden',
+      transform: `translate(${shake}px, ${shake * 0.5}px)`}}>
+      {/* parete di legno della bottega */}
+      {Array.from({length: 9}).map((_, i) => (
+        <div key={i} style={{position: 'absolute', left: i * 124, top: 0, width: 118, height: 1920, background: 'linear-gradient(#2A1A10, #1A0F08)', opacity: 0.6}} />
+      ))}
+      <div style={{position: 'absolute', left: -100, top: 1000, width: 1280, height: 900, opacity: forge * 0.6,
+        background: 'radial-gradient(ellipse at 50% 70%, rgba(255,140,40,0.55), rgba(255,90,20,0) 60%)'}} />
+      {/* scintille della forgia */}
+      {Array.from({length: 26}).map((_, i) => {
+        const a = (frame * (1 + (i % 3) * 0.4) + i * 37) % 90;
+        return <div key={i} style={{position: 'absolute', left: 540 + ((i * 97) % 600) - 300 + Math.sin(a / 9 + i) * 40, top: 1300 - a * 9, width: 5, height: 5,
+          borderRadius: 3, background: '#FFB347', opacity: (1 - a / 90) * 0.8}} />;
+      })}
+      <svg width={W} height={1920} style={{position: 'absolute', top: 0, left: 0}}>
+        <g transform={`translate(${540 - 540 * zoom + (st === 3 ? (540 - 370) * (zoom - 1) : 0)} ${cy - cy * zoom}) scale(${zoom})`}>
+          {st === 0 ? (
+            <g transform={`translate(540 ${cy}) rotate(-8) scale(${0.9 + 0.1 * enter})`}>
+              <path d="M-140 -8 C 100 -30 330 -40 470 -70 L 480 -58 C 340 -22 110 -6 -140 14 Z" fill="#D9DEE4" stroke="#6A7078" strokeWidth={4} />
+              <path d="M-140 4 C 100 -14 330 -26 472 -62" stroke="#FFFFFF" strokeWidth={3} opacity={0.8} />
+              <ellipse cx={-150} cy={3} rx={18} ry={48} fill="#8A6A2A" stroke="#3A2A10" strokeWidth={4} />
+              <rect x={-420} y={-14} width={262} height={34} rx={12} fill="#1E1E24" />
+              {Array.from({length: 9}).map((_, i) => <path key={i} d={`M${-410 + i * 28} -14 l14 34 l14 -34`} stroke="#D6B46A" strokeWidth={4} fill="none" />)}
+              {/* riflesso che corre sulla lama */}
+              <rect x={-120 + ((frame * 16) % 700)} y={-60} width={40} height={90} fill="#FFFFFF" opacity={0.5} transform="skewX(-25)" />
+            </g>
+          ) : null}
+          {st === 1 ? <g transform={`rotate(-10 480 ${cy})`}><GunShape x={480 - recoil} y={cy} s={1.15} frame={frame} /></g> : null}
+          {st === 3 ? <GunShape x={560} y={cy} frame={frame} /> : null}
+          {st === 2 ? (
+            <>
+              <GunShape x={560} y={cy - 170} frame={frame} />
+              <GunShape x={560} y={cy + 170} frame={frame} dashed draw={copy} smoke={false} />
+              <line x1={120} y1={cy} x2={960} y2={cy} stroke="#9EE7FF" strokeWidth={3} strokeDasharray="14 12" opacity={0.5} />
+            </>
+          ) : null}
+          {st === 3 ? (
+            <g opacity={ring}>
+              <circle cx={430} cy={cy - 9} r={60 / zoom * 1.6} fill="none" stroke={theme.red} strokeWidth={10 / zoom} />
+              <g transform={`translate(430 ${cy - 9}) rotate(${frame * 8})`}>
+                {Array.from({length: 6}).map((_, i) => <line key={i} x1={0} y1={0} x2={22 / zoom * 1.6 * Math.cos(i)} y2={22 / zoom * 1.6 * Math.sin(i)} stroke="#FFE2A0" strokeWidth={4 / zoom} />)}
+              </g>
+            </g>
+          ) : null}
+          {st === 4 ? Array.from({length: nGuns}).map((_, i) => {
+            const r = Math.floor(i / 3), c = i % 3;
+            const p = spring({frame: frame - i * 2, fps, config: {damping: 14}});
+            return <GunShape key={i} x={200 + c * 340} y={330 + r * 95} s={0.36 * p} frame={frame + i * 5} smoke={false} />;
+          }) : null}
+        </g>
+        {flash > 0 ? (
+          <g transform={`translate(${978 - recoil} ${cy - 97})`} opacity={flash}>
+            <polygon points="0,-70 30,-20 90,-30 40,0 90,30 30,20 0,70 -10,0" fill="#FFE07A" />
+            <circle r={40} fill="#FFFFFF" />
+          </g>
+        ) : null}
+        {st === 1 && f > 0 ? Array.from({length: 10}).map((_, i) => {
+          const a = Math.min(60, f) + i * 3;
+          return <circle key={i} cx={975 + a * 2 - i * 14} cy={cy - 100 - a * 1.2 + (i % 3) * 18} r={20 + a * 1.2} fill="#EEE" opacity={0.5 * Math.max(0, 1 - a / 70)} />;
+        }) : null}
+      </svg>
+      {st === 2 ? (
+        <>
+          <div style={{position: 'absolute', left: 90, top: cy - 300, fontSize: 40, fontWeight: 800, color: '#FFE2A0'}}>ORIGINALE</div>
+          <div style={{position: 'absolute', left: 90, top: cy + 40, fontSize: 40, fontWeight: 800, color: '#9EE7FF', opacity: copy}}>COPIA</div>
+        </>
+      ) : null}
+      <Header title={seg.title} sub={seg.sub} color={theme.gold} />
     </AbsoluteFill>
   );
 };

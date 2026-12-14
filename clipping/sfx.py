@@ -216,6 +216,24 @@ def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
                 add(pop, t0 + dur * 0.6, 0.5)
             else:
                 add(_key(rng), t0 + 0.2, 0.3)
+        elif tipo == "archibugio":
+            st = s.get("stage") or 0
+            if st == 0:  # la lama che esce dal fodero
+                add(whoosh[2], t0 + 0.1, 0.4)
+                add(_chime(1760), t0 + 0.35, 0.25)
+            elif st == 1:  # lo sparo a un terzo della scena
+                add(_shot(rng), t0 + dur * 0.35, 0.8)
+                add(_boom(0.5), t0 + dur * 0.35, 0.4)
+            elif st == 2:  # la copia disegnata a tratti
+                for k in range(12):
+                    add(_key(rng), t0 + 0.2 + k * dur * 0.055, 0.25)
+            elif st == 3:  # la vite che gira
+                for k in range(8):
+                    add(tick, t0 + dur * 0.5 + k * 0.09, 0.3)
+                add(chime, t0 + dur * 0.5, 0.25)
+            else:  # gli archibugi che si moltiplicano
+                for k in range(10):
+                    add(pop, t0 + 0.15 + k * dur * 0.075, 0.3)
         elif tipo == "falena":
             add(_flutter(rng, min(dur, 1.6)), t0 + 0.1, 0.35)
         elif tipo in POP_TYPES:
