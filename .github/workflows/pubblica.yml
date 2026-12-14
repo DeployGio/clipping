@@ -2,11 +2,13 @@ name: Pubblica all'orario
 
 # Gio 14/12: niente programmazione su YouTube. I video montati la mattina aspettano nella release privata
 # "in-uscita" (data/in_uscita.json) e questo workflow li carica GIÀ PUBBLICI all'orario esatto.
-# Orari in UTC = ora italiana d'inverno meno 1 (12:30, 18:30, 21:00). Con l'ora legale (fine marzo) togliere 1 ora.
+# Orari in UTC = ora italiana d'inverno meno 1 (09:00, 12:30, 18:30, 21:00). Con l'ora legale (fine marzo) togliere 1 ora.
 # Ogni orario ha una partenza principale (3 minuti prima: GitHub di solito parte con qualche minuto di ritardo)
 # e una di riserva 15 minuti dopo, nel caso GitHub salti la prima. Se non c'è niente da pubblicare finisce subito.
 on:
   schedule:
+    - cron: "57 7 * * *"    # 09:00 Italia (Gio 15/12: 4 video al giorno)
+    - cron: "12 8 * * *"    # riserva
     - cron: "27 11 * * *"   # 12:30 Italia
     - cron: "42 11 * * *"   # riserva
     - cron: "27 17 * * *"   # 18:30 Italia

@@ -10,11 +10,11 @@ L'API (`ANTHROPIC_API_KEY`) resta solo come riserva automatica se qui qualcosa n
 - Lingua dei video: italiano. Stile "story time", nicchia curiosità di storia.
 
 ## Novità Gio 14/12 notte (valgono sopra le regole più vecchie)
-**Ogni giorno: 1 video "ricercato" + 2 video come prima.** Dei 3 copioni del giorno, UNO è fatto con un'animazione
+**Ogni giorno: 1 video "ricercato" + 3 video come prima (Gio 15/12: 4 video al giorno, 09:00, 12:30, 18:30, 21:00).** Dei 4 copioni del giorno, UNO è fatto con un'animazione
 principale continua costruita apposta per quella storia (`video/src/Continuo.tsx`: un solo mondo per tutto il video,
 tabelle per tappa per camera/colori/numeri, eventi `stage === n`, intestazione fissa con un numero che scorre, finale
 che torna al primo fotogramma; esempi `liberta` e `torre_pisa`, vedi docs/animazioni.md). Prova a fotogrammi come al 3c.
-Gli altri 2 seguono le regole di prima (animazione su misura a tappe + pop-up). Nel nome del file del copione
+Gli altri 3 seguono le regole di prima (animazione su misura a tappe + pop-up). Nel nome del file del copione
 ricercato metti `-ricercato` così si riconosce nel rapporto.
 **Risparmio (Gio: "senza usare troppi token per la fase miglioramento"):** il grosso dello sforzo va nel video
 ricercato. Per i passi 2, 3a, 5, 5b: al massimo UN miglioramento generale per notte, scelto fra quelli che rendono
