@@ -80,6 +80,23 @@ def update(max_topics: int = 3, extra: str = "") -> int:
     return done
 
 
+def one(vid: str) -> None:
+    """Un video preciso indicato da Gio: dati + foglio di fotogrammi in data/riferimenti/."""
+    DIR.mkdir(parents=True, exist_ok=True)
+    yt = build("youtube", "v3", credentials=credentials(), cache_discovery=False)
+    v = yt.videos().list(part="snippet,statistics,contentDetails", id=vid).execute()["items"][0]
+    ok = _sheet(vid, DIR / f"gio-{vid}.jpg")
+    info = {"id": vid, "titolo": v["snippet"]["title"], "canale": v["snippet"]["channelTitle"],
+            "descrizione": v["snippet"]["description"][:1500], "tag": v["snippet"].get("tags", [])[:20],
+            "visualizzazioni": int(v["statistics"].get("viewCount", 0)), "like": int(v["statistics"].get("likeCount", 0) or 0),
+            "durata_s": _iso_s(v["contentDetails"]["duration"]), "foglio": f"gio-{vid}.jpg" if ok else None}
+    (DIR / f"gio-{vid}.json").write_text(json.dumps(info, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(info["titolo"], info["visualizzazioni"], info["durata_s"])
+
+
 if __name__ == "__main__":
     import sys
-    update(extra=" ".join(sys.argv[1:]))
+    if len(sys.argv) == 2 and sys.argv[1].startswith("id:"):
+        one(sys.argv[1][3:])
+    else:
+        update(extra=" ".join(sys.argv[1:]))
