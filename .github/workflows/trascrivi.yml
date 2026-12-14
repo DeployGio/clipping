@@ -1,0 +1,36 @@
+name: Trascrivi riferimento
+
+# Trascrive (gratis, Whisper) gli audio in data/riferimenti/*.mp3 in file .txt e cancella l'audio.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  trascrivi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q faster-whisper
+      - run: |
+          python - <<'PY'
+          import glob, os
+          from faster_whisper import WhisperModel
+          m = WhisperModel("small", device="cpu", compute_type="int8")
+          for f in glob.glob("data/riferimenti/*.mp3"):
+              segs, info = m.transcribe(f)
+              open(f[:-4] + ".txt", "w", encoding="utf-8").write(
+                  f"lingua: {info.language}\n" + "\n".join(f"[{s.start:5.1f}] {s.text.strip()}" for s in segs) + "\n")
+              os.remove(f)
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/riferimenti
+          git commit -m "Trascrizione riferimento" || exit 0
+          git pull --rebase && git push
