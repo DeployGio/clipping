@@ -42,3 +42,16 @@ Suoni (clipping/sfx.py): statua = pioggia; elmo = colpo di ferro / colpo di teat
 
 Suoni: ingranaggi/macchina = scatti di ruote; raggi X = salita; calendario = tratti di penna, giorni che cadono, pop.
 | archibugio | bottega del fabbro con forgia e scintille: 0 = katana che luccica; 1 = l'archibugio spara (lampo, fumo, rinculo); 2 = il fabbro disegna la copia sotto l'originale; 3 = zoom sulla vite della canna; 4 = archibugi che si moltiplicano | valore = tappa, righe[0], sotto | MatchlockScene (Story.tsx) |
+
+**Animazioni continue (14/12 notte, Gio: "un'animazione adattata all'idea per tutto il video, più fluida")** — un solo
+componente per tutto il video (`video/src/Continuo.tsx`, registro `CONTINUOUS`): `Short.tsx` unisce le scene consecutive
+dello stesso tipo in un unico blocco senza tagli, e camera, colori e numeri passano morbidi da una tappa all'altra.
+Nel copione basta **1 visual per scena** dello stesso tipo, con "valore" = tappa; niente whoosh tra le tappe (sfx.py).
+
+| tipo nel copione | cosa si vede | campi usati | componente |
+|---|---|---|---|
+| liberta | la Statua della Libertà nel porto dal 1886 a oggi: anno e barra RAME→VERDE fissi in basso; 0 fuochi 1886 · 1 griglia delle 300 lastre + 2 monete = 2,4 mm · 2 pioggia, piroscafo che fuma, PIOGGIA/SALE/CARBONE · 3 bruna, primo piano · 4 secchio di vernice + prezzo · 5 cartelli di protesta, secchio barrato · 6 buio e "?" · 7 lente: sezione rame + patina, gocce che rimbalzano, scudo · 8 tutta verde · 9 torna il rame (loop col primo fotogramma) | valore = tappa 0-9, righe[0] = testo del cartellino della tappa | LibertyStory |
+
+Per una storia nuova: copia lo schema di `LibertyStory` (tabelle per tappa: colore, camera, anno, meteo + eventi
+`stage === n`), aggiungi il tipo a `CONTINUOUS`, `TAPPE` in remotion_render.py, `CONTINUI` in valida_copione.py e sfx.py.
+Copione campo `"voce": {"voce": "it-IT-DiegoNeural", "velocita": "+4%", "tono": "-2Hz"}` = voce scelta per la storia.

@@ -115,6 +115,60 @@ def _hoof(rng: np.random.Generator) -> np.ndarray:
     return np.sin(2 * np.pi * 160 * t) * np.exp(-t * 60) + 0.3 * rng.standard_normal(n) * np.exp(-t * 120)
 
 
+CONTINUI = {"liberta"}
+
+
+def _liberta(add, st: int, t0: float, dur: float, rng, whoosh, pop, boom, chime, tick) -> None:
+    """Statua della Libertà continua (Continuo.tsx): un suono per ciò che succede a ogni tappa."""
+    if st == 0:  # fuochi d'artificio dell'inaugurazione: fischio + scoppio
+        for i in range(5):
+            t = t0 + 0.25 + i * 0.55
+            add(_riser(rng, 0.35) * 0.5, t - 0.3, 0.12)
+            add(_boom(0.45), t + 0.05, 0.28)
+            add(pop, t + 0.08, 0.2)
+    elif st == 1:  # lastre che si fissano: rivetti
+        add(_clang(620), t0 + 0.25, 0.22)
+        for i in range(10):
+            add(tick, t0 + 0.3 + i * 0.13, 0.25)
+        add(pop, t0 + 0.55, 0.4)
+        add(pop, t0 + 1.15, 0.35)
+    elif st == 2:  # pioggia e sirena di piroscafo
+        add(_rain(rng, dur + 0.3), t0, 0.26)
+        tt = np.linspace(0, 1.1, int(SR * 1.1), endpoint=False)
+        horn = (np.sin(2 * np.pi * 110 * tt) + 0.5 * np.sin(2 * np.pi * 165 * tt)) * np.minimum(1, tt * 6) * np.exp(-np.clip(tt - 0.8, 0, None) * 8)
+        add(horn, t0 + 0.4, 0.16)
+        for i in range(3):
+            add(pop, t0 + 0.25 + i * 0.55, 0.35)
+    elif st == 3:
+        add(_rain(rng, dur * 0.7), t0, 0.12)
+        add(_boom(0.6), t0 + 0.6, 0.3)
+    elif st == 4:  # il secchio arriva (whoosh) e il prezzo
+        add(whoosh[1], t0 + 0.2, 0.35)
+        add(_clang(300), t0 + 0.55, 0.25)
+        for i in range(8):
+            add(tick, t0 + 1.0 + i * 0.05, 0.25)
+        add(pop, t0 + 1.4, 0.45)
+    elif st == 5:  # la protesta: folla (rumore modulato) + secchio che vola via
+        n = int(SR * min(dur, 2.4))
+        tt = np.arange(n) / SR
+        crowd = np.convolve(rng.standard_normal(n), np.ones(30) / 30, mode="same") * (0.6 + 0.4 * np.sin(2 * np.pi * 3 * tt)) * np.sin(np.pi * tt / tt[-1]) * 4
+        add(crowd, t0 + 0.1, 0.22)
+        add(_boom(0.5), t0 + 0.7, 0.4)
+        add(whoosh[2], t0 + 0.9, 0.35)
+    elif st == 6:  # la domanda: silenzio e colpo sordo
+        add(_riser(rng, 0.5), t0 - 0.45, 0.18)
+        add(boom, t0 + 0.12, 0.55)
+    elif st == 7:  # la lente: campanello, gocce che rimbalzano
+        add(chime, t0 + 0.25, 0.3)
+        for i in range(int(dur * 7)):
+            add(_tick(3200 + 600 * float(rng.random()), 0.02), t0 + 0.4 + i / 7, 0.12)
+    elif st == 8:
+        add(chime, t0 + 0.4, 0.3)
+    elif st == 9:  # torna il rame lucido: luccichio
+        add(_chime(1320), t0 + dur * 0.5, 0.25)
+        add(_riser(rng, 0.8), t0 + dur * 0.25, 0.12)
+
+
 POP_TYPES = {"mappa", "mappa_immagine", "rotta", "corona", "dipinto", "confronto"}
 BOOM_TYPES = {"titolo", "bandiera", "fuoco", "navi"}
 TYPE_TYPES = {"telegramma", "pergamena"}
@@ -135,12 +189,16 @@ def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
         if 0 <= i < len(track):
             track[i:j] += vol * sound[: j - i]
 
+    prev = ""
     for k, s in enumerate(segs):
         tipo = s.get("testo", "").split("]")[0].lstrip("[")
         t0, dur = s["start"], s["end"] - s["start"]
-        if k > 0:
+        same, prev = (tipo == prev and tipo in CONTINUI), tipo
+        if k > 0 and not same:  # nelle animazioni continue non c'è taglio, quindi niente whoosh tra le tappe
             add(whoosh[k % 3], max(0, t0 - 0.2), 0.3)
-        if tipo in BOOM_TYPES:
+        if tipo == "liberta":
+            _liberta(add, s.get("stage") or 0, t0, dur, rng, whoosh, pop, boom, chime, tick)
+        elif tipo in BOOM_TYPES:
             if k > 0:
                 add(_riser(rng), max(0, t0 - 0.55), 0.22)
             add(boom, t0 + 0.05, 0.7 if k == 0 else 0.5)

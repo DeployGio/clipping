@@ -7,6 +7,7 @@ import {Captions, CaptionGroup} from './Captions';
 import {MapScene, RouteScene, TourScene} from './MapScene';
 import {StatueScene, HelmetScene, BattleScene, MatchlockScene} from './Story';
 import {GearsScene, EngineScene, CalendarScene, CrownScene} from './Story2';
+import {CONTINUOUS} from './Continuo';
 import {PhotoScene, VideoScene, TitleScene, CounterScene, TelegramScene, TimelineScene, CompareScene, ScrollScene, PanelScene, DetailScene, ShowcaseScene, MothScene} from './Scenes';
 
 export type Theme = {ink: string; gold: string; red: string; sea: string; land: string; landEdge: string; bg: string};
@@ -104,18 +105,36 @@ const Overlay: React.FC = () => {
   );
 };
 
+// Segmenti consecutivi dello stesso tipo "continuo" diventano un solo blocco: un'unica animazione senza tagli.
+type Block = {seg: Segment; keys?: Segment[]};
+const blocks = (segments: Segment[]): Block[] => {
+  const out: Block[] = [];
+  for (const seg of segments) {
+    const last = out[out.length - 1];
+    if (CONTINUOUS[seg.type] && last?.keys && last.seg.type === seg.type) {
+      last.keys.push(seg);
+      last.seg = {...last.seg, end: seg.end};
+    } else {
+      out.push(CONTINUOUS[seg.type] ? {seg: {...seg}, keys: [seg]} : {seg});
+    }
+  }
+  return out;
+};
+
 export const Short: React.FC<ShortProps> = ({audio, theme, segments, captions, countries}) => {
   useFont();
   const {fps} = useVideoConfig();
+  const bl = blocks(segments);
   return (
     <AbsoluteFill style={{backgroundColor: theme.bg, fontFamily: 'Montserrat'}}>
-      {segments.map((seg, i) => {
+      {bl.map(({seg, keys}, i) => {
         const from = Math.max(0, Math.round((seg.start - (i === 0 ? 0 : XF / 2)) * fps));
-        const to = Math.round((seg.end + (i === segments.length - 1 ? 1 : XF / 2)) * fps);
+        const to = Math.round((seg.end + (i === bl.length - 1 ? 1 : XF / 2)) * fps);
+        const C = keys ? CONTINUOUS[seg.type] : null;
         return (
           <Sequence key={i} from={from} durationInFrames={Math.max(1, to - from)}>
             <Transition first={i === 0} dur={seg.end - seg.start} kind={i}>
-              <Scene seg={seg} theme={theme} countries={countries} />
+              {C && keys ? <C keys={keys} theme={theme} t0={from / fps} /> : <Scene seg={seg} theme={theme} countries={countries} />}
             </Transition>
           </Sequence>
         );
