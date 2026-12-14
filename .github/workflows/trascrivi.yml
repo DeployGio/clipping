@@ -1,6 +1,6 @@
 name: Trascrivi riferimento
 
-# Trascrive (gratis, Whisper) gli audio in data/riferimenti/*.mp3 in file .txt e cancella l'audio.
+# Trascrive (gratis, Whisper) gli audio in data/riferimenti/*.wav (16 kHz mono) in file .txt e cancella l'audio.
 on:
   workflow_dispatch:
 
@@ -19,12 +19,12 @@ jobs:
       - run: pip install -q faster-whisper numpy
       - run: |
           python - <<'PY'
-          import glob, os, subprocess
+          import glob, os, wave
           import numpy as np
           from faster_whisper import WhisperModel
           m = WhisperModel("small", device="cpu", compute_type="int8")
-          for f in glob.glob("data/riferimenti/*.mp3"):
-              raw = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-f", "s16le", "-ac", "1", "-ar", "16000", "pipe:1"], capture_output=True, check=True).stdout
+          for f in glob.glob("data/riferimenti/*.wav"):
+              w = wave.open(f); raw = w.readframes(w.getnframes()); w.close()
               segs, info = m.transcribe(np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0)
               open(f[:-4] + ".txt", "w", encoding="utf-8").write(
                   f"lingua: {info.language}\n" + "\n".join(f"[{s.start:5.1f}] {s.text.strip()}" for s in segs) + "\n")
