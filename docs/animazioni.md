@@ -35,3 +35,8 @@ Dal 14/12 tutte le mappe (mappa, mappa_immagine, rotta, giro) usano il rilievo o
 | schieramento | battaglia in stile stampa giapponese: 3 file di archibugieri dietro la palizzata; 1 = pronti, 2 = salve a turno con fumo, 3 = carica di cavalleria che si infrange | valore = tappa, righe[0], sotto | BattleScene |
 
 Suoni (clipping/sfx.py): statua = pioggia; elmo = colpo di ferro / colpo di teatro / timbro; schieramento = micce, salve, zoccoli.
+| ingranaggi | ruote dentate di bronzo: 0 = blocco corroso dal mare; 1 = raggi X che rivelano le ruote; 2 = ruote che girano; 3 = quadrante con Sole e Luna (fasi) | valore = tappa, righe[0], sotto | GearsScene (video/src/Story2.tsx) |
+| macchina_analitica | colonne di ruote numerate d'ottone (Babbage): 1 = girano; 2 = entra la catena di schede perforate; 3 = escono i risultati (note musicali se didascalia contiene "musica") | valore = tappa, righe[0], sotto, didascalia | EngineScene |
+| calendario | pagina OTTOBRE 1582: 1 = mese normale; 2 = dal 5 al 14 barrati e cadono; 3 = giovedì 4 -> venerdì 15 | valore = tappa, righe[0], sotto | CalendarScene |
+
+Suoni: ingranaggi/macchina = scatti di ruote; raggi X = salita; calendario = tratti di penna, giorni che cadono, pop.

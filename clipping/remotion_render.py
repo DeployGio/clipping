@@ -18,6 +18,8 @@ from . import animate
 ROOT = Path(__file__).resolve().parents[1]
 VIDEO = ROOT / "video"
 
+TAPPE = {"statua": "statue", "elmo": "helmet", "schieramento": "battle", "ingranaggi": "gears",
+         "macchina_analitica": "engine", "calendario": "calendar"}
 SIMPLE = {"orologio", "corona", "navi", "fuoco", "bandiera"}  # restano animazioni Python, passate come clip
 
 
@@ -130,11 +132,11 @@ def _visual(raw: dict, scene: dict, run: Path, name: str, dur: float, seed: int,
     if t == "confronto":
         r = [x for x in raw.get("righe", []) if x] + ["", ""]
         return {"type": "compare", "left": r[0].upper(), "right": r[1].upper(), "title": raw.get("sotto", "")}, ""
-    if t in ("statua", "elmo", "schieramento"):  # animazioni a tappe (14/12): "valore" = tappa
+    if t in TAPPE:  # animazioni a tappe (14/12): "valore" = tappa
         r = [x for x in raw.get("righe", []) if x]
-        typ = {"statua": "statue", "elmo": "helmet", "schieramento": "battle"}[t]
-        return {"type": typ, "stage": int(raw.get("valore") or 0), "title": (r[0] if r else "").upper(),
-                "sub": raw.get("sotto", ""), "stamp": (raw.get("didascalia") or "").upper()}, ""
+        did = (raw.get("didascalia") or "")
+        return {"type": TAPPE[t], "stage": int(raw.get("valore") or 0), "title": (r[0] if r else "").upper(),
+                "sub": raw.get("sotto", ""), "stamp": did.upper(), "notes": "music" in did.lower()}, ""
     if t == "falena":
         r = [x for x in raw.get("righe", []) if x]
         return {"type": "moth", "title": " ".join(r[:2]).upper()}, ""

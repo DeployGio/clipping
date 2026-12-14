@@ -2,12 +2,14 @@
 
 (La sessione notturna aggiorna questo file alla fine; quella dopo parte da qui.)
 
-- Primi copioni con le regole nuove del 14/12: animazione principale a tappe fatta per la storia, immagini solo pop-up,
-  campo "musica", suoni adatti. Modello: `docs/copione_modello.json`. Scorta: 6 copioni (3 al giorno).
-- Animazione da costruire: "schema a tappe" (nodi e linee che crescono) riusabile in più scene con stati diversi.
+- Guardare le anteprime dei primi video con le animazioni nuove (schieramento, statua, elmo) e correggere quello che non va
+  (tempi delle tappe, scritte coperte dai sottotitoli, ritmo). Poi le altre tre (ingranaggi, macchina_analitica, calendario).
+- macchina_analitica: schede perforate più grandi e più visibili; ingranaggi tappa 1: il blocco corroso si vede poco dietro la scansione.
 - Animazione "dettaglio": la didascalia piccola si sovrappone alla scritta della foto; spostarla sotto la foto.
-- "mappa_immagine" Harvard ha preso una foto moderna a colori: preferire foto in bianco e nero / prima del 1950.
+- "mappa_immagine": preferire foto in bianco e nero / prima del 1950 (Harvard aveva preso una foto moderna a colori).
 - Intestazione fissa con barra di avanzamento (come nel modello "ancêtres"): provarla in `video/src/Short.tsx`.
-- Effetti sonori nuovi di `clipping/sfx.py` mai ascoltati da nessuno: chiedere a Gio un parere nel rapporto.
-- Nuovo (14/12 notte): `giro` + mappe in rilievo (passo 3d). Usarlo nei copioni con più paesi, e provare a rendere
-  anche gli altri passaggi "senza stacco" (es. zoom dentro una foto che diventa la scena dopo). Fare meglio del modello.
+- Proposta a Gio nel rapporto del 14/12: togliere "Seguimi per una curiosità al giorno" dalla voce (rompe il loop). Se Gio dice sì:
+  config `cta_finale`, controllo nel validatore e prompt di `write()`.
+- Prossimi copioni dalla coda: Napoleone non era basso, Oxford più antica degli Aztechi, Guerra degli Emù. Idee di animazione a tappe:
+  "metro" (statura in pollici francesi vs inglesi), "linea dei secoli" a confronto, "emù" che corrono e mitragliatrici.
+- Usare "giro" quando la storia tocca più paesi e provare passaggi senza stacco (zoom dentro una foto che diventa la scena dopo).

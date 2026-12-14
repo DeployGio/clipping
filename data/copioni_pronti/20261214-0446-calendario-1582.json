@@ -1,0 +1,541 @@
+{
+  "argomento": "I dieci giorni spariti dal calendario nel 1582",
+  "angolo": "i giorni che nessuno ha vissuto",
+  "formato": "fatto singolo",
+  "scritto_da": "claude_qui",
+  "data": "2026-12-14",
+  "copione": {
+    "filo_narrativo": "Il calendario di Giulio Cesare aveva un anno di 11 minuti troppo lungo: in secoli l'equinozio era scivolato di 10 giorni e la Pasqua sbagliava data. Nel 1582 papa Gregorio XIII taglia: dopo giovedì 4 ottobre viene venerdì 15. Santa Teresa d'Avila muore proprio quella notte. Gli inglesi cambiano nel 1752, i russi nel 1918.",
+    "titolo": "Dieci giorni del 1582 non sono mai esistiti",
+    "musica": "C Major Prelude",
+    "copertina": [
+      "10 GIORNI",
+      "SPARITI"
+    ],
+    "descrizione": "In Italia, dal 5 al 14 ottobre 1582 non è successo niente: quei giorni sono stati cancellati dal calendario. Ecco perché. #storia #calendario #shorts",
+    "tag": [
+      "calendario gregoriano",
+      "1582",
+      "Gregorio XIII",
+      "Giulio Cesare",
+      "calendario giuliano",
+      "Santa Teresa d'Avila",
+      "curiosità storiche",
+      "storia",
+      "ottobre 1582",
+      "Pasqua"
+    ],
+    "scene": [
+      {
+        "testo": "Dal 5 al 14 ottobre 1582, in Italia, non è successo niente. Quei giorni non sono esistiti.",
+        "cosa_si_vede": "calendar page October 1582 with days 5 to 14 crossed out",
+        "ricerca_video": "old paper",
+        "ricerche_alternative": [
+          "old book",
+          "candle"
+        ],
+        "visuals": [
+          {
+            "tipo": "calendario",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 2,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "titolo",
+            "righe": [
+              "10 GIORNI"
+            ],
+            "sotto": "spariti nel nulla",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Colpa del calendario di Giulio Cesare.",
+        "cosa_si_vede": "bust of Julius Caesar",
+        "ricerca_video": "ancient ruins",
+        "ricerche_alternative": [
+          "roman ruins",
+          "marble"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "GIULIO CESARE"
+            ],
+            "sotto": "",
+            "cerca": "Julius Caesar Tusculum bust",
+            "didascalia": "Giulio Cesare",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "linea_tempo",
+            "righe": [
+              "45 a.C.",
+              "1582"
+            ],
+            "sotto": "il calendario giuliano",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Il suo anno durava undici minuti di troppo.",
+        "cosa_si_vede": "clock hands moving eleven minutes",
+        "ricerca_video": "clock",
+        "ricerche_alternative": [
+          "old clock",
+          "hourglass"
+        ],
+        "visuals": [
+          {
+            "tipo": "contatore",
+            "righe": [],
+            "sotto": "MINUTI DI TROPPO",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 11,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "orologio",
+            "righe": [],
+            "sotto": "ogni anno",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "12:00",
+            "ora_a": "12:11"
+          }
+        ]
+      },
+      {
+        "testo": "Sembra niente. Ma secolo dopo secolo, diventano dieci giorni.",
+        "cosa_si_vede": "pages of a calendar flying away over centuries",
+        "ricerca_video": "sky clouds",
+        "ricerche_alternative": [
+          "clouds timelapse",
+          "sunset sky"
+        ],
+        "visuals": [
+          {
+            "tipo": "video",
+            "righe": [],
+            "sotto": "",
+            "cerca": "clouds sky timelapse",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "contatore",
+            "righe": [],
+            "sotto": "GIORNI DI RITARDO",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 10,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "La primavera arriva verso l'11 marzo, non il 21, e la Pasqua sbaglia data.",
+        "cosa_si_vede": "spring equinox on the wrong day, Easter date wrong",
+        "ricerca_video": "spring flowers",
+        "ricerche_alternative": [
+          "flowers field",
+          "sunrise"
+        ],
+        "visuals": [
+          {
+            "tipo": "confronto",
+            "righe": [
+              "21 MARZO",
+              "11 MARZO"
+            ],
+            "sotto": "l'inizio della primavera",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "titolo",
+            "righe": [
+              "PASQUA"
+            ],
+            "sotto": "con la data sbagliata",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Così papa Gregorio tredicesimo taglia: dopo giovedì 4 ottobre, venerdì 15.",
+        "cosa_si_vede": "portrait of Pope Gregory XIII, new calendar",
+        "ricerca_video": "old paper",
+        "ricerche_alternative": [
+          "candle",
+          "old book"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "GREGORIO XIII"
+            ],
+            "sotto": "",
+            "cerca": "Pope Gregory XIII portrait",
+            "didascalia": "Papa Gregorio XIII",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "calendario",
+            "righe": [
+              "4 → 15"
+            ],
+            "sotto": "il giorno dopo",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 3,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Santa Teresa d'Avila muore proprio quella notte: tra il 4 e il 15 ottobre.",
+        "cosa_si_vede": "portrait of Saint Teresa of Avila",
+        "ricerca_video": "candle dark room",
+        "ricerche_alternative": [
+          "candle flame",
+          "candles"
+        ],
+        "visuals": [
+          {
+            "tipo": "dipinto",
+            "righe": [
+              "TERESA D'AVILA"
+            ],
+            "sotto": "",
+            "cerca": "Teresa of Avila portrait Fray Juan de la Miseria",
+            "didascalia": "Teresa d'Avila",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "calendario",
+            "righe": [],
+            "sotto": "la notte del 4 ottobre",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 3,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Gli inglesi aspettano fino al 1752. I russi, fino al 1918.",
+        "cosa_si_vede": "map flying from Britain to Russia with dates",
+        "ricerca_video": "old map",
+        "ricerche_alternative": [
+          "globe",
+          "map"
+        ],
+        "visuals": [
+          {
+            "tipo": "giro",
+            "righe": [
+              "Regno Unito: 1752",
+              "Russia: 1918"
+            ],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "linea_tempo",
+            "righe": [
+              "1582",
+              "1918"
+            ],
+            "sotto": "un'Europa con due date",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Dieci giorni che nessuno ha mai vissuto. Seguimi per una curiosità al giorno.",
+        "cosa_si_vede": "calendar days falling away",
+        "ricerca_video": "old paper",
+        "ricerche_alternative": [
+          "candle",
+          "old book"
+        ],
+        "visuals": [
+          {
+            "tipo": "calendario",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 2,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          },
+          {
+            "tipo": "titolo",
+            "righe": [
+              "MAI VISSUTI"
+            ],
+            "sotto": "dal 5 al 14 ottobre",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      }
+    ],
+    "voto_revisione": 8,
+    "problemi_corretti": [
+      "Spiegato il perché in 3 passi: 11 minuti all'anno -> 10 giorni in secoli -> primavera e Pasqua sbagliate",
+      "Aggiunto un dettaglio umano che rende concreto il salto (Teresa d'Avila muore proprio nella notte tra il 4 e il 15)",
+      "Filo visivo: animazione 'calendario' a tappe in 4 visual (giorni barrati, 4 -> 15, la notte del 4, di nuovo barrati: loop)",
+      "Anni solo con linea_tempo/giro, mai contatore; numeri a schermo = numeri detti (11 minuti, 10 giorni)",
+      "Accorciato da 110 a 101 parole"
+    ],
+    "ricerca": {
+      "storia_vera": "Il calendario giuliano (in vigore dal 45 a.C.) contava un anno di 365,25 giorni, quasi 11 minuti più lungo dell'anno solare: l'equinozio di primavera era scivolato al 10-11 marzo, con errori nel calcolo della Pasqua. Con la bolla Inter gravissimas (24 febbraio 1582) Gregorio XIII stabilì che a giovedì 4 ottobre 1582 seguisse venerdì 15 ottobre. Italia, Spagna, Portogallo e Polonia cambiarono subito. Santa Teresa d'Avila morì proprio nella notte del cambio, tra il 4 e il 15 ottobre. La Gran Bretagna adottò il nuovo calendario nel 1752, la Russia nel 1918.",
+      "fatti": [
+        "Bolla Inter gravissimas di Gregorio XIII, 24 febbraio 1582",
+        "Giovedì 4 ottobre 1582 è seguito da venerdì 15 ottobre 1582",
+        "L'anno giuliano era quasi 11 minuti più lungo dell'anno solare",
+        "L'equinozio era scivolato al 10-11 marzo invece del 21, con errori sulla data della Pasqua",
+        "Italia, Spagna, Portogallo e Polonia-Lituania adottano subito il nuovo calendario",
+        "Gran Bretagna e colonie nel 1752 (11 giorni), Russia nel 1918, Grecia nel 1923",
+        "Santa Teresa d'Avila muore nella notte del cambio: prima della mezzanotte del 4 o all'alba del 15 ottobre 1582"
+      ],
+      "fonti": [
+        "https://en.wikipedia.org/wiki/Gregorian_calendar",
+        "https://en.wikipedia.org/wiki/Inter_gravissimas",
+        "https://en.wikipedia.org/wiki/Teresa_of_%C3%81vila"
+      ]
+    }
+  }
+}

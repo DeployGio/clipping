@@ -16,7 +16,7 @@ _PLACE = {"type": "object", "properties": {"nome": {"type": "string"}, "lon": {"
 
 VISUAL_TYPES = ["video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
                 "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro",
-                "statua", "elmo", "schieramento"]
+                "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario"]
 
 VISUAL = {
     "type": "object",
@@ -191,11 +191,20 @@ luogo con nome "" e coordinate 0):
 - "schieramento": battaglia in stile stampa giapponese: archibugieri in 3 file dietro una palizzata, stendardi, fiume.
   "valore" = tappa: 1 = file pronte con micce accese; 2 = le file sparano a turno (lampi, fumo); 3 = in più la carica
   di cavalleria che si infrange sulla palizzata. "righe"[0] = titolo, "sotto" = sottotitolo. Per battaglie con armi da fuoco.
+- "ingranaggi": ruote dentate di bronzo (meccanismo antico). "valore" = tappa: 0 = blocco corroso uscito dal mare con una
+  ruota che affiora; 1 = i raggi X lo attraversano e dentro compaiono le ruote; 2 = le ruote ricostruite girano insieme;
+  3 = davanti si apre il quadrante con Sole e Luna che girano (la Luna cambia fase). "righe"[0] = titolo, "sotto".
+- "macchina_analitica": colonne di ruote numerate d'ottone che girano (Babbage). "valore" = tappa: 1 = la macchina gira;
+  2 = entra la catena di schede perforate; 3 = escono i risultati (numeri di Bernoulli, oppure note musicali se
+  "didascalia" contiene "musica"). "righe"[0] = titolo, "sotto".
+- "calendario": pagina di OTTOBRE 1582. "valore" = tappa: 1 = il mese normale; 2 = i giorni dal 5 al 14 vengono barrati
+  e cadono; 3 = il calendario vero: giovedì 4 e subito venerdì 15, con freccia. "righe"[0] = titolo, "sotto".
 - "navi": flotta che spara (battaglie navali). "fuoco": edificio in fiamme. "bandiera": bandiera
   che viene abbattuta ("sotto" = titolo).
-IL VIDEO DEVE INTRATTENERE, non sembrare una presentazione di scritte: almeno 2 "mappa_immagine", almeno 3 "dipinto"
-e al massimo 2 "video" (solo atmosfere senza tempo: pioggia, fuoco, mare, cielo), almeno 1 animazione su misura
-(immagini e riprese vere), il resto animazioni (mappa, rotta, contatore, corona, orologio, navi, fuoco, bandiera).
+IL VIDEO DEVE INTRATTENERE, non sembrare una presentazione di scritte: un'animazione principale a tappe fatta per
+la storia (statua, elmo, schieramento, ingranaggi, macchina_analitica, calendario, pannello, giro...) che torna in
+almeno metà delle scene e si trasforma con la voce; immagini d'epoca ("dipinto"/"mappa_immagine") solo come pop-up,
+al massimo 3; al massimo 2 "video" (solo atmosfere senza tempo: pioggia, fuoco, mare, cielo).
 Visual fatti solo di testo ("titolo" + "telegramma") al massimo 3 in tutto il video. Alterna sempre
 immagine vera -> animazione -> immagine vera.
 mai due scritte uguali o quasi uguali, mai la stessa mappa o lo stesso luogo due volte. Varia i tipi (almeno 5 tipi diversi nel video), alterna immagini d'epoca e animazioni,

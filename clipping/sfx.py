@@ -193,6 +193,29 @@ def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
                 while t < t0 + dur * 0.6:
                     add(_hoof(rng), t, 0.35)
                     t += float(rng.uniform(0.07, 0.14))
+        elif tipo in ("ingranaggi", "macchina_analitica"):  # ruote che scattano, come un orologio
+            st = s.get("stage") or 0
+            if tipo == "ingranaggi" and st == 1:
+                add(_riser(rng, min(1.2, dur)), t0 + 0.1, 0.2)  # la scansione ai raggi X
+            else:
+                t = t0 + 0.1
+                while t < t0 + dur - 0.05:
+                    add(_relay(rng) * 0.6, t, 0.18)
+                    add(tick, t + 0.09, 0.2)
+                    t += 0.24
+            if st == 3:
+                add(chime, t0 + dur * 0.3, 0.3)
+        elif tipo == "calendario":
+            st = s.get("stage") or 1
+            if st == 2:  # dieci giorni barrati: un tratto di penna ciascuno, poi cadono
+                for k in range(10):
+                    add(_key(rng), t0 + dur * (0.1 + k * 0.05) / 1.0, 0.35)
+                add(whoosh[0], t0 + dur * 0.62, 0.35)
+            elif st == 3:
+                add(whoosh[1], t0 + dur * 0.15, 0.3)
+                add(pop, t0 + dur * 0.6, 0.5)
+            else:
+                add(_key(rng), t0 + 0.2, 0.3)
         elif tipo == "falena":
             add(_flutter(rng, min(dur, 1.6)), t0 + 0.1, 0.35)
         elif tipo in POP_TYPES:
