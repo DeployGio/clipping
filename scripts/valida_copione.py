@@ -14,14 +14,16 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 TYPES = {"video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
-         "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro"}
+         "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro", "statua", "elmo", "schieramento"}
 VISUAL_KEYS = ["tipo", "righe", "sotto", "cerca", "didascalia", "valore", "luogo1", "luogo2", "ora_da", "ora_a"]
 ATMOSFERE = {"rain", "fire", "flames", "candle", "candles", "sea", "ocean", "waves", "sky", "clouds", "storm", "fog", "mist",
              "smoke", "ruins", "snow", "night", "stars", "sunset", "sunrise", "forest", "desert", "river", "lightning",
              "dust", "embers", "torch", "water", "wind", "moon", "grass", "field", "mountains", "rabbit", "rabbits",
              "birds", "insect", "moth", "butterfly", "flower", "flowers"}
 # animazioni nate per storie specifiche (passo 3b): aggiornare quando se ne aggiunge una
-NUOVE = {"linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro"}
+NUOVE = {"linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro", "statua", "elmo", "schieramento"}
+# animazioni a tappe: due di fila sono la stessa scena che si trasforma, non una ripetizione
+TAPPE = {"statua", "elmo", "schieramento"}
 SCENE_KEYS = ["testo", "cosa_si_vede", "ricerca_video", "ricerche_alternative", "visuals"]
 TOP_KEYS = ["filo_narrativo", "titolo", "descrizione", "tag", "scene"]
 
@@ -119,10 +121,9 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
     if tipi and tipi[0] == "video":
         err.append("il primo visual (aggancio) non può essere una clip stock 'video'")
     c = {t: tipi.count(t) for t in set(tipi)}
-    if c.get("mappa_immagine", 0) < 2:
-        warn.append("meno di 2 mappa_immagine")
-    if c.get("dipinto", 0) < 3:
-        warn.append("meno di 3 dipinto")
+    # Gio 14/12: immagini d'epoca solo come pop-up, al massimo 3 per copione (regola più nuova delle vecchie "almeno 3")
+    if c.get("dipinto", 0) + c.get("mappa_immagine", 0) > 3:
+        warn.append(f"{c.get('dipinto', 0) + c.get('mappa_immagine', 0)} dipinto/mappa_immagine: al massimo 3 (solo pop-up)")
     if c.get("video", 0) > 2:
         err.append(f"{c['video']} clip stock 'video' (massimo 2, solo atmosfere): usa immagini d'epoca o animazioni")
     vis_all = [v for s in sc["scene"] for v in s.get("visuals", [])]
@@ -137,7 +138,7 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
     if len(c) < 5:
         warn.append(f"solo {len(c)} tipi diversi (minimo 5)")
     for a, b in zip(tipi, tipi[1:]):
-        if a == b and a not in ("dipinto", "video"):
+        if a == b and a not in {"dipinto", "video"} | TAPPE:
             warn.append(f"due '{a}' di fila")
     return err, warn
 

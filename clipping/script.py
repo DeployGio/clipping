@@ -15,7 +15,8 @@ _PLACE = {"type": "object", "properties": {"nome": {"type": "string"}, "lon": {"
           "required": ["nome", "lon", "lat"], "additionalProperties": False}
 
 VISUAL_TYPES = ["video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
-                "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro"]
+                "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro",
+                "statua", "elmo", "schieramento"]
 
 VISUAL = {
     "type": "object",
@@ -181,6 +182,15 @@ luogo con nome "" e coordinate 0):
 - "vetrina": oggetto ("cerca" = foto dell'oggetto) in una teca da museo con faretto: "righe"[0] = museo,
   "didascalia" = nome dell'oggetto, "sotto" = data. Per "oggi è conservato al museo...".
 - "falena": una falena disegnata vola intorno a una lampadina accesa: "righe" = scritta breve. Per insetti, luce, notte.
+- "statua": la Statua della Libertà (o una statua di rame) che cambia colore col tempo, con barra RAME -> VERDE:
+  "valore" = percentuale di verde a fine scena (0 = rame lucido, 35 = bruno scuro, 60 = metà verde, 100 = tutta verde),
+  "righe"[0] = anno, "sotto" = cosa succede. Usala in più scene con valori crescenti.
+- "elmo": elmo vichingo di ferro (calotta tonda, "occhiali", cotta di maglia). "valore" = tappa: 0 = elmo vero, nel buio
+  di un museo; 1 = a teatro, sotto il riflettore, gli spuntano le corna; 2 = le corna vengono barrate con un timbro
+  ("didascalia" = scritta del timbro, es. "FALSO"). "righe"[0] = titolo, "sotto" = sottotitolo.
+- "schieramento": battaglia in stile stampa giapponese: archibugieri in 3 file dietro una palizzata, stendardi, fiume.
+  "valore" = tappa: 1 = file pronte con micce accese; 2 = le file sparano a turno (lampi, fumo); 3 = in più la carica
+  di cavalleria che si infrange sulla palizzata. "righe"[0] = titolo, "sotto" = sottotitolo. Per battaglie con armi da fuoco.
 - "navi": flotta che spara (battaglie navali). "fuoco": edificio in fiamme. "bandiera": bandiera
   che viene abbattuta ("sotto" = titolo).
 IL VIDEO DEVE INTRATTENERE, non sembrare una presentazione di scritte: almeno 2 "mappa_immagine", almeno 3 "dipinto"

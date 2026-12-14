@@ -84,6 +84,37 @@ def _flutter(rng: np.random.Generator, dur: float = 1.2) -> np.ndarray:
     return noise * (0.5 + 0.5 * np.sin(2 * np.pi * 22 * t)) ** 4 * np.sin(np.pi * t / dur) * 6
 
 
+def _rain(rng: np.random.Generator, dur: float) -> np.ndarray:
+    """Pioggia fitta: rumore filtrato con gocce sparse."""
+    n = int(SR * dur)
+    base = np.convolve(rng.standard_normal(n), np.ones(6) / 6, mode="same") * 0.25
+    drops = (rng.random(n) > 0.9993) * rng.standard_normal(n) * 2.5
+    env = np.minimum(1, np.minimum(np.arange(n), n - np.arange(n)) / (SR * 0.3))
+    return (base + drops) * env
+
+
+def _clang(base: float = 420) -> np.ndarray:
+    """Colpo metallico che risuona (elmo, ferro)."""
+    dur = 1.0
+    t = np.linspace(0, dur, int(SR * dur), endpoint=False)
+    out = sum(np.sin(2 * np.pi * base * k * t) * np.exp(-t * (4 + 3 * k)) / k for k in (1, 2.76, 5.4, 8.9))
+    return out / np.abs(out).max()
+
+
+def _shot(rng: np.random.Generator) -> np.ndarray:
+    """Colpo di archibugio: schiocco di rumore con un tonfo basso."""
+    n = int(SR * 0.35)
+    t = np.arange(n) / SR
+    return 0.8 * rng.standard_normal(n) * np.exp(-t * 28) + 0.6 * np.sin(2 * np.pi * 70 * t) * np.exp(-t * 14)
+
+
+def _hoof(rng: np.random.Generator) -> np.ndarray:
+    """Zoccolo sul terreno."""
+    n = int(SR * 0.07)
+    t = np.arange(n) / SR
+    return np.sin(2 * np.pi * 160 * t) * np.exp(-t * 60) + 0.3 * rng.standard_normal(n) * np.exp(-t * 120)
+
+
 POP_TYPES = {"mappa", "mappa_immagine", "rotta", "corona", "dipinto", "confronto"}
 BOOM_TYPES = {"titolo", "bandiera", "fuoco", "navi"}
 TYPE_TYPES = {"telegramma", "pergamena"}
@@ -134,6 +165,34 @@ def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
                 if q:
                     add(whoosh[q % 3], t0 + q * dur / n, 0.28)
                 add(pop, t0 + (q + 0.4) * dur / n, 0.5)
+        elif tipo == "statua":  # pioggia e salsedine che fanno diventare verde il rame
+            add(_rain(rng, dur), t0, 0.22)
+            if (s.get("stage") or 0) >= 90:
+                add(chime, t0 + dur * 0.8, 0.25)
+        elif tipo == "elmo":
+            st = s.get("stage") or 0
+            if st == 0:
+                add(_clang(), t0 + 0.15, 0.4)
+            elif st == 1:
+                add(_riser(rng, 0.7), t0 + dur * 0.1, 0.25)
+                add(boom, t0 + dur * 0.28, 0.5)
+            else:
+                add(_boom(0.4), t0 + dur * 0.36, 0.7)  # il timbro "falso"
+        elif tipo == "schieramento":
+            st = s.get("stage") or 1
+            if st >= 2:
+                t = t0 + 0.2
+                while t < t0 + dur - 0.1:
+                    add(_shot(rng), t, 0.35)
+                    t += 0.2
+            else:
+                for _ in range(int(dur * 6)):
+                    add(_key(rng), t0 + float(rng.uniform(0, dur)), 0.08)  # micce che sfrigolano
+            if st >= 3:
+                t = t0
+                while t < t0 + dur * 0.6:
+                    add(_hoof(rng), t, 0.35)
+                    t += float(rng.uniform(0.07, 0.14))
         elif tipo == "falena":
             add(_flutter(rng, min(dur, 1.6)), t0 + 0.1, 0.35)
         elif tipo in POP_TYPES:

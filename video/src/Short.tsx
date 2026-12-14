@@ -5,6 +5,7 @@ import {
 } from 'remotion';
 import {Captions, CaptionGroup} from './Captions';
 import {MapScene, RouteScene, TourScene} from './MapScene';
+import {StatueScene, HelmetScene, BattleScene} from './Story';
 import {PhotoScene, VideoScene, TitleScene, CounterScene, TelegramScene, TimelineScene, CompareScene, ScrollScene, PanelScene, DetailScene, ShowcaseScene, MothScene} from './Scenes';
 
 export type Theme = {ink: string; gold: string; red: string; sea: string; land: string; landEdge: string; bg: string};
@@ -75,6 +76,9 @@ const Scene: React.FC<{seg: Segment; theme: Theme; countries: string}> = ({seg, 
     case 'detail': return <DetailScene seg={seg} theme={theme} />;
     case 'showcase': return <ShowcaseScene seg={seg} theme={theme} />;
     case 'moth': return <MothScene seg={seg} theme={theme} />;
+    case 'statue': return <StatueScene seg={seg} theme={theme} />;
+    case 'helmet': return <HelmetScene seg={seg} theme={theme} />;
+    case 'battle': return <BattleScene seg={seg} theme={theme} />;
     default: return <TitleScene seg={seg} theme={theme} />;
   }
 };

@@ -25,3 +25,13 @@ Ogni notte "Claude qui" ne aggiunge di nuove quando i copioni ne hanno bisogno (
 
 Dal 14/12 tutte le mappe (mappa, mappa_immagine, rotta, giro) usano il rilievo ombreggiato Natural Earth II
 (pubblico dominio, `video/public/relief.jpg`, rifatto con `scripts/rilievo_mappa.py`) e il paese in colore vivo con il nome scritto sopra (font Anton).
+
+**Nuove a tappe (14/12 notte)** — "valore" = tappa, così lo stesso disegno torna in più scene e si trasforma con la voce:
+
+| tipo nel copione | cosa si vede | campi usati | componente |
+|---|---|---|---|
+| statua | Statua della Libertà di rame sotto la pioggia del porto; macchie di verderame che si allargano, barra RAME -> VERDE | valore = % di verde a fine scena (0-100), righe[0] = anno, sotto | StatueScene (video/src/Story.tsx) |
+| elmo | elmo vichingo di ferro (Gjermundbu): 0 = vero, al museo; 1 = a teatro gli crescono le corna; 2 = corna barrate con timbro | valore = tappa, righe[0], sotto, didascalia = timbro | HelmetScene |
+| schieramento | battaglia in stile stampa giapponese: 3 file di archibugieri dietro la palizzata; 1 = pronti, 2 = salve a turno con fumo, 3 = carica di cavalleria che si infrange | valore = tappa, righe[0], sotto | BattleScene |
+
+Suoni (clipping/sfx.py): statua = pioggia; elmo = colpo di ferro / colpo di teatro / timbro; schieramento = micce, salve, zoccoli.

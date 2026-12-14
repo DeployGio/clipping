@@ -57,7 +57,7 @@ def _aspect(path: Path) -> float:
 _MISURE = re.compile(
     r"^(ANN[IO]|SECOL[IO]|GIORN[IO]|MES[EI]|SETTIMAN[AE]|ORA|ORE|MINUT[IO]|SECOND[IO]|KM|CHILOMETR[IO]|METR[IO]|"
     r"CHIL[IO]|KG|TONNELLAT[AE]|LITR[IO]|GRAD[IO]|EURO|LIRE|DOLLAR[IO]|FRANCH[IO]|MONET[AE]|FIORIN[IO]|STERLIN[AE]|"
-    r"DUCAT[IO]|PASS[IO]|PIED[IE]|MIGLI[AO]|VOLT|CALORIE|%|PER)$")
+    r"DUCAT[IO]|LASTR[AE]|PASS[IO]|PIED[IE]|MIGLI[AO]|VOLT|CALORIE|%|PER)$")
 
 
 def _countable(label: str) -> bool:
@@ -130,6 +130,11 @@ def _visual(raw: dict, scene: dict, run: Path, name: str, dur: float, seed: int,
     if t == "confronto":
         r = [x for x in raw.get("righe", []) if x] + ["", ""]
         return {"type": "compare", "left": r[0].upper(), "right": r[1].upper(), "title": raw.get("sotto", "")}, ""
+    if t in ("statua", "elmo", "schieramento"):  # animazioni a tappe (14/12): "valore" = tappa
+        r = [x for x in raw.get("righe", []) if x]
+        typ = {"statua": "statue", "elmo": "helmet", "schieramento": "battle"}[t]
+        return {"type": typ, "stage": int(raw.get("valore") or 0), "title": (r[0] if r else "").upper(),
+                "sub": raw.get("sotto", ""), "stamp": (raw.get("didascalia") or "").upper()}, ""
     if t == "falena":
         r = [x for x in raw.get("righe", []) if x]
         return {"type": "moth", "title": " ".join(r[:2]).upper()}, ""
@@ -193,7 +198,7 @@ def build_segments(timed: list[dict], run: Path) -> tuple[list[dict], list[str],
             segs.append(seg)
             if cred:
                 credits.append(cred)
-            plain.append({"start": seg["start"], "end": seg["end"], "duration": part, "stops": seg.get("stops"),
+            plain.append({"start": seg["start"], "end": seg["end"], "duration": part, "stops": seg.get("stops"), "stage": seg.get("stage"),
                           "testo": f"[{raw.get('tipo')}] {s['testo']}" if j == 0 else f"[{raw.get('tipo')}]"})
             print(f"Scena {i + 1}.{j + 1}: {raw.get('tipo')} -> {seg['type']} {cred}")
     return segs, list(dict.fromkeys(credits)), issues, plain
