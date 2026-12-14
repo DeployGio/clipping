@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 14/12/2026 23:49_
+_Aggiornata: 15/12/2026 00:26_
 
 ## Stato
 
@@ -30,9 +30,9 @@ _Aggiornata: 14/12/2026 23:49_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.29 $ |
-| Previsione a fine mese | 25.12 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~312 |
+| Costo medio per video | 0.28 $ |
+| Previsione a fine mese | 23.74 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~322 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -40,21 +40,22 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | | |
 |---|---|
-| Video caricati | 13 |
-| Esecuzioni totali | 31 (errori: 5, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 8.5 min |
-| Costo Claude stimato | 9.04 $ totali — 0.29 $ a video |
+| Video caricati | 14 |
+| Esecuzioni totali | 32 (errori: 5, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 8.6 min |
+| Costo Claude stimato | 9.04 $ totali — 0.28 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 85 | 18 | 16 | 69 | 135 | 20 |
+| 81 | 17 | 17 | 69 | 135 | 26 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 15/12 00:13 | Perché la Torre di Pisa pende (e non cade) | storia di una scoperta | 78.3 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/feEXeNr02bU) |
 | 14/12 23:41 | La Statua della Libertà non era verde | fatto singolo | 60.3 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/33b_EAGtzF0) |
 | 14/12 23:17 | Il computer di 2000 anni fa uscito dal mare | storia di una scoperta | 45.6 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/a8_btGuKmQc) |
 | 14/12 08:00 | I samurai vincevano col fucile, non con la spada | storia di una scoperta | 62.5 s | caricato | 14/12 21:00 | [▶️ guarda](https://youtube.com/shorts/aH4WYyYJhaI) |
@@ -74,30 +75,29 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 13/12 15:43 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 14:18 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 14:08 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
-| 13/12 13:57 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 
 ## Dettaglio dell'ultimo video
 
-**La Statua della Libertà non era verde**
+**Perché la Torre di Pisa pende (e non cade)**
 
-- Argomento: La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione
-- Voce: edge · Clip: pixabay (10 clip)
-- Tempi: copione 0.0s, voce 36.4s, sottotitoli 26.7s, remotion 298.4s, controllo qualità 4.0s, upload 108.6s
+- Argomento: Perché la Torre di Pisa pende e non è mai caduta
+- Voce: edge · Clip: pixabay (11 clip)
+- Tempi: copione 0.0s, voce 11.0s, sottotitoli 25.5s, remotion 604.6s, controllo qualità 8.4s, upload 106.5s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
-### 🩺 Controllo qualità automatico: **80/100**
+### 🩺 Controllo qualità automatico: **83/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 60.3s · 1.92 parole/s · Volume -15.5 LUFS
+- Voto copione: 9/10 · Durata 78.3s · 1.7 parole/s · Volume -15.9 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
-- ⚠️ Durata 60s fuori dall'obiettivo 35-50s
+- ⚠️ Durata 78s fuori dall'obiettivo 35-50s
 
-![Anteprima scene](data/anteprime/20261214-2241-la-statua-della-libert-era-color-rame-il-verde-arr.jpg)
+![Anteprima scene](data/anteprime/20261214-2313-perch-la-torre-di-pisa-pende-e-non-mai-caduta.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Guarda bene questa statua. Nel 1886 non era verde: brillava come una moneta nuova. Trecento lastre di rame, sottili come due monete. Ed è proprio lì il problema. Pioggia, salsedine, fumo di carbone: il porto di New York la attacca giorno e notte. Il rame si scurisce, quasi marrone. Sembra rovinata. Nel 1906 il governo decide: riverniciamola. E stanzia sessantaduemila dollari. Ma i newyorkesi insorgono. Un giornale lo chiama sacrilegio. E se avessero avuto ragione loro? Quel verde è uno scudo: una pellicola sottile che protegge il rame sotto. Verso il 1920 è tutta verde. E da allora si protegge da sola. Quello che vedi è la sua armatura. Sotto, è ancora la statua del 1886.
+La Torre di Pisa doveva essere dritta. Allora, perché pende? Pisa, 1173. La costruiscono un piano alla volta. Cinque anni dopo, al secondo piano, comincia a pendere. Sotto c'è terra morbida. Poi arriva la guerra. I lavori si fermano per quasi cent'anni. Ed è la sua fortuna: intanto il terreno si assesta. Senza quella pausa, sarebbe caduta. Quando ripartono, fanno i piani alti più alti da un lato. La torre diventa un po' curva. Nel 1372 è finita. Ma continua a pendere, anno dopo anno. Nel 1990 supera i cinque gradi. La chiudono: rischia di cadere. Gli ingegneri mettono piombo da un lato, e tolgono un po' di terra dall'altro. La torre si raddrizza di quasi quaranta centimetri. Nel 2001 riapre. Pende ancora, apposta. Una Torre di Pisa dritta, chi verrebbe a vederla?
 
 </details>
 
@@ -113,16 +113,14 @@ Guarda bene questa statua. Nel 1886 non era verde: brillava come una moneta nuov
 8. 
 9. 
 10. 
+11. 
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Filo visivo unico: l'animazione 'statua' torna in 5 visual e diventa verde tappa dopo tappa, con la barra RAME -> VERDE
-- Anni a schermo solo quando li dice la voce (1886, 1906, 1920); tolto il 1903 che la voce non dice
-- Aggiunto il colpo di scena del 1906 (volevano ridipingerla) per dare una svolta a metà
-- Il 'perché' spiegato in 3 passi: porto umido -> rame che reagisce -> verde che protegge
-- Stock solo pioggia sul mare (atmosfera), immagini d'epoca solo 3 pop-up
+- 38-45 cm secondo le fonti: detto 'quasi quaranta'
+- inizio inclinazione: secondo o terzo piano secondo le fonti: scelto 'secondo piano' (Wikipedia, ICE)
 
 </details>
 

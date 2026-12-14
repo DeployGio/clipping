@@ -2828,5 +2828,97 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-14T23:13:53.770836+00:00",
+  "argomento": "Perché la Torre di Pisa pende e non è mai caduta",
+  "formato": "storia di una scoperta",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 11.0,
+   "sottotitoli": 25.5,
+   "remotion": 604.6,
+   "controllo qualità": 8.4,
+   "upload": 106.5
+  },
+  "esito": "caricato",
+  "fonte_copione": "claude_qui",
+  "titolo": "Perché la Torre di Pisa pende (e non cade)",
+  "descrizione": "1173: inizia la Torre di Pisa. Dopo cinque anni comincia a pendere sulla terra morbida. Una guerra ferma i lavori quasi cent'anni e la salva. Nel 1990 la chiudono, nel 2001 riapre raddrizzata di quasi 40 cm. #storia #pisa #shorts",
+  "tag": [
+   "Torre di Pisa",
+   "Pisa",
+   "torre pendente",
+   "1173",
+   "Piazza dei Miracoli",
+   "ingegneria",
+   "curiosità storiche",
+   "storia",
+   "Italia",
+   "Medioevo"
+  ],
+  "testo": "La Torre di Pisa doveva essere dritta. Allora, perché pende? Pisa, 1173. La costruiscono un piano alla volta. Cinque anni dopo, al secondo piano, comincia a pendere. Sotto c'è terra morbida. Poi arriva la guerra. I lavori si fermano per quasi cent'anni. Ed è la sua fortuna: intanto il terreno si assesta. Senza quella pausa, sarebbe caduta. Quando ripartono, fanno i piani alti più alti da un lato. La torre diventa un po' curva. Nel 1372 è finita. Ma continua a pendere, anno dopo anno. Nel 1990 supera i cinque gradi. La chiudono: rischia di cadere. Gli ingegneri mettono piombo da un lato, e tolgono un po' di terra dall'altro. La torre si raddrizza di quasi quaranta centimetri. Nel 2001 riapre. Pende ancora, apposta. Una Torre di Pisa dritta, chi verrebbe a vederla?",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "38-45 cm secondo le fonti: detto 'quasi quaranta'",
+   "inizio inclinazione: secondo o terzo piano secondo le fonti: scelto 'secondo piano' (Wikipedia, ICE)"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 78.3,
+  "tema": "pergamena",
+  "motore": "remotion",
+  "numero_clip": 11,
+  "tipi_visual": [
+   "torre_pisa",
+   "torre_pisa",
+   "torre_pisa",
+   "torre_pisa",
+   "torre_pisa",
+   "torre_pisa",
+   "torre_pisa",
+   "torre_pisa",
+   "torre_pisa",
+   "torre_pisa",
+   "torre_pisa"
+  ],
+  "anteprima": "data/anteprime/20261214-2313-perch-la-torre-di-pisa-pende-e-non-mai-caduta.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione",
+    "Durata 78s fuori dall'obiettivo 35-50s"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.9,
+   "durata_s": 78.3,
+   "parole_al_secondo": 1.7,
+   "voto_copione": 9,
+   "voto_qualita": 83
+  },
+  "video_id": "feEXeNr02bU",
+  "pubblicazione": "subito",
+  "durata_totale_s": 762.0,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
