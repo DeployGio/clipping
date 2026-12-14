@@ -152,8 +152,12 @@ più intrattenente"). Regole di scrittura per ogni copione, da applicare alle no
 Stile: frasi di 6-12 parole, verbi al presente, zero aggettivi inutili, connettivi parlati ("solo che", "e se",
 "allora"), una sola idea per frase. Circa 190 parole in 79 secondi. Niente "Seguimi per..." appiccicato in fondo se
 rompe il loop: la chiamata può stare nel pannello o nella descrizione.
-Prima di salvare un copione, controlla che abbia: il "tu" nell'aggancio, la promessa, almeno 3 gradini, il confronto,
-la domanda di svolta, il nome/idea finale, la conseguenza per chi guarda, il loop.
+**ATTENZIONE (Gio, 14/12): NON è uno stampo da applicare a ogni storia** ("fare ogni idea così sarebbe rovinarla").
+Questi 9 punti sono una cassetta degli attrezzi: per ogni storia scegli solo quelli che le stanno bene (di solito 3-5)
+e lascia che sia la storia a decidere la forma. Una storia con un colpo di scena si racconta come un racconto
+(Napoleone e i conigli, il bug); una con un meccanismo o un numero che cresce può usare la scalata. Quello che vale
+SEMPRE è solo: testo chiaro e intrattenente, frasi corte, una tensione nei primi secondi, e niente formule ripetute
+uguali da un video all'altro (mai due video di fila con la stessa struttura o la stessa frase tipo "resta fino alla fine").
 
 **Indicazione di Gio (14/12, notte), vale per tutti i video:** restiamo sulle **storie e i fatti storici** (non
 spiegazioni di matematica), ma il lavoro di ogni video si concentra sulla **complessità delle animazioni**: una
