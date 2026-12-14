@@ -101,13 +101,13 @@ def synthesize(cfg: dict, scenes: list[dict], out: Path) -> tuple[Path, list[dic
         except Exception as e:
             print(f"Voce continua non riuscita ({e}): uso la voce frase per frase")
     chunks, timed, t = [], [], 0.0
-    silence = np.zeros(int(PAUSE * SR), dtype=np.float32)
+    silence = np.zeros(int(float(cfg["voce"].get("pausa_frasi", PAUSE)) * SR), dtype=np.float32)
     for i, scene in enumerate(scenes):
         audio = _edge_scene(cfg, scene["testo"])
         dur = len(audio) / SR
         timed.append({**scene, "start": t, "end": t + dur})
         chunks += [audio, silence]
-        t += dur + PAUSE
+        t += dur + len(silence) / SR
     path = out / "voce.wav"
     sf.write(path, np.concatenate(chunks), SR)
     return path, timed

@@ -115,7 +115,7 @@ def _hoof(rng: np.random.Generator) -> np.ndarray:
     return np.sin(2 * np.pi * 160 * t) * np.exp(-t * 60) + 0.3 * rng.standard_normal(n) * np.exp(-t * 120)
 
 
-CONTINUI = {"liberta"}
+CONTINUI = {"liberta", "torre_pisa"}
 
 
 def _liberta(add, st: int, t0: float, dur: float, rng, whoosh, pop, boom, chime, tick) -> None:
@@ -169,6 +169,42 @@ def _liberta(add, st: int, t0: float, dur: float, rng, whoosh, pop, boom, chime,
         add(_riser(rng, 0.8), t0 + dur * 0.25, 0.12)
 
 
+def _pisa(add, st: int, t0: float, dur: float, rng, whoosh, pop, boom, chime, tick) -> None:
+    """Torre di Pisa continua: scalpelli, crepitio della terra, campane, allarme, trivelle."""
+    if st == 0:
+        add(_riser(rng, 0.5), t0 + 0.1, 0.15)
+        add(pop, t0 + 0.65, 0.45)
+    elif st in (1, 5):  # cantiere: colpi di scalpello sul marmo
+        for i in range(int(dur * 3)):
+            add(_clang(900 + 200 * float(rng.random())) [: int(SR * 0.15)], t0 + 0.2 + i / 3, 0.12)
+    elif st == 2:  # la terra che cede
+        add(_boom(0.9), t0 + 0.5, 0.35)
+        add(pop, t0 + 0.9, 0.35)
+    elif st == 3:  # guerra: colpo e tamburo
+        add(boom, t0 + 0.2, 0.5)
+        for i in range(6):
+            add(_boom(0.25), t0 + 0.7 + i * 0.3, 0.25)
+    elif st == 4:
+        add(chime, t0 + 0.6, 0.25)
+    elif st == 6:  # campane
+        for i in range(3):
+            add(_chime(523 * (1 + 0.25 * i)), t0 + 0.3 + i * 0.5, 0.25)
+    elif st == 7:  # allarme
+        tt = np.linspace(0, 1.2, int(SR * 1.2), endpoint=False)
+        siren = np.sin(2 * np.pi * np.cumsum(700 + 200 * np.sin(2 * np.pi * 2 * tt)) / SR) * 0.5
+        add(siren, t0 + 0.3, 0.12)
+        add(boom, t0 + 0.9, 0.4)
+    elif st == 8:  # piombo e trivelle
+        for i in range(6):
+            add(_clang(260), t0 + 0.3 + i * dur * 0.09, 0.15)
+        for i in range(int(dur * 8)):
+            add(_relay(rng) * 0.5, t0 + dur * 0.4 + i / 16, 0.08)
+    elif st == 9:
+        add(chime, t0 + 0.4, 0.3)
+    elif st == 10:
+        add(_chime(1320), t0 + dur * 0.6, 0.2)
+
+
 POP_TYPES = {"mappa", "mappa_immagine", "rotta", "corona", "dipinto", "confronto"}
 BOOM_TYPES = {"titolo", "bandiera", "fuoco", "navi"}
 TYPE_TYPES = {"telegramma", "pergamena"}
@@ -196,7 +232,9 @@ def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
         same, prev = (tipo == prev and tipo in CONTINUI), tipo
         if k > 0 and not same:  # nelle animazioni continue non c'è taglio, quindi niente whoosh tra le tappe
             add(whoosh[k % 3], max(0, t0 - 0.2), 0.3)
-        if tipo == "liberta":
+        if tipo == "torre_pisa":
+            _pisa(add, s.get("stage") or 0, t0, dur, rng, whoosh, pop, boom, chime, tick)
+        elif tipo == "liberta":
             _liberta(add, s.get("stage") or 0, t0, dur, rng, whoosh, pop, boom, chime, tick)
         elif tipo in BOOM_TYPES:
             if k > 0:

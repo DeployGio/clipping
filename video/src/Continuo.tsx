@@ -366,4 +366,247 @@ export const LibertyStory: React.FC<ContinuousProps> = ({keys, theme, t0}) => {
   );
 };
 
-export const CONTINUOUS: Record<string, React.FC<ContinuousProps>> = {liberty: LibertyStory};
+
+// ------------------------------------------------------------------ TORRE DI PISA, tutta la storia
+// stage: 0 oggi, pende: "perché?" · 1 1173 si costruisce · 2 1178 al secondo piano inclina, terra morbida ·
+// 3 guerra: lavori fermi quasi 100 anni · 4 il terreno si assesta · 5 piani alti più alti da un lato (curva) ·
+// 6 1372 cella campanaria, finita · 7 1990 oltre 5 gradi, chiusa · 8 piombo da un lato, terra tolta dall'altro ·
+// 9 2001 raddrizzata di quasi 40 cm, riapre · 10 oggi, stabile (come il primo fotogramma: loop)
+const P_ANGLE = [3.97, 0, 0.6, 0.6, 0.6, 1.0, 1.6, 5.5, 5.3, 3.97, 3.97];
+const P_FLOORS = [8, 1, 3, 3, 3, 7, 8, 8, 8, 8, 8];
+const P_YEAR = [2026, 1173, 1178, 1272, 1272, 1300, 1372, 1990, 1993, 2001, 2026];
+const P_CURVE = [1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1];
+const P_CAM: [number, number, number][] = [
+  [540, 820, 1.25], [540, 1000, 1.6], [560, 1040, 1.7], [540, 900, 1.2], [560, 1080, 1.8], [520, 820, 1.25],
+  [540, 820, 1.25], [560, 840, 1.25], [490, 880, 1.25], [540, 820, 1.25], [540, 820, 1.25],
+];
+const P_SKY: [string, string][] = [
+  ['#3E7CB8', '#BFD9EA'], ['#4C86BE', '#E9D9B0'], ['#4C7FAE', '#D9CDB0'], ['#6B5A44', '#C9B08A'], ['#5E7F9E', '#D7CDB6'],
+  ['#4D86C0', '#E2D6B5'], ['#3F78B5', '#F0C98A'], ['#5A2E2E', '#C98A6A'], ['#55708A', '#CBD3D6'], ['#3E7CB8', '#CFE3EE'], ['#3E7CB8', '#BFD9EA'],
+];
+const MARBLE = '#EFE8D8', MARBLE_SH = '#C9BFA8';
+const GROUND = 1120, TIER = 84, TW = 210;
+
+const Tier: React.FC<{i: number; vis: number; bell?: boolean; hi: number}> = ({i, vis, bell, hi}) => {
+  if (vis <= 0.001) return null;
+  const w = bell ? 150 : TW;
+  const h = (bell ? 70 : i === 0 ? 110 : TIER) * vis;
+  const y = -(i === 0 ? 0 : 110 + (i - 1) * TIER) - h;
+  const arches = bell ? 4 : i === 0 ? 5 : 6;
+  const aw = w / arches;
+  return (
+    <g opacity={Math.min(1, vis * 2)}>
+      <rect x={-w / 2} y={y} width={w} height={h} fill="url(#marble)" />
+      {/* cornicione */}
+      <rect x={-w / 2 - 8} y={y - 6} width={w + 16} height={10} fill={MARBLE} stroke={MARBLE_SH} strokeWidth={2} />
+      {/* archi della loggia: colonne e ombre */}
+      {Array.from({length: arches}).map((_, k) => {
+        const x = -w / 2 + k * aw;
+        const top = y + h * 0.22, bot = y + h - 4;
+        return (
+          <g key={k}>
+            <path d={`M${x + 6} ${bot} L${x + 6} ${top + aw * 0.35} A ${aw / 2 - 6} ${aw / 2 - 6} 0 0 1 ${x + aw - 6} ${top + aw * 0.35} L${x + aw - 6} ${bot} Z`}
+              fill={i === 0 ? '#D8CFBA' : '#5F5A52'} opacity={i === 0 ? 0.8 : 0.55} />
+            <rect x={x - 3} y={top} width={6} height={bot - top} fill={MARBLE} />
+          </g>
+        );
+      })}
+      {/* lato più alto (5): evidenziato in giallo */}
+      {hi > 0 && i >= 3 && !bell ? <rect x={-w / 2 - 10} y={y - 8} width={14} height={h + 8} fill="#FFD54A" opacity={hi} /> : null}
+    </g>
+  );
+};
+
+export const PisaStory: React.FC<ContinuousProps> = ({keys, theme, t0}) => {
+  const c = useStageClock(keys, t0);
+  const {frame, k, local, len, sp} = c;
+  const st = (s: Segment) => Math.max(0, Math.min(10, s.stage ?? 0));
+  const stage = st(c.cur);
+  const prev = k > 0 ? st(keys[k - 1]) : stage;
+  const total = keys[keys.length - 1].end - keys[0].start;
+  const slow = Math.max(0.8, len * 0.8);
+  const angle = c.blend((s) => P_ANGLE[st(s)], stage === 7 ? slow : 1.4);
+  const floors = c.blend((s) => P_FLOORS[st(s)], stage === 1 || stage === 5 ? slow : 1.0, Easing.inOut(Easing.quad));
+  const year = c.blend((s) => P_YEAR[st(s)], stage === 3 ? slow : 1.0, Easing.out(Easing.cubic));
+  const curve = c.blend((s) => P_CURVE[st(s)], 1.2);
+  const camX = c.blend((s) => P_CAM[st(s)][0], 1.2), camY = c.blend((s) => P_CAM[st(s)][1], 1.2), zoom = c.blend((s) => P_CAM[st(s)][2], 1.2);
+  const skyK = interpolate(local, [0, 1.2], [0, 1], clamp);
+  const skyA = mix(P_SKY[prev][0], P_SKY[stage][0], skyK), skyB = mix(P_SKY[prev][1], P_SKY[stage][1], skyK);
+  const sepia = c.blend((s) => (st(s) === 3 ? 1 : 0), 0.8);
+  const shake = stage === 7 ? Math.sin(frame * 1.7) * 3 * interpolate(local, [0.5, 1.2], [0, 1], clamp) : 0;
+  const drift = Math.sin(frame / 90) * 5;
+  const camT = `translate(540 ${820 + drift}) scale(${zoom}) translate(${-camX} ${-camY})`;
+  const squeeze = c.blend((s) => (st(s) >= 4 ? 1 : 0), 1.5); // il terreno compresso dopo la pausa
+  const lead = stage === 8 ? interpolate(local, [0.2, len * 0.6], [0, 6], clamp) : stage > 8 ? 6 : 0;
+  const drill = stage === 8 ? interpolate(local, [len * 0.4, len * 0.8], [0, 1], clamp) : 0;
+  const hi = stage === 5 ? interpolate(local, [len * 0.3, len * 0.5], [0, 0.9], clamp) * interpolate(local, [len - 0.3, len], [1, 0], clamp) : 0;
+  const building = stage === 1 || stage === 2 || stage === 5;
+  const topY = -(110 + Math.max(0, floors - 1) * TIER);
+  const fmtAngle = angle.toFixed(1).replace('.', ',');
+
+  return (
+    <AbsoluteFill style={{background: `linear-gradient(${skyA} 0%, ${skyB} 70%)`, overflow: 'hidden', filter: `sepia(${0.6 * sepia}) saturate(${1 - 0.3 * sepia})`}}>
+      {/* sole */}
+      <div style={{position: 'absolute', left: 760, top: 250 + drift, width: 220, height: 220, borderRadius: 110, background: 'radial-gradient(circle, #FFF6D8 0%, rgba(255,240,200,0) 70%)', opacity: stage === 7 ? 0.3 : 0.9}} />
+      {[0, 1, 2].map((i) => (
+        <div key={i} style={{position: 'absolute', top: 260 + i * 160, left: ((frame * (0.4 + i * 0.2) + i * 420) % 1700) - 450, width: 480, height: 90,
+          borderRadius: 60, background: 'rgba(255,255,255,0.35)', filter: 'blur(14px)'}} />
+      ))}
+      <svg width={W} height={1920} viewBox="0 0 1080 1920" style={{position: 'absolute', top: 0}}>
+        <defs>
+          <linearGradient id="marble" x1="0" x2="1">
+            <stop offset="0" stopColor={MARBLE_SH} />
+            <stop offset="0.4" stopColor="#FFFDF6" />
+            <stop offset="1" stopColor="#B8AD95" />
+          </linearGradient>
+          <pattern id="clay" width="40" height="14" patternUnits="userSpaceOnUse">
+            <path d="M0 7 Q10 2 20 7 T40 7" stroke="#5E4E40" strokeWidth={2} fill="none" />
+          </pattern>
+        </defs>
+        <g transform={camT}>
+          {/* colline e Duomo lontano */}
+          <path d={`M-400 ${GROUND - 40} Q 0 ${GROUND - 150} 300 ${GROUND - 60} T 1500 ${GROUND - 50} L1500 ${GROUND} L-400 ${GROUND} Z`} fill="#8FA27A" opacity={0.6} />
+          <g opacity={0.85}>
+            <rect x={-20} y={GROUND - 170} width={300} height={170} fill="#E6DDCB" />
+            <polygon points={`-20,${GROUND - 170} 130,${GROUND - 240} 280,${GROUND - 170}`} fill="#D8CDB6" />
+            <ellipse cx={200} cy={GROUND - 200} rx={50} ry={36} fill="#CFC3A8" />
+            {Array.from({length: 6}).map((_, i) => <rect key={i} x={0 + i * 46} y={GROUND - 120} width={22} height={60} rx={11} fill="#A99E86" />)}
+          </g>
+          {/* LA TORRE */}
+          <g transform={`translate(${540 + shake} ${GROUND}) rotate(${angle})`}>
+            {Array.from({length: 8}).map((_, i) => {
+              const vis = Math.max(0, Math.min(1, floors - i));
+              // piani alti costruiti "storti" al contrario: ogni piano dopo il terzo corregge un po' l'inclinazione
+              const corr = i >= 3 ? -curve * (i - 2) * 0.45 : 0;
+              const yb = -(i === 0 ? 0 : 110 + (i - 1) * TIER);
+              return (
+                <g key={i} transform={`rotate(${corr} 0 ${yb})`}>
+                  <Tier i={i} vis={vis} bell={i === 7} hi={hi} />
+                </g>
+              );
+            })}
+            {/* impalcatura in legno mentre si costruisce */}
+            {building ? (
+              <g opacity={0.9}>
+                {[-TW / 2 - 24, TW / 2 + 24].map((x) => <rect key={x} x={x - 4} y={topY - 60} width={8} height={-topY + 60} fill="#8A5A2E" />)}
+                {Array.from({length: Math.ceil(floors) + 1}).map((_, i) => <rect key={i} x={-TW / 2 - 30} y={-i * 80 - 30} width={TW + 60} height={6} fill="#8A5A2E" />)}
+                {/* argano che solleva una pietra */}
+                <line x1={TW / 2 + 24} y1={topY - 60} x2={TW / 2 + 24} y2={topY - 60 + 140 + 60 * Math.sin(frame / 10)} stroke="#3A2A1A" strokeWidth={3} />
+                <rect x={TW / 2 + 6} y={topY + 80 + 60 * Math.sin(frame / 10)} width={36} height={26} fill={MARBLE_SH} />
+              </g>
+            ) : null}
+            {/* le campane (6) */}
+            {stage === 6 || stage === 10 ? [-40, 0, 40].map((x, i) => (
+              <path key={i} transform={`translate(${x} ${-(110 + 6 * TIER) - 30}) rotate(${Math.sin(frame / 6 + i) * 18})`} d="M-12 0 Q-12 -22 0 -24 Q12 -22 12 0 L16 8 L-16 8 Z" fill="#B88A2E" />
+            )) : null}
+          </g>
+          {/* filo a piombo dalla cima: quanto pende */}
+          {[0, 7, 9, 10].includes(stage) ? (() => {
+            const H = 110 + 6 * TIER + 70;
+            const tx = 540 + Math.sin(angle * Math.PI / 180) * H, ty = GROUND - Math.cos(angle * Math.PI / 180) * H;
+            return <g opacity={sp(0.4)}>
+              <line x1={540} y1={GROUND} x2={540} y2={ty} stroke="#FFFFFF" strokeWidth={4} strokeDasharray="14 10" />
+              <line x1={540} y1={ty} x2={tx} y2={ty} stroke={stage === 7 ? '#FF5A4A' : '#FFD54A'} strokeWidth={6} />
+              <circle cx={tx} cy={ty} r={10} fill={stage === 7 ? '#FF5A4A' : '#FFD54A'} />
+            </g>;
+          })() : null}
+          {/* prato */}
+          <rect x={-600} y={GROUND} width={2400} height={40} fill="#7FA35A" />
+          {/* terreno in sezione: sabbia sopra, argilla molle sotto */}
+          <rect x={-600} y={GROUND + 40} width={2400} height={70} fill="#C9A86A" />
+          <rect x={-600} y={GROUND + 110 - 15 * squeeze} width={2400} height={1200} fill="#7D6A58" />
+          <rect x={-600} y={GROUND + 110 - 15 * squeeze} width={2400} height={1200} fill="url(#clay)" opacity={0.6 + 0.3 * squeeze} />
+          {/* (2) il lato sud affonda: freccia verso il basso nella terra morbida */}
+          {stage === 2 || stage === 4 ? (
+            <g opacity={sp(0.5)}>
+              <ellipse cx={600} cy={GROUND + 60} rx={110} ry={30 + 8 * Math.sin(frame / 8)} fill="#3A2A1A" opacity={0.35} />
+              {stage === 2 ? <path d={`M620 ${GROUND + 20 + 10 * ((frame % 30) / 30)} l0 70 l-20 -20 m20 20 l20 -20`} stroke="#FF5A4A" strokeWidth={10} fill="none" strokeLinecap="round" /> : null}
+            </g>
+          ) : null}
+          {/* (8) lingotti di piombo a nord e trivelle che tolgono terra */}
+          {lead > 0 ? Array.from({length: Math.ceil(lead)}).map((_, i) => (
+            <rect key={i} x={340 + (i % 3) * 30} y={GROUND - 22 - Math.floor(i / 3) * 22 - (i === Math.ceil(lead) - 1 ? (1 - (lead % 1 || 1)) * 200 : 0)} width={28} height={20} fill="#5B6168" stroke="#2E3236" strokeWidth={2} />
+          )) : null}
+          {drill > 0 ? [0, 1, 2].map((i) => (
+            <g key={i}>
+              <line x1={260 - i * 30} y1={GROUND + 10 + i * 12} x2={260 - i * 30 + 200 * drill} y2={GROUND + 10 + i * 12 + 60 * drill} stroke="#9AA3A8" strokeWidth={8} />
+              {Array.from({length: 4}).map((_, j) => {
+                const a = ((frame + j * 8 + i * 5) % 32) / 32;
+                return <circle key={j} cx={260 - i * 30 + 200 * drill * (1 - a)} cy={GROUND + 10 + i * 12 + 60 * drill * (1 - a)} r={6} fill="#C9A86A" opacity={drill} />;
+              })}
+            </g>
+          )) : null}
+          {/* turisti (0, 10): chi "regge" la torre */}
+          {stage === 0 || stage === 10 ? [700, 760, 330].map((x, i) => (
+            <g key={i} transform={`translate(${x} ${GROUND})`} fill="#2A2A2A">
+              <circle cx={0} cy={-34} r={6} /><rect x={-5} y={-28} width={10} height={20} rx={4} />
+              <line x1={0} y1={-24} x2={i === 2 ? 16 : -14} y2={-40 - (i === 2 ? 6 : 0)} stroke="#2A2A2A" strokeWidth={3} />
+              <line x1={-3} y1={-8} x2={-5} y2={0} stroke="#2A2A2A" strokeWidth={3} /><line x1={3} y1={-8} x2={5} y2={0} stroke="#2A2A2A" strokeWidth={3} />
+            </g>
+          )) : null}
+        </g>
+      </svg>
+
+      {/* (0) la domanda */}
+      {stage === 0 ? <div style={{position: 'absolute', left: 800, top: 380, fontFamily: 'Anton', fontSize: 200, color: '#FFD54A', opacity: sp(0.6),
+        transform: `scale(${0.5 + 0.5 * sp(0.6)}) rotate(${8 * Math.sin(frame / 10)}deg)`, textShadow: '0 8px 30px rgba(0,0,0,0.5)'}}>?</div> : null}
+      {stage === 2 ? <Chip text={c.cur.title || 'TERRA MORBIDA'} x={540} y={300} s={sp(0.9)} color="#E8C27A" /> : null}
+      {/* (3) la guerra: bandiere e spade, il cantiere si ferma */}
+      {stage === 3 ? (
+        <>
+          <svg width={W} height={1920} style={{position: 'absolute', top: 0}}>
+            {[0, 1].map((side) => {
+              const s = sp(0.2 + side * 0.2, {damping: 10, stiffness: 120});
+              const x = side ? 860 : 220;
+              return <g key={side} transform={`translate(${x} 520) scale(${s})`}>
+                <rect x={-4} y={-10} width={8} height={260} fill="#5A3A1E" />
+                <path d={`M4 -10 L${side ? -150 : 150} ${-10 + 8 * Math.sin(frame / 5)} L${side ? -150 : 150} ${90 + 8 * Math.sin(frame / 5)} L4 90 Z`} fill={side ? '#F2F2F2' : '#C8262C'} transform={side ? 'translate(-8 0)' : ''} />
+                <path d={side ? 'M-80 0 v80 M-120 40 h80' : 'M78 10 v70 M48 45 h60'} stroke={side ? '#C8262C' : '#F2F2F2'} strokeWidth={14} />
+              </g>;
+            })}
+            <g transform={`translate(540 470) scale(${sp(0.6, {damping: 8, stiffness: 180})})`} stroke="#E0E0E0" strokeWidth={14} strokeLinecap="round">
+              <line x1={-90} y1={-90} x2={90} y2={90} /><line x1={90} y1={-90} x2={-90} y2={90} />
+              <line x1={-55} y1={-20} x2={-20} y2={-55} stroke="#8A5A2E" /><line x1={55} y1={-20} x2={20} y2={-55} stroke="#8A5A2E" />
+            </g>
+          </svg>
+          <Chip text={c.cur.title || 'LAVORI FERMI'} x={540} y={680} s={sp(1.0)} color="#FF8A6A" />
+        </>
+      ) : null}
+      {stage === 4 ? <Chip text={c.cur.title || 'IL TERRENO SI ASSESTA'} x={540} y={300} s={sp(0.6)} color="#9EE08A" size={50} /> : null}
+      {stage === 5 ? <Chip text={c.cur.title || 'PIANI CORRETTI'} x={540} y={250} s={sp(0.6)} color="#FFD54A" /> : null}
+      {stage === 6 ? <Chip text={c.cur.title || 'FINITA'} x={860} y={560} s={sp(0.5)} color="#F5E9D2" /> : null}
+      {/* (7) pericolo: rosso e nastro CHIUSA */}
+      <AbsoluteFill style={{background: 'rgba(200,30,20,0.18)', opacity: stage === 7 ? (0.6 + 0.4 * Math.sin(frame / 4)) * interpolate(local, [0, 0.4], [0, 1], clamp) : 0}} />
+      {stage === 7 ? (
+        <div style={{position: 'absolute', left: -60, top: 1080, width: 1200, height: 70, transform: `rotate(-4deg) scaleX(${sp(0.9, {damping: 14, stiffness: 160})})`,
+          background: 'repeating-linear-gradient(45deg, #FFD54A 0 50px, #1A1A1A 50px 100px)', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+          <span style={{fontFamily: 'Anton', fontSize: 56, color: '#FFF', background: '#C8262C', padding: '0 24px'}}>CHIUSA</span>
+        </div>
+      ) : null}
+      {stage === 8 ? <Chip text={c.cur.title || 'PIOMBO + TERRA TOLTA'} x={540} y={300} s={sp(0.5)} color="#BFD8E6" size={50} /> : null}
+      {stage === 9 ? <Chip text={c.cur.title || '− 40 CM'} x={860} y={600} s={sp(0.4)} color="#9EE08A" size={80} /> : null}
+
+      {/* barra di avanzamento + anno + goniometro, fissi in basso */}
+      <div style={{position: 'absolute', top: 0, left: 0, height: 10, width: W * Math.min(1, (c.t - keys[0].start) / total), background: theme.gold}} />
+      <div style={{position: 'absolute', top: 1420, left: 0, width: W, height: 500, background: 'linear-gradient(rgba(10,10,12,0), rgba(10,10,12,0.75) 30%, rgba(10,10,12,0.9))'}} />
+      <div style={{position: 'absolute', top: 1520, left: 0, width: W, display: 'flex', justifyContent: 'center', gap: 90, alignItems: 'center'}}>
+        <div style={{fontFamily: 'Anton', fontSize: 120, color: '#F5E9D2', textShadow: '0 8px 30px rgba(0,0,0,0.8)'}}>{year > 2020 ? 'OGGI' : Math.round(year)}</div>
+        <svg width={260} height={170}>
+          <path d="M20 150 A 110 110 0 0 1 240 150" stroke="#F5E9D2" strokeWidth={8} fill="none" opacity={0.6} />
+          {Array.from({length: 7}).map((_, i) => {
+            const a = (-90 + i * 3 * 5) * Math.PI / 180;
+            return <line key={i} x1={130 + Math.sin(a + Math.PI / 2) * 0} x2={130} y1={150} y2={150} />;
+          })}
+          {/* lancetta: 1 grado = 5 gradi sul quadrante, così si vede */}
+          <line x1={130} y1={150} x2={130 + Math.sin(angle * 5 * Math.PI / 180) * 100} y2={150 - Math.cos(angle * 5 * Math.PI / 180) * 100}
+            stroke={angle > 5 ? '#FF5A4A' : '#FFD54A'} strokeWidth={10} strokeLinecap="round" />
+          <line x1={130} y1={150} x2={130} y2={40} stroke="#F5E9D2" strokeWidth={3} strokeDasharray="8 6" />
+          <circle cx={130} cy={150} r={12} fill="#F5E9D2" />
+        </svg>
+        <div style={{fontFamily: 'Anton', fontSize: 90, color: angle > 5 ? '#FF6A5A' : '#FFD54A', textShadow: '0 6px 20px rgba(0,0,0,0.8)', minWidth: 200}}>{fmtAngle}°</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const CONTINUOUS: Record<string, React.FC<ContinuousProps>> = {liberty: LibertyStory, pisa: PisaStory};
