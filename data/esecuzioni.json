@@ -2636,5 +2636,104 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-14T22:17:09.708189+00:00",
+  "argomento": "La scoperta del meccanismo di Anticitera",
+  "formato": "storia di una scoperta",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 29.0,
+   "sottotitoli": 17.9,
+   "remotion": 434.3,
+   "controllo qualità": 5.7,
+   "upload": 108.0
+  },
+  "esito": "caricato",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il computer di 2000 anni fa uscito dal mare",
+  "descrizione": "1901: dal relitto di Anticitera esce un blocco di bronzo. Dentro ci sono almeno 30 ingranaggi: prevedeva le eclissi più di 2000 anni fa. #storia #anticitera #shorts",
+  "tag": [
+   "Anticitera",
+   "meccanismo di Anticitera",
+   "antica Grecia",
+   "ingranaggi",
+   "eclissi",
+   "archeologia",
+   "curiosità storiche",
+   "storia",
+   "Atene",
+   "primo computer"
+  ],
+  "testo": "Nel 1901 dal mare esce un blocco di bronzo corroso. Dentro c'è un computer. Lo trovano pescatori di spugne, in una nave romana affondata vicino ad Anticitera. Finisce al museo di Atene. Nel 1902 qualcuno nota una ruota dentata che spunta dalla pietra. I raggi X rivelano almeno trenta ingranaggi di bronzo. Girando una manovella mostrava le fasi della Luna e prevedeva le eclissi. Segnava perfino il ciclo delle Olimpiadi. Ha più di duemila anni. Per oltre mille, niente di simile. Il primo computer della storia è uscito dal mare. Seguimi per una curiosità al giorno.",
+  "ricerche_clip": [
+   "underwater sea",
+   "underwater sea",
+   "museum",
+   "ancient ruins",
+   "dark sky stars",
+   "moon night sky",
+   "ancient ruins",
+   "ancient ruins",
+   "sea waves"
+  ],
+  "correzioni_fatti": [
+   "Filo visivo: animazione 'ingranaggi' a tappe in 6 visual (blocco corroso -> ruota che affiora -> raggi X -> ruote che girano -> quadrante Sole e Luna)",
+   "Numero sicuro: 'almeno trenta' ingranaggi (30 visibili, 35 ipotizzati), detto e mostrato uguale",
+   "Niente pianeti (ancora discussi tra gli studiosi): solo Luna, eclissi e Olimpiadi",
+   "Mappe solo su Anticitera e Atene, nominate dalla voce; accorciato da 114 a 96 parole"
+  ],
+  "voce_edge": "it-IT-IsabellaNeural",
+  "durata_video_s": 45.6,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 18,
+  "tipi_visual": [
+   "ingranaggi",
+   "titolo",
+   "video",
+   "mappa",
+   "dipinto",
+   "mappa",
+   "dettaglio",
+   "ingranaggi",
+   "ingranaggi",
+   "contatore",
+   "ingranaggi",
+   "ingranaggi",
+   "titolo",
+   "dipinto",
+   "linea_tempo",
+   "vetrina",
+   "ingranaggi",
+   "titolo"
+  ],
+  "anteprima": "data/anteprime/20261214-2217-la-scoperta-del-meccanismo-di-anticitera.jpg",
+  "qualita": {
+   "problemi": [
+    "Immagine d'epoca non trovata per 'Antikythera mechanism fragment' (usata una scritta)",
+    "Immagine d'epoca non trovata per 'Olympia stadium entrance ruins' (usata una scritta)"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 89,
+   "tipi_diversi": 9,
+   "volume_lufs": -15.5,
+   "durata_s": 45.6,
+   "parole_al_secondo": 2.1,
+   "voto_copione": 8,
+   "voto_qualita": 90
+  },
+  "video_id": "a8_btGuKmQc",
+  "pubblicazione": "subito",
+  "durata_totale_s": 602.3,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]

@@ -149,5 +149,17 @@
   "scena": "Lì il clima umido le fa grosse e dolci, e i mercanti le esportano ovunque.",
   "coerenza": 0,
   "tipo": "dipinto"
+ },
+ {
+  "query": "Antikythera mechanism fragment",
+  "scena": "Finisce al museo di Atene.",
+  "coerenza": 0,
+  "tipo": "dipinto"
+ },
+ {
+  "query": "Olympia stadium entrance ruins",
+  "scena": "Segnava perfino il ciclo delle Olimpiadi.",
+  "coerenza": 0,
+  "tipo": "dipinto"
  }
 ]

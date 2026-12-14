@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 14/12/2026 08:07_
+_Aggiornata: 14/12/2026 23:27_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 14/12/2026 08:07_
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
 | Video al giorno | 3 — orari: 12:30, 18:30, 21:00 |
 | Voce | Edge, a rotazione: Diego, Elsa, Isabella |
-| Argomenti in coda | 20 |
+| Argomenti in coda | 19 |
 
 ## Connessioni
 
@@ -30,9 +30,9 @@ _Aggiornata: 14/12/2026 08:07_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.31 $ |
-| Previsione a fine mese | 26.14 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~291 |
+| Costo medio per video | 0.30 $ |
+| Previsione a fine mese | 25.61 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~301 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -40,21 +40,22 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | | |
 |---|---|
-| Video caricati | 11 |
-| Esecuzioni totali | 29 (errori: 5, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 8.4 min |
-| Costo Claude stimato | 9.04 $ totali — 0.31 $ a video |
+| Video caricati | 12 |
+| Esecuzioni totali | 30 (errori: 5, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 8.5 min |
+| Costo Claude stimato | 9.04 $ totali — 0.30 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 93 | 16 | 16 | 69 | 135 | 3 |
+| 89 | 17 | 16 | 69 | 135 | 12 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 14/12 23:17 | Il computer di 2000 anni fa uscito dal mare | storia di una scoperta | 45.6 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/a8_btGuKmQc) |
 | 14/12 08:00 | I samurai vincevano col fucile, non con la spada | storia di una scoperta | 62.5 s | caricato | 14/12 21:00 | [▶️ guarda](https://youtube.com/shorts/aH4WYyYJhaI) |
 | 14/12 05:02 | I samurai vincevano col fucile, non con la spada | mito da sfatare | 58.3 s | caricato | 14/12 21:00 | [▶️ guarda](https://youtube.com/shorts/xz8-ugO6Mdw) |
 | 14/12 00:13 | Il primo bug informatico era una falena vera | storia di una scoperta | 48.7 s | generato (non caricato) | — | — |
@@ -74,55 +75,52 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 13/12 14:08 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 13:57 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 | 13/12 12:30 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
-| 13/12 12:14 | Einstein presidente di Israele? Disse no | storia di una scoperta | 49.9 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/4Hvl-i8dFVg) |
 
 ## Dettaglio dell'ultimo video
 
-**I samurai vincevano col fucile, non con la spada**
+**Il computer di 2000 anni fa uscito dal mare**
 
-- Argomento: I samurai usavano le armi da fuoco: già nel 1500 il Giappone produceva archibugi in massa
-- Voce: edge · Clip: pixabay (20 clip)
-- Tempi: copione 0.0s, voce 20.1s, sottotitoli 12.2s, remotion 379.4s, controllo qualità 5.4s, upload 5.6s
+- Argomento: La scoperta del meccanismo di Anticitera
+- Voce: edge · Clip: pixabay (18 clip)
+- Tempi: copione 0.0s, voce 29.0s, sottotitoli 17.9s, remotion 434.3s, controllo qualità 5.7s, upload 108.0s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
-### 🩺 Controllo qualità automatico: **80/100**
+### 🩺 Controllo qualità automatico: **90/100**
 
-- Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 62.5s · 2.1 parole/s · Volume -15.5 LUFS
+- Coerenza immagini: 89/100 (per scena: )
+- Voto copione: 8/10 · Durata 45.6s · 2.1 parole/s · Volume -15.5 LUFS
 
-- ⚠️ Durata 62s fuori dall'obiettivo 35-50s
+- ⚠️ Immagine d'epoca non trovata per 'Antikythera mechanism fragment' (usata una scritta)
+- ⚠️ Immagine d'epoca non trovata per 'Olympia stadium entrance ruins' (usata una scritta)
 
-![Anteprima scene](data/anteprime/20261214-0700-i-samurai-usavano-le-armi-da-fuoco-gi-nel-1500-il-.jpg)
+![Anteprima scene](data/anteprime/20261214-2217-la-scoperta-del-meccanismo-di-anticitera.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Quando pensi ai samurai, pensi alle spade. Ma a cambiare la loro storia sono stati i fucili. Nel 1543 una tempesta spinge una nave sull'isola giapponese di Tanegashima. A bordo, due portoghesi hanno un'arma mai vista in Giappone, l'archibugio. Il signore dell'isola, un ragazzo di quindici anni, li vede sparare e ne compra due. Poi ordina al fabbro di copiarli. Il pezzo più difficile è la vite che chiude la canna. Ci vuole un anno, ma ci riesce. E il Giappone ne fabbrica migliaia. Nel 1575, a Nagashino, Oda Nobunaga schiera tremila archibugieri. Ricaricare è lento, così li fa sparare a ondate, mille alla volta. La cavalleria più temuta del Giappone carica, e viene fermata. Due fucili, portati da una tempesta, hanno cambiato i samurai. Seguimi per una curiosità al giorno.
+Nel 1901 dal mare esce un blocco di bronzo corroso. Dentro c'è un computer. Lo trovano pescatori di spugne, in una nave romana affondata vicino ad Anticitera. Finisce al museo di Atene. Nel 1902 qualcuno nota una ruota dentata che spunta dalla pietra. I raggi X rivelano almeno trenta ingranaggi di bronzo. Girando una manovella mostrava le fasi della Luna e prevedeva le eclissi. Segnava perfino il ciclo delle Olimpiadi. Ha più di duemila anni. Per oltre mille, niente di simile. Il primo computer della storia è uscito dal mare. Seguimi per una curiosità al giorno.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. gun smoke
-2. stormy sea waves
-3. old sailing ship
-4. gold coins
-5. blacksmith forge fire
-6. blacksmith forge fire
-7. japanese castle
-8. gun smoke
-9. horses galloping dust
-10. gun smoke
+1. underwater sea
+2. underwater sea
+3. museum
+4. ancient ruins
+5. dark sky stars
+6. moon night sky
+7. ancient ruins
+8. ancient ruins
+9. sea waves
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Versione 2, rifatta su richiesta di Gio: la prima non si capiva bene e aveva intonazioni sbagliate
-- Aggancio chiaro, una frase completa che dice cosa vuoi dire (spade -> fucili), non domande vaghe ('Pensi alla spada?')
-- Frasi complete invece di frammenti telegrafici ('1543:', 'quindici anni,', 'Il problema:'): la voce sintetica legge male i due punti e le frasi senza verbo
-- Spiegato il perché della vittoria: ricaricare è lento, quindi ondate di mille colpi
-- Nuova animazione 'archibugio' a tappe (spada, sparo, copia del fabbro, zoom sulla vite, archibugi che si moltiplicano) come filo visivo; battaglia ingrandita
-- Via la corona (sbagliata per un signore giapponese) e le schede piatte di fila
+- Filo visivo: animazione 'ingranaggi' a tappe in 6 visual (blocco corroso -> ruota che affiora -> raggi X -> ruote che girano -> quadrante Sole e Luna)
+- Numero sicuro: 'almeno trenta' ingranaggi (30 visibili, 35 ipotizzati), detto e mostrato uguale
+- Niente pianeti (ancora discussi tra gli studiosi): solo Luna, eclissi e Olimpiadi
+- Mappe solo su Anticitera e Atene, nominate dalla voce; accorciato da 114 a 96 parole
 
 </details>
 
@@ -167,6 +165,8 @@ Quando pensi ai samurai, pensi alle spade. Ma a cambiare la loro storia sono sta
 - Aggancio chiaro (Gio 14/12, samurai rifatto): la prima frase dice esattamente il contrasto, in modo affermativo ("Quando pensi ai samurai, pensi alle spade. Ma a cambiare la loro storia sono stati i fucili."). Niente domande vaghe tipo "Pensi alla spada?": chi ascolta una volta sola non capisce dove vuoi arrivare.
 - Scrivere per la voce sintetica: frasi complete con il verbo, niente frasi che sono solo un numero o una data ("1543:"), niente due punti né puntini di sospensione, niente elenchi telegrafici ("Il signore dell'isola, quindici anni,"). La voce le legge con l'intonazione sbagliata.
 - La storia deve filare: ogni scena nasce dalla precedente (quindi, così, poi) e il colpo di scena ha il suo perché detto a voce ("ricaricare è lento, così sparano a ondate"). Se serve per capire, meglio 65-70 s chiari che 50 s confusi (campo "durata_max" nel copione, massimo 75).
+- (14/12) Persone vissute prima del 1839: mai fotografie, solo dipinti, stampe o rotoli d'epoca (samurai v2 mostrava una foto ottocentesca come "Oda Nobunaga").
+- Ritratti d'epoca credibili: per persone morte prima della fotografia (prima del 1840) mai un'immagine che sembra una foto. Con "cerca" nomina l'opera o l'autore d'epoca ("Oda Nobunaga Kano Motohide", "Julius Caesar Tusculum bust"); se non sei sicuro, usa l'animazione della storia invece del ritratto. Nel samurai "Oda Nobunaga portrait" ha preso un'immagine che sembrava una foto dell'Ottocento.
 
 ### Ultima analisi settimanale
 
@@ -177,13 +177,13 @@ _Arriverà dopo i primi 5 video pubblicati._
 1. La Statua della Libertà era color rame: il verde è arrivato col tempo per l'ossidazione _( fatto singolo )_
 2. I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali _( mito da sfatare )_
 3. Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843 _( storia di una scoperta )_
-4. La scoperta del meccanismo di Anticitera _( storia di una scoperta )_
-5. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
-6. Napoleone non era basso _( mito da sfatare )_
-7. L'Università di Oxford è più antica dell'Impero azteco _( confronto di scale )_
-8. La Grande Guerra degli Emù: l'Australia del 1932 perde contro gli uccelli _( fatto singolo )_
-9. La scoperta dell'Esercito di terracotta _( storia di una scoperta )_
-10. Nel Medioevo le persone colte sapevano che la Terra è rotonda _( mito da sfatare )_
+4. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
+5. Napoleone non era basso _( mito da sfatare )_
+6. L'Università di Oxford è più antica dell'Impero azteco _( confronto di scale )_
+7. La Grande Guerra degli Emù: l'Australia del 1932 perde contro gli uccelli _( fatto singolo )_
+8. La scoperta dell'Esercito di terracotta _( storia di una scoperta )_
+9. Nel Medioevo le persone colte sapevano che la Terra è rotonda _( mito da sfatare )_
+10. Andare dal medico nell'antico Egitto _( cosa succederebbe se )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
