@@ -3113,5 +3113,92 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-14T23:49:02.622568+00:00",
+  "argomento": "La Grande Muraglia cinese non si vede dallo spazio",
+  "formato": "mito da sfatare",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 8.0,
+   "sottotitoli": 8.8,
+   "remotion": 251.5,
+   "controllo qualità": 3.6,
+   "upload": 106.9
+  },
+  "esito": "caricato",
+  "fonte_copione": "claude_qui",
+  "titolo": "La Grande Muraglia NON si vede dallo spazio",
+  "descrizione": "La Grande Muraglia è lunghissima ma larga meno di 6 metri: dalla Stazione spaziale, a 400 km, è come cercare un cavo di 2 cm a mezzo chilometro. Nel 2003 Yang Liwei non la trovò. #storia #cina #shorts",
+  "tag": [
+   "Grande Muraglia",
+   "Cina",
+   "spazio",
+   "Yang Liwei",
+   "miti",
+   "Stazione spaziale",
+   "curiosità storiche",
+   "storia",
+   "astronauti",
+   "leggende"
+  ],
+  "testo": "Dicono che la Grande Muraglia cinese si vede dallo spazio. Non è vero. È lunghissima, e attraversa montagne e deserti. Ma quasi dappertutto è larga meno di sei metri, come una strada. La Stazione spaziale vola a quattrocento chilometri d'altezza. Da lassù, cercarla è come cercare un cavo di due centimetri a mezzo chilometro di distanza. Nel 2003 il primo astronauta cinese, Yang Liwei, guarda giù. E non la trova. Eppure la leggenda nasce nel 1932, quando nessuno era ancora andato nello spazio. Dallo spazio, di notte, si vedono le luci delle città. La Muraglia invece no: è lunghissima, ma è troppo stretta.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [
+   "confronto col capello vale dalla Luna: usato quello del cavo di 2 cm a mezzo km (orbita bassa)",
+   "larghezza: 'meno di 6 m' quasi dappertutto (alcuni tratti più larghi)"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 53.4,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 9,
+  "tipi_visual": [
+   "muraglia",
+   "muraglia",
+   "muraglia",
+   "muraglia",
+   "muraglia",
+   "muraglia",
+   "muraglia",
+   "muraglia",
+   "muraglia"
+  ],
+  "anteprima": "data/anteprime/20261214-2349-la-grande-muraglia-cinese-non-si-vede-dallo-spazio.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.9,
+   "durata_s": 53.4,
+   "parole_al_secondo": 1.93,
+   "voto_copione": 9,
+   "voto_qualita": 97
+  },
+  "video_id": "X6_UlkY0zDY",
+  "pubblicazione": "subito",
+  "durata_totale_s": 382.3,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]

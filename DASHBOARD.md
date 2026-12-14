@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 15/12/2026 00:10_
+_Aggiornata: 15/12/2026 00:55_
 
 ## Stato
 
@@ -30,9 +30,9 @@ _Aggiornata: 15/12/2026 00:10_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.27 $ |
-| Previsione a fine mese | 23.32 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~332 |
+| Costo medio per video | 0.26 $ |
+| Previsione a fine mese | 22.57 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~352 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -40,21 +40,23 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | | |
 |---|---|
-| Video caricati | 12 |
-| Esecuzioni totali | 33 (errori: 5, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 8.5 min |
-| Costo Claude stimato | 9.04 $ totali — 0.27 $ a video |
+| Video caricati | 14 |
+| Esecuzioni totali | 35 (errori: 5, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 8.6 min |
+| Costo Claude stimato | 9.04 $ totali — 0.26 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 85 | 18 | 16 | 69 | 135 | 20 |
+| 81 | 16 | 16 | 69 | 135 | 26 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 15/12 00:49 | La Grande Muraglia NON si vede dallo spazio | mito da sfatare | 53.4 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/X6_UlkY0zDY) |
+| 15/12 00:13 | Perché la Torre di Pisa pende (e non cade) | storia di una scoperta | 78.3 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/feEXeNr02bU) |
 | 15/12 00:05 | Il primo programma è del 1843, scritto da una donna | storia di una scoperta | 48.7 s | in uscita 15/12 21:00 | 15/12 21:00 | — |
 | 14/12 23:59 | I vichinghi non avevano le corna: colpa di un'opera | mito da sfatare | 52.2 s | in uscita 15/12 18:30 | 15/12 18:30 | — |
 | 14/12 23:53 | La Statua della Libertà era color rame | fatto singolo | 46.5 s | in uscita 15/12 12:30 | 15/12 12:30 | — |
@@ -73,54 +75,49 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 13/12 17:17 | Il primo selfie della storia è del 1839 | fatto singolo | 52.7 s | da caricare | — | — |
 | 13/12 17:09 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | da caricare | — | — |
 | 13/12 16:22 | Il primo selfie della storia è del 1839 | fatto singolo | 52.7 s | generato (non caricato) | — | — |
-| 13/12 15:43 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
-| 13/12 14:18 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 
 ## Dettaglio dell'ultimo video
 
-**Il primo programma è del 1843, scritto da una donna**
+**La Grande Muraglia NON si vede dallo spazio**
 
-- Argomento: Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843
-- Voce: edge · Clip: pixabay (18 clip)
-- Tempi: copione 0.0s, voce 15.1s, sottotitoli 8.8s, remotion 297.0s, controllo qualità 3.9s
+- Argomento: La Grande Muraglia cinese non si vede dallo spazio
+- Voce: edge · Clip: pixabay (9 clip)
+- Tempi: copione 0.0s, voce 8.0s, sottotitoli 8.8s, remotion 251.5s, controllo qualità 3.6s, upload 106.9s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
-### 🩺 Controllo qualità automatico: **93/100**
+### 🩺 Controllo qualità automatico: **97/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 48.7s · 2.07 parole/s · Volume -15.5 LUFS
+- Voto copione: 9/10 · Durata 53.4s · 1.93 parole/s · Volume -15.9 LUFS
 
-- ✅ Nessun problema trovato
+- ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261214-2305-ada-lovelace-scrisse-il-primo-algoritmo-per-una-ma.jpg)
+![Anteprima scene](data/anteprime/20261214-2349-la-grande-muraglia-cinese-non-si-vede-dallo-spazio.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Il primo programma per computer lo scrive una donna, nel 1843. Per una macchina che non esiste. Si chiama Ada, ed è la figlia del poeta Lord Byron. La madre la cresce a numeri, lontano dalla poesia. A diciassette anni, a Londra, conosce l'inventore Charles Babbage. Lui progetta una macchina di ruote d'ottone, guidata da schede perforate. Ada ne scrive la spiegazione e aggiunge note lunghissime. Nella nota G mette i passi per farle calcolare numeri difficilissimi. E immagina oltre: un giorno potrà perfino comporre musica. La macchina non sarà mai costruita. Il programma sì. Seguimi per una curiosità al giorno.
+Dicono che la Grande Muraglia cinese si vede dallo spazio. Non è vero. È lunghissima, e attraversa montagne e deserti. Ma quasi dappertutto è larga meno di sei metri, come una strada. La Stazione spaziale vola a quattrocento chilometri d'altezza. Da lassù, cercarla è come cercare un cavo di due centimetri a mezzo chilometro di distanza. Nel 2003 il primo astronauta cinese, Yang Liwei, guarda giù. E non la trova. Eppure la leggenda nasce nel 1932, quando nessuno era ancora andato nello spazio. Dallo spazio, di notte, si vedono le luci delle città. La Muraglia invece no: è lunghissima, ma è troppo stretta.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. brass gears
-2. old portrait
-3. candle dark room
-4. victorian london
-5. brass gears
-6. old paper writing
-7. old paper
-8. piano keys
-9. brass gears
+1. 
+2. 
+3. 
+4. 
+5. 
+6. 
+7. 
+8. 
+9. 
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Aggancio con il paradosso (programma per una macchina che non esiste) invece della data da sola
-- Detto 'primo programma pubblicato' in modo prudente: niente 'prima programmatrice' (gli storici ne discutono, Babbage scrisse programmi prima)
-- La musica è un'ipotesi di Ada ('potrà'), non un fatto
-- Filo visivo: la 'macchina_analitica' a tappe in 5 visual (gira, schede, risultati, note musicali, mai costruita)
-- Accorciato da 121 a 102 parole; mappa solo su Londra, nominata dalla voce
+- confronto col capello vale dalla Luna: usato quello del cavo di 2 cm a mezzo km (orbita bassa)
+- larghezza: 'meno di 6 m' quasi dappertutto (alcuni tratti più larghi)
 
 </details>
 
