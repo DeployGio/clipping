@@ -80,6 +80,23 @@ Cosa fa e cosa dobbiamo fare anche noi:
 - **Spiega bene, non solo racconta:** una domanda chiara all'inizio, la risposta costruita in 3-4 passaggi logici,
   e alla fine un nome o un'idea da portarsi a casa ("si chiama implesso"). Ogni copione deve rispondere a un "perché".
 - **Poche parole a schermo, grandi, che dicono il concetto della frase** (non la ripetono parola per parola).
+- Visto per intero il 14/12 (80 fotogrammi, uno al secondo, senza audio: `data/riferimenti/gio-zAMKLg2iOKw-fotogrammi-1.jpg`
+  e `-2.jpg`, guardali con Read). Dettagli da copiare come metodo, non come contenuto:
+  1. **Una sola animazione continua** per tutto il video: l'omino "tu" resta in basso e l'albero cresce sopra di lui
+     (2, 4, 8... poi archi, poi una cupola piena). Nessun taglio su immagini diverse: la scena si trasforma.
+  2. **Intestazione fissa**: titolo della serie in alto con barra di avanzamento, e un pannello che si aggiorna
+     ("generazione 30 · 750 anni fa · 1 073 741 824 antenati").
+  3. **Il colore racconta**: quando il numero diventa impossibile, cifre e bordo della cupola diventano rossi.
+  4. **Etichette di contesto** sotto lo schema ("Rinascimento", "Tempo dei castelli") che ancorano i numeri alla storia.
+  5. **Aggancio di tenuta a un terzo** ("Resta fino alla fine: la soluzione ti darà un po' fastidio") e
+     **domanda di svolta** a metà su schermo quasi vuoto ("Allora... dov'è l'errore?").
+  6. **La soluzione riusa lo stesso schema**: i rami dell'albero si ricongiungono in alto, poi diventa un rombo
+     ("la stessa persona appare ×999"), nome del concetto in grande ("l'implesso").
+  7. **Conseguenza sorprendente** ("discendi da Carlo Magno") e **finale che torna al primo fotogramma**
+     ("Perché tu esista..."), così il video riparte in loop senza stacco.
+  Per noi: ogni copione ha una **animazione principale a tappe costruita apposta** (un componente React con un campo
+  `tappa`/`valore` che avanza scena dopo scena) che occupa almeno metà del video; immagini d'epoca e mappe entrano solo
+  dove servono davvero. Se costruirla bene richiede tempo, meglio 2-3 video così che 5 normali (vedi 3c).
 - Durata: se serve per spiegare bene si può arrivare a 60-75 s (config `durata_secondi` resta la norma).
 
 ### 3a. Un reel simile fa meglio? (ogni copione, richiesta di Gio 13/12)
