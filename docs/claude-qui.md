@@ -227,7 +227,8 @@ Prima di consegnare ogni copione e dopo l'autocontrollo a 1 fps del video:
   musei, università). Se le fonti non concordano, dire la versione prudente ("circa", "secondo la tradizione") o togliere.
 - **Immagini:** ogni pop-up deve mostrare davvero chi/cosa dice la didascalia, e dell'epoca giusta. Prima del 1839 mai
   fotografie (solo dipinti, stampe, rotoli). Niente ritratti "di fantasia" spacciati per veri. Nel foglio 1 fps
-  controllare che ogni volto, mappa e oggetto corrisponda alla frase; se il dubbio resta, sostituire con un'animazione.
+  controllare che ogni volto, mappa e oggetto corrisponda alla frase. Gio 14/12: per le persone usare un RITRATTO
+  dipinto d'epoca (cerca: "<nome> portrait painting"); se il ritratto vero non si trova, allora un'animazione.
 - **Mappe:** confini e nomi di oggi vanno bene solo se la frase parla di un luogo, non di uno stato storico diverso.
 - Annotare ogni errore trovato (anche corretto) nel rapporto della notte, sezione "Errori evitati".
 
