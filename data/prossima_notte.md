@@ -2,6 +2,7 @@
 
 (La sessione notturna aggiorna questo file alla fine; quella dopo parte da qui.)
 
+- Samurai v2 (visto a 1 fps il 14/12): meglio, ma il fucile è piccolo e la metà bassa dello schermo resta vuota (ingrandire archibugio e schieramento, usare 300-1150 px); ritratto di Oda fermo 4 s e katana finale ferma 5 s: un visual non deve restare immobile più di 2,5 s (aggiungere movimento o dividere la scena).
 - Primo compito: autocontrollo del video dei samurai (passo 2 di claude-qui.md, 1 fotogramma al secondo dalla release "anteprime"), voti per secondo, correggere le scene piatte.
 - Gio (14/12 mattina): "ci siamo quasi" ma vuole animazioni più dettagliate in OGNI video. Nei copioni nuovi: al massimo 2 schede (titolo/contatore/confronto/linea_tempo) per video, il resto animazione a tappe della storia, mappe e pop-up. Corona solo per re e regine europei (rifatta in Remotion).
 - Guardare le anteprime dei primi video con le animazioni nuove (schieramento, statua, elmo) e correggere quello che non va
