@@ -121,8 +121,43 @@ def upload(cfg: dict, video: Path, script: dict, publish_at: datetime | None, co
         _, resp = req.next_chunk()
     cover = cover or video.parent / "copertina.jpg"
     if cover.exists():
-        set_cover(resp["id"], cover, yt)
+        if not set_cover(resp["id"], cover, yt):
+            keep_cover(resp["id"], cover)  # Gio 15/12: la copertina ci deve essere SEMPRE: si riprova dopo
+    else:
+        print(f"ATTENZIONE: copertina mancante per {resp['id']} ({cover})")
     return resp["id"]
+
+
+# Copertine che YouTube non ha accettato (15/12: errore 429 "too many thumbnails recently"): restano nel repo e
+# ogni partenza di "Pubblica all'orario" e del giornaliero le riprova finché non entrano.
+PENDING_COVERS = Path(__file__).resolve().parents[1] / "data" / "copertine_in_attesa"
+
+
+def keep_cover(video_id: str, cover: Path) -> None:
+    import shutil
+    PENDING_COVERS.mkdir(parents=True, exist_ok=True)
+    shutil.copy(cover, PENDING_COVERS / f"{video_id}.jpg")
+    print(f"Copertina di {video_id} messa da parte: verrà riprovata alla prossima partenza")
+
+
+def retry_covers() -> int:
+    """Rimette le copertine in attesa. Si ferma al primo 429 (limite YouTube: riprova la volta dopo)."""
+    files = sorted(PENDING_COVERS.glob("*.jpg")) if PENDING_COVERS.exists() else []
+    if not files:
+        return 0
+    yt = build("youtube", "v3", credentials=credentials(), cache_discovery=False)
+    done = 0
+    for f in files:
+        try:
+            yt.thumbnails().set(videoId=f.stem, media_body=MediaFileUpload(str(f), mimetype="image/jpeg")).execute()
+            f.unlink()
+            done += 1
+            print(f"Copertina rimessa: https://youtube.com/shorts/{f.stem}")
+        except Exception as e:
+            print(f"Copertina di {f.stem} ancora rifiutata: {str(e)[:160]}")
+            if "429" in str(e) or "too many" in str(e).lower():
+                break
+    return done
 
 
 def set_cover(video_id: str, cover: Path, yt=None, wait_s: int = 600) -> bool:
@@ -153,6 +188,8 @@ def set_cover(video_id: str, cover: Path, yt=None, wait_s: int = 600) -> bool:
             ok = True
         except Exception as e:
             print(f"Copertina non accettata da YouTube: {str(e)[:200]}")
+            if "429" in str(e) or "too many" in str(e).lower():
+                break  # limite YouTube: inutile insistere, la copertina va in attesa
         if attempt == 0:
             time.sleep(60)
     return ok
@@ -161,7 +198,10 @@ def set_cover(video_id: str, cover: Path, yt=None, wait_s: int = 600) -> bool:
 if __name__ == "__main__":  # python -m clipping.youtube copertina VIDEO_ID file.jpg
     import sys
     if len(sys.argv) == 4 and sys.argv[1] == "copertina":
-        sys.exit(0 if set_cover(sys.argv[2], Path(sys.argv[3]), wait_s=60) else 1)
+        ok = set_cover(sys.argv[2], Path(sys.argv[3]), wait_s=60)
+        if not ok:
+            keep_cover(sys.argv[2], Path(sys.argv[3]))
+        sys.exit(0 if ok else 1)
 
 
 def video_stats(video_ids: list[str], start: str, end: str) -> list[dict]:

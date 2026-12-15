@@ -39,7 +39,8 @@ jobs:
           items = json.load(open("data/in_uscita.json")) if os.path.exists("data/in_uscita.json") else []
           now = datetime.now(timezone.utc)
           due = [i for i in items if datetime.fromisoformat(i["ora"]) - timedelta(minutes=6) <= now]
-          print("go=" + ("true" if on and due else "false"))
+          covers = os.path.isdir("data/copertine_in_attesa") and any(f.endswith(".jpg") for f in os.listdir("data/copertine_in_attesa"))
+          print("go=" + ("true" if on and (due or covers) else "false"))
           PY
           cat "$GITHUB_OUTPUT"
 
