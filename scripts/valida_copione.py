@@ -84,8 +84,8 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
     n = sum(len(s.get("testo", "").split()) for s in sc["scene"])
     if omini and vel_n < 18:
         warn.append(f'voce "{vel}": per gli omini usa "velocita": "+20%" (Gio: parlare un po\' più veloce invece di tagliare)')
-    if n > hi * wps:
-        err.append(f"troppo lungo: {n} parole, massimo {int(hi * wps)} (= {hi} s): taglia i passaggi secondari")
+    if n > round(hi * wps):
+        err.append(f"troppo lungo: {n} parole, massimo {round(hi * wps)} (= {hi} s): taglia i passaggi secondari")
     elif n > hi * wps - 5:
         warn.append(f"{n} parole: al limite dei {hi} s, se puoi togli qualche anno o numero letto per esteso")
     elif n < lo * wps:
