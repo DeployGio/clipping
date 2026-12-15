@@ -84,6 +84,8 @@ def upload_pending(cfg: dict, slots: list) -> tuple[list, bool]:
             when = slots[0]
             cov = Path(d) / it["file"].replace(".mp4", ".jpg")
             _gh("release", "download", TAG, "-p", cov.name, "-D", d, "--clobber")
+            if not cov.exists():  # copertina sempre (Gio 15/12): riserva dalla release "anteprime"
+                _gh("release", "download", "anteprime", "-p", cov.name, "-D", d, "--clobber")
             try:
                 vid = youtube.upload(cfg, path, it["copione"], when, cov if cov.exists() else None)
             except Exception as e:

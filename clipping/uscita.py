@@ -93,6 +93,8 @@ def publish_due(cfg: dict) -> int:
                 continue
             cov = Path(d) / it["file"].replace(".mp4", ".jpg")
             _gh("release", "download", TAG, "-p", cov.name, "-D", d, "--clobber")
+            if not cov.exists():  # copertina sempre (Gio 15/12): riserva dalla release "anteprime"
+                _gh("release", "download", "anteprime", "-p", cov.name, "-D", d, "--clobber")
             try:
                 vid = youtube.upload(cfg, path, it["copione"], None, cov if cov.exists() else None)
             except Exception as e:
@@ -116,3 +118,8 @@ if __name__ == "__main__":  # python -m clipping.uscita (workflow "Pubblica all'
         print("Interruttore spento (attivo: false). Nessuna azione.")
     else:
         publish_due(_cfg)
+        try:
+            from . import youtube as _yt
+            _yt.retry_covers()
+        except Exception as _e:
+            print(f"Copertine in attesa non riprovate: {_e}")

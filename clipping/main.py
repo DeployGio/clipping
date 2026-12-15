@@ -234,6 +234,12 @@ def main() -> int:
         return 0
     cfg["_solo_copione"] = args.copione
     upload = not (args.no_upload or cfg.get("solo_test"))
+    if upload:
+        try:  # Gio 15/12: copertina sempre; quelle rifiutate da YouTube si riprovano a ogni partenza
+            from . import youtube as _yt
+            _yt.retry_covers()
+        except Exception as e:
+            print(f"Copertine in attesa non riprovate: {e}")
     n = args.n or (1 if args.copione else cfg["video"]["video_al_giorno"])  # prova di un copione = 1 solo video
     slots: list = []
     limit = False
