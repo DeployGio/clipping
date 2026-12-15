@@ -36,6 +36,12 @@ animazioni più dettagliate che seguono il copione. Ogni orario usa SOLO copioni
   non lo stesso fatto detto con altre parole. Il validatore dà errore se argomento o titolo somigliano a un video già
   fatto e avvisa se ritornano gli stessi nomi: in quel caso scrivi in `problemi_corretti` perché la storia è nuova.
 
+- **Copertina diversa per fascia (Gio 15/12 notte, automatica dal campo `"fascia"`):** storia = stile di sempre con
+  "STORIA VERA"; crimine = fascicolo scuro con nastro della polizia, timbro "CASO VERO" e ultima riga rossa; relax =
+  colori allegri, stelline, adesivo "STORIA BUFFA" e ultima riga su un'etichetta bianca. Le 2 righe di `"copertina"`
+  restano corte (max 12 caratteri): nel crimine il nome + la svolta ("AL CAPONE", "PRESO PER TASSE"), nel relax la
+  cosa buffa ("UN GATTO", "SINDACO").
+
 ### Regole per la fascia `crimine` (18:30): YouTube deve restare monetizzabile
 1. **Fatti veri e controllati:** almeno 3 fonti affidabili in `ricerca.fonti` (giornali seri, sentenze, libri,
    Wikipedia solo come punto di partenza). Numeri, date e condanne esattamente come nelle fonti. Se le fonti non

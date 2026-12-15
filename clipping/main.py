@@ -141,7 +141,7 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
             if remotion_render.available():
                 try:
                     with run.step("remotion"):
-                        video, segs, crediti, problemi_visual = remotion_render.render(cfg, timed, words, voice, out, cover_lines=sc.get("copertina") or sc["titolo"].upper().split(":")[0].split()[:4], omini=sc.get("omini"))
+                        video, segs, crediti, problemi_visual = remotion_render.render(cfg, timed, words, voice, out, cover_lines=sc.get("copertina") or sc["titolo"].upper().split(":")[0].split()[:4], omini=sc.get("omini"), fascia=topics.fascia_of(ready_doc) if ready_path else "storia")
                     run.set(tema=remotion_render.animate.CURRENT_THEME, motore="remotion")
                     if crediti:
                         sc["credits"] = crediti
