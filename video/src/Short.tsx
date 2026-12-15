@@ -8,6 +8,7 @@ import {MapScene, RouteScene, TourScene} from './MapScene';
 import {StatueScene, HelmetScene, BattleScene, MatchlockScene} from './Story';
 import {GearsScene, EngineScene, CalendarScene, CrownScene, HeightScene, TerracottaScene, SphereScene, PhysicianScene} from './Story2';
 import {CONTINUOUS} from './Continuo';
+import {Entrata} from './Entrata';
 import {PhotoScene, VideoScene, TitleScene, CounterScene, TelegramScene, TimelineScene, CompareScene, ScrollScene, PanelScene, DetailScene, ShowcaseScene, MothScene} from './Scenes';
 
 export type Theme = {ink: string; gold: string; red: string; sea: string; land: string; landEdge: string; bg: string};
@@ -147,6 +148,7 @@ export const Short: React.FC<ShortProps> = ({audio, theme, segments, captions, c
           </Sequence>
         );
       })}
+      <Entrata accent={theme.gold} accent2={theme.red} />
       <Overlay />
       <Captions groups={captions} theme={theme} />
       {audio ? <Audio src={staticFile(audio)} /> : null}

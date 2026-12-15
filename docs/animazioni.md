@@ -75,3 +75,6 @@ Modello: short di Gio "Perché in Svizzera si parla italiano?". Un solo mondo: r
 reES, rePT, papa, navigatore, colono, brasiliano; oggetti pen/flag/scroll), fumetti scritti a mano (Bubble, Caveat),
 riga luminosa che si disegna, metà del mondo tratteggiate (Hatch), rotte con nave (Caravel), badge-bandiera rotondi,
 contatore degli anni in alto. 16 tappe (valore 0-15). Pezzi riutilizzabili per altre storie "perché qui si parla X".
+
+## Entrata comune (tutti i video)
+`video/src/Entrata.tsx`, sopra la prima scena per 0,8 s (non ritarda voce né scena): carta con retino e linee di velocità, oblò a fumetto al centro che mostra già la scena e si apre a tutto schermo, stelline nei colori del tema. Suono in `sfx.build` (risucchio + colpo a 0,62 s). Non serve niente nel copione.
