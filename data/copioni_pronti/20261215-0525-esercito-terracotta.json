@@ -1,0 +1,502 @@
+{
+ "argomento": "La scoperta dell'Esercito di terracotta",
+ "angolo": "cercavano acqua, hanno trovato un esercito",
+ "formato": "storia di una scoperta",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-15",
+ "copione": {
+  "filo_narrativo": "Nel 1974, durante una siccità vicino a Xi'an, dei contadini scavano un pozzo e trovano una testa di argilla: sotto il campo c'è l'esercito di terracotta del primo imperatore, più di ottomila soldati con cavalli e carri, ognuno con un volto diverso e un tempo dipinto. La tomba vera non è mai stata aperta.",
+  "titolo": "Cercavano acqua e hanno trovato un esercito",
+  "musica": "Morning-Mood",
+  "durata_max": 55,
+  "copertina": [
+   "UN POZZO",
+   "8000 SOLDATI"
+  ],
+  "descrizione": "Nel 1974 dei contadini cinesi scavano un pozzo per la siccità. Trovano l'esercito di terracotta del primo imperatore. #storia #cina #shorts",
+  "tag": [
+   "esercito di terracotta",
+   "Xi'an",
+   "primo imperatore",
+   "Qin Shi Huang",
+   "Cina",
+   "archeologia",
+   "scoperte",
+   "storia",
+   "curiosità storiche",
+   "1974"
+  ],
+  "scene": [
+   {
+    "testo": "Nel 1974, in Cina, dei contadini scavano un pozzo. E trovano un esercito.",
+    "cosa_si_vede": "farmers digging a well in a dry field, below rows of clay soldiers",
+    "ricerca_video": "dry field dust",
+    "ricerche_alternative": [
+     "desert dust",
+     "field sunset"
+    ],
+    "visuals": [
+     {
+      "tipo": "terracotta",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 1,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "terracotta",
+      "righe": [
+       "UN ESERCITO"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 3,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "C'è la siccità, vicino alla città di Xi'an, e serve acqua per i campi.",
+    "cosa_si_vede": "dry cracked earth under a burning sun in rural China",
+    "ricerca_video": "dry cracked earth desert",
+    "ricerche_alternative": [
+     "desert dust",
+     "field sunset"
+    ],
+    "visuals": [
+     {
+      "tipo": "mappa",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "XI'AN",
+       "lon": 108.94,
+       "lat": 34.34
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "video",
+      "righe": [],
+      "sotto": "",
+      "cerca": "dry cracked earth desert",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Scavando, la pala colpisce una testa di argilla. Accanto c'è una punta di freccia di bronzo.",
+    "cosa_si_vede": "a clay head emerging from the soil next to a bronze arrowhead",
+    "ricerca_video": "dry field dust",
+    "ricerche_alternative": [
+     "desert dust",
+     "ruins"
+    ],
+    "visuals": [
+     {
+      "tipo": "terracotta",
+      "righe": [
+       "TESTA DI ARGILLA"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 2,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "titolo",
+      "righe": [
+       "BRONZO"
+      ],
+      "sotto": "una punta di freccia",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Arrivano gli archeologi. Sotto quel campo ci sono più di ottomila soldati di terracotta, con cavalli e carri.",
+    "cosa_si_vede": "huge pit with rows of terracotta warriors, horses and chariots",
+    "ricerca_video": "ruins",
+    "ricerche_alternative": [
+     "desert dust",
+     "field sunset"
+    ],
+    "visuals": [
+     {
+      "tipo": "terracotta",
+      "righe": [
+       "OLTRE 8.000"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 3,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "terracotta",
+      "righe": [
+       "CAVALLI E CARRI"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 4,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Li fa costruire il primo imperatore della Cina, più di duemila anni fa, per proteggerlo dopo la morte.",
+    "cosa_si_vede": "clay army lined up in front of the emperor's burial mound",
+    "ricerca_video": "ruins",
+    "ricerche_alternative": [
+     "desert dust",
+     "field sunset"
+    ],
+    "visuals": [
+     {
+      "tipo": "linea_tempo",
+      "righe": [
+       "210 a.C.",
+       "1974"
+      ],
+      "sotto": "sepolti per oltre 2000 anni",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "terracotta",
+      "righe": [
+       "PER L'ALDILÀ"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ogni volto è diverso. E i soldati sono dipinti a colori vivaci, ma all'aria la vernice si stacca in pochi minuti.",
+    "cosa_si_vede": "close up of different clay faces, then a painted warrior losing its colors",
+    "ricerca_video": "ruins",
+    "ricerche_alternative": [
+     "dust",
+     "smoke"
+    ],
+    "visuals": [
+     {
+      "tipo": "terracotta",
+      "righe": [
+       "OGNI VOLTO"
+      ],
+      "sotto": "è diverso",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "terracotta",
+      "righe": [
+       "I COLORI"
+      ],
+      "sotto": "spariscono in pochi minuti",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 6,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "La tomba dell'imperatore, lì vicino, non è mai stata aperta. Un antico storico scrive che dentro scorrono fiumi di mercurio.",
+    "cosa_si_vede": "unopened burial mound at night, rivers of mercury inside",
+    "ricerca_video": "night stars",
+    "ricerche_alternative": [
+     "moon night",
+     "mist"
+    ],
+    "visuals": [
+     {
+      "tipo": "terracotta",
+      "righe": [
+       "MAI APERTA"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 7,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "pergamena",
+      "righe": [
+       "fiumi e mari",
+       "di mercurio",
+       "scorrono",
+       "nella tomba"
+      ],
+      "sotto": "Memorie storiche",
+      "cerca": "",
+      "didascalia": "Sima Qian",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "E loro cercano soltanto un po' d'acqua. Seguimi per una curiosità al giorno.",
+    "cosa_si_vede": "farmers digging a well, unaware of the army beneath",
+    "ricerca_video": "dry field dust",
+    "ricerche_alternative": [
+     "desert dust",
+     "field sunset"
+    ],
+    "visuals": [
+     {
+      "tipo": "terracotta",
+      "righe": [
+       "UN ESERCITO"
+      ],
+      "sotto": "sotto un pozzo",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 3,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "terracotta",
+      "righe": [
+       "CERCAVANO ACQUA"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 1,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   }
+  ],
+  "pronuncia": {
+   "Xi'an": "Sciàn"
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "Data della scoperta detta solo come anno (le fonti danno 23 o 29 marzo 1974)",
+   "Tolto il nome dell'imperatore dalla voce (Qin Shi Huang è difficile per la voce sintetica): 'il primo imperatore della Cina'",
+   "Ritratto dell'imperatore escluso: quelli noti sono di fantasia, dipinti secoli dopo (regola 3e)",
+   "Numero 'più di ottomila' come stima delle fonti; carri e cavalli detti senza numeri per non accumularne",
+   "Animazione nuova 'terracotta' a tappe: pozzo nella siccità, testa e punta di freccia, fossa a perdita d'occhio, cavalli e carri, volti diversi, colori che cadono, tumulo con fiumi di mercurio; finale che torna al pozzo"
+  ],
+  "ricerca": {
+   "storia_vera": "Nel marzo 1974, durante una siccità, Yang Zhifa e altri contadini scavano un pozzo a Lintong, vicino a Xi'an, e trovano una testa di terracotta e una punta di freccia di bronzo. Gli scavi rivelano l'esercito di terracotta del primo imperatore Qin Shi Huang (lavori dal 246 a.C., sepoltura 210-209 a.C.): più di 8.000 soldati, 130 carri, 520 cavalli e 150 cavalli da sella, volti diversi, in origine dipinti (la vernice si sfalda in pochi minuti all'aria). Il tumulo, 1,5 km a ovest, non è mai stato aperto; Sima Qian scrive di fiumi di mercurio.",
+   "fatti": [
+    "Marzo 1974 (23 o 29 a seconda delle fonti): contadini scavano un pozzo durante una siccità",
+    "Trovano una testa di terracotta e una punta di freccia di bronzo (Yang Zhifa)",
+    "Luogo: Lintong, Xi'an, provincia dello Shaanxi",
+    "Più di 8.000 soldati, 130 carri, 520 cavalli da tiro e 150 da sella (stime)",
+    "Costruito per il primo imperatore Qin Shi Huang: lavori dal 246 a.C., sepolto nel 210-209 a.C.",
+    "I volti sono diversi uno dall'altro",
+    "In origine dipinti: la vernice si sfalda entro pochi minuti dall'esposizione all'aria",
+    "Il tumulo dell'imperatore non è mai stato aperto",
+    "Lo storico Sima Qian descrive fiumi di mercurio nella tomba",
+    "Yang Zhifa riceve 300 yuan e poi firma libri nel negozio del museo"
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Terracotta_Army",
+    "https://en.wikipedia.org/wiki/Yang_Zhifa",
+    "https://www.nationalgeographic.com/history/history-magazine/article/china-terra-cotta-warriors-made-by-army-artisans",
+    "https://www.history.com/news/5-things-you-may-not-know-about-the-terra-cotta-army"
+   ]
+  }
+ }
+}

@@ -18,7 +18,7 @@ from . import animate
 ROOT = Path(__file__).resolve().parents[1]
 VIDEO = ROOT / "video"
 
-TAPPE = {"liberta": "liberty", "torre_pisa": "pisa", "guerra_emu": "emu", "statura": "height", "statua": "statue", "elmo": "helmet", "schieramento": "battle", "ingranaggi": "gears",
+TAPPE = {"liberta": "liberty", "torre_pisa": "pisa", "guerra_emu": "emu", "statura": "height", "terracotta": "terracotta", "sfera": "sphere", "statua": "statue", "elmo": "helmet", "schieramento": "battle", "ingranaggi": "gears",
          "macchina_analitica": "engine", "calendario": "calendar", "archibugio": "matchlock"}
 SIMPLE = {"orologio", "navi", "fuoco", "bandiera"}  # restano animazioni Python, passate come clip
 
