@@ -34,6 +34,21 @@ battute dei personaggi, voce Diego +12%. Tutto il resto di questo file vale solo
    con il blocco `"omini"` (`config claude_qui.solo_omini`); quelli vecchio stile finiscono in
    `data/copioni_vecchio_stile/` (non cancellarli). L'API non scrive più copioni (`api_se_mancano: false`).
 7. **Copione di esempio completo:** `docs/omini_esempio.json` (Alaska, 15/12).
+8. **Più interessanti (Gio 15/12 sera: "3 ma fatti bene, più interessanti, più movimento dall'inizio").**
+   - **Scelta della storia, "test del bar":** la tieni solo se la racconteresti a un amico al bar e lui direbbe
+     "ma davvero?". Serve almeno UNA di queste: posta in gioco assurda (una guerra per un maiale, un secchio, un'isola),
+     un ribaltamento (chi doveva vincere perde, un errore di una parola cambia un confine), un personaggio fuori di
+     testa (l'imperatore Norton), una conseguenza che chi guarda vede ancora oggi. Scarta i fatti da libro di scuola
+     ("la scoperta di X nel 19XX") se non hanno un colpo di scena. I video più visti finora (Einstein, guerra di 38
+     minuti, pipì dei romani: 1.000-1.250 views) sono tutti "assurdi ma veri". In cima alla coda ci sono idee così.
+   - **Movimento dal fotogramma 0:** la tappa 0 non è mai una mappa ferma. Al primo fotogramma c'è già qualcosa che
+     succede: la camera parte larga e vola sul luogo (camera della tappa 0 diversa da quella "di riposo"), un omino entra
+     camminando (`verso`), un oggetto `esplosione`/`!`/`?` o un fumetto con `ritardo` 0. Il codice aggiunge anche uno
+     zoom indietro nel primo secondo (Short.tsx) per tutti i video.
+   - **Prima frase = il conflitto, non il contesto:** "Nel 1859 un maiale quasi fa scoppiare una guerra." e NON
+     "Nel 1859, sulle isole San Juan, tra Canada e Stati Uniti...". Il contesto arriva dopo, nella tappa 1.
+   - **Un evento ogni 2 secondi:** ogni tappa aggiunge qualcosa che si muove (omino che cammina, numero che conta,
+     freccia, paese che si colora, fumetto). Se due tappe di fila hanno solo un fumetto nuovo, aggiungi un'azione.
 
 ## Novità Gio 14/12 notte (valgono sopra le regole più vecchie)
 **Ogni giorno: 1 video "ricercato" + 2 video come prima.** Dei 3 copioni del giorno, UNO è fatto con un'animazione

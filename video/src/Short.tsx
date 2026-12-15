@@ -55,8 +55,12 @@ const Transition: React.FC<{children: React.ReactNode; first: boolean; dur: numb
   const {fps} = useVideoConfig();
   const xf = XF * fps;
   const p = first ? 1 : interpolate(frame, [0, xf], [0, 1], {extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)});
+  // Gio 15/12: "più movimento dall'inizio". Il primo fotogramma non è mai fermo: la scena parte già in volo
+  // (zoom indietro e leggera rotazione nel primo secondo), così il pollice non scorre via.
+  const punch = first ? interpolate(frame, [0, 1.1 * fps], [1, 0], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)}) : 0;
   // varie entrate: dissolvenza, scivolata dal basso, zoom indietro
   const style: React.CSSProperties = {opacity: p};
+  if (first) style.transform = `scale(${1 + 0.22 * punch}) rotate(${-1.5 * punch}deg)`;
   if (!first && kind % 3 === 1) style.transform = `translateY(${(1 - p) * 140}px)`;
   if (!first && kind % 3 === 2) style.transform = `scale(${1.12 - 0.12 * p})`;
   return <AbsoluteFill style={style}>{children}</AbsoluteFill>;
