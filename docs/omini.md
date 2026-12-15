@@ -1,0 +1,50 @@
+# Motore "omini" (video/src/Omini.tsx) — formato del copione
+
+Stile scelto da Gio il 15/12 per TUTTI i video. Esempio completo: `docs/omini_esempio.json`.
+
+Ogni scena: `"visuals": [{"tipo": "omini", "valore": N, ...}]` con N = indice della tappa (di solito = indice scena).
+Scene consecutive "omini" diventano un'unica animazione senza tagli: la camera vola da una tappa all'altra.
+
+```json
+"omini": {
+  "personaggi": {
+    "zar":    {"tipo": "zar", "baffi": true, "colori": ["#1F3A68", "#E8C14A"]},
+    "seward": {"tipo": "mercante", "capelli": "#BBBBBB"}
+  },
+  "tappe": [ { ...tappa 0... }, { ...tappa 1... } ]
+}
+```
+
+**Tipi di omino:** re, regina, papa, imperatore (bicorno), zar, soldato, navigatore, esploratore, contadino, colono,
+scienziato, mercante (cilindro), monaco, cercatore, faraone, samurai, romano (alloro), generico, donna.
+Opzioni: `colori` [veste, dettaglio], `pelle`, `capelli`, `barba`, `baffi`.
+
+**Umori** (omini e facce dei paesi): happy, angry, shock, sly, sad, calm.
+
+## Una tappa (tutti i campi sono facoltativi)
+| campo | cosa fa |
+|---|---|
+| `camera: [lon, lat, ampiezza]` | centro e larghezza in gradi di longitudine (8 = stretto, 70 = continente). Se manca resta quella di prima |
+| `anno: 1867` o `"45 a.C."` | grande in alto; tra due numeri gli anni scorrono. `null` = nascosto |
+| `paesi: {"Italia": "#E0352B"}` | paese colorato (nomi italiani di `video/public/countries.json`). Oggetto: `{colore, faccia, fumetto, dove, scala, taglio}` |
+| `taglio: [lonMin, latMin, lonMax, latMax]` | colora solo quella parte (es. Alaska: `"Stati Uniti d'America#alaska"` con taglio `[-180,50,-141,73]`; il testo dopo `#` è solo un'etichetta). Se cambia tra tappe, il bordo avanza piano |
+| `omini: [{chi, dove/schermo, umore, fumetto, oggetto, verso, scala, gira, ritardo}]` | `chi` = chiave in personaggi. Se lo stesso `chi` c'è nella tappa dopo, cammina fin lì. `verso` = cammina durante la tappa. `gira` = guarda a sinistra |
+| oggetti in mano | penna, bandiera, pergamena, soldi, spada, fucile, cannocchiale, libro, piccone |
+| `fumetti: [{dove/schermo, testo, ritardo}]` | fumetti liberi (città, folla, giornali) |
+| `linee: [{tipo, punti, colore, nave, etichetta, id}]` | tipo `rotta` (tratteggio dorato che si disegna per tutta la tappa; `nave` = colore della vela), `freccia` (avanzata, esercito), `riga` (confine luminoso), `confine` (tratteggiato) |
+| `zone: {lon, ovest, est}` | metà del mondo tratteggiate di due colori (stile Tordesillas) |
+| `etichette: [{dove, testo}]` | scritte a mano sulla mappa |
+| `numeri: [{id, a, da, testo, dove/schermo}]` | pillola che conta (decimali come in `a`: 7.2, 1.57). Stesso `id` nella tappa dopo = continua a contare |
+| `cartello: {sopra, testo, dove/schermo, colore}` | cartello tipo "LINGUA UFFICIALE / PORTOGHESE" |
+| `oggetti: [{tipo, dove/schermo, testo, sopra, colori, scala, id}]` | calendario (sopra=mese, testo=giorno; stesso `id` = i numeri scorrono), soldi, oro, corona, bandiera (colori, testo "h" = righe orizzontali), nave, esplosione, cuore, x, spunta, ghiaccio, fuoco, isola (testo = nome), ?, ! |
+
+`dove` = [lon, lat] sulla mappa; `schermo` = [x, y] in pixel (1080x1920). Le facce stanno sul punto dell'etichetta del
+paese se manca `dove`. I sottotitoli stanno da y 1250 in giù: personaggi a schermo con i piedi entro y ~1150.
+Le isole piccole (Sant'Elena, Diomede) non ci sono nella mappa: usare l'oggetto `isola`.
+
+Suoni: automatici da cosa cambia tra le tappe (`sfx._omini`): whoosh se la camera si sposta, pop per omini, facce e
+fumetti, tic per anni e numeri, fruscio+colpo per righe e frecce, onde per le navi, monete per soldi/oro.
+
+## Prova a fotogrammi (0 crediti)
+`cd video && npm ci` (una volta), poi `python3 scripts/prova_omini.py data/copioni_pronti/COPIONE.json` e guarda
+`/tmp/omini-foglio.jpg` (un fotogramma per tappa, ~30 s di render).

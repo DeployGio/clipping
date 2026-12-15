@@ -270,6 +270,13 @@ const Oggetto: React.FC<{o: OggettoSpec; frame: number; num?: string}> = ({o, fr
     case 'cuore': return <path d="M0,40 C-90,-20 -50,-90 0,-40 C50,-90 90,-20 0,40 Z" fill="#E63946" stroke={INK} strokeWidth={6} transform={`scale(${1 + 0.08 * Math.sin(frame / 4)})`} />;
     case 'x': return <g stroke="#E63946" strokeWidth={26} strokeLinecap="round"><path d="M-60,-60 L60,60 M60,-60 L-60,60" /></g>;
     case 'spunta': return <path d="M-60,0 L-16,44 L64,-50" fill="none" stroke="#2DC653" strokeWidth={26} strokeLinecap="round" strokeLinejoin="round" />;
+    case 'isola': return (
+      <g>
+        <path d="M-110,10 Q-120,-50 -40,-60 Q30,-80 90,-40 Q130,0 80,40 Q0,70 -70,50 Q-110,40 -110,10 Z" fill="#E8D7A8" stroke={INK} strokeWidth={6} />
+        <path d="M-90,8 Q-96,-36 -36,-44 Q24,-60 70,-30 Q100,0 64,26 Q0,48 -56,36 Q-90,28 -90,8 Z" fill={col[0] || '#4CAF50'} />
+        {o.testo ? <text x={0} y={110} textAnchor="middle" fontFamily="Caveat" fontWeight={700} fontSize={58} fill="white" stroke={INK} strokeWidth={8} paintOrder="stroke">{o.testo}</text> : null}
+      </g>
+    );
     case 'ghiaccio': return <g>{[[-50, 10], [10, -10], [50, 20]].map(([x, y], i) => <path key={i} d={`M${x - 40},${y + 30} L${x - 10},${y - 40} L${x + 34},${y + 30} Z`} fill="#DFF3FF" stroke={INK} strokeWidth={5} strokeLinejoin="round" />)}</g>;
     case 'fuoco': return (
       <g>{[0, 1, 2].map((i) => <path key={i} transform={`translate(${(i - 1) * 40} 0) scale(${1 - Math.abs(i - 1) * 0.3} ${1 + 0.12 * Math.sin(frame / 3 + i)})`}
@@ -587,7 +594,8 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
           const from = prevN ? prevN.a : nm.da ?? 0;
           const v = interpolate(local, [(nm.ritardo ?? 0.4), (nm.ritardo ?? 0.4) + 1.6], [from, nm.a], {...clamp, easing: Easing.out(Easing.cubic)});
           const [x, y] = where(nm);
-          const label = `${Number.isInteger(nm.a) ? Math.round(v).toLocaleString('it-IT') : v.toFixed(1).replace('.', ',')}${nm.testo ? ' ' + nm.testo : ''}`;
+          const dec = Number.isInteger(nm.a) ? 0 : Math.min(2, (String(nm.a).split('.')[1] || '').length);
+          const label = `${dec ? v.toFixed(dec).replace('.', ',') : Math.round(v).toLocaleString('it-IT')}${nm.testo ? ' ' + nm.testo : ''}`;
           const w = label.length * 34 + 90;
           return (
             <g key={`n${i}`} transform={`translate(${x} ${y}) scale(${Math.max(0, p)})`}>

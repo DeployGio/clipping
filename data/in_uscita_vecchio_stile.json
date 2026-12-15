@@ -33,5 +33,78 @@
       "formato": null,
       "voto_revisione": 8
     }
+  },
+  {
+    "file": "20261214-2259-i-vichinghi-non-avevano-le-corna-sugli-elmi-un-inv.mp4",
+    "ora": "2026-12-15T18:30:00+01:00",
+    "ora_locale": "2026-12-15 18:30",
+    "item": {
+      "argomento": "I vichinghi non avevano le corna sugli elmi: è un'invenzione dell'Ottocento per opere e costumi teatrali",
+      "angolo": "racconto in stile story time",
+      "formato": "mito da sfatare",
+      "aggiunto": "2026-12-13T01:10:16.208410+00:00"
+    },
+    "copione": {
+      "titolo": "I vichinghi non avevano le corna: colpa di un'opera",
+      "descrizione": "L'unico elmo vichingo quasi intero non ha corna. Le corna le ha inventate un costumista nel 1876, per un'opera di Wagner.\n\n#shorts #storia #curiosità #vichinghi #elmovichingo #Gjermundbu #Wagner #Bayreuth\n\nCrediti immagini:\nMappa: Natural Earth (pubblico dominio)\nVideo: Pixabay\nImmagine: Wikimedia Commons, File:Richard Wagner, Paris, 1861.jpg (Public domain)\nImmagine: Wikimedia Commons, File:Carl Emil Doepler - The poisioning of Claudius.jpg (Public domain)",
+      "tag": [
+        "vichinghi",
+        "elmo vichingo",
+        "Gjermundbu",
+        "Wagner",
+        "Bayreuth",
+        "miti storici",
+        "curiosità storiche",
+        "storia",
+        "Norvegia",
+        "1876"
+      ],
+      "credits": [
+        "Mappa: Natural Earth (pubblico dominio)",
+        "Video: Pixabay",
+        "Immagine: Wikimedia Commons, File:Richard Wagner, Paris, 1861.jpg (Public domain)",
+        "Immagine: Wikimedia Commons, File:Carl Emil Doepler - The poisioning of Claudius.jpg (Public domain)"
+      ],
+      "formato": null,
+      "voto_revisione": 8
+    }
+  },
+  {
+    "file": "20261214-2305-ada-lovelace-scrisse-il-primo-algoritmo-per-una-ma.mp4",
+    "ora": "2026-12-15T21:00:00+01:00",
+    "ora_locale": "2026-12-15 21:00",
+    "item": {
+      "argomento": "Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843",
+      "angolo": "racconto in stile story time",
+      "formato": "storia di una scoperta",
+      "aggiunto": "2026-12-12T18:48:12.968331+00:00"
+    },
+    "copione": {
+      "titolo": "Il primo programma è del 1843, scritto da una donna",
+      "descrizione": "1843: Ada Lovelace scrive il primo programma per computer, per una macchina che non sarà mai costruita. E immagina che un giorno possa comporre musica.\n\n#shorts #storia #curiosità #AdaLovelace #CharlesBabbage #macchinaanalitica #primoprogramma #1843\n\nCrediti immagini:\nImmagine: Wikimedia Commons, File:Ada Lovelace Chalon portrait.jpg (Public domain)\nImmagine: Wikimedia Commons, File:Meaux (77), musée Bossuet - attribué à Thomas Philipps (1770-1845), portrait de Lord Byron, vers 1814.jpg (CC BY-SA 3.0)\nVideo: Pixabay\nMappa: Natural Earth (pubblico dominio)\nImmagine: Wikimedia Commons, File:Charles Babbage 1860.jpg (Public domain)\nImmagine: Wikimedia Commons, File:Houghton AC85.Su662.Zz843m - inscription.jpg (Public domain)\nImmagine: Wikimedia Commons, File:Babbages Analytical Engine, 1834-1871. (9660574685).jpg (CC BY-SA 2.0)",
+      "tag": [
+        "Ada Lovelace",
+        "Charles Babbage",
+        "macchina analitica",
+        "primo programma",
+        "1843",
+        "storia dell'informatica",
+        "Lord Byron",
+        "curiosità storiche",
+        "storia",
+        "donne nella scienza"
+      ],
+      "credits": [
+        "Immagine: Wikimedia Commons, File:Ada Lovelace Chalon portrait.jpg (Public domain)",
+        "Immagine: Wikimedia Commons, File:Meaux (77), musée Bossuet - attribué à Thomas Philipps (1770-1845), portrait de Lord Byron, vers 1814.jpg (CC BY-SA 3.0)",
+        "Video: Pixabay",
+        "Mappa: Natural Earth (pubblico dominio)",
+        "Immagine: Wikimedia Commons, File:Charles Babbage 1860.jpg (Public domain)",
+        "Immagine: Wikimedia Commons, File:Houghton AC85.Su662.Zz843m - inscription.jpg (Public domain)",
+        "Immagine: Wikimedia Commons, File:Babbages Analytical Engine, 1834-1871. (9660574685).jpg (CC BY-SA 2.0)"
+      ],
+      "formato": null,
+      "voto_revisione": 8
+    }
   }
 ]
