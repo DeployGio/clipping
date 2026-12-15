@@ -266,6 +266,17 @@ Prima di consegnare ogni copione e dopo l'autocontrollo a 1 fps del video:
 - **Mappe:** confini e nomi di oggi vanno bene solo se la frase parla di un luogo, non di uno stato storico diverso.
 - Annotare ogni errore trovato (anche corretto) nel rapporto della notte, sezione "Errori evitati".
 
+### 3f. Voce veloce, racconto vivo, animazione piena (Gio 15/12: "la catena è noiosa")
+- **Ritmo:** voce più veloce (config), pause corte. Frasi brevi e parlate, come un amico italiano che racconta una
+  storia incredibile al bar: verbi al presente, domande allo spettatore, niente frasi da enciclopedia, niente
+  riempitivi. Ogni frase aggiunge un fatto o una svolta; se una frase si può togliere senza perdere niente, toglila.
+- **Animazione principale PIENA:** mai un soggetto da solo su uno sfondo vuoto. In ogni fotogramma almeno 8 elementi
+  vivi: ambiente (cielo che si muove, fumo, polvere, luce, acqua, folla sullo sfondo), 2-3 personaggi o oggetti che
+  agiscono, dettagli (scintille, ombre, schegge, foglie, carte che volano), scritte e numeri che entrano sul posto.
+  Qualcosa di nuovo entra o cambia almeno ogni secondo. Usare tutto lo schermo (300-1150 px), non solo una striscia.
+- **Prova:** sul foglio a 1 fps, se un fotogramma sembra "vuoto" o uguale al precedente, aggiungere elementi o movimento.
+  Un video che annoia è un errore come un fatto sbagliato.
+
 ### 4. Idee nuove
 Se in `data/argomenti.json` restano meno di 15 argomenti, aggiungine fino ad averne 25:
 fatti specifici, sorprendenti e verificabili, epoche e luoghi vari, formati alternati

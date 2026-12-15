@@ -56,11 +56,11 @@ voce:
   # Gio 14/12 notte: "migliora dizione e cadenza, sennò non si capisce" -> un filo più lente e frase per frase
   # (ogni frase con la sua intonazione e una pausa vera tra una e l'altra, invece di tutto il testo in un colpo)
   continua: false
-  pausa_frasi: 0.32
-  rotazione:                   # Gio 13/12: si alternano video dopo video (in ordine)
-    - {voce: "it-IT-DiegoNeural", velocita: "-2%", tono: "+0Hz"}
-    - {voce: "it-IT-ElsaNeural", velocita: "-4%", tono: "-2Hz"}
-    - {voce: "it-IT-IsabellaNeural", velocita: "-4%", tono: "-2Hz"}
+  pausa_frasi: 0.18            # Gio 15/12: "parla più veloce" (ritmo da Short, pause corte)
+  rotazione:                   # Gio 15/12: più veloce · Gio 13/12: si alternano video dopo video (in ordine)
+    - {voce: "it-IT-DiegoNeural", velocita: "+10%", tono: "+0Hz"}
+    - {voce: "it-IT-ElsaNeural", velocita: "+7%", tono: "-2Hz"}
+    - {voce: "it-IT-IsabellaNeural", velocita: "+7%", tono: "-2Hz"}
 
 clip:
   fonte: "pixabay"             # clip d'atmosfera (chiave PIXABAY_API_KEY), scelte dal modello gratuito CLIP
