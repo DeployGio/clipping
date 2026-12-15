@@ -69,7 +69,7 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
     lo, hi = cfg["video"]["durata_secondi"]
     # un copione può chiedere fino a 75 s se serve per spiegare bene (claude-qui.md); Gio 14/12: chiarezza prima della brevità
     hi = min(75, int(sc.get("durata_max") or hi))
-    wps = 2.1
+    wps = 2.5  # Gio 15/12: voce più veloce
     n = sum(len(s.get("testo", "").split()) for s in sc["scene"])
     if n > hi * wps:
         err.append(f"troppo lungo: {n} parole, massimo {int(hi * wps)}")
