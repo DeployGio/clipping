@@ -25,6 +25,8 @@ SCHEMA = {
 
 def main() -> int:
     cfg = load_config()
+    from . import views
+    views.main()  # views VERE in data/views.json (statistiche.json qui sotto è in ritardo di 2-3 giorni)
     hist = [h for h in topics.history() if h.get("video_id")]
     if len(hist) < 5:
         print("Meno di 5 video pubblicati: aspetto più dati.")
@@ -43,7 +45,10 @@ def main() -> int:
         print("Nessuna statistica disponibile ancora.")
         return 0
 
-    (DATA / "statistiche.json").write_text(json.dumps({"dal": start.isoformat(), "al": end.isoformat(), "video": rows},
+    (DATA / "statistiche.json").write_text(json.dumps({
+        "attenzione": "YouTube Analytics: in ritardo di 2-3 giorni e sottostimato. Views vere in data/views.json; "
+                      "qui usare solo la ritenzione (averageViewPercentage) dei video vecchi di almeno 3 giorni.",
+        "dal": start.isoformat(), "al": end.isoformat(), "video": rows},
                                                       ensure_ascii=False, indent=1), encoding="utf-8")
     if cfg.get("claude_qui", {}).get("statistiche", True):
         print("Statistiche salvate in data/statistiche.json: le analizza Claude qui (0 crediti API).")

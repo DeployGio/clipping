@@ -99,7 +99,7 @@ di sempre."
 
 
 def _wps(lang: str) -> float:
-    return 2.5 if lang == "it" else 2.6  # Gio 15/12: voce più veloce (+7/+10%, pause 0,18 s)
+    return 2.0 if lang == "it" else 2.2  # misurato sui video montati (pause e tappe comprese): 1,7-2,2 parole/s
 
 
 def research(cfg: dict, item: dict) -> dict:

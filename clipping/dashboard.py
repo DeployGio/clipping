@@ -34,6 +34,10 @@ def _fmt_time(iso: str | None, tz: ZoneInfo) -> str:
         return iso
 
 
+def _n(x: int) -> str:
+    return f"{x:,}".replace(",", ".")
+
+
 def _cell(s: str) -> str:
     return str(s).replace("|", "/").replace("\n", " ")
 
@@ -60,6 +64,26 @@ def build() -> str:
           f"| Video al giorno | {cfg['video']['video_al_giorno']} — orari: {', '.join(cfg['video']['orari_pubblicazione'][:cfg['video']['video_al_giorno']])} |",
           f"| Voce | Edge, a rotazione: {', '.join(r['voce'].replace('it-IT-', '').replace('Neural', '') for r in cfg['voce'].get('rotazione', [])) or cfg['voce'].get('edge_voce', '')} |",
           f"| Argomenti in coda | {len(queue)} |", ""]
+
+    # ------------------------------------------------------------ views vere
+    vw = DATA / "views.json"
+    v = json.loads(vw.read_text(encoding="utf-8")) if vw.exists() else {}
+    L += ["## 📈 Views vere", ""]
+    if v.get("video"):
+        rows = v["video"]
+        best = sorted(rows, key=lambda r: r["views"], reverse=True)[:3]
+        L += [f"_Contatore pubblico di YouTube, letto il {_fmt_time(v.get('letto_il'), tz)}. "
+              f"(Le statistiche di Analytics arrivano con 2-3 giorni di ritardo: non usate qui.)_", "",
+              f"**{_n(v['totale_views'])} views** su {len(rows)} video · media {_n(v['totale_views'] // len(rows))} a video · "
+              f"migliori: " + ", ".join(f"{_cell(r['titolo'])[:35]} ({_n(r['views'])})" for r in best), "",
+              "| Uscito | Titolo | Durata | Views | Views/ora | Like | Link |", "|---|---|---|---|---|---|---|"]
+        for r in rows[:30]:
+            L.append(f"| {_fmt_time((r.get('uscito') or '').replace('Z', '+00:00'), tz)} | {_cell(r.get('titolo') or r['id'])} "
+                     f"| {r.get('durata_s') or '—'} s | **{_n(r['views'])}** | {r.get('views_ora') or '—'} | {r.get('like', 0)} "
+                     f"| [▶️](https://youtube.com/shorts/{r['id']}) |")
+        L.append("")
+    else:
+        L += ["_Ancora nessuna lettura: arriva alla prossima pubblicazione._", ""]
 
     # ------------------------------------------------------------ connessioni
     L += ["## Connessioni", "",

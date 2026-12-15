@@ -18,7 +18,7 @@ canale:
   cta_finale: "Seguimi per una curiosità al giorno."
 
 video:
-  durata_secondi: [35, 50]     # durata target del parlato (min, max)
+  durata_secondi: [40, 50]     # Gio 15/12: omini 40-50 s (i migliori 50-53 s, quelli da 66-79 s non vanno meglio)
   video_al_giorno: 3
   # Orari di pubblicazione (ora italiana). Ne usa i primi `video_al_giorno`.
   orari_pubblicazione: ["12:30", "18:30", "21:00"]
