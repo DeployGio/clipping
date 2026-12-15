@@ -68,3 +68,10 @@ Copione campo `"voce": {"voce": "it-IT-DiegoNeural", "velocita": "+4%", "tono": 
 
 Suoni: guerra_emu = raffiche, zampe, motore del camion, scatto a vuoto, giornale, rimbalzi (sfx._emu); le altre usano i suoni generici.
 | medico_egizio | 1 papiro che si srotola per quasi 5 metri col metro · 2 visita: polso che pulsa, GUARDA/TOCCA/ANNUSA/POLSO · 3 tre verdetti in cartigli (LO CURO / LOTTERÒ / NON SI CURA) · 4 ferita cucita, miele che cola, api · 5 cervello disegnato sul papiro | valore = tappa, righe[0], sotto | PhysicianScene |
+
+### tordesillas (continua, Geo.tsx) — 15/12, stile "mappa con personaggi"
+Modello: short di Gio "Perché in Svizzera si parla italiano?". Un solo mondo: rilievo vero + confini, camera che vola
+(CAM per tappa), paesi colorati con una FACCIA che reagisce (Face: happy/shock/angry/sad/sly), omini cartoon (Chibi:
+reES, rePT, papa, navigatore, colono, brasiliano; oggetti pen/flag/scroll), fumetti scritti a mano (Bubble, Caveat),
+riga luminosa che si disegna, metà del mondo tratteggiate (Hatch), rotte con nave (Caravel), badge-bandiera rotondi,
+contatore degli anni in alto. 16 tappe (valore 0-15). Pezzi riutilizzabili per altre storie "perché qui si parla X".

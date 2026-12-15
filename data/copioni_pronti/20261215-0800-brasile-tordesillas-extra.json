@@ -1,0 +1,592 @@
+{
+ "argomento": "Perché in Brasile si parla portoghese",
+ "angolo": "una riga tracciata dal Papa sull'oceano nel 1493-94 (Tordesillas) fa finire la costa del Brasile dalla parte del Portogallo",
+ "formato": "perché",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-15",
+ "copione": {
+  "filo_narrativo": "Tutto il Sud America parla spagnolo tranne il Brasile. Nel 1493 il Papa (spagnolo) divide il mondo con una riga nell'oceano; il Portogallo protesta e nel 1494 a Tordesillas la riga va 370 leghe a ovest di Capo Verde. Nel 1500 Cabral trova la costa brasiliana dalla parte portoghese; i coloni vanno oltre la riga e nel 1750 la Spagna lo riconosce. Oggi 200 milioni di brasiliani parlano portoghese.",
+  "titolo": "Perché in Brasile si parla portoghese?",
+  "musica": "Away",
+  "durata_max": 60,
+  "voce": {
+   "voce": "it-IT-DiegoNeural",
+   "velocita": "+12%",
+   "tono": "+0Hz"
+  },
+  "copertina": [
+   "BRASILE",
+   "PORTOGHESE?"
+  ],
+  "descrizione": "Tutto il Sud America parla spagnolo. Il Brasile no. Colpa di una riga tracciata sull'oceano nel 1494: il Trattato di Tordesillas. #storia #brasile #shorts",
+  "tag": [
+   "brasile",
+   "portoghese",
+   "trattato di tordesillas",
+   "tordesillas",
+   "storia",
+   "curiosità storiche",
+   "sud america",
+   "cabral",
+   "colombo",
+   "mappe"
+  ],
+  "scene": [
+   {
+    "testo": "In Sud America si parla quasi ovunque spagnolo.",
+    "cosa_si_vede": "animated relief map with cartoon characters",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves",
+     "sailing ship"
+    ],
+    "visuals": [
+     {
+      "tipo": "tordesillas",
+      "righe": [
+       "SUD AMERICA"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ma in Brasile si parla portoghese.",
+    "cosa_si_vede": "animated relief map with cartoon characters",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves",
+     "sailing ship"
+    ],
+    "visuals": [
+     {
+      "tipo": "tordesillas",
+      "righe": [
+       "BRASILE"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 1,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Colpa di una riga tracciata su una mappa.",
+    "cosa_si_vede": "animated relief map with cartoon characters",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves",
+     "sailing ship"
+    ],
+    "visuals": [
+     {
+      "tipo": "tordesillas",
+      "righe": [
+       "LA RIGA"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 2,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Nel 1492 Colombo arriva in America, pagato dalla Spagna.",
+    "cosa_si_vede": "animated relief map with cartoon characters",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves",
+     "sailing ship"
+    ],
+    "visuals": [
+     {
+      "tipo": "tordesillas",
+      "righe": [
+       "1492"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 3,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Il Portogallo si arrabbia: «Quelle terre sono nostre!»",
+    "cosa_si_vede": "animated relief map with cartoon characters",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves",
+     "sailing ship"
+    ],
+    "visuals": [
+     {
+      "tipo": "tordesillas",
+      "righe": [
+       "SONO NOSTRE"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 4,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Allora decide il Papa, che è spagnolo.",
+    "cosa_si_vede": "animated relief map with cartoon characters",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves",
+     "sailing ship"
+    ],
+    "visuals": [
+     {
+      "tipo": "tordesillas",
+      "righe": [
+       "IL PAPA"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Traccia una riga nell'oceano: a ovest, tutto va alla Spagna.",
+    "cosa_si_vede": "animated relief map with cartoon characters",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves",
+     "sailing ship"
+    ],
+    "visuals": [
+     {
+      "tipo": "tordesillas",
+      "righe": [
+       "LA RIGA DEL PAPA"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 6,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Al Portogallo resta l'altra parte: quasi solo mare.",
+    "cosa_si_vede": "animated relief map with cartoon characters",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves",
+     "sailing ship"
+    ],
+    "visuals": [
+     {
+      "tipo": "tordesillas",
+      "righe": [
+       "SOLO MARE"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 7,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Il re portoghese protesta, e nel 1494 la riga va più a ovest.",
+    "cosa_si_vede": "animated relief map with cartoon characters",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves",
+     "sailing ship"
+    ],
+    "visuals": [
+     {
+      "tipo": "tordesillas",
+      "righe": [
+       "TORDESILLAS 1494"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 8,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Nessuno lo sa, ma ora la riga taglia un pezzo di terra.",
+    "cosa_si_vede": "animated relief map with cartoon characters",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves",
+     "sailing ship"
+    ],
+    "visuals": [
+     {
+      "tipo": "tordesillas",
+      "righe": [
+       "TERRA SCONOSCIUTA"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 9,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Nel 1500 una flotta portoghese diretta in India fa un giro largo…",
+    "cosa_si_vede": "animated relief map with cartoon characters",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves",
+     "sailing ship"
+    ],
+    "visuals": [
+     {
+      "tipo": "tordesillas",
+      "righe": [
+       "CABRAL 1500"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 10,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "…e trova una costa. È dalla parte giusta della riga.",
+    "cosa_si_vede": "animated relief map with cartoon characters",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves",
+     "sailing ship"
+    ],
+    "visuals": [
+     {
+      "tipo": "tordesillas",
+      "righe": [
+       "TERRA!"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 11,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Da lì i portoghesi avanzano a ovest, oltre la riga.",
+    "cosa_si_vede": "animated relief map with cartoon characters",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves",
+     "sailing ship"
+    ],
+    "visuals": [
+     {
+      "tipo": "tordesillas",
+      "righe": [
+       "VERSO OVEST"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 12,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Nel 1750 la Spagna firma: quelle terre sono portoghesi.",
+    "cosa_si_vede": "animated relief map with cartoon characters",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves",
+     "sailing ship"
+    ],
+    "visuals": [
+     {
+      "tipo": "tordesillas",
+      "righe": [
+       "MADRID 1750"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 13,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Oggi i brasiliani sono oltre duecento milioni: venti volte i portoghesi.",
+    "cosa_si_vede": "animated relief map with cartoon characters",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves",
+     "sailing ship"
+    ],
+    "visuals": [
+     {
+      "tipo": "tordesillas",
+      "righe": [
+       "OGGI"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 14,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ed è tutto per una riga su una mappa.",
+    "cosa_si_vede": "animated relief map with cartoon characters",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves",
+     "sailing ship"
+    ],
+    "visuals": [
+     {
+      "tipo": "tordesillas",
+      "righe": [
+       "UNA RIGA"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 15,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   }
+  ],
+  "pronuncia": {
+   "Tordesillas": "Tordesìglias",
+   "Cabral": "Cabràl"
+  },
+  "voto_revisione": 9,
+  "problemi_corretti": [
+   "La bolla del 1493 assegna alla Spagna solo le terre a ovest: non scritto che 'dà' l'est al Portogallo",
+   "Cabral: 'giro largo' (volta do mar), senza dire che si è perso",
+   "1750 = Trattato di Madrid"
+  ],
+  "ricerca": {
+   "storia_vera": "Bolla Inter caetera (4 maggio 1493, Alessandro VI Borgia, nato a Xàtiva): riga 100 leghe a ovest di Azzorre e Capo Verde. Trattato di Tordesillas (7 giugno 1494): 370 leghe a ovest di Capo Verde (~46°37' O). Cabral sbarca il 22 aprile 1500 a Porto Seguro in viaggio verso l'India. Trattato di Madrid 1750 (uti possidetis). Brasile ~213 milioni (stima 2024), Portogallo ~10,6 milioni.",
+   "fatti": [
+    "4 maggio 1493: bolla Inter caetera di papa Alessandro VI (Rodrigo Borgia, spagnolo di Xàtiva): alla Spagna le terre oltre una riga 100 leghe a ovest di Azzorre e Capo Verde",
+    "Il re Giovanni II di Portogallo protesta e tratta direttamente con i Re Cattolici",
+    "7 giugno 1494, Trattato di Tordesillas: la riga passa 370 leghe a ovest di Capo Verde (circa 46°37' O); a est il Portogallo",
+    "22 aprile 1500: la flotta di Pedro Álvares Cabral, diretta in India con un ampio giro nell'Atlantico, approda vicino a Porto Seguro",
+    "I portoghesi (bandeirantes) si spingono molto a ovest della riga; il Trattato di Madrid del 1750 riconosce i confini in base all'occupazione",
+    "Brasile ~213 milioni di abitanti, Portogallo ~10,6 milioni: circa venti volte"
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas",
+    "https://www.worldhistory.org/Treaty_of_Tordesillas/",
+    "https://wikipedia.com/wiki/Treaty_of_Madrid_(13_January_1750)",
+    "https://en.unesco.org/memoryoftheworld/registry/613"
+   ]
+  }
+ }
+}

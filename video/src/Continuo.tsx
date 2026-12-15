@@ -6,6 +6,7 @@
 import React from 'react';
 import {AbsoluteFill, Easing, interpolate, spring, useCurrentFrame, useVideoConfig} from 'remotion';
 import type {Segment, Theme} from './Short';
+import {TordesillasStory} from './Geo';
 
 const W = 1080;
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
@@ -21,7 +22,7 @@ export type ContinuousProps = {keys: Segment[]; theme: Theme; t0: number};
 
 // Stato di una tappa -> valore numerico che si sposta morbido quando cambia la tappa.
 // p = quanto siamo dentro la tappa corrente (secondi), dur = transizione.
-const useStageClock = (keys: Segment[], t0: number) => {
+export const useStageClock = (keys: Segment[], t0: number) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const t = t0 + frame / fps;
@@ -935,4 +936,4 @@ export const EmuStory: React.FC<ContinuousProps> = ({keys, theme, t0}) => {
   );
 };
 
-export const CONTINUOUS: Record<string, React.FC<ContinuousProps>> = {liberty: LibertyStory, pisa: PisaStory, emu: EmuStory};
+export const CONTINUOUS: Record<string, React.FC<ContinuousProps>> = {liberty: LibertyStory, pisa: PisaStory, emu: EmuStory, tordesillas: TordesillasStory};

@@ -115,7 +115,7 @@ def _hoof(rng: np.random.Generator) -> np.ndarray:
     return np.sin(2 * np.pi * 160 * t) * np.exp(-t * 60) + 0.3 * rng.standard_normal(n) * np.exp(-t * 120)
 
 
-CONTINUI = {"liberta", "torre_pisa", "guerra_emu"}
+CONTINUI = {"liberta", "torre_pisa", "guerra_emu", "tordesillas"}
 
 
 def _liberta(add, st: int, t0: float, dur: float, rng, whoosh, pop, boom, chime, tick) -> None:
@@ -205,6 +205,55 @@ def _pisa(add, st: int, t0: float, dur: float, rng, whoosh, pop, boom, chime, ti
         add(_chime(1320), t0 + dur * 0.6, 0.2)
 
 
+def _tordesillas(add, st: int, t0: float, dur: float, rng, whoosh, pop, boom, chime, tick) -> None:
+    """Tordesillas (Geo.tsx): pop dei fumetti e degli omini, onde, la riga che si disegna, ticchettio degli anni."""
+    if st != 0:
+        add(whoosh[st % 3], t0 - 0.1, 0.16)  # la camera vola sulla mappa
+    if st == 0:
+        for i, d in enumerate((0.3, 0.75, 1.2)):
+            add(pop, t0 + d + 0.05, 0.4)
+    elif st in (1, 14):
+        add(pop, t0 + 0.2, 0.45)
+        add(_chime(1046), t0 + 0.55, 0.22)
+    elif st in (2, 6):  # la riga si disegna: fruscio che sale + colpo
+        add(_riser(rng, 1.0 if st == 6 else 0.7), t0 + 0.15, 0.18)
+        add(boom, t0 + (1.6 if st == 6 else 1.1), 0.35)
+        if st == 2:
+            add(pop, t0 + 0.15, 0.4)
+    elif st == 3:  # la nave attraversa l'oceano
+        add(_rain(rng, dur) * 0.6, t0, 0.08)
+        add(chime, t0 + dur * 0.88, 0.28)
+    elif st in (4, 7):  # il re arrabbiato
+        add(pop, t0 + 0.2, 0.45)
+        add(_boom(0.35), t0 + 0.45, 0.35)
+        if st == 7:
+            add(_rain(rng, dur) * 0.5, t0, 0.1)
+    elif st == 5:
+        add(pop, t0 + 0.15, 0.45)
+        add(_chime(784), t0 + 0.85, 0.25)
+    elif st == 8:  # la riga scivola a ovest, poi contano le leghe
+        add(whoosh[1], t0 + 0.2, 0.3)
+        for x in np.linspace(0, 1, 12) ** 0.6:
+            add(tick, t0 + 0.8 + x * 1.2, 0.25)
+        add(pop, t0 + 2.2, 0.4)
+    elif st == 9:
+        add(_riser(rng, 0.6), t0 + 0.3, 0.15)
+        add(_chime(523), t0 + 0.9, 0.22)
+    elif st == 10:
+        add(_rain(rng, dur) * 0.6, t0, 0.08)
+    elif st == 11:
+        add(boom, t0 + 0.6, 0.35)
+        add(pop, t0 + 0.9, 0.45)
+    elif st == 12:
+        for i in range(int(dur * 4)):
+            add(_hoof(rng) * 0.7, t0 + 0.3 + i / 4, 0.1)
+    elif st == 13:
+        for i in range(int(dur * 9)):
+            add(_key(rng), t0 + 0.6 + i / 9, 0.12)
+    elif st == 15:
+        add(_chime(1320), t0 + 0.4, 0.22)
+
+
 def _emu(add, st: int, t0: float, dur: float, rng, whoosh, pop, boom, chime, tick) -> None:
     """Guerra degli Emù continua: raffiche di mitragliatrice, zampe sul terreno, camion, inceppamento, rimbalzi."""
     def burst(at: float, n: int, vol: float = 0.16) -> None:
@@ -291,6 +340,8 @@ def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
             add(whoosh[k % 3], max(0, t0 - 0.2), 0.3)
         if tipo == "torre_pisa":
             _pisa(add, s.get("stage") or 0, t0, dur, rng, whoosh, pop, boom, chime, tick)
+        elif tipo == "tordesillas":
+            _tordesillas(add, s.get("stage") or 0, t0, dur, rng, whoosh, pop, boom, chime, tick)
         elif tipo == "guerra_emu":
             _emu(add, s.get("stage") or 0, t0, dur, rng, whoosh, pop, boom, chime, tick)
         elif tipo == "liberta":
