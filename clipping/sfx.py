@@ -115,7 +115,7 @@ def _hoof(rng: np.random.Generator) -> np.ndarray:
     return np.sin(2 * np.pi * 160 * t) * np.exp(-t * 60) + 0.3 * rng.standard_normal(n) * np.exp(-t * 120)
 
 
-CONTINUI = {"liberta", "torre_pisa", "guerra_emu"}
+CONTINUI = {"liberta", "torre_pisa", "guerra_emu", "tordesillas", "omini"}
 
 
 def _liberta(add, st: int, t0: float, dur: float, rng, whoosh, pop, boom, chime, tick) -> None:
@@ -205,6 +205,55 @@ def _pisa(add, st: int, t0: float, dur: float, rng, whoosh, pop, boom, chime, ti
         add(_chime(1320), t0 + dur * 0.6, 0.2)
 
 
+def _tordesillas(add, st: int, t0: float, dur: float, rng, whoosh, pop, boom, chime, tick) -> None:
+    """Tordesillas (Geo.tsx): pop dei fumetti e degli omini, onde, la riga che si disegna, ticchettio degli anni."""
+    if st != 0:
+        add(whoosh[st % 3], t0 - 0.1, 0.16)  # la camera vola sulla mappa
+    if st == 0:
+        for i, d in enumerate((0.3, 0.75, 1.2)):
+            add(pop, t0 + d + 0.05, 0.4)
+    elif st in (1, 14):
+        add(pop, t0 + 0.2, 0.45)
+        add(_chime(1046), t0 + 0.55, 0.22)
+    elif st in (2, 6):  # la riga si disegna: fruscio che sale + colpo
+        add(_riser(rng, 1.0 if st == 6 else 0.7), t0 + 0.15, 0.18)
+        add(boom, t0 + (1.6 if st == 6 else 1.1), 0.35)
+        if st == 2:
+            add(pop, t0 + 0.15, 0.4)
+    elif st == 3:  # la nave attraversa l'oceano
+        add(_rain(rng, dur) * 0.6, t0, 0.08)
+        add(chime, t0 + dur * 0.88, 0.28)
+    elif st in (4, 7):  # il re arrabbiato
+        add(pop, t0 + 0.2, 0.45)
+        add(_boom(0.35), t0 + 0.45, 0.35)
+        if st == 7:
+            add(_rain(rng, dur) * 0.5, t0, 0.1)
+    elif st == 5:
+        add(pop, t0 + 0.15, 0.45)
+        add(_chime(784), t0 + 0.85, 0.25)
+    elif st == 8:  # la riga scivola a ovest, poi contano le leghe
+        add(whoosh[1], t0 + 0.2, 0.3)
+        for x in np.linspace(0, 1, 12) ** 0.6:
+            add(tick, t0 + 0.8 + x * 1.2, 0.25)
+        add(pop, t0 + 2.2, 0.4)
+    elif st == 9:
+        add(_riser(rng, 0.6), t0 + 0.3, 0.15)
+        add(_chime(523), t0 + 0.9, 0.22)
+    elif st == 10:
+        add(_rain(rng, dur) * 0.6, t0, 0.08)
+    elif st == 11:
+        add(boom, t0 + 0.6, 0.35)
+        add(pop, t0 + 0.9, 0.45)
+    elif st == 12:
+        for i in range(int(dur * 4)):
+            add(_hoof(rng) * 0.7, t0 + 0.3 + i / 4, 0.1)
+    elif st == 13:
+        for i in range(int(dur * 9)):
+            add(_key(rng), t0 + 0.6 + i / 9, 0.12)
+    elif st == 15:
+        add(_chime(1320), t0 + 0.4, 0.22)
+
+
 def _emu(add, st: int, t0: float, dur: float, rng, whoosh, pop, boom, chime, tick) -> None:
     """Guerra degli Emù continua: raffiche di mitragliatrice, zampe sul terreno, camion, inceppamento, rimbalzi."""
     def burst(at: float, n: int, vol: float = 0.16) -> None:
@@ -262,6 +311,79 @@ def _emu(add, st: int, t0: float, dur: float, rng, whoosh, pop, boom, chime, tic
             add(_chime(2400 + 400 * float(rng.random()))[: int(SR * 0.25)], t0 + 0.3 + i / 3, 0.12)
 
 
+def _omini(add, sp: dict, pv: dict, t0: float, dur: float, rng, whoosh, pop, boom, chime, tick) -> None:
+    """Motore "omini" (Omini.tsx): i suoni nascono da cosa cambia tra una tappa e l'altra del copione."""
+    sp, pv = sp or {}, pv or {}
+    if sp.get("camera") and sp.get("camera") != pv.get("camera") and pv:
+        add(whoosh[int(t0 * 10) % 3], t0 - 0.1, 0.16)  # la camera vola
+    a, b = sp.get("anno"), pv.get("anno")
+    if isinstance(a, (int, float)) and isinstance(b, (int, float)) and a != b:
+        for x in np.linspace(0, 1, 10) ** 0.6:
+            add(tick, t0 + x * 0.9, 0.2)
+    elif a not in (None, "") and b in (None, ""):
+        add(pop, t0 + 0.05, 0.3)
+    old = {o.get("chi") for o in pv.get("omini") or []}
+    for i, o in enumerate(sp.get("omini") or []):
+        if o.get("chi") not in old:
+            add(pop, t0 + 0.15 + i * 0.12, 0.42)
+        if o.get("fumetto") and o.get("fumetto") not in [q.get("fumetto") for q in pv.get("omini") or []]:
+            add(pop, t0 + float(o.get("ritardo", 0.55)), 0.3)
+        if o.get("umore") == "angry":
+            add(_boom(0.35), t0 + 0.4, 0.25)
+        if o.get("verso") or o.get("verso_schermo"):
+            for j in range(int(dur * 4)):
+                add(_hoof(rng) * 0.5, t0 + 0.3 + j / 4, 0.07)
+    for i, b2 in enumerate(sp.get("fumetti") or []):
+        add(pop, t0 + float(b2.get("ritardo", 0.3 + i * 0.35)), 0.35)
+    pf = {n: (v.get("faccia") if isinstance(v, dict) else None) for n, v in (pv.get("paesi") or {}).items()}
+    for n, v in (sp.get("paesi") or {}).items():
+        f = v.get("faccia") if isinstance(v, dict) else None
+        if f and f != pf.get(n):
+            add(pop, t0 + 0.2, 0.35)
+            if f == "shock":
+                add(_chime(1320), t0 + 0.3, 0.18)
+        if isinstance(v, dict) and v.get("fumetto"):
+            add(pop, t0 + 0.6, 0.3)
+    if set(sp.get("paesi") or {}) - set(pv.get("paesi") or {}):
+        add(_chime(784), t0 + 0.35, 0.16)  # nuovi paesi colorati
+    pl = [str(l.get("punti")) for l in pv.get("linee") or []]
+    for l in sp.get("linee") or []:
+        if str(l.get("punti")) in pl:
+            continue
+        tipo = l.get("tipo") or "rotta"
+        if tipo in ("riga", "confine"):
+            add(_riser(rng, 0.8), t0 + 0.2, 0.16)
+            add(boom, t0 + 1.4, 0.3)
+        elif tipo == "freccia":
+            add(whoosh[1], t0 + 0.2, 0.3)
+            add(boom, t0 + 1.4, 0.28)
+        else:
+            if l.get("nave"):
+                add(_rain(rng, dur) * 0.6, t0, 0.08)
+            add(chime, t0 + dur * 0.9, 0.22)
+    for nm in sp.get("numeri") or []:
+        r = float(nm.get("ritardo", 0.4))
+        for x in np.linspace(0, 1, 12) ** 0.6:
+            add(tick, t0 + r + x * 1.5, 0.2)
+    if sp.get("cartello") and sp.get("cartello") != pv.get("cartello"):
+        add(pop, t0 + 0.15, 0.45)
+        add(_chime(1046), t0 + 0.5, 0.22)
+    po = [o.get("tipo") for o in pv.get("oggetti") or []]
+    for o in sp.get("oggetti") or []:
+        if o.get("tipo") in po:
+            continue
+        r = t0 + float(o.get("ritardo", 0.3))
+        if o.get("tipo") in ("esplosione",):
+            add(boom, r, 0.4)
+        elif o.get("tipo") in ("soldi", "oro", "corona"):
+            add(_chime(1568), r, 0.22)
+            add(_chime(2093), r + 0.12, 0.16)
+        elif o.get("tipo") == "fuoco":
+            add(_rain(rng, min(dur, 2.0)), r, 0.12)
+        else:
+            add(pop, r, 0.4)
+
+
 POP_TYPES = {"mappa", "mappa_immagine", "rotta", "corona", "dipinto", "confronto"}
 BOOM_TYPES = {"titolo", "bandiera", "fuoco", "navi"}
 TYPE_TYPES = {"telegramma", "pergamena"}
@@ -289,8 +411,12 @@ def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
         same, prev = (tipo == prev and tipo in CONTINUI), tipo
         if k > 0 and not same:  # nelle animazioni continue non c'è taglio, quindi niente whoosh tra le tappe
             add(whoosh[k % 3], max(0, t0 - 0.2), 0.3)
-        if tipo == "torre_pisa":
+        if tipo == "omini":
+            _omini(add, s.get("spec") or {}, (segs[k - 1].get("spec") or {}) if k > 0 and same else {}, t0, dur, rng, whoosh, pop, boom, chime, tick)
+        elif tipo == "torre_pisa":
             _pisa(add, s.get("stage") or 0, t0, dur, rng, whoosh, pop, boom, chime, tick)
+        elif tipo == "tordesillas":
+            _tordesillas(add, s.get("stage") or 0, t0, dur, rng, whoosh, pop, boom, chime, tick)
         elif tipo == "guerra_emu":
             _emu(add, s.get("stage") or 0, t0, dur, rng, whoosh, pop, boom, chime, tick)
         elif tipo == "liberta":

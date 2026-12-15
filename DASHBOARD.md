@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 15/12/2026 07:36_
+_Aggiornata: 15/12/2026 08:28_
 
 ## Stato
 
@@ -30,9 +30,9 @@ _Aggiornata: 15/12/2026 07:36_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.27 $ |
-| Previsione a fine mese | 22.94 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~342 |
+| Costo medio per video | 0.26 $ |
+| Previsione a fine mese | 22.57 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~352 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -40,21 +40,22 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | | |
 |---|---|
-| Video caricati | 13 |
-| Esecuzioni totali | 34 (errori: 5, scartati dal controllo fatti: 0) |
+| Video caricati | 14 |
+| Esecuzioni totali | 35 (errori: 5, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 8.7 min |
-| Costo Claude stimato | 9.04 $ totali — 0.27 $ a video |
+| Costo Claude stimato | 9.04 $ totali — 0.26 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 85 | 17 | 16 | 69 | 135 | 19 |
+| 81 | 16 | 16 | 69 | 135 | 26 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 15/12 08:18 | Perché in Brasile si parla portoghese? | perché | 68.5 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/ezdZiepTDag) |
 | 15/12 00:13 | Perché la Torre di Pisa pende (e non cade) | storia di una scoperta | 78.3 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/feEXeNr02bU) |
 | 15/12 00:05 | Il primo programma è del 1843, scritto da una donna | storia di una scoperta | 48.7 s | in uscita 15/12 21:00 | 15/12 21:00 | — |
 | 14/12 23:59 | I vichinghi non avevano le corna: colpa di un'opera | mito da sfatare | 52.2 s | in uscita 15/12 18:30 | 15/12 18:30 | — |
@@ -74,53 +75,58 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 13/12 17:17 | Il primo selfie della storia è del 1839 | fatto singolo | 52.7 s | da caricare | — | — |
 | 13/12 17:09 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | da caricare | — | — |
 | 13/12 16:22 | Il primo selfie della storia è del 1839 | fatto singolo | 52.7 s | generato (non caricato) | — | — |
-| 13/12 15:43 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 
 ## Dettaglio dell'ultimo video
 
-**Perché la Torre di Pisa pende (e non cade)**
+**Perché in Brasile si parla portoghese?**
 
-- Argomento: Perché la Torre di Pisa pende e non è mai caduta
-- Voce: edge · Clip: pixabay (11 clip)
-- Tempi: copione 0.0s, voce 11.0s, sottotitoli 25.5s, remotion 604.6s, controllo qualità 8.4s, upload 106.5s
+- Argomento: Perché in Brasile si parla portoghese
+- Voce: edge · Clip: pixabay (16 clip)
+- Tempi: copione 0.0s, voce 11.4s, sottotitoli 12.2s, remotion 483.3s, controllo qualità 7.0s, upload 107.8s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **83/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 9/10 · Durata 78.3s · 1.7 parole/s · Volume -15.9 LUFS
+- Voto copione: 9/10 · Durata 68.5s · 2.19 parole/s · Volume -15.9 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
-- ⚠️ Durata 78s fuori dall'obiettivo 35-50s
+- ⚠️ Durata 68s fuori dall'obiettivo 35-50s
 
-![Anteprima scene](data/anteprime/20261214-2313-perch-la-torre-di-pisa-pende-e-non-mai-caduta.jpg)
+![Anteprima scene](data/anteprime/20261215-0718-perch-in-brasile-si-parla-portoghese.jpg)
 
 <details><summary>📝 Copione</summary>
 
-La Torre di Pisa doveva essere dritta. Allora, perché pende? Pisa, 1173. La costruiscono un piano alla volta. Cinque anni dopo, al secondo piano, comincia a pendere. Sotto c'è terra morbida. Poi arriva la guerra. I lavori si fermano per quasi cent'anni. Ed è la sua fortuna: intanto il terreno si assesta. Senza quella pausa, sarebbe caduta. Quando ripartono, fanno i piani alti più alti da un lato. La torre diventa un po' curva. Nel 1372 è finita. Ma continua a pendere, anno dopo anno. Nel 1990 supera i cinque gradi. La chiudono: rischia di cadere. Gli ingegneri mettono piombo da un lato, e tolgono un po' di terra dall'altro. La torre si raddrizza di quasi quaranta centimetri. Nel 2001 riapre. Pende ancora, apposta. Una Torre di Pisa dritta, chi verrebbe a vederla?
+In Sud America si parla quasi ovunque spagnolo. Ma in Brasile si parla portoghese. Colpa di una riga tracciata su una mappa. Nel 1492 Colombo arriva in America, pagato dalla Spagna. Il Portogallo si arrabbia: «Quelle terre sono nostre!» Allora decide il Papa, che è spagnolo. Traccia una riga nell'oceano: a ovest, tutto va alla Spagna. Al Portogallo resta l'altra parte: quasi solo mare. Il re portoghese protesta, e nel 1494 la riga va più a ovest. Nessuno lo sa, ma ora la riga taglia un pezzo di terra. Nel 1500 una flotta portoghese diretta in India fa un giro largo… …e trova una costa. È dalla parte giusta della riga. Da lì i portoghesi avanzano a ovest, oltre la riga. Nel 1750 la Spagna firma: quelle terre sono portoghesi. Oggi i brasiliani sono oltre duecento milioni: venti volte i portoghesi. Ed è tutto per una riga su una mappa.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
-7. 
-8. 
-9. 
-10. 
-11. 
+1. old map
+2. old map
+3. old map
+4. old map
+5. old map
+6. old map
+7. old map
+8. old map
+9. old map
+10. old map
+11. old map
+12. old map
+13. old map
+14. old map
+15. old map
+16. old map
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- 38-45 cm secondo le fonti: detto 'quasi quaranta'
-- inizio inclinazione: secondo o terzo piano secondo le fonti: scelto 'secondo piano' (Wikipedia, ICE)
+- La bolla del 1493 assegna alla Spagna solo le terre a ovest: non scritto che 'dà' l'est al Portogallo
+- Cabral: 'giro largo' (volta do mar), senza dire che si è perso
+- 1750 = Trattato di Madrid
 
 </details>
 

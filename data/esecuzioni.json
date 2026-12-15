@@ -3113,5 +3113,108 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-15T07:18:09.888691+00:00",
+  "argomento": "Perché in Brasile si parla portoghese",
+  "formato": "perché",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 11.4,
+   "sottotitoli": 12.2,
+   "remotion": 483.3,
+   "controllo qualità": 7.0,
+   "upload": 107.8
+  },
+  "esito": "caricato",
+  "fonte_copione": "claude_qui",
+  "titolo": "Perché in Brasile si parla portoghese?",
+  "descrizione": "Tutto il Sud America parla spagnolo. Il Brasile no. Colpa di una riga tracciata sull'oceano nel 1494: il Trattato di Tordesillas. #storia #brasile #shorts",
+  "tag": [
+   "brasile",
+   "portoghese",
+   "trattato di tordesillas",
+   "tordesillas",
+   "storia",
+   "curiosità storiche",
+   "sud america",
+   "cabral",
+   "colombo",
+   "mappe"
+  ],
+  "testo": "In Sud America si parla quasi ovunque spagnolo. Ma in Brasile si parla portoghese. Colpa di una riga tracciata su una mappa. Nel 1492 Colombo arriva in America, pagato dalla Spagna. Il Portogallo si arrabbia: «Quelle terre sono nostre!» Allora decide il Papa, che è spagnolo. Traccia una riga nell'oceano: a ovest, tutto va alla Spagna. Al Portogallo resta l'altra parte: quasi solo mare. Il re portoghese protesta, e nel 1494 la riga va più a ovest. Nessuno lo sa, ma ora la riga taglia un pezzo di terra. Nel 1500 una flotta portoghese diretta in India fa un giro largo… …e trova una costa. È dalla parte giusta della riga. Da lì i portoghesi avanzano a ovest, oltre la riga. Nel 1750 la Spagna firma: quelle terre sono portoghesi. Oggi i brasiliani sono oltre duecento milioni: venti volte i portoghesi. Ed è tutto per una riga su una mappa.",
+  "ricerche_clip": [
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map"
+  ],
+  "correzioni_fatti": [
+   "La bolla del 1493 assegna alla Spagna solo le terre a ovest: non scritto che 'dà' l'est al Portogallo",
+   "Cabral: 'giro largo' (volta do mar), senza dire che si è perso",
+   "1750 = Trattato di Madrid"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 68.5,
+  "tema": "notte_blu",
+  "motore": "remotion",
+  "numero_clip": 16,
+  "tipi_visual": [
+   "tordesillas",
+   "tordesillas",
+   "tordesillas",
+   "tordesillas",
+   "tordesillas",
+   "tordesillas",
+   "tordesillas",
+   "tordesillas",
+   "tordesillas",
+   "tordesillas",
+   "tordesillas",
+   "tordesillas",
+   "tordesillas",
+   "tordesillas",
+   "tordesillas",
+   "tordesillas"
+  ],
+  "anteprima": "data/anteprime/20261215-0718-perch-in-brasile-si-parla-portoghese.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione",
+    "Durata 68s fuori dall'obiettivo 35-50s"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.9,
+   "durata_s": 68.5,
+   "parole_al_secondo": 2.19,
+   "voto_copione": 9,
+   "voto_qualita": 83
+  },
+  "video_id": "ezdZiepTDag",
+  "pubblicazione": "subito",
+  "durata_totale_s": 630.1,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]

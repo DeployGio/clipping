@@ -58,6 +58,13 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
     ready = topics.next_ready(cfg.get("_solo_copione", "")) if cfg.get("claude_qui", {}).get("copioni", True) else None
     if ready:
         ready_path, ready_doc = ready
+        if cfg.get("claude_qui", {}).get("solo_omini") and not ready_doc.get("copione", {}).get("omini"):
+            # Gio 15/12: i 3 video al giorno sono solo storie con gli omini; un copione vecchio stile resta da parte
+            print(f"Copione senza omini, messo da parte: {ready_path.name}")
+            dest = ready_path.parent.parent / "copioni_vecchio_stile"
+            dest.mkdir(exist_ok=True)
+            ready_path.rename(dest / ready_path.name)
+            return make_one(cfg, slot, upload, publish_now, at, hold)
         item = topics.take(ready_doc["argomento"]) or {k: ready_doc.get(k, "") for k in ("argomento", "angolo", "formato")}
         print(f"Copione pronto scritto da Claude qui (0 crediti API): {ready_path.name}")
     elif not cfg.get("claude_qui", {}).get("api_se_mancano", True):
@@ -120,7 +127,7 @@ def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=N
             if remotion_render.available():
                 try:
                     with run.step("remotion"):
-                        video, segs, crediti, problemi_visual = remotion_render.render(cfg, timed, words, voice, out, cover_lines=sc.get("copertina") or sc["titolo"].upper().split(":")[0].split()[:4])
+                        video, segs, crediti, problemi_visual = remotion_render.render(cfg, timed, words, voice, out, cover_lines=sc.get("copertina") or sc["titolo"].upper().split(":")[0].split()[:4], omini=sc.get("omini"))
                     run.set(tema=remotion_render.animate.CURRENT_THEME, motore="remotion")
                     if crediti:
                         sc["credits"] = crediti

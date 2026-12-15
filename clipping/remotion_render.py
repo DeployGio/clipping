@@ -18,8 +18,9 @@ from . import animate
 ROOT = Path(__file__).resolve().parents[1]
 VIDEO = ROOT / "video"
 
-TAPPE = {"liberta": "liberty", "torre_pisa": "pisa", "guerra_emu": "emu", "statura": "height", "terracotta": "terracotta", "sfera": "sphere", "medico_egizio": "physician", "statua": "statue", "elmo": "helmet", "schieramento": "battle", "ingranaggi": "gears",
+TAPPE = {"tordesillas": "tordesillas", "liberta": "liberty", "torre_pisa": "pisa", "guerra_emu": "emu", "statura": "height", "terracotta": "terracotta", "sfera": "sphere", "medico_egizio": "physician", "statua": "statue", "elmo": "helmet", "schieramento": "battle", "ingranaggi": "gears",
          "macchina_analitica": "engine", "calendario": "calendar", "archibugio": "matchlock"}
+OMINI: list = [None]  # blocco "omini" del copione in montaggio (lo imposta render)
 SIMPLE = {"orologio", "navi", "fuoco", "bandiera"}  # restano animazioni Python, passate come clip
 
 
@@ -135,6 +136,10 @@ def _visual(raw: dict, scene: dict, run: Path, name: str, dur: float, seed: int,
     if t == "corona":  # rifatta in Remotion (14/12, Gio: la vecchia corona piatta non piaceva)
         r = [x for x in raw.get("righe", []) if x]
         return {"type": "crown", "title": (r[0] if r else "").upper(), "sub": raw.get("sotto", "")}, ""
+    if t == "omini":  # motore generico "omini" (15/12): la tappa viene dal blocco "omini" del copione
+        tappe = (OMINI[0] or {}).get("tappe") or []
+        k = max(0, min(len(tappe) - 1, int(raw.get("valore") or 0))) if tappe else 0
+        return {"type": "omini", "stage": k, "spec": tappe[k] if tappe else {}, "cast": (OMINI[0] or {}).get("personaggi") or {}}, ""
     if t in TAPPE:  # animazioni a tappe (14/12): "valore" = tappa
         r = [x for x in raw.get("righe", []) if x]
         did = (raw.get("didascalia") or "")
@@ -203,7 +208,7 @@ def build_segments(timed: list[dict], run: Path) -> tuple[list[dict], list[str],
             segs.append(seg)
             if cred:
                 credits.append(cred)
-            plain.append({"start": seg["start"], "end": seg["end"], "duration": part, "stops": seg.get("stops"), "stage": seg.get("stage"),
+            plain.append({"start": seg["start"], "end": seg["end"], "duration": part, "stops": seg.get("stops"), "stage": seg.get("stage"), "spec": seg.get("spec"),
                           "testo": f"[{raw.get('tipo')}] {s['testo']}" if j == 0 else f"[{raw.get('tipo')}]"})
             print(f"Scena {i + 1}.{j + 1}: {raw.get('tipo')} -> {seg['type']} {cred}")
     return segs, list(dict.fromkeys(credits)), issues, plain
@@ -286,10 +291,11 @@ def available() -> bool:
 
 
 def render(cfg: dict, timed: list[dict], words: list[dict], voice: Path, out: Path, browser: str | None = None,
-           cover_lines: list[str] | None = None):
+           cover_lines: list[str] | None = None, omini: dict | None = None):
     """Crea il video con Remotion. Restituisce (video, segmenti per anteprima, crediti, problemi)."""
     print(f"Tema colori: {animate.set_theme()}")
     animate._WM_WAITED[0] = 0.0
+    OMINI[0] = omini
     run = VIDEO / "public" / "run" / out.name
     shutil.rmtree(run, ignore_errors=True)
     run.mkdir(parents=True)

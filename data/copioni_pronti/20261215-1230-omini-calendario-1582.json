@@ -1,0 +1,1031 @@
+{
+ "argomento": "I dieci giorni spariti dal calendario nel 1582",
+ "angolo": "andavi a dormire il 4 ottobre e ti svegliavi il 15",
+ "formato": "perché",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-15",
+ "copione": {
+  "filo_narrativo": "Nel 1582 a giovedì 4 ottobre seguì venerdì 15: il calendario di Cesare era 11 minuti l'anno più lungo e in 16 secoli aveva accumulato 10 giorni. Gregorio XIII taglia; Italia, Spagna, Portogallo e Polonia subito, Gran Bretagna nel 1752 (11 giorni), Russia nel 1918: per questo la Rivoluzione d'ottobre cade a novembre.",
+  "titolo": "Dieci giorni del 1582 non sono mai esistiti",
+  "musica": "C Major Prelude",
+  "durata_max": 60,
+  "voce": {
+   "voce": "it-IT-DiegoNeural",
+   "velocita": "+12%",
+   "tono": "+0Hz"
+  },
+  "copertina": [
+   "10 GIORNI",
+   "SPARITI"
+  ],
+  "descrizione": "Andavi a dormire giovedì 4 ottobre 1582 e ti svegliavi venerdì 15. Colpa di Giulio Cesare e di undici minuti. #storia #calendario #shorts",
+  "tag": [
+   "calendario gregoriano",
+   "1582",
+   "Gregorio XIII",
+   "Giulio Cesare",
+   "calendario giuliano",
+   "rivoluzione d'ottobre",
+   "curiosità storiche",
+   "storia",
+   "mappe",
+   "Europa"
+  ],
+  "pronuncia": {},
+  "voto_revisione": 9,
+  "problemi_corretti": [
+   "Rifatto in stile omini (15/12)",
+   "11 minuti: anno giuliano 365,25 contro 365,2422 giorni",
+   "Rivoluzione d'ottobre: 25 ottobre giuliano = 7 novembre gregoriano 1917"
+  ],
+  "ricerca": {
+   "storia_vera": "Bolla Inter gravissimas (24 febbraio 1582) di Gregorio XIII: a giovedì 4 ottobre 1582 segue venerdì 15. Calendario giuliano (dal 45 a.C.) di 365,25 giorni, circa 11 minuti più lungo dell'anno solare; l'equinozio era scivolato all'11 marzo. Italia, Spagna, Portogallo e Polonia-Lituania adottano subito. Gran Bretagna nel 1752 (2 settembre -> 14 settembre, 11 giorni). Russia nel febbraio 1918; la Rivoluzione d'ottobre del 25 ottobre 1917 (giuliano) è il 7 novembre gregoriano.",
+   "fatti": [
+    "Bolla Inter gravissimas, 24 febbraio 1582",
+    "Giovedì 4 ottobre 1582 seguito da venerdì 15 ottobre",
+    "Anno giuliano 365,25 giorni, circa 11 minuti più lungo",
+    "Equinozio scivolato all'11 marzo",
+    "Gran Bretagna adotta nel 1752 saltando 11 giorni",
+    "Russia adotta nel 1918",
+    "Rivoluzione d'ottobre: 25 ottobre giuliano = 7 novembre gregoriano"
+   ],
+   "fonti": [
+    "https://it.wikipedia.org/wiki/Calendario_gregoriano",
+    "https://en.wikipedia.org/wiki/Adoption_of_the_Gregorian_calendar",
+    "https://it.wikipedia.org/wiki/Rivoluzione_d%27ottobre"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "Nel 1582, in Italia, sono spariti dieci giorni.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Andavi a dormire giovedì 4 ottobre…",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 1,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "…e ti svegliavi venerdì 15.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 2,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Colpa di Giulio Cesare.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 3,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Il suo anno era più lungo di undici minuti.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 4,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Sembra niente. Ma in sedici secoli diventano dieci giorni.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "La primavera arriva l'11 marzo, invece del 21. E la Pasqua sbaglia data.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 6,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Allora papa Gregorio tredicesimo dice: «Basta!»",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 7,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "E taglia dieci giorni dal calendario.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 8,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Italia, Spagna, Portogallo e Polonia obbediscono subito.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 9,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Gli inglesi invece rispondono: «No, grazie.»",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 10,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Cambiano solo nel 1752, e devono saltare undici giorni.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 11,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "La Russia nel 1917 usa ancora il calendario vecchio.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 12,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Così la Rivoluzione d'ottobre, per noi, cade a novembre.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 13,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "La Russia cambia solo nel 1918.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 14,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "E quei dieci giorni del 1582 non li ha mai vissuti nessuno.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 15,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   }
+  ],
+  "omini": {
+   "personaggi": {
+    "contadino": {
+     "tipo": "contadino"
+    },
+    "cesare": {
+     "tipo": "romano",
+     "capelli": "#3B2412"
+    },
+    "papa": {
+     "tipo": "papa",
+     "barba": true,
+     "capelli": "#EDEDED"
+    }
+   },
+   "tappe": [
+    {
+     "camera": [
+      12.5,
+      42.3,
+      19
+     ],
+     "anno": 1582,
+     "paesi": {
+      "Italia": {
+       "colore": "#E0352B",
+       "faccia": "shock"
+      }
+     },
+     "oggetti": [
+      {
+       "id": "cal",
+       "tipo": "calendario",
+       "sopra": "OTTOBRE",
+       "testo": "4",
+       "schermo": [
+        850,
+        430
+       ],
+       "scala": 0.9
+      }
+     ]
+    },
+    {
+     "camera": [
+      12.5,
+      42.3,
+      19
+     ],
+     "anno": 1582,
+     "paesi": {
+      "Italia": "#E0352B"
+     },
+     "oggetti": [
+      {
+       "id": "cal",
+       "tipo": "calendario",
+       "sopra": "OTTOBRE",
+       "testo": "4",
+       "schermo": [
+        850,
+        430
+       ],
+       "scala": 0.9
+      }
+     ],
+     "omini": [
+      {
+       "chi": "contadino",
+       "dove": [
+        11.5,
+        44.2
+       ],
+       "umore": "happy",
+       "fumetto": "Buonanotte!"
+      }
+     ]
+    },
+    {
+     "camera": [
+      12.5,
+      42.3,
+      19
+     ],
+     "anno": 1582,
+     "paesi": {
+      "Italia": "#E0352B"
+     },
+     "oggetti": [
+      {
+       "id": "cal",
+       "tipo": "calendario",
+       "sopra": "OTTOBRE",
+       "testo": "15",
+       "schermo": [
+        850,
+        430
+       ],
+       "scala": 0.9
+      }
+     ],
+     "omini": [
+      {
+       "chi": "contadino",
+       "dove": [
+        11.5,
+        44.2
+       ],
+       "umore": "shock",
+       "fumetto": "Eh?!"
+      }
+     ]
+    },
+    {
+     "camera": [
+      12,
+      42,
+      16
+     ],
+     "anno": "45 a.C.",
+     "paesi": {
+      "Italia": "#C9A35A"
+     },
+     "omini": [
+      {
+       "chi": "cesare",
+       "dove": [
+        12.5,
+        42.4
+       ],
+       "umore": "happy",
+       "oggetto": "pergamena"
+      }
+     ]
+    },
+    {
+     "camera": [
+      12,
+      42,
+      16
+     ],
+     "anno": "45 a.C.",
+     "paesi": {
+      "Italia": "#C9A35A"
+     },
+     "omini": [
+      {
+       "chi": "cesare",
+       "dove": [
+        12.5,
+        42.4
+       ],
+       "umore": "calm",
+       "oggetto": "pergamena",
+       "fumetto": "Che vuoi\nche sia?"
+      }
+     ],
+     "numeri": [
+      {
+       "id": "min",
+       "a": 11,
+       "testo": "MINUTI",
+       "schermo": [
+        540,
+        1080
+       ]
+      }
+     ]
+    },
+    {
+     "camera": [
+      12.5,
+      42.3,
+      19
+     ],
+     "anno": 1582,
+     "paesi": {
+      "Italia": {
+       "colore": "#E0352B",
+       "faccia": "sad"
+      }
+     },
+     "numeri": [
+      {
+       "id": "giorni",
+       "a": 10,
+       "testo": "GIORNI",
+       "schermo": [
+        540,
+        1080
+       ]
+      }
+     ]
+    },
+    {
+     "camera": [
+      12.5,
+      42.3,
+      19
+     ],
+     "anno": 1582,
+     "paesi": {
+      "Italia": {
+       "colore": "#E0352B",
+       "faccia": "sad"
+      }
+     },
+     "oggetti": [
+      {
+       "id": "cal",
+       "tipo": "calendario",
+       "sopra": "MARZO",
+       "testo": "11",
+       "schermo": [
+        850,
+        430
+       ],
+       "scala": 0.9
+      }
+     ],
+     "fumetti": [
+      {
+       "dove": [
+        9.2,
+        45.5
+       ],
+       "testo": "Pasqua\nquando?!"
+      }
+     ]
+    },
+    {
+     "camera": [
+      12.5,
+      42.3,
+      19
+     ],
+     "anno": 1582,
+     "paesi": {
+      "Italia": "#E0352B"
+     },
+     "omini": [
+      {
+       "chi": "papa",
+       "dove": [
+        12.5,
+        41.9
+       ],
+       "umore": "angry",
+       "fumetto": "Basta!"
+      }
+     ]
+    },
+    {
+     "camera": [
+      12.5,
+      42.3,
+      19
+     ],
+     "anno": 1582,
+     "paesi": {
+      "Italia": "#E0352B"
+     },
+     "oggetti": [
+      {
+       "id": "cal",
+       "tipo": "calendario",
+       "sopra": "OTTOBRE",
+       "testo": "15",
+       "schermo": [
+        850,
+        430
+       ],
+       "scala": 0.9
+      }
+     ],
+     "omini": [
+      {
+       "chi": "papa",
+       "dove": [
+        12.5,
+        41.9
+       ],
+       "umore": "happy",
+       "oggetto": "penna",
+       "fumetto": "Dopo il 4,\nil 15!"
+      }
+     ]
+    },
+    {
+     "camera": [
+      10,
+      49,
+      32
+     ],
+     "anno": 1582,
+     "paesi": {
+      "Italia": {
+       "colore": "#22C24F",
+       "faccia": "happy"
+      },
+      "Spagna": {
+       "colore": "#22C24F",
+       "faccia": "happy"
+      },
+      "Portogallo": {
+       "colore": "#22C24F",
+       "faccia": "happy"
+      },
+      "Polonia": {
+       "colore": "#22C24F",
+       "faccia": "happy"
+      }
+     }
+    },
+    {
+     "camera": [
+      10,
+      49,
+      32
+     ],
+     "anno": 1582,
+     "paesi": {
+      "Italia": "#22C24F",
+      "Spagna": "#22C24F",
+      "Portogallo": "#22C24F",
+      "Polonia": "#22C24F",
+      "Regno Unito": {
+       "colore": "#E0352B",
+       "faccia": "sly",
+       "fumetto": "No, grazie."
+      }
+     }
+    },
+    {
+     "camera": [
+      10,
+      49,
+      32
+     ],
+     "anno": 1752,
+     "paesi": {
+      "Italia": "#22C24F",
+      "Spagna": "#22C24F",
+      "Portogallo": "#22C24F",
+      "Polonia": "#22C24F",
+      "Francia": "#22C24F",
+      "Germania": "#22C24F",
+      "Paesi Bassi": "#22C24F",
+      "Austria": "#22C24F",
+      "Regno Unito": {
+       "colore": "#22C24F",
+       "faccia": "shock"
+      }
+     },
+     "numeri": [
+      {
+       "id": "uk",
+       "a": 11,
+       "testo": "GIORNI",
+       "schermo": [
+        540,
+        1080
+       ]
+      }
+     ]
+    },
+    {
+     "camera": [
+      32,
+      52,
+      62
+     ],
+     "anno": 1917,
+     "paesi": {
+      "Italia": "#22C24F",
+      "Spagna": "#22C24F",
+      "Portogallo": "#22C24F",
+      "Polonia": "#22C24F",
+      "Francia": "#22C24F",
+      "Germania": "#22C24F",
+      "Paesi Bassi": "#22C24F",
+      "Austria": "#22C24F",
+      "Regno Unito": "#22C24F",
+      "Russia": {
+       "colore": "#E0352B",
+       "faccia": "sly",
+       "dove": [
+        40,
+        57
+       ]
+      }
+     }
+    },
+    {
+     "camera": [
+      32,
+      52,
+      62
+     ],
+     "anno": 1917,
+     "paesi": {
+      "Italia": "#22C24F",
+      "Spagna": "#22C24F",
+      "Portogallo": "#22C24F",
+      "Polonia": "#22C24F",
+      "Francia": "#22C24F",
+      "Germania": "#22C24F",
+      "Paesi Bassi": "#22C24F",
+      "Austria": "#22C24F",
+      "Regno Unito": "#22C24F",
+      "Russia": {
+       "colore": "#E0352B",
+       "faccia": "shock",
+       "dove": [
+        40,
+        57
+       ],
+       "fumetto": "Ottobre?!"
+      }
+     },
+     "oggetti": [
+      {
+       "id": "cal2",
+       "tipo": "calendario",
+       "sopra": "NOVEMBRE",
+       "testo": "7",
+       "schermo": [
+        850,
+        430
+       ],
+       "scala": 0.9
+      }
+     ]
+    },
+    {
+     "camera": [
+      32,
+      52,
+      62
+     ],
+     "anno": 1918,
+     "paesi": {
+      "Italia": "#22C24F",
+      "Spagna": "#22C24F",
+      "Portogallo": "#22C24F",
+      "Polonia": "#22C24F",
+      "Francia": "#22C24F",
+      "Germania": "#22C24F",
+      "Paesi Bassi": "#22C24F",
+      "Austria": "#22C24F",
+      "Regno Unito": "#22C24F",
+      "Russia": {
+       "colore": "#22C24F",
+       "faccia": "happy",
+       "dove": [
+        40,
+        57
+       ]
+      }
+     }
+    },
+    {
+     "camera": [
+      12.5,
+      42.3,
+      19
+     ],
+     "anno": 1582,
+     "paesi": {
+      "Italia": {
+       "colore": "#E0352B",
+       "faccia": "shock"
+      }
+     },
+     "oggetti": [
+      {
+       "id": "cal",
+       "tipo": "calendario",
+       "sopra": "OTTOBRE",
+       "testo": "4",
+       "schermo": [
+        850,
+        430
+       ],
+       "scala": 0.9
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

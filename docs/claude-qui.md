@@ -9,6 +9,32 @@ L'API (`ANTHROPIC_API_KEY`) resta solo come riserva automatica se qui qualcosa n
 - Toccare solo il repo DeployGio/clipping. Lavorare su `main`, commit piccoli e chiari.
 - Lingua dei video: italiano. Stile "story time", nicchia curiosità di storia.
 
+## SOLO STORIE CON GLI OMINI (Gio 15/12, vale sopra TUTTE le regole qui sotto)
+Gio: "voglio tutte le storie così". Da oggi i 3 video al giorno sono **solo** nello stile del video
+"Perché in Brasile si parla portoghese?" (https://youtube.com/shorts/ezdZiepTDag): mappa su rilievo, paesi colorati con
+una faccia che reagisce, omini cartoon con fumetti scritti a mano, anni che scorrono in alto, frasi brevissime con
+battute dei personaggi, voce Diego +12%. Tutto il resto di questo file vale solo dove non contraddice questa sezione.
+
+1. **Scegli storie raccontabili con gli omini:** succedono su una mappa e hanno personaggi che vogliono qualcosa
+   (re, papi, esploratori, soldati, zar, mercanti...). Ottime: "perché qui si parla X", confini strani, vendite e scambi
+   di terre (Alaska), trattati, guerre buffe, esplorazioni, calendari e misure diversi tra paesi, miti nati da un paese
+   rivale (Napoleone basso). Scarta le storie senza luogo o senza personaggi (invenzioni in laboratorio, oggetti singoli).
+2. **Formato:** ogni scena ha UN visual `{"tipo": "omini", "valore": N}` (N = tappa) e il copione ha il blocco `"omini"`
+   con personaggi e tappe: tutto descritto in **`docs/omini.md`**. Niente codice nuovo per ogni storia: il motore
+   `video/src/Omini.tsx` fa camera, paesi, facce, omini, fumetti, righe/rotte/frecce, anni, numeri, cartelli, oggetti.
+   Se una storia ha davvero bisogno di un pezzo nuovo (un nuovo tipo di omino o oggetto), aggiungilo a `Omini.tsx`
+   per tutti (repertorio), non un componente per una storia sola.
+3. **Scrittura:** 12-16 frasi corte (110-140 parole), una tappa per frase, con almeno 4 battute dei personaggi nei
+   fumetti (brevi, buffe, al massimo 2 righe). Domanda chiara all'inizio, risposta a passi, chiusura che torna
+   all'inizio (loop). Voce `{"voce": "it-IT-DiegoNeural", "velocita": "+12%", "tono": "+0Hz"}`.
+4. **Colori:** mai blu per un paese (sparisce sul mare). Ogni paese/parte ha un colore vivo diverso.
+5. **Prova sempre a fotogrammi** (comando in `docs/omini.md`) e guarda il foglio: niente fumetti tagliati in alto,
+   niente omini sopra le facce, la mappa inquadra bene ciò di cui parla la voce.
+6. **Scorta:** 6 copioni omini in `data/copioni_pronti/` (3 per domani + 3 di riserva). Il montaggio usa SOLO copioni
+   con il blocco `"omini"` (`config claude_qui.solo_omini`); quelli vecchio stile finiscono in
+   `data/copioni_vecchio_stile/` (non cancellarli). L'API non scrive più copioni (`api_se_mancano: false`).
+7. **Copione di esempio completo:** `docs/omini_esempio.json` (Alaska, 15/12).
+
 ## Novità Gio 14/12 notte (valgono sopra le regole più vecchie)
 **Ogni giorno: 1 video "ricercato" + 2 video come prima.** Dei 3 copioni del giorno, UNO è fatto con un'animazione
 principale continua costruita apposta per quella storia (`video/src/Continuo.tsx`: un solo mondo per tutto il video,
