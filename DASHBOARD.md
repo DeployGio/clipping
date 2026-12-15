@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 15/12/2026 14:01_
+_Aggiornata: 15/12/2026 20:57_
 
 ## Stato
 
@@ -10,14 +10,42 @@ _Aggiornata: 15/12/2026 14:01_
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
 | Video al giorno | 3 — orari: 12:30, 18:30, 21:00 |
 | Voce | Edge, a rotazione: Diego, Elsa, Isabella |
-| Argomenti in coda | 24 |
+| Argomenti in coda | 32 |
+
+## 📈 Views vere
+
+_Contatore pubblico di YouTube, letto il 15/12 20:57. (Le statistiche di Analytics arrivano con 2-3 giorni di ritardo: non usate qui.)_
+
+**12.703 views** su 19 video · media 668 a video · migliori: Einstein presidente di Israele? Dis (1.254), La guerra più breve della storia: 3 (1.089), Perché la Torre di Pisa pende (e no (1.008)
+
+| Uscito | Titolo | Durata | Views | Views/ora | Like | Link |
+|---|---|---|---|---|---|---|
+| 15/12 20:57 | Napoleone non era basso: colpa di un righello | 59 s | **0** | — | 0 | [▶️](https://youtube.com/shorts/VqvbnF5hc1Y) |
+| 15/12 18:27 | Perché la Russia ha venduto l'Alaska? | 67 s | **621** | 248.6 | 14 | [▶️](https://youtube.com/shorts/ayt_Ni1gkQQ) |
+| 15/12 12:39 | Dieci giorni del 1582 non sono mai esistiti | 70 s | **1.004** | 120.9 | 31 | [▶️](https://youtube.com/shorts/0ajUp6TMCpg) |
+| 15/12 08:27 | Perché in Brasile si parla portoghese? | 69 s | **961** | 76.9 | 15 | [▶️](https://youtube.com/shorts/ezdZiepTDag) |
+| 15/12 00:25 | Perché la Torre di Pisa pende (e non cade) | 79 s | **1.008** | 49.1 | 15 | [▶️](https://youtube.com/shorts/feEXeNr02bU) |
+| 14/12 23:48 | La Statua della Libertà non era verde | 61 s | **996** | 47.1 | 18 | [▶️](https://youtube.com/shorts/33b_EAGtzF0) |
+| 14/12 23:25 | Il computer di 2000 anni fa uscito dal mare | 46 s | **538** | 25.0 | 13 | [▶️](https://youtube.com/shorts/a8_btGuKmQc) |
+| 14/12 21:00 | I samurai vincevano col fucile, non con la spada | 63 s | **196** | 8.2 | 3 | [▶️](https://youtube.com/shorts/aH4WYyYJhaI) |
+| 14/12 18:30 | Napoleone sconfitto dai conigli | 51 s | **757** | 28.6 | 13 | [▶️](https://youtube.com/shorts/PKrom0iuLeQ) |
+| 14/12 12:30 | Il tuo cuore pesato contro una piuma | 48 s | **295** | 9.1 | 8 | [▶️](https://youtube.com/shorts/jrOA_J9PxSs) |
+| 14/12 09:00 | Il primo bug informatico era una falena vera | 42 s | **259** | 7.2 | 4 | [▶️](https://youtube.com/shorts/MAIxj5-EgS8) |
+| 13/12 22:00 | Il primo selfie della storia è del 1839 | 53 s | **484** | 10.3 | 9 | [▶️](https://youtube.com/shorts/Qbtm-oaLI34) |
+| 13/12 21:00 | Le carote erano viola: chi le ha fatte arancioni? | 48 s | **851** | 17.7 | 15 | [▶️](https://youtube.com/shorts/dO9ZMXMSi90) |
+| 13/12 12:54 | La Torre Eiffel aveva una data di scadenza | 54 s | **691** | 12.3 | 13 | [▶️](https://youtube.com/shorts/y7diY4xOWsA) |
+| 13/12 12:24 | Einstein presidente di Israele? Disse no | 50 s | **1.254** | 22.2 | 19 | [▶️](https://youtube.com/shorts/4Hvl-i8dFVg) |
+| 13/12 12:19 | La guerra più breve della storia: 38 minuti | 53 s | **1.089** | 19.2 | 18 | [▶️](https://youtube.com/shorts/8KeFodzve2k) |
+| 13/12 12:19 | Pipì sui denti? I Romani ridevano… ma la tassavano | 52 s | **1.002** | 17.7 | 13 | [▶️](https://youtube.com/shorts/-PIVrEC0TQU) |
+| 12/12 21:42 | Cento unicorni d'oro in tasca a un inglese | 53 s | **215** | 3.0 | 7 | [▶️](https://youtube.com/shorts/So3tevIDiSc) |
+| 12/12 20:50 | Oxford faceva lezione prima che nascesse Tenochtitlan | 65 s | **482** | 6.7 | 7 | [▶️](https://youtube.com/shorts/yPp9jTOFziU) |
 
 ## Connessioni
 
 | Servizio | A cosa serve | Stato |
 |---|---|---|
-| Claude (Anthropic) | copioni, controllo fatti, analisi | ✅ |
-| Pixabay | clip video gratuite | ✅ |
+| Claude (Anthropic) | copioni, controllo fatti, analisi | ❌ |
+| Pixabay | clip video gratuite | ❌ |
 | Voce Edge | narrazione (gratis) | ✅ |
 | YouTube | upload + statistiche | ✅ |
 | GitHub Actions | esecuzione giornaliera e settimanale | ✅ |
@@ -148,7 +176,7 @@ Tutti pensano che Napoleone fosse basso. Ma la colpa è di un righello. Quando m
 - Primi 2 secondi decisivi (è lì che si decide "guardato" o "scorso via"): la prima frase e il primo visual dicono SUBITO di cosa parla il video e promettono la risposta. Niente introduzioni.
 - Il payoff non va rimandato troppo: la svolta arriva entro i due terzi del video, poi si chiude in fretta.
 - Lo schermo cambia ogni 2-3 secondi (due visual per scena) e ogni visual mostra proprio ciò che la voce dice in quel momento.
-- Durata: la più corta che racconta bene la storia. Meglio 38 secondi densi che 55 lenti.
+- Durata: 40-50 secondi (90-110 parole con voce +20%). I migliori del canale durano 50-53 s; quelli da 66-79 s non vanno meglio.
 - L'ultima frase prima della CTA riprende le parole dell'aggancio, così chi riguarda il video sente un cerchio che si chiude.
 - Pubblico sempre uguale (curiosi di storia): niente argomenti fuori nicchia, così l'algoritmo trova le persone giuste.
 
@@ -167,7 +195,7 @@ Tutti pensano che Napoleone fosse basso. Ma la colpa è di un righello. Quando m
 - Loop visivo: il finale riusa il disegno dell'aggancio (falena e lampadina all'inizio e alla fine del bug). Con un'animazione a tappe, l'ultimo visual è la stessa animazione in una tappa che richiama la prima.
 - Aggancio chiaro (Gio 14/12, samurai rifatto): la prima frase dice esattamente il contrasto, in modo affermativo ("Quando pensi ai samurai, pensi alle spade. Ma a cambiare la loro storia sono stati i fucili."). Niente domande vaghe tipo "Pensi alla spada?": chi ascolta una volta sola non capisce dove vuoi arrivare.
 - Scrivere per la voce sintetica: frasi complete con il verbo, niente frasi che sono solo un numero o una data ("1543:"), niente due punti né puntini di sospensione, niente elenchi telegrafici ("Il signore dell'isola, quindici anni,"). La voce le legge con l'intonazione sbagliata.
-- La storia deve filare: ogni scena nasce dalla precedente (quindi, così, poi) e il colpo di scena ha il suo perché detto a voce ("ricaricare è lento, così sparano a ondate"). Se serve per capire, meglio 65-70 s chiari che 50 s confusi (campo "durata_max" nel copione, massimo 75).
+- La storia deve filare: ogni scena nasce dalla precedente (quindi, così, poi) e il colpo di scena ha il suo perché detto a voce ("ricaricare è lento, così sparano a ondate"). Per restare nei 50 s taglia i passaggi secondari, non i "perché".
 - (14/12) Persone vissute prima del 1839: mai fotografie, solo dipinti, stampe o rotoli d'epoca (samurai v2 mostrava una foto ottocentesca come "Oda Nobunaga").
 - Ritratti d'epoca credibili: per persone morte prima della fotografia (prima del 1840) mai un'immagine che sembra una foto. Con "cerca" nomina l'opera o l'autore d'epoca ("Oda Nobunaga Kano Motohide", "Julius Caesar Tusculum bust"); se non sei sicuro, usa l'animazione della storia invece del ritratto. Nel samurai "Oda Nobunaga portrait" ha preso un'immagine che sembrava una foto dell'Ottocento.
 - (15/12, Ada) Le frasi su un concetto astratto ("la madre la cresce lontano dalla poesia") non hanno un'atmosfera che le mostri: la candela stock non diceva niente. In quei casi usa l'animazione principale in una tappa con un cartellino che nomina il concetto, mai una clip.
@@ -180,16 +208,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. Napoleone non era basso _( mito da sfatare )_
+1. La Guerra del Maiale: nel 1859 un maiale ucciso quasi fa scoppiare una guerra tra Stati Uniti e Impero britannico _( fatto singolo )_
 2. La Grande Guerra degli Emù: l'Australia del 1932 perde contro gli uccelli _( fatto singolo )_
-3. La scoperta dell'Esercito di terracotta _( storia di una scoperta )_
-4. Nel Medioevo le persone colte sapevano che la Terra è rotonda _( mito da sfatare )_
-5. Andare dal medico nell'antico Egitto _( cosa succederebbe se )_
-6. Mansa Musa, il re del Mali che fece crollare il prezzo dell'oro _( confronto di scale )_
-7. La Stele di Rosetta trovata dai soldati di Napoleone _( storia di una scoperta )_
-8. La tassa sulla barba di Pietro il Grande _( fatto singolo )_
-9. Il pollice verso dei gladiatori non significava 'uccidilo' _( mito da sfatare )_
-10. Spedire un messaggio nell'Impero inca, senza scrittura _( cosa succederebbe se )_
+3. L'Isola dei Fagiani: cambia nazione ogni sei mesi _( fatto singolo )_
+4. Mansa Musa, il re del Mali che fece crollare il prezzo dell'oro _( confronto di scale )_
+5. Llívia: un pezzo di Spagna dentro la Francia per colpa di una parola _( storia di una scoperta )_
+6. La tassa sulla barba di Pietro il Grande _( fatto singolo )_
+7. La guerra del whisky: Danimarca e Canada si contendono un'isola lasciando bottiglie _( fatto singolo )_
+8. L'epidemia di ballo di Strasburgo del 1518 _( fatto singolo )_
+9. La guerra del secchio: nel 1325 Modena ruba un secchio a Bologna _( fatto singolo )_
+10. La tulipomania: nel 1637 un bulbo di tulipano costa come una casa _( confronto di scale )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
