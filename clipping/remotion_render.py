@@ -265,7 +265,10 @@ def _cover_frame(segs: list[dict], out: Path, browser: str | None) -> str:
         return ""
 
 
-def cover(segs: list[dict], lines: list[str], out: Path, browser: str | None = None) -> Path:
+COVER_TAG = {"storia": "STORIA VERA", "crimine": "CASO VERO", "relax": "STORIA BUFFA"}
+
+
+def cover(segs: list[dict], lines: list[str], out: Path, browser: str | None = None, stile: str = "storia") -> Path:
     """Copertina 9:16: la prima immagine d'epoca del video + 2 righe enormi. Salvata in out/copertina.jpg."""
     img = _cover_frame(segs, out, browser) or next((s["src"] for s in segs if s["type"] == "photo"), None) or \
         next((s["photo"] for s in segs if s.get("photo")), "")
@@ -273,7 +276,8 @@ def cover(segs: list[dict], lines: list[str], out: Path, browser: str | None = N
     if len(lines) > 2:  # parole sciolte (dal titolo): due righe bilanciate
         h = (len(lines) + 1) // 2
         lines = [" ".join(lines[:h]), " ".join(lines[h:])]
-    props = {"image": img, "lines": lines, "tag": "STORIA VERA", "theme": _theme()}
+    stile = stile if stile in COVER_TAG else "storia"  # Gio 15/12 notte: una copertina diversa per ogni fascia
+    props = {"image": img, "lines": lines, "tag": COVER_TAG[stile], "theme": _theme(), "stile": stile}
     pfile = out / "cover_props.json"
     pfile.write_text(json.dumps(props, ensure_ascii=False))
     path = out / "copertina.jpg"
@@ -291,7 +295,7 @@ def available() -> bool:
 
 
 def render(cfg: dict, timed: list[dict], words: list[dict], voice: Path, out: Path, browser: str | None = None,
-           cover_lines: list[str] | None = None, omini: dict | None = None):
+           cover_lines: list[str] | None = None, omini: dict | None = None, fascia: str = "storia"):
     """Crea il video con Remotion. Restituisce (video, segmenti per anteprima, crediti, problemi)."""
     print(f"Tema colori: {animate.set_theme()}")
     animate._WM_WAITED[0] = 0.0
@@ -324,7 +328,7 @@ def render(cfg: dict, timed: list[dict], words: list[dict], voice: Path, out: Pa
             cmd.append(f"--browser-executable={browser}")
         subprocess.run(cmd, cwd=VIDEO, check=True, timeout=60 * 40)
         try:
-            cover(segs, cover_lines or [], out, browser)
+            cover(segs, cover_lines or [], out, browser, fascia)
         except Exception as e:  # la copertina non deve mai bloccare il video
             print(f"Copertina non creata: {e}")
         return video, plain, credits, issues
