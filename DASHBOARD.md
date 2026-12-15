@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 15/12/2026 00:10_
+_Aggiornata: 15/12/2026 03:43_
 
 ## Stato
 
@@ -31,8 +31,8 @@ _Aggiornata: 15/12/2026 00:10_
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
 | Costo medio per video | 0.27 $ |
-| Previsione a fine mese | 23.32 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~332 |
+| Previsione a fine mese | 22.94 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~342 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -40,21 +40,22 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | | |
 |---|---|
-| Video caricati | 12 |
-| Esecuzioni totali | 33 (errori: 5, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 8.5 min |
+| Video caricati | 13 |
+| Esecuzioni totali | 34 (errori: 5, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 8.7 min |
 | Costo Claude stimato | 9.04 $ totali — 0.27 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 85 | 18 | 16 | 69 | 135 | 20 |
+| 85 | 17 | 16 | 69 | 135 | 19 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 15/12 00:13 | Perché la Torre di Pisa pende (e non cade) | storia di una scoperta | 78.3 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/feEXeNr02bU) |
 | 15/12 00:05 | Il primo programma è del 1843, scritto da una donna | storia di una scoperta | 48.7 s | in uscita 15/12 21:00 | 15/12 21:00 | — |
 | 14/12 23:59 | I vichinghi non avevano le corna: colpa di un'opera | mito da sfatare | 52.2 s | in uscita 15/12 18:30 | 15/12 18:30 | — |
 | 14/12 23:53 | La Statua della Libertà era color rame | fatto singolo | 46.5 s | in uscita 15/12 12:30 | 15/12 12:30 | — |
@@ -74,53 +75,52 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 13/12 17:09 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | da caricare | — | — |
 | 13/12 16:22 | Il primo selfie della storia è del 1839 | fatto singolo | 52.7 s | generato (non caricato) | — | — |
 | 13/12 15:43 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
-| 13/12 14:18 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | errore | — | — |
 
 ## Dettaglio dell'ultimo video
 
-**Il primo programma è del 1843, scritto da una donna**
+**Perché la Torre di Pisa pende (e non cade)**
 
-- Argomento: Ada Lovelace scrisse il primo algoritmo per una macchina nel 1843
-- Voce: edge · Clip: pixabay (18 clip)
-- Tempi: copione 0.0s, voce 15.1s, sottotitoli 8.8s, remotion 297.0s, controllo qualità 3.9s
+- Argomento: Perché la Torre di Pisa pende e non è mai caduta
+- Voce: edge · Clip: pixabay (11 clip)
+- Tempi: copione 0.0s, voce 11.0s, sottotitoli 25.5s, remotion 604.6s, controllo qualità 8.4s, upload 106.5s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
-### 🩺 Controllo qualità automatico: **93/100**
+### 🩺 Controllo qualità automatico: **83/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 48.7s · 2.07 parole/s · Volume -15.5 LUFS
+- Voto copione: 9/10 · Durata 78.3s · 1.7 parole/s · Volume -15.9 LUFS
 
-- ✅ Nessun problema trovato
+- ⚠️ Poca varietà: solo 1 tipi di animazione
+- ⚠️ Durata 78s fuori dall'obiettivo 35-50s
 
-![Anteprima scene](data/anteprime/20261214-2305-ada-lovelace-scrisse-il-primo-algoritmo-per-una-ma.jpg)
+![Anteprima scene](data/anteprime/20261214-2313-perch-la-torre-di-pisa-pende-e-non-mai-caduta.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Il primo programma per computer lo scrive una donna, nel 1843. Per una macchina che non esiste. Si chiama Ada, ed è la figlia del poeta Lord Byron. La madre la cresce a numeri, lontano dalla poesia. A diciassette anni, a Londra, conosce l'inventore Charles Babbage. Lui progetta una macchina di ruote d'ottone, guidata da schede perforate. Ada ne scrive la spiegazione e aggiunge note lunghissime. Nella nota G mette i passi per farle calcolare numeri difficilissimi. E immagina oltre: un giorno potrà perfino comporre musica. La macchina non sarà mai costruita. Il programma sì. Seguimi per una curiosità al giorno.
+La Torre di Pisa doveva essere dritta. Allora, perché pende? Pisa, 1173. La costruiscono un piano alla volta. Cinque anni dopo, al secondo piano, comincia a pendere. Sotto c'è terra morbida. Poi arriva la guerra. I lavori si fermano per quasi cent'anni. Ed è la sua fortuna: intanto il terreno si assesta. Senza quella pausa, sarebbe caduta. Quando ripartono, fanno i piani alti più alti da un lato. La torre diventa un po' curva. Nel 1372 è finita. Ma continua a pendere, anno dopo anno. Nel 1990 supera i cinque gradi. La chiudono: rischia di cadere. Gli ingegneri mettono piombo da un lato, e tolgono un po' di terra dall'altro. La torre si raddrizza di quasi quaranta centimetri. Nel 2001 riapre. Pende ancora, apposta. Una Torre di Pisa dritta, chi verrebbe a vederla?
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. brass gears
-2. old portrait
-3. candle dark room
-4. victorian london
-5. brass gears
-6. old paper writing
-7. old paper
-8. piano keys
-9. brass gears
+1. 
+2. 
+3. 
+4. 
+5. 
+6. 
+7. 
+8. 
+9. 
+10. 
+11. 
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Aggancio con il paradosso (programma per una macchina che non esiste) invece della data da sola
-- Detto 'primo programma pubblicato' in modo prudente: niente 'prima programmatrice' (gli storici ne discutono, Babbage scrisse programmi prima)
-- La musica è un'ipotesi di Ada ('potrà'), non un fatto
-- Filo visivo: la 'macchina_analitica' a tappe in 5 visual (gira, schede, risultati, note musicali, mai costruita)
-- Accorciato da 121 a 102 parole; mappa solo su Londra, nominata dalla voce
+- 38-45 cm secondo le fonti: detto 'quasi quaranta'
+- inizio inclinazione: secondo o terzo piano secondo le fonti: scelto 'secondo piano' (Wikipedia, ICE)
 
 </details>
 
