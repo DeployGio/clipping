@@ -129,7 +129,7 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
         fasce = set((cfg["video"].get("fasce") or {}).values())
         fa = d.get("fascia")
         if fasce and fa not in fasce:
-            err.append(f'manca "fascia" al primo livello (una di {sorted(fasce)}: storia 12:30, crimine 18:30, relax 21:00)')
+            err.append(f'manca "fascia" al primo livello (una di {sorted(fasce)}: storia 08:00, crimine 12:00, relax 17:00)')
         testo_tutto = " ".join(s.get("testo", "") for s in sc["scene"]).lower()
         fumetti = " ".join(str(x.get("fumetto", "")) + " " + str(x.get("testo", "")) for t in sc["omini"].get("tappe", [])
                            for k in ("omini", "fumetti", "oggetti", "numeri") for x in t.get(k, []) if isinstance(x, dict)).lower()

@@ -11,7 +11,7 @@ attivo: true
 solo_test: false
 
 canale:
-  nicchia: "storie vere raccontate con gli omini: curiosità di storia (12:30), crimini e scontri veri (18:30), storie buffe e rilassanti (21:00)"
+  nicchia: "storie vere raccontate con gli omini: curiosità di storia (08:00), crimini e scontri veri (12:00), storie buffe e rilassanti (17:00)"
   lingua: "it"                 # lingua dei copioni e della voce (it / en)
   pubblico: "adulti curiosi, 18-45 anni"
   tono: "meravigliato ma preciso, ritmo veloce, frasi brevi, niente clickbait falso"
@@ -21,10 +21,10 @@ video:
   durata_secondi: [40, 50]     # Gio 15/12: omini 40-50 s (i migliori 50-53 s, quelli da 66-79 s non vanno meglio)
   video_al_giorno: 3
   # Orari di pubblicazione (ora italiana). Ne usa i primi `video_al_giorno`.
-  orari_pubblicazione: ["12:30", "18:30", "21:00"]
+  orari_pubblicazione: ["08:00", "12:00", "17:00"]   # Gio 16/12: "posta prima"
   # Gio 15/12 notte: ogni orario ha il suo tipo di storia (campo "fascia" del copione, vedi docs/claude-qui.md).
   # Se per un orario non c'è un copione della sua fascia si usa il primo pronto, così il video esce comunque.
-  fasce: {"12:30": "storia", "18:30": "crimine", "21:00": "relax"}
+  fasce: {"08:00": "storia", "12:00": "crimine", "17:00": "relax"}
   # "diretta" (Gio 14/12): i video si montano la mattina e escono su YouTube già pubblici all'orario esatto
   # (workflow "Pubblica all'orario"); "programmata": caricati subito e programmati con publishAt.
   pubblicazione: "diretta"

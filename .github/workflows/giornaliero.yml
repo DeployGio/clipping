@@ -4,10 +4,10 @@ on:
   schedule:
     # più partenze al giorno: GitHub a volte salta gli orari programmati. Ogni partenza riempie solo
     # gli orari di pubblicazione ancora liberi, quindi niente doppioni.
-    - cron: "17 5 * * *"    # 06:17 Zurigo
-    - cron: "43 6 * * *"    # 07:43 Zurigo (riserva)
+    - cron: "17 4 * * *"    # 05:17 Zurigo (primo video alle 08:00, Gio 16/12)
+    - cron: "13 5 * * *"    # 06:13 Zurigo (riserva)
     - cron: "11 9 * * *"    # 10:11 Zurigo (riserva)
-    - cron: "29 13 * * *"   # 14:29 Zurigo: carica i video rimasti da parte
+    - cron: "29 12 * * *"   # 13:29 Zurigo: carica i video rimasti da parte
     - cron: "37 16 * * *"   # 17:37 Zurigo: idem
   workflow_dispatch:
     inputs:
