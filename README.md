@@ -1,7 +1,7 @@
 # Clipping
 
 Canale YouTube Shorts "faceless" automatico: curiosità di storia raccontate in stile "story time",
-con animazioni fatte apposta e immagini d'epoca. 5 video al giorno (09:00, 12:30, 15:30, 18:30, 21:00).
+con animazioni fatte apposta e immagini d'epoca. 3 video al giorno: 08:00 storia, 12:00 crimine vero, 17:00 storia buffa.
 
 ## Come funziona
 

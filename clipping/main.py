@@ -55,7 +55,7 @@ def _month_spend(cfg: dict) -> float:
 
 
 def _fascia(cfg: dict, slot: int, at=None) -> str:
-    """Gio 15/12: ogni orario ha il suo tipo di storia (config video.fasce, es. 18:30 -> "crimine")."""
+    """Gio 15/12: ogni orario ha il suo tipo di storia (config video.fasce, es. 12:00 -> "crimine")."""
     from zoneinfo import ZoneInfo
     fasce = cfg["video"].get("fasce") or {}
     if not fasce:

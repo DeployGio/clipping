@@ -127,7 +127,7 @@ READY = DATA / "copioni_pronti"
 
 
 def fascia_of(doc: dict) -> str:
-    """Fascia del copione (Gio 15/12): "storia" (12:30), "crimine" (18:30), "relax" (21:00). Senza campo = storia."""
+    """Fascia del copione (Gio 15/12): "storia" (08:00), "crimine" (12:00), "relax" (17:00). Senza campo = storia."""
     return str(doc.get("fascia") or doc.get("copione", {}).get("fascia") or "storia").strip().lower()
 
 

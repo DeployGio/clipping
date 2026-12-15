@@ -10,15 +10,18 @@ L'API (`ANTHROPIC_API_KEY`) resta solo come riserva automatica se qui qualcosa n
 - Lingua dei video: italiano. Stile "story time" con gli omini, tre fasce al giorno (vedi sotto).
 
 ## TRE FASCE AL GIORNO (Gio 15/12 notte, vale sopra TUTTO il resto del file)
+**Orari nuovi (Gio 16/12: "posta prima"): 08:00, 12:00, 17:00.** Dove più sotto trovi 12:30/18:30/21:00, leggi 08:00/12:00/17:00.
+**Puntualità:** il primo video esce alle 08:00, quindi push dei copioni e avvio del workflow giornaliero (passo 6)
+**entro le 05:30**, anche se il resto (statistiche, ricerca) non è finito: lo finisci dopo.
 Gio: "fai uno la mattina una storia come fai mo, il pomeriggio roba illegale tipo mafia, scontri ecc, senza mostrare
 scene eccessive, e uno la sera relax divertente". Tutti restano in stile omini (sezione sotto), con omini più curati e
 animazioni più dettagliate che seguono il copione. Ogni orario usa SOLO copioni della sua fascia (`config video.fasce`):
 
 | orario | `"fascia"` | cosa racconta |
 |---|---|---|
-| 12:30 | `storia` | una curiosità di storia come finora ("assurda ma vera", mappa + personaggi) |
-| 18:30 | `crimine` | crimine e scontri veri: mafia, clan, gang, colpi famosi, mafia e politica, latitanti. Anche fatti recenti (2000-2025), non solo storia antica |
-| 21:00 | `relax` | storia leggera e divertente che fa sorridere: guerre buffe, confini strani, animali con un grado, errori innocui |
+| 08:00 | `storia` | una curiosità di storia come finora ("assurda ma vera", mappa + personaggi) |
+| 12:00 | `crimine` | crimine e scontri veri: mafia, clan, gang, colpi famosi, mafia e politica, latitanti. Anche fatti recenti (2000-2025), non solo storia antica |
+| 17:00 | `relax` | storia leggera e divertente che fa sorridere: guerre buffe, confini strani, animali con un grado, errori innocui |
 
 - **Il campo `"fascia"` va al primo livello del copione** (accanto ad `"argomento"`); il validatore dà errore se manca.
   Nel nome del file metti la fascia: `AAAAMMGG-HHMM-crimine-slug.json`. Gli argomenti in `data/argomenti.json` hanno
@@ -36,13 +39,13 @@ animazioni più dettagliate che seguono il copione. Ogni orario usa SOLO copioni
   non lo stesso fatto detto con altre parole. Il validatore dà errore se argomento o titolo somigliano a un video già
   fatto e avvisa se ritornano gli stessi nomi: in quel caso scrivi in `problemi_corretti` perché la storia è nuova.
 
-- **Copertina diversa per fascia (Gio 15/12 notte, automatica dal campo `"fascia"`):** storia = stile di sempre con
-  "STORIA VERA"; crimine = fascicolo scuro con nastro della polizia, timbro "CASO VERO" e ultima riga rossa; relax =
+- **Copertina diversa per fascia (Gio 15/12 notte, automatica dal campo `"fascia"`):** storia (08:00) = stile di sempre con
+  "STORIA VERA"; crimine (12:00) = fascicolo scuro con nastro della polizia, timbro "CASO VERO" e ultima riga rossa; relax (17:00) =
   colori allegri, stelline, adesivo "STORIA BUFFA" e ultima riga su un'etichetta bianca. Le 2 righe di `"copertina"`
   restano corte (max 12 caratteri): nel crimine il nome + la svolta ("AL CAPONE", "PRESO PER TASSE"), nel relax la
   cosa buffa ("UN GATTO", "SINDACO").
 
-### Regole per la fascia `crimine` (18:30): YouTube deve restare monetizzabile
+### Regole per la fascia `crimine` (12:00): YouTube deve restare monetizzabile
 1. **Fatti veri e controllati:** almeno 3 fonti affidabili in `ricerca.fonti` (giornali seri, sentenze, libri,
    Wikipedia solo come punto di partenza). Numeri, date e condanne esattamente come nelle fonti. Se le fonti non
    sono d'accordo dillo ("secondo la polizia", "almeno").
@@ -64,7 +67,7 @@ animazioni più dettagliate che seguono il copione. Ogni orario usa SOLO copioni
    tappe e la chiusura che torna all'inizio. Tono da racconto serio con un pizzico di ironia, mai sulle vittime.
 7. Musica tesa ma non horror; colori più scuri (notte, città, grigio) sono ok, ma i paesi restano colori vivi.
 
-### Regole per la fascia `relax` (21:00)
+### Regole per la fascia `relax` (17:00)
 - Storie leggere: niente morti, niente guerre vere sanguinose (le guerre "buffe" senza vittime vanno bene).
 - Più battute e reazioni degli omini (almeno 4 fumetti buffi), animali e oggetti simpatici (`maiale`, `cane`,
   `gatto`), finale con un sorriso. Ritmo un filo più morbido ma sempre 40-50 s e un evento ogni 2 secondi.

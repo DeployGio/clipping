@@ -16,7 +16,7 @@
 - Lo schermo cambia ogni 2-3 secondi (due visual per scena) e ogni visual mostra proprio ciò che la voce dice in quel momento.
 - Durata: 40-50 secondi (90-110 parole con voce +20%). I migliori del canale durano 50-53 s; quelli da 66-79 s non vanno meglio.
 - L'ultima frase prima della CTA riprende le parole dell'aggancio, così chi riguarda il video sente un cerchio che si chiude.
-- Tre fasce fisse (Gio 15/12 notte): 12:30 curiosità di storia, 18:30 crimine e scontri veri (anche recenti, senza violenza esplicita), 21:00 storia buffa e rilassante. Ogni fascia ha sempre lo stesso tipo di storia, così l'algoritmo trova le persone giuste per ognuna.
+- Tre fasce fisse (Gio 15/12 notte): 08:00 curiosità di storia, 12:00 crimine e scontri veri (anche recenti, senza violenza esplicita), 17:00 storia buffa e rilassante. Ogni fascia ha sempre lo stesso tipo di storia, così l'algoritmo trova le persone giuste per ognuna.
 - Mai lo stesso video due volte: sulla stessa persona o entità si torna solo con una storia diversa (altro episodio, altro colpo di scena).
 
 ## Lezioni dalle anteprime
