@@ -67,3 +67,4 @@ Copione campo `"voce": {"voce": "it-IT-DiegoNeural", "velocita": "+4%", "tono": 
 | sfera | 0 Terra piatta col mare che cade + timbro FALSO · 1 libro De sphaera (1230) con la sfera che gira · 2 nave che sparisce dietro la curva · 3 mano del re col globo crucigero · 4 libro del 1828 dal torchio · 5 rotta: Giappone di Colombo vs vero (×4) | valore = tappa, righe[0], sotto | SphereScene |
 
 Suoni: guerra_emu = raffiche, zampe, motore del camion, scatto a vuoto, giornale, rimbalzi (sfx._emu); le altre usano i suoni generici.
+| medico_egizio | 1 papiro che si srotola per quasi 5 metri col metro · 2 visita: polso che pulsa, GUARDA/TOCCA/ANNUSA/POLSO · 3 tre verdetti in cartigli (LO CURO / LOTTERÒ / NON SI CURA) · 4 ferita cucita, miele che cola, api · 5 cervello disegnato sul papiro | valore = tappa, righe[0], sotto | PhysicianScene |

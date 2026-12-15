@@ -214,6 +214,8 @@ luogo con nome "" e coordinate 0):
   "De sphaera" con la sfera che gira; 2 = nave che sparisce dietro la curva del mare (prima lo scafo, poi l'albero);
   3 = mano del re col globo e la croce; 4 = libro del 1828 su Colombo che esce dal torchio; 5 = rotta: il Giappone di
   Colombo (vicino) contro quello vero (4 volte più lontano). "righe"[0] = titolo, "sotto".
+- "medico_egizio": medicina nell'antico Egitto. "valore" = tappa: 1 = papiro lungo che si srotola; 2 = visita col polso;
+  3 = tre verdetti in cartigli; 4 = ferita cucita e miele; 5 = cervello disegnato sul papiro. "righe"[0], "sotto".
 - ANIMAZIONE CONTINUA "guerra_emu" (1 solo visual per scena, tutto il video nello stesso campo di grano australiano del
   1932, contatori fissi EMÙ / data / SOLDATI): "valore" = tappa 0-10 (0 spari e fuga, 1 veterano contadino, 2 arrivano
   20.000 emù, 3 camion con soldati e mitragliatrici, 4 si dividono, 5 pozza e mitragliatrice inceppata, 6 camion che
