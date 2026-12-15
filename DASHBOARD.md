@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 15/12/2026 08:28_
+_Aggiornata: 15/12/2026 09:41_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 15/12/2026 08:28_
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
 | Video al giorno | 3 — orari: 12:30, 18:30, 21:00 |
 | Voce | Edge, a rotazione: Diego, Elsa, Isabella |
-| Argomenti in coda | 25 |
+| Argomenti in coda | 24 |
 
 ## Connessioni
 
@@ -30,9 +30,9 @@ _Aggiornata: 15/12/2026 08:28_
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.26 $ |
-| Previsione a fine mese | 22.57 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~352 |
+| Costo medio per video | 0.24 $ |
+| Previsione a fine mese | 21.60 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~382 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -41,9 +41,9 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 14 |
-| Esecuzioni totali | 35 (errori: 5, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 38 (errori: 5, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 8.7 min |
-| Costo Claude stimato | 9.04 $ totali — 0.26 $ a video |
+| Costo Claude stimato | 9.04 $ totali — 0.24 $ a video |
 
 **Tempo medio per fase (secondi)**
 
@@ -55,6 +55,9 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 15/12 09:34 | Napoleone non era basso: colpa di un righello | mito da sfatare | 58.4 s | in uscita 15/12 21:00 | 15/12 21:00 | — |
+| 15/12 09:25 | Perché la Russia ha venduto l'Alaska? | perché | 66.5 s | in uscita 15/12 18:30 | 15/12 18:30 | — |
+| 15/12 09:16 | Dieci giorni del 1582 non sono mai esistiti | cosa succederebbe se | 69.1 s | in uscita 15/12 12:30 | 15/12 12:30 | — |
 | 15/12 08:18 | Perché in Brasile si parla portoghese? | perché | 68.5 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/ezdZiepTDag) |
 | 15/12 00:13 | Perché la Torre di Pisa pende (e non cade) | storia di una scoperta | 78.3 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/feEXeNr02bU) |
 | 15/12 00:05 | Il primo programma è del 1843, scritto da una donna | storia di una scoperta | 48.7 s | in uscita 15/12 21:00 | 15/12 21:00 | — |
@@ -72,32 +75,29 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 13/12 19:49 | Napoleone sconfitto dai conigli | aneddoto | 50.9 s | caricato | 14/12 18:30 | [▶️ guarda](https://youtube.com/shorts/PKrom0iuLeQ) |
 | 13/12 17:53 | Napoleone sconfitto dai conigli | aneddoto | 50.9 s | generato (non caricato) | — | — |
 | 13/12 17:25 | Il tuo cuore pesato contro una piuma | fatto singolo | 47.5 s | da caricare | — | — |
-| 13/12 17:17 | Il primo selfie della storia è del 1839 | fatto singolo | 52.7 s | da caricare | — | — |
-| 13/12 17:09 | Le carote erano viola: chi le ha fatte arancioni? | mito da sfatare | 47.9 s | da caricare | — | — |
-| 13/12 16:22 | Il primo selfie della storia è del 1839 | fatto singolo | 52.7 s | generato (non caricato) | — | — |
 
 ## Dettaglio dell'ultimo video
 
-**Perché in Brasile si parla portoghese?**
+**Napoleone non era basso: colpa di un righello**
 
-- Argomento: Perché in Brasile si parla portoghese
-- Voce: edge · Clip: pixabay (16 clip)
-- Tempi: copione 0.0s, voce 11.4s, sottotitoli 12.2s, remotion 483.3s, controllo qualità 7.0s, upload 107.8s
+- Argomento: Napoleone non era basso: il mito nasce da un errore di unità di misura e dalle vignette inglesi
+- Voce: edge · Clip: pixabay (14 clip)
+- Tempi: copione 0.0s, voce 11.8s, sottotitoli 10.0s, remotion 381.8s, controllo qualità 5.4s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **83/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 9/10 · Durata 68.5s · 2.19 parole/s · Volume -15.9 LUFS
+- Voto copione: 9/10 · Durata 58.4s · 2.14 parole/s · Volume -15.7 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
-- ⚠️ Durata 68s fuori dall'obiettivo 35-50s
+- ⚠️ Durata 58s fuori dall'obiettivo 35-50s
 
-![Anteprima scene](data/anteprime/20261215-0718-perch-in-brasile-si-parla-portoghese.jpg)
+![Anteprima scene](data/anteprime/20261215-0834-napoleone-non-era-basso-il-mito-nasce-da-un-errore.jpg)
 
 <details><summary>📝 Copione</summary>
 
-In Sud America si parla quasi ovunque spagnolo. Ma in Brasile si parla portoghese. Colpa di una riga tracciata su una mappa. Nel 1492 Colombo arriva in America, pagato dalla Spagna. Il Portogallo si arrabbia: «Quelle terre sono nostre!» Allora decide il Papa, che è spagnolo. Traccia una riga nell'oceano: a ovest, tutto va alla Spagna. Al Portogallo resta l'altra parte: quasi solo mare. Il re portoghese protesta, e nel 1494 la riga va più a ovest. Nessuno lo sa, ma ora la riga taglia un pezzo di terra. Nel 1500 una flotta portoghese diretta in India fa un giro largo… …e trova una costa. È dalla parte giusta della riga. Da lì i portoghesi avanzano a ovest, oltre la riga. Nel 1750 la Spagna firma: quelle terre sono portoghesi. Oggi i brasiliani sono oltre duecento milioni: venti volte i portoghesi. Ed è tutto per una riga su una mappa.
+Tutti pensano che Napoleone fosse basso. Ma la colpa è di un righello. Quando muore, nel 1821, il medico scrive: cinque piedi e due pollici. Ma sono misure francesi. E il pollice francese è più lungo. Gli inglesi lo leggono all'inglese, e Napoleone diventa un metro e cinquantasette. In realtà era alto circa un metro e sessantotto. Era un po' più alto della media dei francesi del suo tempo. Allora perché sembrava piccolo? Accanto a lui c'erano sempre i granatieri della Guardia, scelti tra i più alti. Poi arrivano le vignette inglesi. Il disegnatore Gillray lo chiama: «il piccolo Boney». In un'altra vignetta, re Giorgio terzo lo tiene sul palmo della mano. E lo guarda col cannocchiale. Napoleone non era basso. Lo hanno disegnato basso.
 
 </details>
 
@@ -117,16 +117,13 @@ In Sud America si parla quasi ovunque spagnolo. Ma in Brasile si parla portoghes
 12. old map
 13. old map
 14. old map
-15. old map
-16. old map
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- La bolla del 1493 assegna alla Spagna solo le terre a ovest: non scritto che 'dà' l'est al Portogallo
-- Cabral: 'giro largo' (volta do mar), senza dire che si è perso
-- 1750 = Trattato di Madrid
+- Rifatto in stile omini dal copione vecchio stile del 15/12
+- 1,57 m = 5 piedi e 2 pollici inglesi; 1,68 m = misura francese
 
 </details>
 
@@ -183,16 +180,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
-2. Napoleone non era basso _( mito da sfatare )_
-3. La Grande Guerra degli Emù: l'Australia del 1932 perde contro gli uccelli _( fatto singolo )_
-4. La scoperta dell'Esercito di terracotta _( storia di una scoperta )_
-5. Nel Medioevo le persone colte sapevano che la Terra è rotonda _( mito da sfatare )_
-6. Andare dal medico nell'antico Egitto _( cosa succederebbe se )_
-7. Mansa Musa, il re del Mali che fece crollare il prezzo dell'oro _( confronto di scale )_
-8. La Stele di Rosetta trovata dai soldati di Napoleone _( storia di una scoperta )_
-9. La tassa sulla barba di Pietro il Grande _( fatto singolo )_
-10. Il pollice verso dei gladiatori non significava 'uccidilo' _( mito da sfatare )_
+1. Napoleone non era basso _( mito da sfatare )_
+2. La Grande Guerra degli Emù: l'Australia del 1932 perde contro gli uccelli _( fatto singolo )_
+3. La scoperta dell'Esercito di terracotta _( storia di una scoperta )_
+4. Nel Medioevo le persone colte sapevano che la Terra è rotonda _( mito da sfatare )_
+5. Andare dal medico nell'antico Egitto _( cosa succederebbe se )_
+6. Mansa Musa, il re del Mali che fece crollare il prezzo dell'oro _( confronto di scale )_
+7. La Stele di Rosetta trovata dai soldati di Napoleone _( storia di una scoperta )_
+8. La tassa sulla barba di Pietro il Grande _( fatto singolo )_
+9. Il pollice verso dei gladiatori non significava 'uccidilo' _( mito da sfatare )_
+10. Spedire un messaggio nell'Impero inca, senza scrittura _( cosa succederebbe se )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
