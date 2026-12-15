@@ -54,8 +54,22 @@ def _month_spend(cfg: dict) -> float:
     return total
 
 
+def _fascia(cfg: dict, slot: int, at=None) -> str:
+    """Gio 15/12: ogni orario ha il suo tipo di storia (config video.fasce, es. 18:30 -> "crimine")."""
+    from zoneinfo import ZoneInfo
+    fasce = cfg["video"].get("fasce") or {}
+    if not fasce:
+        return ""
+    if at is not None:
+        ora = at.astimezone(ZoneInfo(cfg["video"]["fuso_orario"])).strftime("%H:%M")
+    else:
+        orari = cfg["video"]["orari_pubblicazione"]
+        ora = orari[slot % len(orari)]
+    return fasce.get(ora, "")
+
+
 def make_one(cfg: dict, slot: int, upload: bool, publish_now: bool = False, at=None, hold: bool = False) -> str:
-    ready = topics.next_ready(cfg.get("_solo_copione", "")) if cfg.get("claude_qui", {}).get("copioni", True) else None
+    ready = topics.next_ready(cfg.get("_solo_copione", ""), _fascia(cfg, slot, at)) if cfg.get("claude_qui", {}).get("copioni", True) else None
     if ready:
         ready_path, ready_doc = ready
         if cfg.get("claude_qui", {}).get("solo_omini") and not ready_doc.get("copione", {}).get("omini"):

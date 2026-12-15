@@ -16,7 +16,10 @@ Scene consecutive "omini" diventano un'unica animazione senza tagli: la camera v
 ```
 
 **Tipi di omino:** re, regina, papa, imperatore (bicorno), zar, soldato, navigatore, esploratore, contadino, colono,
-scienziato, mercante (cilindro), monaco, cercatore, faraone, samurai, romano (alloro), generico, donna.
+scienziato, mercante (cilindro), monaco, cercatore, faraone, samurai, romano (alloro), generico, donna,
+mafioso (gessato + borsalino), poliziotto (berretto + stella), giudice (toga), politico (giacca e cravatta),
+detective (impermeabile + cappello), carcerato (righe), ragazzo (cappellino), giornalista.
+Tutti hanno scarpe che si muovono quando l'omino cammina (`verso`).
 Opzioni: `colori` [veste, dettaglio], `pelle`, `capelli`, `barba`, `baffi`.
 
 **Umori** (omini e facce dei paesi): happy, angry, shock, sly, sad, calm.
@@ -29,14 +32,14 @@ Opzioni: `colori` [veste, dettaglio], `pelle`, `capelli`, `barba`, `baffi`.
 | `paesi: {"Italia": "#E0352B"}` | paese colorato (nomi italiani di `video/public/countries.json`). Oggetto: `{colore, faccia, fumetto, dove, scala, taglio}` |
 | `taglio: [lonMin, latMin, lonMax, latMax]` | colora solo quella parte (es. Alaska: `"Stati Uniti d'America#alaska"` con taglio `[-180,50,-141,73]`; il testo dopo `#` è solo un'etichetta). Se cambia tra tappe, il bordo avanza piano |
 | `omini: [{chi, dove/schermo, umore, fumetto, oggetto, verso, scala, gira, ritardo}]` | `chi` = chiave in personaggi. Se lo stesso `chi` c'è nella tappa dopo, cammina fin lì. `verso` = cammina durante la tappa. `gira` = guarda a sinistra |
-| oggetti in mano | penna, bandiera, pergamena, soldi, spada, fucile, cannocchiale, libro, piccone |
+| oggetti in mano | penna, bandiera, pergamena, soldi, spada, fucile, cannocchiale, libro, piccone, valigetta, manette, giornale, microfono, telefono, lente, martelletto, pizza |
 | `fumetti: [{dove/schermo, testo, ritardo}]` | fumetti liberi (città, folla, giornali) |
 | `linee: [{tipo, punti, colore, nave, etichetta, id}]` | tipo `rotta` (tratteggio dorato che si disegna per tutta la tappa; `nave` = colore della vela), `freccia` (avanzata, esercito), `riga` (confine luminoso), `confine` (tratteggiato) |
 | `zone: {lon, ovest, est}` | metà del mondo tratteggiate di due colori (stile Tordesillas) |
 | `etichette: [{dove, testo}]` | scritte a mano sulla mappa |
 | `numeri: [{id, a, da, testo, dove/schermo}]` | pillola che conta (decimali come in `a`: 7.2, 1.57). Stesso `id` nella tappa dopo = continua a contare |
 | `cartello: {sopra, testo, dove/schermo, colore}` | cartello tipo "LINGUA UFFICIALE / PORTOGHESE" |
-| `oggetti: [{tipo, dove/schermo, testo, sopra, colori, scala, id}]` | calendario (sopra=mese, testo=giorno; stesso `id` = i numeri scorrono), soldi, oro, corona, bandiera (colori, testo "h" = righe orizzontali), nave, esplosione, cuore, x, spunta, ghiaccio, fuoco, isola (testo = nome), ?, ! |
+| `oggetti: [{tipo, dove/schermo, testo, sopra, colori, scala, id}]` | calendario (sopra=mese, testo=giorno; stesso `id` = i numeri scorrono), soldi, oro, corona, bandiera (colori, testo "h" = righe orizzontali), nave, esplosione, cuore, x, spunta, ghiaccio, fuoco, isola (testo = nome), ?, !, auto (colori = carrozzeria), sirena, sbarre, tribunale, palazzo (testo), giornale (sopra = testata, testo = titolo), valigetta, diamante, manette, pizza, maiale, cane, gatto (colori = pelo) |
 
 `dove` = [lon, lat] sulla mappa; `schermo` = [x, y] in pixel (1080x1920). Le facce stanno sul punto dell'etichetta del
 paese se manca `dove`. I sottotitoli stanno da y 1250 in giù: personaggi a schermo con i piedi entro y ~1150.

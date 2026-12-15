@@ -101,7 +101,53 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
         warn.append(f"aggancio: prima frase di {np} parole, meglio 4-7 (i primi 2 secondi)")
     if re.match(r"(?i)\s*(oggi|ciao|benvenut|in questo video|ti sei mai chiesto|c'era una volta)", primo):
         err.append(f"aggancio: niente introduzioni (\"{primo[:30]}...\"): parti subito dalla sorpresa o dalla domanda")
-    if omini:
+    # Gio 15/12 notte: "non fare gli stessi video". Stessa persona/entità solo con una storia diversa.
+    from difflib import SequenceMatcher
+    def _n(t): return re.sub(r"[^a-zàèéìòù0-9 ]", " ", str(t).lower())
+    prima = []
+    try:
+        prima += [(h.get("argomento", ""), h.get("titolo", "")) for h in json.loads((ROOT / "data/storico.json").read_text(encoding="utf-8"))]
+    except Exception:
+        pass
+    for f in (ROOT / "data/copioni_pronti").glob("*.json"):
+        if f.resolve() != path.resolve():
+            try:
+                x = json.loads(f.read_text(encoding="utf-8")); prima.append((x.get("argomento", ""), x.get("copione", {}).get("titolo", "")))
+            except Exception:
+                pass
+    nomi = lambda t: {w for w in re.findall(r"\b[A-ZÀ-Ý][a-zà-ÿ]{3,}", str(t))} - {"Perché", "Come", "Quando", "Nel", "Nella", "Il", "La", "Gli", "Le", "Una", "Questo", "Questa"}
+    mio_n = nomi(d.get("argomento", "")) | nomi(sc.get("titolo", ""))
+    for a, t in prima:
+        if max(SequenceMatcher(None, _n(d.get("argomento", "")), _n(a)).ratio(), SequenceMatcher(None, _n(sc.get("titolo", "")), _n(t)).ratio()) >= 0.72:
+            err.append(f'video già fatto o già in scorta: "{t or a}". Scegli un altro argomento')
+            break
+    stessi = sorted({w for a, t in prima for w in (nomi(a) | nomi(t)) & mio_n})
+    if stessi:
+        warn.append(f"stessi nomi di un video già fatto o in scorta ({', '.join(stessi)}): va bene solo se la storia è "
+                    "diversa (altro episodio, altro colpo di scena), non lo stesso fatto raccontato di nuovo")
+    if omini:  # Gio 15/12 notte: 3 fasce al giorno (config video.fasce), ogni copione dice la sua
+        fasce = set((cfg["video"].get("fasce") or {}).values())
+        fa = d.get("fascia")
+        if fasce and fa not in fasce:
+            err.append(f'manca "fascia" al primo livello (una di {sorted(fasce)}: storia 12:30, crimine 18:30, relax 21:00)')
+        testo_tutto = " ".join(s.get("testo", "") for s in sc["scene"]).lower()
+        fumetti = " ".join(str(x.get("fumetto", "")) + " " + str(x.get("testo", "")) for t in sc["omini"].get("tappe", [])
+                           for k in ("omini", "fumetti", "oggetti", "numeri") for x in t.get(k, []) if isinstance(x, dict)).lower()
+        if fa == "crimine":
+            # monetizzazione YouTube: niente dettagli macabri, niente glorificazione, fatti solidi
+            crudi = [w for w in ("sangue", "cadaver", "decapit", "sgozz", "tortur", "smembr", "mutil", "brucia vivo", "sciolto nell'acido",
+                                 "cervello", "budella", "massacr", "ammazz", "crivell", "kalashnikov", "fottut", "cazz", "merda")
+                     if w in testo_tutto or w in fumetti]
+            if crudi:
+                err.append(f"crimine: parole troppo crude per la monetizzazione ({', '.join(crudi)}): racconta il fatto, non il dettaglio violento")
+            if len(sc.get("ricerca", {}).get("fonti", [])) < 3:
+                err.append("crimine: servono almeno 3 fonti affidabili in ricerca.fonti (giornali, sentenze, libri)")
+            if not sc.get("ricerca", {}).get("persone_vive"):
+                warn.append('crimine: aggiungi ricerca.persone_vive = lista delle persone vive nominate e per ognuna '
+                            '"condannato in via definitiva" / "solo fatti pubblici" (oppure ["nessuna"])')
+            armi = [x for t in sc["omini"].get("tappe", []) for x in t.get("omini", []) if x.get("oggetto") in ("fucile", "pistola")]
+            if len(armi) > 2:
+                warn.append(f"crimine: {len(armi)} omini con armi in mano: al massimo 2 in tutto il video, mai puntate contro qualcuno")
         t0 = (sc["omini"].get("tappe") or [{}])[0]
         late = [x for k in ("omini", "fumetti", "oggetti") for x in t0.get(k, []) if (x.get("ritardo") or 0) > 0.8]
         if late:

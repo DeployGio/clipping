@@ -126,8 +126,24 @@ def take(argomento: str) -> dict | None:
 READY = DATA / "copioni_pronti"
 
 
-def next_ready(only: str = "") -> tuple[Path, dict] | None:
-    """Il copione pronto più vecchio (scritto da Claude qui, senza crediti API), se c'è."""
+def fascia_of(doc: dict) -> str:
+    """Fascia del copione (Gio 15/12): "storia" (12:30), "crimine" (18:30), "relax" (21:00). Senza campo = storia."""
+    return str(doc.get("fascia") or doc.get("copione", {}).get("fascia") or "storia").strip().lower()
+
+
+def next_ready(only: str = "", fascia: str = "") -> tuple[Path, dict] | None:
+    """Il copione pronto più vecchio (scritto da Claude qui, senza crediti API), se c'è.
+    Con `fascia` prende prima un copione di quella fascia; se non ce n'è, il più vecchio di qualsiasi fascia
+    (meglio un video della fascia sbagliata che nessun video)."""
+    if fascia:
+        hit = _next_ready(only, fascia)
+        if hit:
+            return hit
+        print(f"Nessun copione pronto per la fascia '{fascia}': uso il primo disponibile")
+    return _next_ready(only, "")
+
+
+def _next_ready(only: str, fascia: str) -> tuple[Path, dict] | None:
     seen = [h["argomento"] for h in history()]  # solo quelli già fatti, non la coda
     for p in sorted(READY.glob("*.json")) if READY.exists() else []:
         if only and only.lower() not in p.name.lower():
@@ -139,6 +155,8 @@ def next_ready(only: str = "") -> tuple[Path, dict] | None:
             continue
         if is_duplicate(d.get("argomento", ""), seen, 0.9):
             print(f"Copione pronto già usato, lo salto: {p.name}")
+            continue
+        if fascia and fascia_of(d) != fascia:
             continue
         return p, d
     return None

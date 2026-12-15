@@ -73,20 +73,57 @@ const DEFAULT_COLORS: Record<string, [string, string]> = {
   contadino: ['#7A4E2D', '#D9B77E'], colono: ['#7A4E2D', '#D9B77E'], scienziato: ['#F2F2F2', '#3B5BA9'], mercante: ['#2B2B2B', '#B08D57'],
   monaco: ['#6B4A2B', '#3E2A17'], cercatore: ['#4A6FA5', '#8B5A2B'], faraone: ['#F1E3B0', '#1F5FA8'], samurai: ['#3A3A6A', '#B3261E'],
   romano: ['#F4F1EA', '#B3261E'], generico: ['#3B6EA5', '#F2C14E'], donna: ['#C2185B', '#F8BBD0'],
+  // Gio 15/12 notte: storie di crimine vero (18:30) e storie buffe di oggi (21:00)
+  mafioso: ['#2B2B30', '#B3261E'], poliziotto: ['#1F2F5A', '#E8C14A'], giudice: ['#161616', '#E8C14A'], politico: ['#34405A', '#B3261E'],
+  detective: ['#B08D57', '#5B3A1E'], carcerato: ['#F2F2F2', '#1A1A1A'], ragazzo: ['#5E8C31', '#F2F2F2'], giornalista: ['#6D4C8D', '#F2C14E'],
 };
+const SUIT = new Set(['mafioso', 'politico', 'detective', 'giornalista']);
+const PANTS: Record<string, string> = {mafioso: '#1E1E22', politico: '#283247', poliziotto: '#16223F', detective: '#4A3A28', ragazzo: '#2F3E5C', giornalista: '#3A3A3A'};
 
-const Omino: React.FC<{tipo?: string; colori?: string[]; pelle?: string; barba?: boolean; baffi?: boolean; capelli?: string; mood?: Mood; bob?: number; flip?: boolean; prop?: string; propColors?: string[]}> = (
-  {tipo = 'generico', colori, pelle = SKIN, barba, baffi, capelli = '#3B2412', mood = 'calm', bob = 0, flip, prop}) => {
+const Omino: React.FC<{tipo?: string; colori?: string[]; pelle?: string; barba?: boolean; baffi?: boolean; capelli?: string; mood?: Mood; bob?: number; flip?: boolean; prop?: string; propColors?: string[]; walk?: boolean}> = (
+  {tipo = 'generico', colori, pelle = SKIN, barba, baffi, capelli = '#3B2412', mood = 'calm', bob = 0, flip, prop, walk}) => {
   const [robe, det] = [colori?.[0] || (DEFAULT_COLORS[tipo] || DEFAULT_COLORS.generico)[0], colori?.[1] || (DEFAULT_COLORS[tipo] || DEFAULT_COLORS.generico)[1]];
   const royal = tipo === 're' || tipo === 'regina' || tipo === 'zar' || tipo === 'imperatore';
   const longHair = tipo === 'regina' || tipo === 'donna';
-  const hair = tipo === 'scienziato' ? '#EDEDED' : capelli;
+  const hair = tipo === 'scienziato' || tipo === 'giudice' ? '#E3E3E3' : capelli;
+  const step = walk ? Math.sin(bob * 2) * 16 : 0; // piedi che camminano (omini più vivi, Gio 15/12)
+  const shoe = PANTS[tipo] ? '#1A1A1A' : '#3B2412';
   return (
     <g transform={`translate(0 ${-Math.abs(Math.sin(bob)) * 10}) scale(${flip ? -1 : 1} 1)`}>
-      <ellipse cx={0} cy={6} rx={70} ry={14} fill="black" opacity={0.3} />
+      <ellipse cx={0} cy={8} rx={74} ry={14} fill="black" opacity={0.3} />
+      {/* piedi e gambe */}
+      {[-1, 1].map((side) => (
+        <g key={side} transform={`translate(${side * 24 + side * step} ${walk ? -Math.max(0, side * Math.sin(bob * 2)) * 8 : 0})`}>
+          {PANTS[tipo] ? <rect x={-13} y={-22} width={26} height={24} fill={PANTS[tipo]} stroke={INK} strokeWidth={4} /> : null}
+          <path d={`M${-18},2 Q-20,-12 0,-12 Q${side * 26 + 4},-12 ${side * 28 + 2},2 Z`} fill={shoe} stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+          <path d={`M-6,-8 Q${side * 8},-11 ${side * 14},-8`} stroke="white" strokeOpacity={0.35} strokeWidth={3} fill="none" />
+        </g>
+      ))}
       {longHair ? <path d="M-70,-150 Q-84,-60 -50,-60 L50,-60 Q84,-60 70,-150 Z" fill={hair} stroke={INK} strokeWidth={5} /> : null}
       {/* corpo */}
-      <path d="M-62,0 Q-66,-90 -36,-118 L36,-118 Q66,-90 62,0 Z" fill={robe} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+      <path d="M-62,-10 Q-66,-90 -36,-118 L36,-118 Q66,-90 62,-10 Z" fill={robe} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+      {tipo === 'mafioso' ? <g stroke="white" strokeOpacity={0.28} strokeWidth={3}>{[-44, -30, -16, 16, 30, 44].map((x) => <path key={x} d={`M${x},-112 L${x * 1.12},-14`} />)}</g> : null}
+      {tipo === 'carcerato' ? <g>{[-100, -76, -52, -28].map((y) => <path key={y} d={`M${-64 + (y + 118) * 0.05},${y} H${64 - (y + 118) * 0.05}`} stroke={det} strokeWidth={11} />)}</g> : null}
+      {SUIT.has(tipo) ? (
+        <>
+          <path d="M-30,-118 L0,-62 L30,-118 Z" fill="white" stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+          <path d="M0,-112 L-9,-100 L-5,-70 L0,-60 L5,-70 L9,-100 Z" fill={det} stroke={INK} strokeWidth={3} strokeLinejoin="round" />
+          <path d="M-30,-118 L-10,-80 L-26,-74 M30,-118 L10,-80 L26,-74" fill="none" stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+          {[-44, -28].map((y) => <circle key={y} cx={0} cy={y} r={4} fill={INK} />)}
+        </>
+      ) : null}
+      {tipo === 'poliziotto' ? (
+        <>
+          <path d="M-36,-118 L0,-92 L36,-118" fill="none" stroke="#9FB4D8" strokeWidth={8} strokeLinejoin="round" />
+          <path d="M-62,-24 H62" stroke="#111" strokeWidth={12} />
+          <path d="M-36,-84 l6,-12 l6,12 l13,2 l-10,9 l3,13 l-12,-7 l-12,7 l3,-13 l-10,-9 Z" fill={det} stroke={INK} strokeWidth={3} />
+        </>
+      ) : null}
+      {tipo === 'giudice' ? <><path d="M-20,-118 L-14,-74 L0,-80 L14,-74 L20,-118 Z" fill="white" stroke={INK} strokeWidth={4} /><path d="M-40,-110 Q-46,-60 -30,-20 M40,-110 Q46,-60 30,-20" stroke={det} strokeWidth={7} fill="none" /></> : null}
+      {tipo === 'ragazzo' ? <><path d="M-34,-60 Q0,-48 34,-60 L30,-30 Q0,-22 -30,-30 Z" fill="black" opacity={0.18} /><path d="M-14,-118 L-12,-90 M14,-118 L12,-90" stroke={det} strokeWidth={5} strokeLinecap="round" /></> : null}
+      {/* luce e ombra sul corpo: più volume */}
+      <path d="M30,-114 Q60,-86 58,-14 L40,-14 Q46,-80 22,-112 Z" fill="black" opacity={0.13} />
+      <path d="M-34,-110 Q-54,-84 -52,-40" fill="none" stroke="white" strokeOpacity={0.28} strokeWidth={8} strokeLinecap="round" />
       {royal ? (
         <>
           <path d="M-36,-118 Q0,-96 36,-118 L30,-100 Q0,-80 -30,-100 Z" fill="white" stroke={INK} strokeWidth={5} />
@@ -108,7 +145,8 @@ const Omino: React.FC<{tipo?: string; colori?: string[]; pelle?: string; barba?:
       <circle cx={64} cy={-34} r={12} fill={pelle} stroke={INK} strokeWidth={4} />
       {/* testa */}
       <circle cx={0} cy={-178} r={66} fill={pelle} stroke={INK} strokeWidth={6} />
-      {tipo === 'generico' || tipo === 'donna' || tipo === 'regina' || tipo === 'scienziato' || tipo === 'contadino' || tipo === 'mercante' ? (
+      <path d="M-40,-218 Q-64,-196 -60,-160" fill="none" stroke="white" strokeOpacity={0.35} strokeWidth={8} strokeLinecap="round" />
+      {tipo === 'generico' || tipo === 'donna' || tipo === 'regina' || tipo === 'scienziato' || tipo === 'contadino' || tipo === 'mercante' || tipo === 'politico' || tipo === 'giudice' || tipo === 'carcerato' || tipo === 'giornalista' ? (
         <path d={tipo === 'scienziato' ? 'M-70,-170 Q-80,-230 -40,-226 M70,-170 Q80,-230 40,-226' : 'M-64,-196 Q-50,-262 0,-250 Q54,-262 64,-196 Q36,-226 0,-224 Q-36,-226 -64,-196 Z'}
           fill={tipo === 'scienziato' ? 'none' : hair} stroke={tipo === 'scienziato' ? hair : INK} strokeWidth={tipo === 'scienziato' ? 18 : 5} strokeLinecap="round" />
       ) : null}
@@ -191,6 +229,30 @@ const Omino: React.FC<{tipo?: string; colori?: string[]; pelle?: string; barba?:
           {[-48, -30, 30, 48].map((x) => <path key={x} d={`M${x},-20 L${x * 1.2},60`} stroke="#1F5FA8" strokeWidth={8} />)}
         </g>
       ) : null}
+      {tipo === 'mafioso' || tipo === 'detective' ? (
+        // borsalino
+        <g transform="translate(0 -232)">
+          <ellipse cx={0} cy={10} rx={90} ry={17} fill={tipo === 'detective' ? '#8A6D45' : '#1A1A1A'} stroke={INK} strokeWidth={5} />
+          <path d="M-50,10 Q-52,-48 -20,-52 Q0,-40 20,-52 Q52,-48 50,10 Z" fill={tipo === 'detective' ? '#9C7C50' : '#222'} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+          <path d="M-50,-2 Q0,8 50,-2" stroke={tipo === 'detective' ? '#4A3622' : det} strokeWidth={10} fill="none" />
+        </g>
+      ) : null}
+      {tipo === 'poliziotto' ? (
+        <g transform="translate(0 -234)">
+          <path d="M-60,-30 Q0,-70 60,-30 L48,4 H-48 Z" fill={robe} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+          <path d="M-50,4 H50 L58,20 Q0,30 -40,18 Z" fill="#111" stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+          <path d="M-48,-6 H48" stroke={det} strokeWidth={6} />
+          <circle cx={0} cy={-30} r={10} fill={det} stroke={INK} strokeWidth={3} />
+        </g>
+      ) : null}
+      {tipo === 'ragazzo' ? (
+        // cappellino
+        <g transform="translate(0 -230)">
+          <path d="M-56,6 Q-56,-58 0,-60 Q56,-58 56,6 Z" fill={robe} stroke={INK} strokeWidth={5} />
+          <path d="M20,2 Q80,-4 96,12 Q60,18 20,14 Z" fill={robe} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+          <circle cx={0} cy={-58} r={6} fill={det} stroke={INK} strokeWidth={3} />
+        </g>
+      ) : null}
       {/* oggetto in mano */}
       {prop === 'penna' ? <g transform="translate(70 -40) rotate(30)"><path d="M0,0 L10,-120 Q30,-150 22,-90 Z" fill="white" stroke={INK} strokeWidth={4} /><path d="M0,0 L-4,16" stroke={INK} strokeWidth={5} /></g> : null}
       {prop === 'bandiera' ? (
@@ -211,6 +273,14 @@ const Omino: React.FC<{tipo?: string; colori?: string[]; pelle?: string; barba?:
       {prop === 'fucile' ? <g transform="translate(60 -30) rotate(-55)"><path d="M0,0 H170" stroke="#5B3A1E" strokeWidth={14} strokeLinecap="round" /><path d="M60,0 H190" stroke="#555" strokeWidth={7} /></g> : null}
       {prop === 'cannocchiale' ? <g transform="translate(56 -56) rotate(-40)"><rect x={0} y={-10} width={110} height={20} rx={6} fill="#B08D57" stroke={INK} strokeWidth={4} /><rect x={100} y={-14} width={26} height={28} rx={4} fill="#8B6A37" stroke={INK} strokeWidth={4} /></g> : null}
       {prop === 'libro' ? <g transform="translate(64 -40)"><rect x={-6} y={-54} width={70} height={84} rx={4} fill="#8E1B1B" stroke={INK} strokeWidth={4} /><path d="M4,-46 V22" stroke="#F3E3BC" strokeWidth={6} /></g> : null}
+      {prop === 'valigetta' ? <g transform="translate(78 -8)"><rect x={-34} y={-30} width={68} height={50} rx={6} fill="#5B3A1E" stroke={INK} strokeWidth={4} /><path d="M-12,-30 V-42 H12 V-30" fill="none" stroke={INK} strokeWidth={5} /><path d="M-34,-10 H34" stroke="#3B2412" strokeWidth={4} /></g> : null}
+      {prop === 'manette' ? <g transform="translate(72 -30)" fill="none" stroke="#B8C2CC" strokeWidth={8}><circle cx={-14} cy={0} r={16} /><circle cx={22} cy={0} r={16} /><path d="M2,0 H6" stroke="#8A949E" /></g> : null}
+      {prop === 'giornale' ? <g transform="translate(70 -60) rotate(-8)"><rect x={-10} y={-56} width={96} height={112} fill="#F4F1EA" stroke={INK} strokeWidth={4} /><rect x={0} y={-46} width={76} height={18} fill={INK} />{[-16, -2, 12, 26, 40].map((y) => <path key={y} d={`M0,${y} H${y % 28 === 12 ? 40 : 76}`} stroke="#999" strokeWidth={5} />)}</g> : null}
+      {prop === 'microfono' ? <g transform="translate(66 -46) rotate(-25)"><path d="M0,0 V-70" stroke="#333" strokeWidth={10} strokeLinecap="round" /><circle cx={0} cy={-80} r={18} fill="#555" stroke={INK} strokeWidth={4} /><rect x={-14} y={-50} width={28} height={16} fill={det} stroke={INK} strokeWidth={3} /></g> : null}
+      {prop === 'telefono' ? <g transform="translate(46 -150) rotate(20)"><rect x={-12} y={-40} width={24} height={64} rx={8} fill="#222" stroke={INK} strokeWidth={4} /><rect x={-7} y={-32} width={14} height={38} rx={3} fill="#7FC8F8" /></g> : null}
+      {prop === 'lente' ? <g transform="translate(76 -60) rotate(-30)"><path d="M0,0 V60" stroke="#5B3A1E" strokeWidth={10} strokeLinecap="round" /><circle cx={0} cy={-26} r={28} fill="#CDEBFF" fillOpacity={0.6} stroke="#B08D57" strokeWidth={8} /></g> : null}
+      {prop === 'martelletto' ? <g transform="translate(70 -40) rotate(-30)"><path d="M0,0 V-80" stroke="#8B5A2B" strokeWidth={9} strokeLinecap="round" /><rect x={-28} y={-106} width={56} height={30} rx={8} fill="#A0522D" stroke={INK} strokeWidth={4} /></g> : null}
+      {prop === 'pizza' ? <g transform="translate(80 -40)"><circle r={38} fill="#E9B872" stroke={INK} strokeWidth={4} /><circle r={30} fill="#D9442B" />{[[-12, -8], [10, 6], [-4, 14], [14, -12]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={6} fill="#FFF3C4" />)}</g> : null}
       {prop === 'piccone' ? <g transform="translate(66 -36) rotate(-20)"><path d="M0,10 V-130" stroke="#8B5A2B" strokeWidth={10} strokeLinecap="round" /><path d="M-50,-120 Q0,-150 50,-120" fill="none" stroke="#777" strokeWidth={12} strokeLinecap="round" /></g> : null}
     </g>
   );
@@ -282,6 +352,108 @@ const Oggetto: React.FC<{o: OggettoSpec; frame: number; num?: string}> = ({o, fr
       <g>{[0, 1, 2].map((i) => <path key={i} transform={`translate(${(i - 1) * 40} 0) scale(${1 - Math.abs(i - 1) * 0.3} ${1 + 0.12 * Math.sin(frame / 3 + i)})`}
         d="M0,40 C-40,20 -30,-20 0,-70 C30,-20 40,20 0,40 Z" fill={i === 1 ? '#FB5607' : '#FFB703'} stroke={INK} strokeWidth={5} />)}</g>
     );
+    // Gio 15/12 notte: oggetti per crimine vero (18:30) e storie buffe (21:00). Simbolici, mai violenza esplicita.
+    case 'auto': {
+      const c = col[0] || '#2B2B30';
+      const w = Math.sin(frame / 2) * 30;
+      return (
+        <g>
+          <path d="M-130,30 V-6 Q-126,-20 -100,-24 L-66,-26 L-40,-62 Q-30,-72 -10,-72 H50 Q70,-72 80,-56 L100,-26 L122,-22 Q136,-16 136,6 V30 Z" fill={c} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+          <path d="M-30,-58 L-50,-28 H14 V-62 H-16 Z M26,-62 V-28 H88 L70,-56 Q64,-62 50,-62 Z" fill="#BFE3F5" stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+          <rect x={122} y={-12} width={14} height={12} rx={3} fill="#FFE27A" stroke={INK} strokeWidth={3} />
+          {[-80, 84].map((x) => <g key={x} transform={`translate(${x} 32) rotate(${w * 6})`}><circle r={28} fill="#1A1A1A" stroke={INK} strokeWidth={5} /><circle r={11} fill="#BBB" /><path d="M-10,0 H10" stroke="#666" strokeWidth={4} /></g>)}
+        </g>
+      );
+    }
+    case 'sirena': {
+      const on = Math.floor(frame / 6) % 2 === 0;
+      return (
+        <g>
+          <circle cx={-40} cy={-30} r={80} fill={on ? '#E63946' : '#1D7BD8'} opacity={0.25} />
+          <rect x={-70} y={-10} width={140} height={30} rx={8} fill="#333" stroke={INK} strokeWidth={5} />
+          <path d="M-60,-10 Q-60,-60 -30,-60 Q0,-60 0,-10 Z" fill={on ? '#FF4D5A' : '#8E1B1B'} stroke={INK} strokeWidth={5} />
+          <path d="M0,-10 Q0,-60 30,-60 Q60,-60 60,-10 Z" fill={on ? '#0F3D7A' : '#4DA3FF'} stroke={INK} strokeWidth={5} />
+        </g>
+      );
+    }
+    case 'sbarre': return (
+      <g>
+        <rect x={-110} y={-130} width={220} height={260} rx={10} fill="#3A3A3A" opacity={0.35} />
+        {[-80, -40, 0, 40, 80].map((x) => <rect key={x} x={x - 8} y={-130} width={16} height={260} rx={6} fill="#8A949E" stroke={INK} strokeWidth={4} />)}
+        {[-120, 110].map((y) => <rect key={y} x={-118} y={y} width={236} height={20} rx={6} fill="#6C757D" stroke={INK} strokeWidth={4} />)}
+      </g>
+    );
+    case 'tribunale': case 'palazzo': return (
+      <g>
+        <path d="M-140,-60 L0,-130 L140,-60 Z" fill="#E9E2D0" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        <rect x={-130} y={-60} width={260} height={18} fill="#D8CFB8" stroke={INK} strokeWidth={5} />
+        {[-100, -50, 0, 50, 100].map((x) => <rect key={x} x={x - 12} y={-42} width={24} height={120} fill="#F4EFE2" stroke={INK} strokeWidth={4} />)}
+        <rect x={-150} y={78} width={300} height={24} fill="#D8CFB8" stroke={INK} strokeWidth={5} />
+        {o.tipo === 'tribunale' ? <g transform="translate(0 -84)"><path d="M-30,0 H30 M0,-26 V8 M-30,0 L-40,18 H-20 Z M30,0 L20,18 H40 Z" stroke={INK} strokeWidth={4} fill="#E8C14A" /></g> : null}
+        {o.testo ? <text x={0} y={-74} textAnchor="middle" dominantBaseline="central" fontFamily="Montserrat" fontWeight={800} fontSize={22} fill={INK}>{o.testo}</text> : null}
+      </g>
+    );
+    case 'giornale': return (
+      <g transform={`rotate(${-6 + Math.sin(frame / 10) * 2})`}>
+        <rect x={-150} y={-110} width={300} height={220} fill="#F4F1EA" stroke={INK} strokeWidth={6} />
+        <text x={0} y={-82} textAnchor="middle" dominantBaseline="central" fontFamily="Anton" fontSize={26} fill={INK}>{(o.sopra || 'ULTIMA ORA').toUpperCase()}</text>
+        <path d="M-136,-64 H136" stroke={INK} strokeWidth={4} />
+        <text x={0} y={-26} textAnchor="middle" dominantBaseline="central" fontFamily="Anton" fontSize={(o.testo || '').length > 14 ? 34 : 46} fill={INK}>{(o.testo || '').toUpperCase()}</text>
+        <rect x={-130} y={10} width={110} height={80} fill="#BBB" stroke={INK} strokeWidth={3} />
+        {[16, 34, 52, 70, 88].map((y) => <path key={y} d={`M0,${y} H130`} stroke="#AAA" strokeWidth={6} />)}
+      </g>
+    );
+    case 'valigetta': return (
+      <g>
+        <rect x={-90} y={-50} width={180} height={110} rx={12} fill="#5B3A1E" stroke={INK} strokeWidth={6} />
+        <path d="M-30,-50 V-76 H30 V-50" fill="none" stroke={INK} strokeWidth={9} />
+        <path d="M-90,0 H90" stroke="#3B2412" strokeWidth={6} />
+        <rect x={-12} y={-8} width={24} height={18} fill="#E8C14A" stroke={INK} strokeWidth={3} />
+      </g>
+    );
+    case 'diamante': return (
+      <g>
+        <path d="M-60,-20 L-30,-56 H30 L60,-20 L0,60 Z" fill="#BDEBFF" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        <path d="M-60,-20 H60 M-30,-56 L-12,-20 L0,60 L12,-20 L30,-56" fill="none" stroke="#5AA9D6" strokeWidth={4} />
+        <path d="M30,-70 l5,-12 l5,12 l12,5 l-12,5 l-5,12 l-5,-12 l-12,-5 Z" fill="white" opacity={0.5 + 0.5 * Math.sin(frame / 5)} />
+      </g>
+    );
+    case 'manette': return (
+      <g fill="none" stroke="#B8C2CC" strokeWidth={14}>
+        <circle cx={-50} cy={0} r={40} /><circle cx={50} cy={0} r={40} />
+        <path d="M-10,0 H10" stroke="#8A949E" strokeWidth={10} strokeDasharray="8 6" />
+      </g>
+    );
+    case 'pizza': return (
+      <g transform={`rotate(${frame * 0.6})`}>
+        <circle r={100} fill="#E9B872" stroke={INK} strokeWidth={6} /><circle r={82} fill="#D9442B" />
+        {[[-30, -20], [26, 14], [-10, 40], [40, -36], [-46, 26], [10, -50]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={14} fill="#FFF3C4" />)}
+        {[[-8, -6], [44, 40], [-50, -46]].map(([x, y], i) => <ellipse key={i} cx={x} cy={y} rx={10} ry={6} fill="#3F8F3A" />)}
+      </g>
+    );
+    case 'maiale': case 'cane': case 'gatto': {
+      const pig = o.tipo === 'maiale', cat = o.tipo === 'gatto';
+      const c = col[0] || (pig ? '#F6A5B5' : cat ? '#F0A04B' : '#B5835A');
+      const hop = Math.abs(Math.sin(frame / 5)) * 10;
+      return (
+        <g transform={`translate(0 ${-hop})`}>
+          <ellipse cx={0} cy={60} rx={80} ry={12} fill="black" opacity={0.25} transform={`translate(0 ${hop})`} />
+          {[-46, -18, 18, 46].map((x) => <rect key={x} x={x - 9} y={20} width={18} height={38} rx={8} fill={c} stroke={INK} strokeWidth={4} />)}
+          <ellipse cx={0} cy={4} rx={82} ry={46} fill={c} stroke={INK} strokeWidth={6} />
+          {pig ? <path d="M-82,0 q-24,-10 -14,-26" fill="none" stroke={INK} strokeWidth={5} /> : <path d={cat ? 'M-80,0 Q-120,-30 -100,-80' : 'M-80,-6 Q-110,-20 -104,-46'} fill="none" stroke={c} strokeWidth={14} strokeLinecap="round" />}
+          <g transform="translate(66 -36)">
+            {pig ? <><path d="M-30,-34 L-22,-62 L-6,-40 Z M14,-40 L28,-60 L32,-30 Z" fill={c} stroke={INK} strokeWidth={4} strokeLinejoin="round" /></>
+              : cat ? <><path d="M-34,-26 L-28,-66 L-6,-40 Z M8,-40 L30,-64 L34,-24 Z" fill={c} stroke={INK} strokeWidth={4} strokeLinejoin="round" /></>
+              : <><ellipse cx={-30} cy={-14} rx={14} ry={30} fill="#7A5534" stroke={INK} strokeWidth={4} transform="rotate(20 -30 -14)" /></>}
+            <circle cx={0} cy={0} r={46} fill={c} stroke={INK} strokeWidth={6} />
+            {pig ? <><ellipse cx={26} cy={12} rx={20} ry={15} fill="#F08DA2" stroke={INK} strokeWidth={4} /><circle cx={20} cy={12} r={3.5} fill={INK} /><circle cx={32} cy={12} r={3.5} fill={INK} /></>
+              : <><ellipse cx={30} cy={10} rx={9} ry={7} fill={INK} />{cat ? <path d="M24,22 H60 M24,14 L60,6" stroke={INK} strokeWidth={2.5} /> : null}</>}
+            <circle cx={-4} cy={-12} r={7} fill={INK} /><circle cx={18} cy={-14} r={7} fill={INK} />
+            <circle cx={-2} cy={-14} r={2.5} fill="white" /><circle cx={20} cy={-16} r={2.5} fill="white" />
+          </g>
+        </g>
+      );
+    }
     case '?': case '!': return (
       <text x={0} y={0} textAnchor="middle" dominantBaseline="central" fontFamily="Anton" fontSize={170} fill="white" stroke={INK} strokeWidth={10} paintOrder="stroke"
         transform={`rotate(${Math.sin(frame / 8) * 8})`}>{o.tipo}</text>
@@ -580,7 +752,7 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
             <g key={chi}>
               <g transform={`translate(${x} ${y}) scale(${scl})`}>
                 <Omino tipo={look.tipo} colori={look.colori} pelle={look.pelle} barba={look.barba} baffi={look.baffi} capelli={look.capelli}
-                  mood={me.umore || 'calm'} bob={walking ? bob * 1.6 + ci : bob * 0.6 + ci} flip={me.gira} prop={me.oggetto} />
+                  mood={me.umore || 'calm'} bob={walking ? bob * 1.6 + ci : bob * 0.6 + ci} flip={me.gira} prop={me.oggetto} walk={walking} />
               </g>
               {text ? <Bubble x={x} y={Math.max(290 + (lines * 64 * 1.08 + 40) / 2, y - 330 * 1.2 * (me.scala ?? 1) - (lines * 64 * 1.08 + 40) / 2 - 44)} text={text} p={bubP} size={64} /> : null}
             </g>
