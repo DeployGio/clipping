@@ -404,6 +404,9 @@ def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
         if 0 <= i < len(track):
             track[i:j] += vol * sound[: j - i]
 
+    # entrata comune (video/src/Entrata.tsx): oblò che si apre in 0,8 s -> risucchio + colpo
+    add(_riser(rng, 0.5)[::-1], 0.0, 0.22)
+    add(pop, 0.62, 0.35)
     prev = ""
     for k, s in enumerate(segs):
         tipo = s.get("testo", "").split("]")[0].lstrip("[")
