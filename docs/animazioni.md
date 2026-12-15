@@ -56,3 +56,14 @@ Per una storia nuova: copia lo schema di `LibertyStory` (tabelle per tappa: colo
 `stage === n`), aggiungi il tipo a `CONTINUOUS`, `TAPPE` in remotion_render.py, `CONTINUI` in valida_copione.py e sfx.py.
 Copione campo `"voce": {"voce": "it-IT-DiegoNeural", "velocita": "+4%", "tono": "-2Hz"}` = voce scelta per la storia.
 | torre_pisa | Torre di Pisa dal cantiere del 1173 a oggi: anno + goniometro con i gradi fissi in basso; 0 oggi "?" · 1 cantiere · 2 inclina, terra morbida · 3 guerra, lavori fermi (seppia) · 4 terreno che si assesta · 5 piani alti corretti (lato giallo) · 6 1372 campane · 7 1990 rosso, nastro CHIUSA · 8 piombo + trivelle · 9 −40 cm, 2001 · 10 oggi, turisti (loop) | valore = tappa 0-10, righe[0] = cartellino | PisaStory |
+| guerra_emu | Guerra degli Emù, 1932: un solo campo di grano dell'Australia Occidentale per tutto il video (mulino che gira, spighe al vento, polvere, recinto); fissi in basso EMÙ 20.000 · data · SOLDATI 3. 0 mitragliatrice che spara, emù in fuga, piume · 1 veterano che zappa · 2 arrivano gli emù, il recinto cade · 3 camion con soldati · 4 si dividono in gruppetti · 5 pozza, mitragliatrice inceppata con fumo · 6 camion che sobbalza e resta indietro · 7 giornale che arriva girando · 8 cartellini ≈10.000 colpi / <1.000 emù · 9 primo piano: emù con i cingoli, colpi che rimbalzano · 10 corrono ancora (loop) | valore = tappa 0-10, righe[0] = cartellino, sotto (solo 7: sottotitolo del giornale) | EmuStory (Continuo.tsx) |
+
+**Nuove a tappe (15/12)**
+
+| tipo nel copione | cosa si vede | campi usati | componente |
+|---|---|---|---|
+| statura | stanza con righello in piedi e pollici francesi + centimetri: 1 Napoleone col righello · 2 lente pollice francese vs inglese e sagoma da 1,57 m barrata · 3 accanto al francese medio, ≈ 1,68 M · 4 tra i granatieri col colbacco · 5 vignetta inglese: si rimpicciolisce sul palmo, arriva il cannocchiale | valore = tappa, righe[0] = cartellino, sotto | HeightScene (Story2.tsx) |
+| terracotta | 0 esercito davanti al tumulo · 1 siccità e pozzo con 3 contadini · 2 testa d'argilla e punta di freccia · 3 fossa con file di soldati e archeologi · 4 cavalli e carro · 5 sei volti diversi · 6 soldato dipinto che perde i colori · 7 tumulo di notte con fiumi di mercurio | valore = tappa, righe[0], sotto | TerracottaScene |
+| sfera | 0 Terra piatta col mare che cade + timbro FALSO · 1 libro De sphaera (1230) con la sfera che gira · 2 nave che sparisce dietro la curva · 3 mano del re col globo crucigero · 4 libro del 1828 dal torchio · 5 rotta: Giappone di Colombo vs vero (×4) | valore = tappa, righe[0], sotto | SphereScene |
+
+Suoni: guerra_emu = raffiche, zampe, motore del camion, scatto a vuoto, giornale, rimbalzi (sfx._emu); le altre usano i suoni generici.

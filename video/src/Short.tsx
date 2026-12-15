@@ -6,7 +6,7 @@ import {
 import {Captions, CaptionGroup} from './Captions';
 import {MapScene, RouteScene, TourScene} from './MapScene';
 import {StatueScene, HelmetScene, BattleScene, MatchlockScene} from './Story';
-import {GearsScene, EngineScene, CalendarScene, CrownScene, HeightScene, TerracottaScene, SphereScene} from './Story2';
+import {GearsScene, EngineScene, CalendarScene, CrownScene, HeightScene, TerracottaScene, SphereScene, PhysicianScene} from './Story2';
 import {CONTINUOUS} from './Continuo';
 import {PhotoScene, VideoScene, TitleScene, CounterScene, TelegramScene, TimelineScene, CompareScene, ScrollScene, PanelScene, DetailScene, ShowcaseScene, MothScene} from './Scenes';
 
@@ -89,6 +89,7 @@ const Scene: React.FC<{seg: Segment; theme: Theme; countries: string}> = ({seg, 
     case 'height': return <HeightScene seg={seg} theme={theme} />;
     case 'terracotta': return <TerracottaScene seg={seg} theme={theme} />;
     case 'sphere': return <SphereScene seg={seg} theme={theme} />;
+    case 'physician': return <PhysicianScene seg={seg} theme={theme} />;
     default: return <TitleScene seg={seg} theme={theme} />;
   }
 };

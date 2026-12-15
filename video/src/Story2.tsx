@@ -918,3 +918,152 @@ export const SphereScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme}
     </AbsoluteFill>
   );
 };
+
+// ------------------------------------------------------------------ DAL MEDICO NELL'ANTICO EGITTO (15/12)
+// stage: 1 papiro che si srotola per quasi 5 metri con le colonne di geroglifici · 2 visita: il medico ascolta il polso
+// (cerchi che pulsano), occhio/naso/mano che si accendono · 3 i tre verdetti in tre cartigli che si accendono uno alla volta ·
+// 4 ferita cucita, vasetto di miele che cola, api · 5 il cervello descritto per la prima volta, disegnato sul papiro.
+const PAPY = '#E6D2A0', PAPY_SH = '#C9AE74', INK = '#3A2A1A';
+const Glyphs: React.FC<{x: number; y: number; n: number; seed: number; o?: number}> = ({x, y, n, seed, o = 1}) => (
+  <g opacity={o}>
+    {Array.from({length: n}).map((_, k) => {
+      const t = Math.floor(rndH(k, seed) * 5), yy = y + k * 46;
+      return t === 0 ? <path key={k} d={`M${x - 14} ${yy + 10} q14 -22 28 0`} stroke={INK} strokeWidth={4} fill="none" />
+        : t === 1 ? <circle key={k} cx={x} cy={yy} r={10} fill="none" stroke={INK} strokeWidth={4} />
+        : t === 2 ? <path key={k} d={`M${x - 14} ${yy} h28 M${x} ${yy - 12} v24`} stroke={INK} strokeWidth={4} />
+        : t === 3 ? <path key={k} d={`M${x - 16} ${yy + 8} l8 -16 l8 16 l8 -16 l8 16`} stroke={INK} strokeWidth={4} fill="none" />
+        : <ellipse key={k} cx={x} cy={yy} rx={16} ry={7} fill={INK} />;
+    })}
+  </g>
+);
+
+export const PhysicianScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const dur = Math.max(1, (seg.end - seg.start) * fps);
+  const st: number = Math.max(1, Math.min(5, seg.stage || 1));
+  const sp = (d = 0, cfg: any = {damping: 13, stiffness: 120}) => spring({frame: frame - d, fps, config: cfg});
+  const room = st === 2 || st === 4;
+  return (
+    <AbsoluteFill style={{background: room ? 'linear-gradient(#3A2414 0%, #8A5A2E 55%, #5A3A1E 100%)' : 'radial-gradient(circle at 50% 45%, #6A4A24, #1E120A 75%)', overflow: 'hidden'}}>
+      {/* lame di luce e pulviscolo */}
+      <div style={{position: 'absolute', left: 620, top: 0, width: 260, height: 1600, background: 'linear-gradient(rgba(255,220,150,0.25), rgba(255,220,150,0))', transform: 'skewX(-14deg)', opacity: 0.6 + 0.2 * Math.sin(frame / 25)}} />
+      {Array.from({length: 26}).map((_, i) => {
+        const a = ((frame / 260 + rndH(i, 9)) % 1);
+        return <div key={i} style={{position: 'absolute', left: 560 + 380 * rndH(i, 4) + 30 * Math.sin(frame / 30 + i), top: 1300 - 1000 * a, width: 6, height: 6, borderRadius: 3, background: '#FFE6B0', opacity: 0.45 * Math.sin(a * Math.PI)}} />;
+      })}
+      <svg width={W} height={1920} style={{position: 'absolute', top: 0}}>
+        {room ? <g>
+          {/* colonne con fasce di geroglifici e torce */}
+          {[90, 990].map((x, i) => <g key={i}>
+            <rect x={x - 60} y={200} width={120} height={1100} fill="#C9A46A" />
+            {[0, 1, 2].map((b) => <rect key={b} x={x - 60} y={300 + b * 320} width={120} height={20} fill="#2E6A8A" />)}
+            <Glyphs x={x} y={360} n={5} seed={i + 2} o={0.6} />
+            <path d={`M${x + (i ? -80 : 80)} ${520 - 8 * Math.sin(frame / 3 + i)} q-14 -30 0 -60 q14 30 0 60`} fill="#FFB43A" />
+            <circle cx={x + (i ? -80 : 80)} cy={500} r={80} fill="#FFB43A" opacity={0.12 + 0.05 * Math.sin(frame / 4 + i)} />
+          </g>)}
+          {/* letto del paziente */}
+          <rect x={220} y={1010} width={640} height={36} rx={10} fill="#8A5A2E" />
+          {[250, 830].map((x) => <path key={x} d={`M${x} 1046 l-10 120 h30 Z`} fill="#6A4220" />)}
+          {/* paziente sdraiato */}
+          <g transform={`translate(0 ${Math.sin(frame / 18) * 2})`}>
+            <ellipse cx={330} cy={970} rx={50} ry={44} fill="#A8704A" />
+            <rect x={370} y={940} width={420} height={70} rx={30} fill="#EFE6D0" />
+          </g>
+          {/* il medico, testa rasata e veste di lino */}
+          <g transform="translate(560 1000)">
+            <path d="M-60 0 L-40 -260 L40 -260 L60 0 Z" fill="#F2EBDA" />
+            <rect x={-44} y={-270} width={88} height={30} fill="#D8B44A" />
+            <ellipse cx={0} cy={-310} rx={40} ry={46} fill="#9A6A42" />
+            <circle cx={14} cy={-316} r={5} fill="#1A1A1A" />
+            <path d="M12 -318 l26 -4" stroke="#1A1A1A" strokeWidth={4} />
+            <path d={st === 2 ? `M-30 -230 Q-140 -150 -200 -40` : `M30 -230 Q140 -160 ${110 + 10 * Math.sin(frame / 6)} -70`} stroke="#9A6A42" strokeWidth={22} fill="none" strokeLinecap="round" />
+          </g>
+        </g> : null}
+        {/* (1) il papiro lungo */}
+        {st === 1 ? (() => {
+          const open = interpolate(frame, [0, dur * 0.7], [0, 1], {...clamp, easing: Easing.out(Easing.cubic)});
+          const w = 120 + 840 * open;
+          return <g>
+            <rect x={60} y={520} width={w} height={640} fill={PAPY} />
+            {Array.from({length: 30}).map((_, k) => <line key={k} x1={60} x2={60 + w} y1={540 + k * 21} y2={540 + k * 21} stroke={PAPY_SH} strokeWidth={2} opacity={0.4} />)}
+            {Array.from({length: 14}).map((_, c) => 90 + c * 64 < 60 + w - 30 ? <Glyphs key={c} x={100 + c * 64} y={570} n={12} seed={c + 1} o={0.85} /> : null)}
+            <rect x={60 + w - 30} y={500} width={60} height={680} rx={30} fill={PAPY_SH} />
+            {/* metro */}
+            <g opacity={sp(dur * 0.6)}>
+              <line x1={60} x2={60 + w} y1={1240} y2={1240} stroke={theme.gold} strokeWidth={6} />
+              <line x1={60} x2={60} y1={1220} y2={1260} stroke={theme.gold} strokeWidth={6} /><line x1={60 + w} x2={60 + w} y1={1220} y2={1260} stroke={theme.gold} strokeWidth={6} />
+              <text x={60 + w / 2} y={1320} fill={theme.gold} fontFamily="Anton" fontSize={64} textAnchor="middle">{seg.sub || 'QUASI 5 METRI'}</text>
+            </g>
+          </g>;
+        })() : null}
+        {/* (2) la visita: polso che pulsa e i sensi */}
+        {st === 2 ? <g>
+          {[0, 1, 2].map((i) => {
+            const a = ((frame + i * 10) % 30) / 30;
+            return <circle key={i} cx={360} cy={960} r={20 + 90 * a} fill="none" stroke="#FF6A5A" strokeWidth={6} opacity={1 - a} />;
+          })}
+          {['GUARDA', 'TOCCA', 'ANNUSA', 'POLSO'].map((t, i) => {
+            const s = sp(dur * 0.12 + i * dur * 0.18);
+            return <g key={t} transform={`translate(${200 + i * 228} 640) scale(${s})`}>
+              <circle r={86} fill="rgba(20,12,6,0.8)" stroke={theme.gold} strokeWidth={6} />
+              {i === 0 ? <><ellipse rx={44} ry={22} fill="none" stroke="#FFF" strokeWidth={6} /><circle r={12} fill="#FFF" /></>
+                : i === 1 ? <path d="M-20 30 v-50 m14 50 v-60 m14 60 v-55 m14 55 v-40" stroke="#FFF" strokeWidth={10} strokeLinecap="round" />
+                : i === 2 ? <path d="M0 -40 q-14 40 -24 50 q24 10 48 0 q-10 -10 -24 -50" stroke="#FFF" strokeWidth={6} fill="none" />
+                : <path d="M-50 0 h24 l10 -30 l14 60 l10 -30 h42" stroke="#FF6A5A" strokeWidth={8} fill="none" />}
+              <text y={130} fill="#F5E9D2" fontFamily="Anton" fontSize={36} textAnchor="middle">{t}</text>
+            </g>;
+          })}
+        </g> : null}
+        {/* (3) i tre verdetti */}
+        {st === 3 ? ['LO CURO', 'LOTTERÒ', 'NON SI CURA'].map((t, i) => {
+          const on = frame > dur * (0.15 + i * 0.25);
+          const s = sp(dur * (0.15 + i * 0.25));
+          return <g key={t} transform={`translate(540 ${560 + i * 260}) scale(${0.85 + 0.15 * s})`}>
+            <rect x={-360} y={-95} width={720} height={190} rx={95} fill={on ? (i === 2 ? '#8A2A1A' : i === 1 ? '#8A6A1A' : '#2A6A3A') : '#3A2A1A'} stroke={on ? theme.gold : '#6A5A3A'} strokeWidth={10} />
+            <rect x={-330} y={-70} width={660} height={140} rx={70} fill="none" stroke={on ? '#FFE6A0' : '#5A4A2A'} strokeWidth={3} />
+            <text y={28} fill={on ? '#FFF3D0' : '#8A7A5A'} fontFamily="Anton" fontSize={84} textAnchor="middle">{t}</text>
+          </g>;
+        }) : null}
+        {/* (4) punti e miele */}
+        {st === 4 ? (() => {
+          const pour = interpolate(frame, [dur * 0.3, dur * 0.8], [0, 1], clamp);
+          return <g>
+            <g transform="translate(560 860)">
+              <ellipse rx={200} ry={70} fill="#C98A5A" />
+              <path d="M-140 0 Q0 -20 140 0" stroke="#7A1A1A" strokeWidth={10} fill="none" />
+              {Array.from({length: 7}).map((_, k) => <path key={k} d={`M${-120 + k * 40} -24 l0 40`} stroke="#2A1A0A" strokeWidth={6} opacity={interpolate(frame, [k * 4, k * 4 + 6], [0, 1], clamp)} />)}
+              <ellipse rx={150 * pour} ry={30 * pour} fill="#F2B23A" opacity={0.85} />
+            </g>
+            <g transform={`translate(760 ${540 - 40 * pour}) rotate(${-50 * pour})`}>
+              <path d="M-60 -80 h120 l-14 160 h-92 Z" fill="#D8C8A0" stroke="#8A6A3A" strokeWidth={6} />
+              <rect x={-60} y={-40} width={120} height={30} fill="#2E6A8A" />
+            </g>
+            {pour > 0.05 ? <path d={`M${700 - 60 * pour} ${560} Q${640} 700 ${600} ${860}`} stroke="#F2B23A" strokeWidth={18} fill="none" opacity={0.9} /> : null}
+            {[0, 1, 2].map((i) => {
+              const a = frame / 20 + i * 2;
+              return <g key={i} transform={`translate(${620 + Math.cos(a) * 180} ${600 + Math.sin(a * 1.3) * 90})`}>
+                <ellipse rx={14} ry={10} fill="#F2B23A" /><path d="M-6 -6 v12 M2 -8 v16" stroke="#1A1A1A" strokeWidth={3} />
+                <ellipse cx={-4} cy={-12} rx={8} ry={5} fill="#FFF" opacity={0.7} />
+              </g>;
+            })}
+          </g>;
+        })() : null}
+        {/* (5) il cervello sul papiro */}
+        {st === 5 ? (() => {
+          const draw = interpolate(frame, [0, dur * 0.6], [0, 1], clamp);
+          return <g>
+            <rect x={110} y={460} width={860} height={760} fill={PAPY} />
+            <Glyphs x={170} y={520} n={14} seed={11} o={0.7} /><Glyphs x={910} y={520} n={14} seed={13} o={0.7} />
+            <g transform="translate(540 840)">
+              <path d="M-230 40 C-260 -120 -120 -220 0 -200 C140 -220 260 -120 230 40 C200 160 -200 160 -230 40 Z" fill="#E8A0A0" opacity={0.85 * draw} stroke={INK} strokeWidth={8} strokeDasharray="2000" strokeDashoffset={2000 * (1 - draw)} />
+              {Array.from({length: 9}).map((_, k) => <path key={k} d={`M${-190 + k * 46} ${-120 + (k % 2) * 30} q30 40 0 80 q-30 40 0 80`} stroke="#B05A5A" strokeWidth={6} fill="none" opacity={draw} />)}
+              <circle r={240 + 20 * Math.sin(frame / 5)} fill="none" stroke={theme.gold} strokeWidth={6} opacity={0.4 * draw} />
+            </g>
+          </g>;
+        })() : null}
+      </svg>
+      <Head title={seg.title} sub={st === 1 ? '' : seg.sub} color={theme.gold} />
+    </AbsoluteFill>
+  );
+};

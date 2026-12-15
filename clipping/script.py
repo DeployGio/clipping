@@ -16,7 +16,7 @@ _PLACE = {"type": "object", "properties": {"nome": {"type": "string"}, "lon": {"
 
 VISUAL_TYPES = ["video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
                 "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro",
-                "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio", "liberta", "torre_pisa", "guerra_emu", "statura", "terracotta", "sfera"]
+                "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio", "liberta", "torre_pisa", "guerra_emu", "statura", "terracotta", "sfera", "medico_egizio"]
 
 VISUAL = {
     "type": "object",
@@ -203,6 +203,21 @@ luogo con nome "" e coordinate 0):
   e cadono; 3 = il calendario vero: giovedì 4 e subito venerdì 15, con freccia. "righe"[0] = titolo, "sotto".
 - "archibugio": bottega del fabbro. "valore" = tappa: 0 = katana che luccica; 1 = archibugio che spara; 2 = la copia
   disegnata sotto l'originale; 3 = zoom sulla vite che chiude la canna; 4 = archibugi che si moltiplicano. "righe"[0], "sotto".
+- "statura": stanza dell'Ottocento con righello in piedi/pollici francesi e centimetri, Napoleone disegnato. "valore" = tappa:
+  1 = lui accanto al righello; 2 = lente "un pollice" francese contro inglese e sagoma più bassa barrata; 3 = accanto al
+  francese medio, cartellino con l'altezza; 4 = in mezzo ai granatieri col colbacco; 5 = vignetta: si rimpicciolisce sul
+  palmo di una mano, arriva un cannocchiale. "righe"[0] = cartellino, "sotto". Per altezze, misure, miti sulle persone.
+- "terracotta": esercito di terracotta. "valore" = tappa: 0 = esercito davanti al tumulo; 1 = siccità, contadini che scavano
+  un pozzo; 2 = esce una testa d'argilla e una punta di freccia di bronzo; 3 = la fossa con file di soldati; 4 = cavalli e
+  carro; 5 = volti tutti diversi; 6 = soldato dipinto che perde i colori; 7 = tumulo mai aperto con fiumi di mercurio.
+- "sfera": la forma della Terra. "valore" = tappa: 0 = Terra piatta col mare che cade, timbro FALSO; 1 = libro medievale
+  "De sphaera" con la sfera che gira; 2 = nave che sparisce dietro la curva del mare (prima lo scafo, poi l'albero);
+  3 = mano del re col globo e la croce; 4 = libro del 1828 su Colombo che esce dal torchio; 5 = rotta: il Giappone di
+  Colombo (vicino) contro quello vero (4 volte più lontano). "righe"[0] = titolo, "sotto".
+- ANIMAZIONE CONTINUA "guerra_emu" (1 solo visual per scena, tutto il video nello stesso campo di grano australiano del
+  1932, contatori fissi EMÙ / data / SOLDATI): "valore" = tappa 0-10 (0 spari e fuga, 1 veterano contadino, 2 arrivano
+  20.000 emù, 3 camion con soldati e mitragliatrici, 4 si dividono, 5 pozza e mitragliatrice inceppata, 6 camion che
+  insegue, 7 giornale, 8 il conto dei colpi, 9 emù "carro armato", 10 corrono ancora). "righe"[0] = cartellino.
 - "navi": flotta che spara (battaglie navali). "fuoco": edificio in fiamme. "bandiera": bandiera
   che viene abbattuta ("sotto" = titolo).
 IL VIDEO DEVE INTRATTENERE, non sembrare una presentazione di scritte: un'animazione principale a tappe fatta per
