@@ -1,0 +1,497 @@
+{
+ "argomento": "Napoleone non era basso",
+ "angolo": "un mito nato da un righello e da una vignetta",
+ "formato": "mito da sfatare",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-15",
+ "copione": {
+  "filo_narrativo": "Napoleone è ricordato come basso, ma i suoi cinque piedi e due pollici erano misure francesi (pollice più lungo): circa 1,68 m, un po' sopra la media. Sembrava piccolo accanto ai granatieri altissimi della Guardia, e le vignette inglesi di Gillray lo hanno trasformato in 'Little Boney'.",
+  "titolo": "Napoleone non era basso: colpa di un righello",
+  "musica": "Brahms",
+  "durata_max": 55,
+  "copertina": [
+   "NAPOLEONE",
+   "NON BASSO"
+  ],
+  "descrizione": "Cinque piedi e due pollici: sembra basso, ma erano piedi francesi. Ecco come Napoleone è diventato 'piccolo'. #storia #napoleone #shorts",
+  "tag": [
+   "Napoleone",
+   "Napoleone basso",
+   "Little Boney",
+   "Gillray",
+   "altezza di Napoleone",
+   "storia",
+   "curiosità storiche",
+   "miti storici",
+   "Guardia imperiale",
+   "Sant'Elena"
+  ],
+  "scene": [
+   {
+    "testo": "Tutti pensano che Napoleone fosse basso. Ma la colpa è di un righello.",
+    "cosa_si_vede": "Napoleon standing next to a tall wooden height ruler",
+    "ricerca_video": "old measuring ruler",
+    "ricerche_alternative": [
+     "candle dark room",
+     "old wooden room"
+    ],
+    "visuals": [
+     {
+      "tipo": "statura",
+      "righe": [
+       "NAPOLEONE BASSO?"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 1,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "dipinto",
+      "righe": [
+       "NAPOLEONE"
+      ],
+      "sotto": "",
+      "cerca": "Napoleon in His Study Jacques-Louis David",
+      "didascalia": "Napoleone, di David",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Quando muore, a Sant'Elena, il medico scrive che è alto cinque piedi e due pollici.",
+    "cosa_si_vede": "doctor writing a measurement note on Saint Helena island",
+    "ricerca_video": "old handwritten letter",
+    "ricerche_alternative": [
+     "candle dark room",
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "mappa",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "SANT'ELENA",
+       "lon": -5.72,
+       "lat": -15.95
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "pergamena",
+      "righe": [
+       "altezza:",
+       "5 pieds",
+       "2 pouces"
+      ],
+      "sotto": "Sant'Elena, 1821",
+      "cerca": "",
+      "didascalia": "il medico Antommarchi",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ma sono piedi francesi, e il pollice francese è più lungo. Letti all'inglese, sarebbero un metro e cinquantasette.",
+    "cosa_si_vede": "french inch longer than english inch, two rulers",
+    "ricerca_video": "old measuring ruler",
+    "ricerche_alternative": [
+     "candle dark room",
+     "old book pages"
+    ],
+    "visuals": [
+     {
+      "tipo": "confronto",
+      "righe": [
+       "FRANCESE",
+       "INGLESE"
+      ],
+      "sotto": "un pollice",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "statura",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 2,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "In realtà è alto circa un metro e sessantotto. È un po' più alto della media dei francesi del suo tempo.",
+    "cosa_si_vede": "Napoleon slightly taller than an average french man of 1800",
+    "ricerca_video": "old measuring ruler",
+    "ricerche_alternative": [
+     "candle dark room",
+     "old wooden room"
+    ],
+    "visuals": [
+     {
+      "tipo": "contatore",
+      "righe": [],
+      "sotto": "CENTIMETRI",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 168,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "statura",
+      "righe": [
+       "≈ 1,68 M"
+      ],
+      "sotto": "FRANCESE MEDIO",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 3,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Allora perché sembra piccolo? Accanto a lui ci sono sempre i granatieri della Guardia, scelti tra i più alti.",
+    "cosa_si_vede": "Napoleon among very tall grenadiers with bearskin caps",
+    "ricerca_video": "candle dark room",
+    "ricerche_alternative": [
+     "old wooden room",
+     "smoke"
+    ],
+    "visuals": [
+     {
+      "tipo": "statura",
+      "righe": [
+       "PERCHÉ PICCOLO?"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 1,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "statura",
+      "righe": [
+       "LA GUARDIA"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 4,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Poi arrivano le vignette inglesi. Il disegnatore Gillray lo trasforma in un bambino che fa i capricci.",
+    "cosa_si_vede": "british 1803 caricature of tiny Napoleon having a tantrum",
+    "ricerca_video": "old book pages",
+    "ricerche_alternative": [
+     "candle dark room",
+     "old newspaper"
+    ],
+    "visuals": [
+     {
+      "tipo": "mappa",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "LONDRA",
+       "lon": -0.12,
+       "lat": 51.5
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "dipinto",
+      "righe": [
+       "LITTLE BONEY"
+      ],
+      "sotto": "",
+      "cerca": "Gillray Maniac-raving's Little Boney in a strong fit",
+      "didascalia": "Little Boney, Gillray 1803",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "In un'altra, il re Giorgio terzo lo tiene sul palmo della mano e lo guarda col cannocchiale.",
+    "cosa_si_vede": "giant king holding tiny Napoleon in his palm looking through a spyglass",
+    "ricerca_video": "old book pages",
+    "ricerche_alternative": [
+     "candle dark room",
+     "old newspaper"
+    ],
+    "visuals": [
+     {
+      "tipo": "dipinto",
+      "righe": [
+       "IL RE E BONEY"
+      ],
+      "sotto": "",
+      "cerca": "The King of Brobdingnag and Gulliver Gillray",
+      "didascalia": "Gillray, 1803",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "statura",
+      "righe": [
+       "LITTLE BONEY"
+      ],
+      "sotto": "vignetta inglese, 1803",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Napoleone non era basso. Lo hanno disegnato basso. Seguimi per una curiosità al giorno.",
+    "cosa_si_vede": "Napoleon standing proudly next to the height ruler",
+    "ricerca_video": "old measuring ruler",
+    "ricerche_alternative": [
+     "candle dark room",
+     "old wooden room"
+    ],
+    "visuals": [
+     {
+      "tipo": "statura",
+      "righe": [
+       "NON ERA BASSO"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 3,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "statura",
+      "righe": [
+       "1,68 M"
+      ],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 1,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   }
+  ],
+  "pronuncia": {
+   "Gillray": "Ghìlrei"
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "Aggancio prima vago ('Quanto era alto Napoleone?'): ora afferma il contrasto e promette la causa ('la colpa è di un righello')",
+   "Tolto 'il piccolo caporale': bella curiosità ma allungava e spezzava il filo unità di misura -> Guardia -> vignette",
+   "Numeri a schermo = numeri detti: 168 cm, 1,57 m (fantasma barrato), 5 piedi e 2 pollici",
+   "Animazione nuova 'statura' a tappe (righello in pollici francesi e centimetri, pollice francese contro inglese, francese medio, granatieri col colbacco, vignetta che lo rimpicciolisce sul palmo del re col cannocchiale)",
+   "Altezza detta 'circa' (le fonti danno 1,67-1,69 m)"
+  ],
+  "ricerca": {
+   "storia_vera": "Il valletto Constant, il generale Gourgaud e il medico Antommarchi danno a Napoleone poco più di 5 pieds 2 pouces. Il pollice francese (pouce) era di 2,707 cm contro 2,54 cm del pollice inglese: in tutto circa 1,67-1,69 m, un po' sopra la media dei francesi del tempo. Il mito nasce dai granatieri della Vecchia Guardia, scelti altissimi, che gli stavano intorno, e dalle caricature inglesi di James Gillray ('Little Boney', 1803; 'The King of Brobdingnag and Gulliver', 1803, con Giorgio III che lo tiene sul palmo e lo guarda col cannocchiale).",
+   "fatti": [
+    "Valletto Constant, generale Gourgaud e medico Antommarchi: poco più di 5 pieds 2 pouces",
+    "Pouce francese = 2,707 cm; pollice inglese = 2,54 cm",
+    "5 pieds 2 pouces = circa 1,68 m (history.com: circa 1,67 m; NatGeo: circa 5 piedi e 6 pollici inglesi)",
+    "Letti in pollici inglesi, 5 piedi e 2 pollici sarebbero circa 1,57 m",
+    "Un po' sopra la media dei francesi dell'inizio Ottocento (history.com)",
+    "I granatieri della Vecchia Guardia che gli stavano accanto dovevano essere molto alti",
+    "James Gillray lo chiama 'Little Boney' (Maniac-raving's, 1803) e lo disegna come un bambino",
+    "In una vignetta del 1803 Giorgio III lo tiene sul palmo e lo guarda col cannocchiale (The King of Brobdingnag and Gulliver)",
+    "Napoleone muore a Sant'Elena nel 1821"
+   ],
+   "fonti": [
+    "https://www.history.com/articles/napoleon-complex-short",
+    "https://www.nationalgeographic.com/history/article/napoleon-complex-height-discrimination-men-history",
+    "https://en.wikipedia.org/wiki/Napoleon"
+   ]
+  }
+ }
+}

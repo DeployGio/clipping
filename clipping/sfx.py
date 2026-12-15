@@ -115,7 +115,7 @@ def _hoof(rng: np.random.Generator) -> np.ndarray:
     return np.sin(2 * np.pi * 160 * t) * np.exp(-t * 60) + 0.3 * rng.standard_normal(n) * np.exp(-t * 120)
 
 
-CONTINUI = {"liberta", "torre_pisa"}
+CONTINUI = {"liberta", "torre_pisa", "guerra_emu"}
 
 
 def _liberta(add, st: int, t0: float, dur: float, rng, whoosh, pop, boom, chime, tick) -> None:
@@ -205,6 +205,63 @@ def _pisa(add, st: int, t0: float, dur: float, rng, whoosh, pop, boom, chime, ti
         add(_chime(1320), t0 + dur * 0.6, 0.2)
 
 
+def _emu(add, st: int, t0: float, dur: float, rng, whoosh, pop, boom, chime, tick) -> None:
+    """Guerra degli Emù continua: raffiche di mitragliatrice, zampe sul terreno, camion, inceppamento, rimbalzi."""
+    def burst(at: float, n: int, vol: float = 0.16) -> None:
+        for i in range(n):
+            add(_shot(rng)[: int(SR * 0.12)], at + i * 0.085, vol)
+
+    def steps(at: float, length: float, vol: float = 0.1) -> None:
+        for i in range(int(length * 14)):
+            add(_hoof(rng), at + i / 14 + float(rng.uniform(0, 0.03)), vol)
+
+    def engine(at: float, length: float) -> None:
+        n = int(SR * length)
+        tt = np.arange(n) / SR
+        rum = np.convolve(rng.standard_normal(n), np.ones(60) / 60, mode="same") * (0.7 + 0.3 * np.sin(2 * np.pi * 22 * tt)) * 6
+        add(rum * np.minimum(1, tt * 3) * np.minimum(1, (tt[-1] - tt) * 3), at, 0.18)
+
+    if st in (0, 10):
+        steps(t0, dur * 0.9)
+        if st == 0:
+            burst(t0 + 0.3, 8)
+            burst(t0 + 1.4, 6)
+        else:
+            add(pop, t0 + dur * 0.35, 0.4)
+    elif st == 1:
+        add(chime, t0 + 0.5, 0.2)
+    elif st == 2:  # arrivano a migliaia, il recinto cede
+        steps(t0 + 0.2, dur * 0.9, 0.13)
+        add(_clang(180), t0 + dur * 0.5, 0.25)
+        add(pop, t0 + dur * 0.45, 0.4)
+    elif st == 3:
+        engine(t0, min(dur, 2.4))
+        add(_clang(520), t0 + 2.2, 0.2)
+    elif st == 4:
+        burst(t0 + 0.4, 10)
+        steps(t0 + 0.6, dur * 0.8)
+    elif st == 5:  # agguato: raffica, poi lo scatto a vuoto
+        burst(t0 + 0.6, int(max(2, (dur * 0.55 - 0.6) / 0.085)))
+        add(_clang(900)[: int(SR * 0.1)], t0 + dur * 0.55, 0.35)
+        add(tick, t0 + dur * 0.55 + 0.25, 0.4)
+        add(tick, t0 + dur * 0.55 + 0.45, 0.4)
+        steps(t0 + dur * 0.55 + 0.4, dur * 0.4)
+    elif st == 6:
+        engine(t0, dur)
+        steps(t0, dur, 0.12)
+        burst(t0 + 0.8, 5, 0.12)
+    elif st == 7:  # il giornale arriva girando
+        add(whoosh[2], t0 + 0.1, 0.4)
+        add(boom, t0 + 0.7, 0.4)
+    elif st == 8:
+        for x in np.linspace(0, 1, 14) ** 0.6:
+            add(tick, t0 + 0.2 + x * dur * 0.5, 0.3)
+        add(pop, t0 + dur * 0.5, 0.45)
+    elif st == 9:  # i colpi rimbalzano sulla "corazza"
+        for i in range(int(dur * 3)):
+            add(_chime(2400 + 400 * float(rng.random()))[: int(SR * 0.25)], t0 + 0.3 + i / 3, 0.12)
+
+
 POP_TYPES = {"mappa", "mappa_immagine", "rotta", "corona", "dipinto", "confronto"}
 BOOM_TYPES = {"titolo", "bandiera", "fuoco", "navi"}
 TYPE_TYPES = {"telegramma", "pergamena"}
@@ -234,6 +291,8 @@ def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
             add(whoosh[k % 3], max(0, t0 - 0.2), 0.3)
         if tipo == "torre_pisa":
             _pisa(add, s.get("stage") or 0, t0, dur, rng, whoosh, pop, boom, chime, tick)
+        elif tipo == "guerra_emu":
+            _emu(add, s.get("stage") or 0, t0, dur, rng, whoosh, pop, boom, chime, tick)
         elif tipo == "liberta":
             _liberta(add, s.get("stage") or 0, t0, dur, rng, whoosh, pop, boom, chime, tick)
         elif tipo in BOOM_TYPES:

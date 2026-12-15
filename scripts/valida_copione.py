@@ -14,21 +14,21 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 TYPES = {"video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
-         "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro", "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio", "liberta", "torre_pisa"}
+         "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro", "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio", "liberta", "torre_pisa", "guerra_emu", "statura"}
 VISUAL_KEYS = ["tipo", "righe", "sotto", "cerca", "didascalia", "valore", "luogo1", "luogo2", "ora_da", "ora_a"]
 ATMOSFERE = {"rain", "fire", "flames", "candle", "candles", "sea", "ocean", "waves", "sky", "clouds", "storm", "fog", "mist",
              "smoke", "ruins", "snow", "night", "stars", "sunset", "sunrise", "forest", "desert", "river", "lightning",
              "dust", "embers", "torch", "water", "wind", "moon", "grass", "field", "mountains", "rabbit", "rabbits",
              "birds", "insect", "moth", "butterfly", "flower", "flowers"}
 # animazioni nate per storie specifiche (passo 3b): aggiornare quando se ne aggiunge una
-NUOVE = {"linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro", "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio", "liberta", "torre_pisa"}
+NUOVE = {"linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro", "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio", "liberta", "torre_pisa", "guerra_emu", "statura"}
 # animazioni a tappe: due di fila sono la stessa scena che si trasforma, non una ripetizione
 # desinenze e forme verbali comuni (euristica: serve solo a segnalare le frasi "telegramma")
 VERBO = (r"^(è|ha|hanno|ho|sono|era|erano|fu|sta|stanno|va|vanno|fa|fanno|c'è|può|deve|vuole|sa|dà|dice)$|"
          r"(ina|iste|ensi|nge|uore|uole|iene|ene|ive|ede|ende|ince|onde|ume|ette|ise|ase|ose|are|ere|ire|ato|ata|ati|ate|uto|uta|ito|ita|ava|avano|eva|evano|iva|ivano|ano|ono|isce|iscono|ò|ì|à)$|"
          r"^(si|ci|lo|la|li|le|gli|ne)$")
-CONTINUI = {"liberta", "torre_pisa"}  # animazioni continue per tutto il video (video/src/Continuo.tsx): 1 visual per scena
-TAPPE = {"statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio", "liberta", "torre_pisa"}
+CONTINUI = {"liberta", "torre_pisa", "guerra_emu"}  # animazioni continue per tutto il video (video/src/Continuo.tsx): 1 visual per scena
+TAPPE = {"statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio", "liberta", "torre_pisa", "guerra_emu", "statura"}
 SCENE_KEYS = ["testo", "cosa_si_vede", "ricerca_video", "ricerche_alternative", "visuals"]
 TOP_KEYS = ["filo_narrativo", "titolo", "descrizione", "tag", "scene"]
 
@@ -157,11 +157,12 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
         if v.get("tipo") == "video" and not (set(re.findall(r"[a-z]+", v.get("cerca", "").lower())) & ATMOSFERE):
             err.append(f"visual {i+1}: clip stock '{v.get('cerca')}' non è un'atmosfera senza tempo "
                        "(pioggia, fuoco, mare, cielo, candele...): mostra il soggetto con un dipinto o un'animazione su misura")
+    continuo = bool(set(tipi) & CONTINUI) and sum(t in CONTINUI for t in tipi) >= len(tipi) * 0.6
     if not set(tipi) & NUOVE:
         warn.append("nessuna animazione su misura per questa storia (vedi passo 3b): aggiungine una")
     if c.get("titolo", 0) + c.get("telegramma", 0) + c.get("pergamena", 0) > 3:
         warn.append("più di 3 visual solo testo (titolo/telegramma/pergamena)")
-    if len(c) < 5:
+    if len(c) < 5 and not continuo:  # un'animazione continua è un solo mondo per tutto il video: varietà di tipi non serve
         warn.append(f"solo {len(c)} tipi diversi (minimo 5)")
     for a, b in zip(tipi, tipi[1:]):
         if a == b and a not in {"dipinto", "video"} | TAPPE:

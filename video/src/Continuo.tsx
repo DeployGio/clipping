@@ -609,4 +609,330 @@ export const PisaStory: React.FC<ContinuousProps> = ({keys, theme, t0}) => {
   );
 };
 
-export const CONTINUOUS: Record<string, React.FC<ContinuousProps>> = {liberty: LibertyStory, pisa: PisaStory};
+
+// ------------------------------------------------------------------ GUERRA DEGLI EMÙ (1932), tutta la storia
+// stage: 0 aggancio: soldati che sparano, emù che corrono via · 1 terre ai veterani, grano · 2 arrivano 20.000 emù,
+// recinto sfondato · 3 arriva il camion con 3 soldati e 2 mitragliatrici · 4 si spara: gli emù si dividono in gruppetti ·
+// 5 agguato alla pozza, la mitragliatrice si inceppa · 6 il camion insegue, gli emù corrono a 50 km/h ·
+// 7 il giornale ride, soldati ritirati · 8 il conto: ~10.000 colpi, < 1.000 emù · 9 primo piano: "come carri armati" ·
+// 10 gli emù corrono ancora nei campi (loop col primo fotogramma).
+const E_CAM: [number, number, number][] = [
+  [540, 900, 1.05], [520, 860, 1.0], [600, 840, 1.0], [480, 900, 1.05], [560, 900, 1.08], [660, 820, 1.35],
+  [640, 900, 1.1], [540, 880, 1.0], [540, 880, 1.0], [540, 880, 1.0], [540, 900, 1.05],
+];
+const E_SKY: [string, string][] = [
+  ['#3F7FC0', '#F2D49A'], ['#4C8CCB', '#F6E3B0'], ['#4A7DB5', '#EFC98E'], ['#3F78B5', '#F0C98A'], ['#3C70A8', '#EBBE80'],
+  ['#4F6E95', '#E7B47C'], ['#3F78B5', '#F2CC8E'], ['#5C6F86', '#D8C29C'], ['#2E4A6E', '#D99A6A'], ['#2A2E3A', '#7A5A48'], ['#3F7FC0', '#F2D49A'],
+];
+const E_WHEAT = [0.55, 1, 0.75, 0.6, 0.55, 0.5, 0.45, 0.45, 0.4, 0.4, 0.55];
+const E_COUNT = [20000, 0, 20000, 20000, 20000, 20000, 20000, 20000, 20000, 20000, 20000];
+const E_DATE = ['1932', "ANNI '20", 'OTTOBRE 1932', 'NOVEMBRE 1932', '2 NOVEMBRE', '4 NOVEMBRE', 'NOVEMBRE 1932', '8 NOVEMBRE', 'DICEMBRE 1932', '1932', 'OGGI'];
+const HZ = 640; // orizzonte
+const depthY = (d: number) => HZ + 640 * Math.pow(d, 1.25);
+const depthS = (d: number) => 0.28 + 1.0 * d;
+const FLOCK = Array.from({length: 84}, (_, i) => ({d: 0.08 + 0.8 * rnd(i, 1.7), x: rnd(i, 2.9), ph: rnd(i, 4.1) * 6.28, sp: 0.7 + 0.6 * rnd(i, 5.3), g: i % 6}));
+const STALKS = Array.from({length: 150}, (_, i) => ({d: 0.25 + 0.75 * rnd(i, 7.7), x: -80 + 1240 * rnd(i, 8.3), ph: rnd(i, 9.1) * 6.28}));
+const FEATH = Array.from({length: 18}, (_, i) => ({x: rnd(i, 3.3), y: rnd(i, 6.6), ph: rnd(i, 2.2) * 6.28}));
+
+// emù disegnato: origine ai piedi; run 0 = bruca (testa giù), 1 = corre (gambe che si alternano, testa avanti)
+const Emu: React.FC<{x: number; y: number; s: number; ph: number; dir: number; run: number; dark?: number}> = ({x, y, s, ph, dir, run, dark = 0}) => {
+  const sw = Math.sin(ph) * 0.55 * run;
+  const bob = Math.abs(Math.cos(ph)) * 6 * run;
+  const hx = 34 + 20 * run, hy = -150 + 110 * (1 - run) * (0.5 + 0.5 * Math.sin(ph * 0.3) ** 2);
+  const leg = (a: number, k: number) => {
+    const kx = Math.sin(a) * 40, ky = -70 + Math.cos(a) * 40;
+    const fx = kx + Math.sin(a - 0.5 * run) * 36 - 6, fy = Math.min(0, ky + Math.cos(a - 0.5 * run) * 38);
+    return <path key={k} d={`M${-4 + k * 8} -72 L${kx} ${ky} L${fx} ${fy} l10 0`} stroke="#3A3029" strokeWidth={7} fill="none" strokeLinecap="round" strokeLinejoin="round" />;
+  };
+  const body = mix('#5A4636', '#1E1814', dark);
+  return (
+    <g transform={`translate(${x} ${y - bob * s}) scale(${s * dir} ${s})`}>
+      <ellipse cx={0} cy={2} rx={42} ry={8} fill="#000" opacity={0.18} />
+      {leg(sw, 0)}{leg(-sw, 1)}
+      <path d={`M24 -104 Q ${30 + 10 * run} ${(hy - 104) / 2 - 10} ${hx} ${hy}`} stroke="#6E7C8C" strokeWidth={13} fill="none" strokeLinecap="round" />
+      <ellipse cx={0} cy={-96} rx={48} ry={32} fill={body} />
+      {[-30, -14, 2, 18].map((fx, i) => <path key={i} d={`M${fx} -118 q 6 18 -4 40`} stroke="#2E241C" strokeWidth={4} fill="none" opacity={0.6} />)}
+      <path d="M-44 -92 q -14 10 -10 26" stroke={body} strokeWidth={10} fill="none" strokeLinecap="round" />
+      <ellipse cx={hx + 4} cy={hy} rx={12} ry={9} fill="#4E5A66" />
+      <path d={`M${hx + 14} ${hy - 3} l14 4 l-14 3 Z`} fill="#2A2420" />
+      <circle cx={hx + 7} cy={hy - 2} r={2.6} fill="#F2C14E" />
+    </g>
+  );
+};
+
+const Soldier: React.FC<{x: number; y: number; s: number; lying?: boolean; arm?: number}> = ({x, y, s, lying, arm = 0}) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    {lying ? (
+      <>
+        <rect x={-70} y={-26} width={90} height={26} rx={12} fill="#7A7048" />
+        <circle cx={30} cy={-28} r={14} fill="#E2B48C" />
+        <path d="M8 -36 Q30 -60 54 -36 Z M0 -36 h62" stroke="#5E5434" strokeWidth={5} fill="#6E6440" />
+      </>
+    ) : (
+      <>
+        <rect x={-14} y={-70} width={28} height={44} rx={8} fill="#7A7048" />
+        <line x1={-8} y1={-28} x2={-10} y2={0} stroke="#4E4630" strokeWidth={9} /><line x1={8} y1={-28} x2={10} y2={0} stroke="#4E4630" strokeWidth={9} />
+        <line x1={10} y1={-62} x2={30} y2={-44 - arm * 26} stroke="#7A7048" strokeWidth={8} strokeLinecap="round" />
+        <circle cx={0} cy={-84} r={13} fill="#E2B48C" />
+        {/* cappello australiano con la falda alzata */}
+        <path d="M-26 -92 h52 M-14 -92 Q0 -114 14 -92 Z" stroke="#5E5434" strokeWidth={6} fill="#6E6440" />
+        <path d="M-26 -92 l-6 -14" stroke="#5E5434" strokeWidth={6} />
+      </>
+    )}
+  </g>
+);
+
+const Truck: React.FC<{x: number; y: number; s: number; bump: number; gun?: boolean; frame: number}> = ({x, y, s, bump, gun, frame}) => (
+  <g transform={`translate(${x} ${y}) scale(${s}) rotate(${bump * 4})`}>
+    {[0, 1, 2, 3, 4].map((i) => <circle key={i} cx={-150 - i * 40 - ((frame * 4 + i * 23) % 60)} cy={-20 - i * 8} r={18 + i * 8} fill="#D8B888" opacity={0.45 - i * 0.07} />)}
+    <rect x={-120} y={-70} width={150} height={44} rx={4} fill="#5B6B4A" />
+    <rect x={30} y={-104} width={70} height={78} rx={8} fill="#4E5E3E" />
+    <rect x={44} y={-94} width={42} height={30} rx={4} fill="#A9C6D8" />
+    <rect x={98} y={-60} width={20} height={30} rx={4} fill="#3E4A32" />
+    {[-80, 60].map((cx) => (
+      <g key={cx} transform={`translate(${cx} -22) rotate(${frame * 18})`}>
+        <circle r={22} fill="#222" /><circle r={9} fill="#888" /><line x1={-18} x2={18} stroke="#555" strokeWidth={4} />
+      </g>
+    ))}
+    {gun ? <g transform="translate(-60 -70)"><rect x={-6} y={-30} width={10} height={30} fill="#333" /><rect x={-10} y={-40} width={80} height={14} rx={6} fill="#2A2A2A" /></g> : null}
+    <Soldier x={-40} y={-66} s={0.7} arm={0.3} />
+    <Soldier x={0} y={-66} s={0.7} />
+  </g>
+);
+
+export const EmuStory: React.FC<ContinuousProps> = ({keys, theme, t0}) => {
+  const c = useStageClock(keys, t0);
+  const {frame, k, local, len, sp} = c;
+  const st = (s: Segment) => Math.max(0, Math.min(10, s.stage ?? 0));
+  const stage = st(c.cur);
+  const prev = k > 0 ? st(keys[k - 1]) : stage;
+  const total = keys[keys.length - 1].end - keys[0].start;
+  const camX = c.blend((s) => E_CAM[st(s)][0], 1.2), camY = c.blend((s) => E_CAM[st(s)][1], 1.2), zoom = c.blend((s) => E_CAM[st(s)][2], 1.2);
+  const skyK = interpolate(local, [0, 1.2], [0, 1], clamp);
+  const skyA = mix(E_SKY[prev][0], E_SKY[stage][0], skyK), skyB = mix(E_SKY[prev][1], E_SKY[stage][1], skyK);
+  const wheat = c.blend((s) => E_WHEAT[st(s)], 1.5);
+  const drift = Math.sin(frame / 80) * 5;
+  const camT = `translate(540 ${880 + drift}) scale(${zoom}) translate(${-camX} ${-camY})`;
+  const t = frame / 30;
+  const jamAt = len * 0.55;
+  const firing = stage === 0 || stage === 4 || (stage === 5 && local > 0.6 && local < jamAt) || (stage === 6 && local > 0.8);
+  const shot = firing && frame % 4 < 2;
+  const jammed = stage === 5 && local >= jamAt;
+  const nest = stage >= 3 && stage <= 8 && stage !== 6 || stage === 0;
+  const broken = c.blend((s) => (st(s) >= 2 && st(s) <= 9 ? 1 : 0), 1.0);
+  const newspaper = stage === 7 ? sp(0.3, {damping: 12, stiffness: 90}) : 0;
+  const close = c.blend((s) => (st(s) === 9 ? 1 : 0), 0.9);
+  const pond = c.blend((s) => (st(s) === 5 ? 1 : 0), 1.0);
+
+  // posizione di ogni emù a seconda della tappa
+  const emus = FLOCK.map((e, i) => {
+    let x = 0, run = 1, dir = 1, vis = 1, d = e.d;
+    const w = 1500;
+    if (stage === 1) vis = 0;
+    if (stage === 0 || stage === 10 || stage === 6) {
+      const v = stage === 6 ? 260 : 170;
+      x = ((e.x * w + (t * v * e.sp)) % w) - 210;
+    } else if (stage === 2) {
+      const arrive = interpolate(local, [i / FLOCK.length * len * 0.7, i / FLOCK.length * len * 0.7 + 1.2], [0, 1], clamp);
+      x = 1250 - (1250 - (e.x * 1100 - 20)) * arrive;
+      dir = -1; run = 1 - 0.8 * interpolate(local, [i / FLOCK.length * len * 0.7 + 1.2, i / FLOCK.length * len * 0.7 + 1.6], [0, 1], clamp);
+      vis = arrive > 0 ? 1 : 0;
+    } else if (stage === 4) {
+      const ang = (e.g / 6) * Math.PI * 2 + 0.4;
+      const go = interpolate(local, [0.5, len], [0, 1], clamp);
+      x = e.x * 1100 - 20 + Math.cos(ang) * 520 * go;
+      d = Math.max(0.05, Math.min(0.95, e.d + Math.sin(ang) * 0.35 * go));
+      dir = Math.cos(ang) >= 0 ? 1 : -1; run = go > 0 ? 1 : 0.2;
+    } else if (stage === 5) {
+      const a = e.ph, r = 0.25 + 0.75 * rnd(i, 3.1);
+      x = 700 + Math.cos(a) * 300 * r;
+      d = 0.32 + Math.sin(a) * 0.14 * r;
+      dir = Math.cos(a) > 0 ? -1 : 1; run = jammed ? interpolate(local, [jamAt + 0.4, jamAt + 0.8], [0, 1], clamp) : 0;
+      if (jammed) x += (local - jamAt - 0.4 > 0 ? (local - jamAt - 0.4) * 200 * e.sp : 0) * (dir > 0 ? 1 : -1);
+    } else {
+      x = e.x * 1100 - 20 + Math.sin(t * 0.4 + e.ph) * 20;
+      run = 0; dir = e.ph > 3.14 ? 1 : -1;
+    }
+    return {x, y: depthY(d), s: depthS(d) * 0.75, ph: e.ph + t * 9 * e.sp * (run > 0.2 ? 1 : 0.15), dir, run, vis};
+  }).sort((a, b) => a.y - b.y);
+
+  const GUN = {x: 210, y: 1190};
+  return (
+    <AbsoluteFill style={{background: `linear-gradient(${skyA} 0%, ${skyB} 62%)`, overflow: 'hidden'}}>
+      {/* sole e nuvole */}
+      <div style={{position: 'absolute', left: 740, top: 230 + drift, width: 240, height: 240, borderRadius: 120, background: 'radial-gradient(circle, #FFF3C8 0%, rgba(255,230,170,0) 70%)'}} />
+      {[0, 1, 2].map((i) => (
+        <div key={i} style={{position: 'absolute', top: 250 + i * 120, left: ((frame * (0.5 + i * 0.25) + i * 420) % 1700) - 450, width: 460, height: 80,
+          borderRadius: 60, background: 'rgba(255,255,255,0.4)', filter: 'blur(12px)'}} />
+      ))}
+      <svg width={W} height={1920} viewBox="0 0 1080 1920" style={{position: 'absolute', top: 0}}>
+        <defs>
+          <linearGradient id="emuField" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0" stopColor="#D8B25A" /><stop offset="1" stopColor="#9C7A2E" />
+          </linearGradient>
+        </defs>
+        <g transform={camT}>
+          {/* colline lontane, alberi di eucalipto */}
+          <path d={`M-400 ${HZ} Q 100 ${HZ - 70} 500 ${HZ - 20} T 1500 ${HZ - 30} L1500 ${HZ + 10} L-400 ${HZ + 10} Z`} fill="#9AA07A" opacity={0.7} />
+          {[60, 130, 900, 980, 1040].map((x, i) => (
+            <g key={i} transform={`translate(${x} ${HZ - 4})`}>
+              <rect x={-3} y={-60} width={6} height={60} fill="#6A5A4A" />
+              <ellipse cx={0} cy={-70} rx={26 + 4 * Math.sin(frame / 40 + i)} ry={22} fill="#6F8A62" />
+            </g>
+          ))}
+          {/* fattoria col mulino a vento che gira */}
+          <g transform={`translate(220 ${HZ + 6})`}>
+            <rect x={-60} y={-50} width={90} height={50} fill="#B8A07A" /><polygon points="-68,-50 -15,-84 38,-50" fill="#8A4A32" />
+            <rect x={-30} y={-30} width={18} height={30} fill="#5A4030" />
+            <line x1={70} y1={0} x2={70} y2={-120} stroke="#8A8A8A" strokeWidth={5} />
+            <g transform={`translate(70 -120) rotate(${frame * 6})`}>
+              {Array.from({length: 8}).map((_, i) => <rect key={i} x={-3} y={-34} width={6} height={34} fill="#C9C9C9" transform={`rotate(${i * 45})`} />)}
+            </g>
+          </g>
+          {/* campo di grano */}
+          <rect x={-600} y={HZ} width={2400} height={1400} fill="url(#emuField)" />
+          {Array.from({length: 14}).map((_, i) => {
+            const d = i / 14, y = depthY(d);
+            return <line key={i} x1={-600} x2={1800} y1={y} y2={y} stroke="#B58F3E" strokeWidth={2 + 6 * d} opacity={0.5} />;
+          })}
+          {/* pozza (5) */}
+          {pond > 0.01 ? <ellipse cx={700} cy={depthY(0.33)} rx={330 * pond} ry={70 * pond} fill="#5D8FA8" opacity={0.9} /> : null}
+          {/* recinto: sfondato dagli emù dalla tappa 2 */}
+          {Array.from({length: 16}).map((_, i) => {
+            const x = -60 + i * 80, y = depthY(0.22);
+            const fall = i >= 6 && i <= 9 ? broken : 0;
+            return <g key={i} transform={`translate(${x} ${y}) rotate(${fall * (i % 2 ? 60 : -55)})`}>
+              <rect x={-4} y={-46} width={8} height={46} fill="#6A4E32" />
+              {i < 15 && !(i >= 5 && i <= 9 && broken > 0.5) ? <><line x1={0} y1={-36} x2={80} y2={-36} stroke="#8A8A8A" strokeWidth={2} /><line x1={0} y1={-18} x2={80} y2={-18} stroke="#8A8A8A" strokeWidth={2} /></> : null}
+            </g>;
+          })}
+          {/* emù */}
+          {emus.map((e, i) => e.vis > 0 ? <Emu key={i} x={e.x} y={e.y} s={e.s} ph={e.ph} dir={e.dir} run={e.run} /> : null)}
+          {/* spighe davanti, mosse dal vento (mangiate dopo l'arrivo degli emù) */}
+          {STALKS.map((s, i) => {
+            const y = depthY(s.d), h = (40 + 90 * s.d) * wheat * (0.6 + 0.4 * rnd(i, 1.1));
+            const bend = Math.sin(frame / 18 + s.ph) * 10 * s.d;
+            return <g key={i}><path d={`M${s.x} ${y} q ${bend / 2} ${-h / 2} ${bend} ${-h}`} stroke="#C9A04A" strokeWidth={2 + 3 * s.d} fill="none" />
+              <ellipse cx={s.x + bend} cy={y - h} rx={3 + 4 * s.d} ry={8 + 10 * s.d} fill="#E8C468" transform={`rotate(${bend} ${s.x + bend} ${y - h})`} /></g>;
+          })}
+          {/* (1) il veterano diventato contadino */}
+          {stage === 1 ? <g opacity={sp(0.3)}>
+            <Soldier x={560 + local * 30} y={depthY(0.55)} s={2.6} arm={0.5 + 0.5 * Math.sin(frame / 6)} />
+            <line x1={630 + local * 30} y1={depthY(0.55) - 170} x2={700 + local * 30} y2={depthY(0.55) + 10} stroke="#6A4E32" strokeWidth={8} />
+            <path d={`M690 ${depthY(0.55) + 10} l40 0 l-10 -22 Z`} fill="#888" transform={`translate(${local * 30} 0)`} />
+          </g> : null}
+          {/* camion: arriva (3), insegue e resta indietro (6) */}
+          {stage === 3 ? <Truck x={interpolate(local, [0, 2], [-300, 420], {...clamp, easing: Easing.out(Easing.cubic)})} y={depthY(0.6)} s={1.1} bump={Math.sin(frame / 3) * 0.4} gun frame={frame} /> : null}
+          {stage === 6 ? <Truck x={80 + local * 90} y={depthY(0.62)} s={1.15} bump={Math.sin(frame / 2.2) * 1.8} gun frame={frame} /> : null}
+          {/* nido della mitragliatrice in primo piano */}
+          {nest ? <g opacity={stage === 3 ? interpolate(local, [1.6, 2.3], [0, 1], clamp) : 1}>
+            {[0, 1, 2, 3, 4].map((i) => <ellipse key={i} cx={GUN.x - 120 + i * 60} cy={GUN.y + 10 - (i % 2) * 6} rx={40} ry={22} fill="#A08A62" stroke="#7A6644" strokeWidth={3} />)}
+            <Soldier x={GUN.x - 70} y={GUN.y - 10} s={1.3} lying />
+            <Soldier x={GUN.x + 160} y={GUN.y + 20} s={1.2} arm={stage === 5 && jammed ? 1 : 0.2} />
+            {/* mitragliatrice Lewis: canna con manicotto, caricatore a disco */}
+            <g transform={`translate(${GUN.x} ${GUN.y - 40}) rotate(${-8 + (shot ? -1.5 : 0)})`}>
+              <rect x={0} y={-12} width={150} height={24} rx={8} fill="#2E2E2E" />
+              <rect x={150} y={-5} width={50} height={10} fill="#1E1E1E" />
+              <ellipse cx={40} cy={-22} rx={34} ry={9} fill="#3A3A3A" />
+              <line x1={120} y1={10} x2={100} y2={50} stroke="#2E2E2E" strokeWidth={6} /><line x1={120} y1={10} x2={140} y2={50} stroke="#2E2E2E" strokeWidth={6} />
+              {shot ? <polygon points="200,0 250,-18 236,0 250,18" fill="#FFD54A" /> : null}
+            </g>
+            {/* traccianti verso gli emù */}
+            {firing ? [0, 1, 2].map((i) => {
+              const a = ((frame + i * 5) % 15) / 15;
+              const tx = 420 + 520 * a + 60 * Math.sin(i * 2 + frame / 9), ty = GUN.y - 80 - 360 * a;
+              return <line key={i} x1={tx} y1={ty} x2={tx - 40} y2={ty + 28} stroke="#FFE38A" strokeWidth={4} opacity={1 - a} />;
+            }) : null}
+            {/* bossoli espulsi */}
+            {firing ? [0, 1, 2, 3].map((i) => {
+              const a = ((frame + i * 4) % 16) / 16;
+              return <rect key={i} x={GUN.x + 60 - 40 * a} y={GUN.y - 60 - 70 * a + 140 * a * a} width={6} height={12} fill="#D9A84A" transform={`rotate(${a * 400} ${GUN.x + 60 - 40 * a} ${GUN.y - 60})`} />;
+            }) : null}
+            {/* fumo (inceppata) */}
+            {jammed || firing ? [0, 1, 2, 3].map((i) => {
+              const a = ((frame + i * 9) % 36) / 36;
+              return <circle key={i} cx={GUN.x + (jammed ? 60 : 200) + 30 * a} cy={GUN.y - 50 - 120 * a} r={14 + 30 * a} fill={jammed ? '#555' : '#DDD'} opacity={(jammed ? 0.7 : 0.4) * (1 - a)} />;
+            }) : null}
+          </g> : null}
+          {/* piume e polvere che volano */}
+          {[0, 4, 5, 6, 10].includes(stage) ? FEATH.map((f, i) => {
+            const a = ((t * 0.35 + f.x) % 1);
+            return <path key={i} d="M0 0 q8 -10 18 -2 q-8 4 -18 2" fill="#4A3A2E" opacity={0.7 * (1 - a)}
+              transform={`translate(${200 + 900 * f.y + 60 * Math.sin(f.ph + t)} ${700 + 600 * a}) rotate(${a * 300 + f.ph * 50})`} />;
+          }) : null}
+          {Array.from({length: 24}).map((_, i) => {
+            const a = ((t * 0.12 + rnd(i, 4.4)) % 1);
+            return <circle key={i} cx={-100 + 1300 * a} cy={depthY(rnd(i, 5.5)) - 20 - 40 * Math.sin(a * 9 + i)} r={3 + 4 * rnd(i, 6.6)} fill="#F4DFA8" opacity={0.35} />;
+          })}
+        </g>
+      </svg>
+
+      {/* (9) primo piano: l'emù corazzato come un carro armato, i colpi rimbalzano */}
+      {close > 0.01 ? (
+        <AbsoluteFill style={{opacity: close}}>
+          <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 45%, rgba(90,60,40,0.92), rgba(10,8,8,0.97) 70%)'}} />
+          <svg width={W} height={1920} style={{position: 'absolute', top: 0}}>
+            <g transform="translate(470 1120)">
+              {/* cingoli fantasma sotto l'emù */}
+              <g opacity={0.35 + 0.25 * Math.sin(frame / 8)}>
+                <rect x={-260} y={-30} width={520} height={80} rx={40} fill="none" stroke="#9AA3A8" strokeWidth={10} strokeDasharray="30 14" strokeDashoffset={-frame * 4} />
+                {[-200, -100, 0, 100, 200].map((x) => <circle key={x} cx={x} cy={10} r={24} fill="none" stroke="#9AA3A8" strokeWidth={8} />)}
+              </g>
+              <Emu x={0} y={-40} s={3.6} ph={frame / 4} dir={1} run={0.8} />
+            </g>
+            {[0, 1, 2, 3, 4].map((i) => {
+              const a = ((frame + i * 7) % 20) / 20;
+              const hx = 420 + 140 * rnd(i, 2.2), hy = 640 + 200 * rnd(i, 3.3);
+              return <g key={i} opacity={a < 0.5 ? 1 - a * 2 : 0}>
+                {Array.from({length: 6}).map((_, j) => <line key={j} x1={hx} y1={hy} x2={hx + Math.cos(j) * 40 * a * 2} y2={hy + Math.sin(j) * 40 * a * 2} stroke="#FFE38A" strokeWidth={4} />)}
+              </g>;
+            })}
+          </svg>
+          <Chip text={c.cur.title || 'COME CARRI ARMATI'} x={540} y={330} s={sp(0.5)} color="#FFB35A" size={64} />
+        </AbsoluteFill>
+      ) : null}
+
+      {/* scritte che entrano sul posto */}
+      {stage === 0 ? <Chip text={c.cur.title || 'ESERCITO vs EMÙ'} x={540} y={330} s={sp(0.4)} color="#FFD54A" size={70} rot={-3} /> : null}
+      {stage === 1 ? <Chip text={c.cur.title || 'TERRE AI VETERANI'} x={540} y={330} s={sp(0.6)} color="#F5E9D2" /> : null}
+      {stage === 2 ? <Chip text={c.cur.title || '20.000 EMÙ'} x={540} y={330} s={sp(len * 0.45)} color="#FF8A6A" size={74} /> : null}
+      {stage === 3 ? <Chip text={c.cur.title || '3 SOLDATI · 2 MITRAGLIATRICI'} x={540} y={330} s={sp(1.2)} color="#BFD8A6" size={46} /> : null}
+      {stage === 4 ? <Chip text={c.cur.title || 'SI DIVIDONO'} x={700} y={330} s={sp(0.9)} color="#FFD54A" /> : null}
+      {stage === 5 && local < jamAt ? <Chip text="1.000 EMÙ ALLA POZZA" x={540} y={330} s={sp(0.3)} color="#9FD3EA" size={48} /> : null}
+      {jammed ? <Chip text={c.cur.title || 'INCEPPATA!'} x={540} y={330} s={sp(jamAt)} color="#FF5A4A" size={80} rot={-4} /> : null}
+      {stage === 6 ? <Chip text={c.cur.title || '50 KM/H'} x={800} y={420} s={sp(0.8)} color="#FFD54A" size={80} rot={4} /> : null}
+      {stage === 8 ? <>
+        <Chip text="≈ 10.000 COLPI" x={540} y={330} s={sp(0.3)} color="#FFE38A" size={72} />
+        <Chip text={c.cur.title || '< 1.000 EMÙ'} x={540} y={480} s={sp(len * 0.5)} color="#FF8A6A" size={72} rot={-2} />
+      </> : null}
+      {stage === 10 ? <Chip text={c.cur.title || 'HANNO VINTO LORO'} x={540} y={330} s={sp(len * 0.35)} color="#FFD54A" size={66} rot={-3} /> : null}
+      {/* (7) il giornale che arriva girando */}
+      {newspaper > 0.01 ? (
+        <div style={{position: 'absolute', left: 540, top: 640, width: 700, height: 520, transform: `translate(-50%, -50%) rotate(${(1 - newspaper) * 540 - 4}deg) scale(${newspaper})`,
+          background: '#EFE6D2', boxShadow: '0 20px 50px rgba(0,0,0,0.5)', padding: 30, fontFamily: 'Georgia, serif', color: '#1A1A1A'}}>
+          <div style={{fontSize: 34, textAlign: 'center', borderBottom: '4px double #1A1A1A', paddingBottom: 8, letterSpacing: 3}}>THE WEST AUSTRALIAN · 1932</div>
+          <div style={{fontFamily: 'Anton', fontSize: 92, lineHeight: 1.05, textAlign: 'center', marginTop: 18}}>{c.cur.title || 'GLI EMÙ VINCONO'}</div>
+          <div style={{fontSize: 34, textAlign: 'center', marginTop: 12}}>{c.cur.sub || 'Ritirati i soldati'}</div>
+          <div style={{display: 'flex', gap: 14, marginTop: 20}}>{[0, 1, 2].map((i) => <div key={i} style={{flex: 1, height: 110, background: 'repeating-linear-gradient(#999 0 3px, transparent 3px 14px)', opacity: 0.6}} />)}</div>
+        </div>
+      ) : null}
+
+      {/* barra di avanzamento + contatori fissi in basso */}
+      <div style={{position: 'absolute', top: 0, left: 0, height: 10, width: W * Math.min(1, (c.t - keys[0].start) / total), background: theme.gold}} />
+      <div style={{position: 'absolute', top: 1420, left: 0, width: W, height: 500, background: 'linear-gradient(rgba(10,10,12,0), rgba(10,10,12,0.75) 30%, rgba(10,10,12,0.9))'}} />
+      <div style={{position: 'absolute', top: 1530, left: 0, width: W, display: 'flex', justifyContent: 'center', gap: 60, alignItems: 'center', fontFamily: 'Anton'}}>
+        <div style={{display: 'flex', alignItems: 'center', gap: 14, opacity: E_COUNT[stage] ? 1 : 0.25}}>
+          <svg width={80} height={100} viewBox="-60 -170 140 180"><Emu x={0} y={0} s={1} ph={frame / 3} dir={1} run={stage === 4 || stage === 6 ? 1 : 0.3} /></svg>
+          <span style={{fontSize: 84, color: '#FF9A6A'}}>{Math.round(c.blend((s) => E_COUNT[st(s)], stage === 2 ? len * 0.7 : 0.6)).toLocaleString('it-IT')}</span>
+        </div>
+        <div style={{fontSize: 52, color: '#F5E9D2', minWidth: 220, textAlign: 'center'}}>{E_DATE[stage]}</div>
+        <div style={{display: 'flex', alignItems: 'center', gap: 10, opacity: stage >= 3 || stage === 0 ? 1 : 0.25}}>
+          <svg width={60} height={100} viewBox="-30 -110 60 115"><Soldier x={0} y={0} s={1} /></svg>
+          <span style={{fontSize: 84, color: '#BFD8A6'}}>3</span>
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const CONTINUOUS: Record<string, React.FC<ContinuousProps>> = {liberty: LibertyStory, pisa: PisaStory, emu: EmuStory};

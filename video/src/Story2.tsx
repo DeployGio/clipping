@@ -367,3 +367,179 @@ export const CrownScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme})
     </AbsoluteFill>
   );
 };
+
+// ------------------------------------------------------------------ STATURA DI NAPOLEONE (15/12)
+// stage: 1 Napoleone accanto al righello in piedi e pollici francesi · 2 pollice francese vs inglese: il "fantasma" da
+// 5 piedi 2 inglesi (più basso) viene barrato · 3 accanto al francese medio del suo tempo, ≈ 1,68 m ·
+// 4 in mezzo ai granatieri della Guardia con il colbacco: sembra piccolo · 5 la vignetta inglese: si rimpicciolisce a bambino.
+const PX = 5; // pixel per centimetro
+const FLOOR = 1240;
+const rndH = (i: number, s = 1) => (((Math.sin(i * 12.9898 * s + 78.233) * 43758.5453) % 1) + 1) % 1;
+
+const Bonaparte: React.FC<{x: number; h: number; s?: number; ghost?: boolean; civil?: boolean; shake?: number; frame: number}> = ({x, h, s = 1, ghost, civil, shake = 0, frame}) => {
+  // disegnato alto 170 unità (cm) con origine ai piedi; il cappello sporge sopra la testa
+  const k = (h * PX) / 170 * s;
+  const breath = Math.sin(frame / 14) * 1.2;
+  return (
+    <g transform={`translate(${x + shake} ${FLOOR}) scale(${k * 0.8} ${k}) translate(0 ${breath * 0.3})`} opacity={ghost ? 0.45 : 1}>
+      <ellipse cx={0} cy={0} rx={34} ry={5} fill="#000" opacity={ghost ? 0 : 0.3} />
+      {/* stivali e calzoni bianchi */}
+      <rect x={-17} y={-48} width={13} height={48} rx={3} fill={ghost ? 'none' : '#1A1414'} stroke={ghost ? '#FF6A5A' : 'none'} strokeDasharray="4 3" />
+      <rect x={4} y={-48} width={13} height={48} rx={3} fill={ghost ? 'none' : '#1A1414'} stroke={ghost ? '#FF6A5A' : 'none'} strokeDasharray="4 3" />
+      <rect x={-17} y={-82} width={34} height={36} rx={4} fill={ghost ? 'none' : '#EDE6D6'} stroke={ghost ? '#FF6A5A' : 'none'} strokeDasharray="4 3" />
+      {/* redingote grigia */}
+      <path d="M-24 -138 L24 -138 L30 -66 L8 -60 L0 -100 L-8 -60 L-30 -66 Z" fill={ghost ? 'none' : civil ? '#7A5A3A' : '#6F7378'} stroke={ghost ? '#FF6A5A' : '#4E5258'} strokeWidth={ghost ? 1.5 : 1} strokeDasharray={ghost ? '4 3' : ''} />
+      {/* panciotto e mano nel panciotto */}
+      {!ghost ? <path d="M-8 -136 L8 -136 L6 -104 L-6 -104 Z" fill="#EDE6D6" /> : null}
+      {!ghost ? <path d="M-22 -132 Q-30 -112 -6 -114" stroke="#5E6268" strokeWidth={8} fill="none" strokeLinecap="round" /> : null}
+      {!ghost ? <path d="M22 -132 Q32 -104 22 -86" stroke="#5E6268" strokeWidth={8} fill="none" strokeLinecap="round" /> : null}
+      {/* testa */}
+      <ellipse cx={0} cy={-148} rx={10} ry={12} fill={ghost ? 'none' : '#E8C4A0'} stroke={ghost ? '#FF6A5A' : 'none'} strokeDasharray="4 3" />
+      {/* bicorno */}
+      {civil ? <path d="M-16 -156 h32 M-10 -156 Q0 -172 10 -156 Z" stroke="#3A2A1E" strokeWidth={4} fill="#3A2A1E" /> : <>
+      <path d="M-26 -156 Q0 -186 26 -156 Q0 -164 -26 -156 Z" fill={ghost ? 'none' : '#151313'} stroke={ghost ? '#FF6A5A' : 'none'} strokeDasharray="4 3" />
+      {!ghost ? <circle cx={6} cy={-166} r={3} fill="#C8262C" /> : null}</>}
+    </g>
+  );
+};
+
+const Grenadier: React.FC<{x: number; frame: number; i: number}> = ({x, frame, i}) => {
+  const k = (186 * PX) / 230; // 186 cm + colbacco
+  return (
+    <g transform={`translate(${x} ${FLOOR}) scale(${k}) translate(0 ${Math.sin(frame / 16 + i) * 0.6})`}>
+      <ellipse cx={0} cy={0} rx={36} ry={5} fill="#000" opacity={0.3} />
+      <rect x={-18} y={-60} width={14} height={60} fill="#EDE6D6" /><rect x={4} y={-60} width={14} height={60} fill="#EDE6D6" />
+      <rect x={-18} y={-22} width={14} height={22} fill="#1A1414" /><rect x={4} y={-22} width={14} height={22} fill="#1A1414" />
+      <path d="M-26 -150 L26 -150 L30 -58 L-30 -58 Z" fill="#1E2E6A" />
+      <path d="M-10 -150 L10 -150 L8 -70 L-8 -70 Z" fill="#EDE6D6" />
+      <rect x={-30} y={-150} width={10} height={10} fill="#C8262C" /><rect x={20} y={-150} width={10} height={10} fill="#C8262C" />
+      <line x1={30} y1={-140} x2={34} y2={-230} stroke="#5A3A1E" strokeWidth={5} />
+      <path d="M31 -238 l3 -22 l3 22 Z" fill="#C9CED6" />
+      <ellipse cx={0} cy={-162} rx={11} ry={13} fill="#E8C4A0" />
+      {/* colbacco di pelo d'orso */}
+      <path d="M-20 -168 Q-24 -222 0 -226 Q24 -222 20 -168 Z" fill="#141010" />
+      <path d="M-6 -224 q6 -4 12 0" stroke="#C8262C" strokeWidth={4} fill="none" />
+    </g>
+  );
+};
+
+export const HeightScene: React.FC<{seg: Segment; theme: Theme}> = ({seg, theme}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const dur = Math.max(1, (seg.end - seg.start) * fps);
+  const st: number = Math.max(1, Math.min(5, seg.stage || 1));
+  const sp = (d = 0, cfg: any = {damping: 13, stiffness: 120}) => spring({frame: frame - d, fps, config: cfg});
+  const enter = sp(2);
+  const NX = st === 4 ? 540 : 600;
+  const shrink = st === 5 ? interpolate(frame, [dur * 0.15, dur * 0.55], [1, 0.5], {...clamp, easing: Easing.inOut(Easing.cubic)}) : 1;
+  const tantrum = st === 5 ? Math.sin(frame * 1.3) * 6 * interpolate(frame, [dur * 0.5, dur * 0.6], [0, 1], clamp) : 0;
+  const nTop = FLOOR - 168 * PX * shrink;
+  const print = st === 5 ? interpolate(frame, [0, 12], [0, 1], clamp) : 0;
+  const ruler = (cmPerTick: number, x: number, side: number, label: (i: number) => string, color: string, every: number) => {
+    const n = Math.floor(185 / cmPerTick);
+    return Array.from({length: n + 1}).map((_, i) => {
+      const y = FLOOR - i * cmPerTick * PX;
+      const big = i % every === 0;
+      return <g key={i} opacity={interpolate(frame, [i * 0.6, i * 0.6 + 6], [0, 1], clamp)}>
+        <line x1={x} x2={x + side * (big ? 46 : 20)} y1={y} y2={y} stroke={color} strokeWidth={big ? 5 : 3} />
+        {big && i > 0 ? <text x={x + side * 58} y={y + 12} fill={color} fontSize={34} fontFamily="Anton" textAnchor={side > 0 ? 'start' : 'end'}>{label(i)}</text> : null}
+      </g>;
+    });
+  };
+  const PIED = 32.48, POUCE = 2.707;
+  return (
+    <AbsoluteFill style={{background: st === 5 ? '#E9DDC0' : 'linear-gradient(#3A2E4A 0%, #5A4636 60%, #3A2A1E 100%)', overflow: 'hidden'}}>
+      {/* parete con carta da parati, finestra e lama di luce */}
+      {st !== 5 ? <>
+        <AbsoluteFill style={{background: 'repeating-linear-gradient(90deg, rgba(255,240,210,0.05) 0 40px, rgba(0,0,0,0.06) 40px 80px)'}} />
+        <div style={{position: 'absolute', left: 700, top: 300, width: 260, height: 420, background: 'linear-gradient(#9EC3E0, #DDEAF2)', border: '14px solid #6A4E32', opacity: 0.85}} />
+        <div style={{position: 'absolute', left: 560, top: 300, width: 520, height: 1000, background: 'linear-gradient(200deg, rgba(255,240,200,0.28), rgba(255,240,200,0) 70%)',
+          transform: `skewX(-18deg)`, opacity: 0.7 + 0.2 * Math.sin(frame / 20)}} />
+        {/* tricolore che sventola */}
+        <svg width={W} height={1920} style={{position: 'absolute', top: 0}}>
+          <line x1={980} y1={760} x2={980} y2={1240} stroke="#8A6A3A" strokeWidth={8} />
+          {[0, 1, 2].map((i) => (
+            <path key={i} d={`M${980 - 150 + i * 50} ${770 + 6 * Math.sin(frame / 8 + i)} l50 ${3 * Math.sin(frame / 8 + i + 1)} l0 110 l-50 ${-3 * Math.sin(frame / 8 + i + 1)} Z`}
+              fill={['#1E3A8A', '#F2F2F2', '#C8262C'][i]} transform="scale(1 1)" />
+          ))}
+        </svg>
+        {/* pavimento in legno */}
+        <div style={{position: 'absolute', left: 0, top: FLOOR, width: W, height: 700, background: 'repeating-linear-gradient(90deg, #6A4A2E 0 120px, #5A3E26 120px 240px)'}} />
+      </> : (
+        <AbsoluteFill style={{opacity: print, background: 'repeating-linear-gradient(45deg, rgba(90,70,40,0.10) 0 3px, transparent 3px 9px)'}} />
+      )}
+      {/* polvere nella luce */}
+      {Array.from({length: 26}).map((_, i) => {
+        const a = ((frame / 240 + rndH(i, 2.3)) % 1);
+        return <div key={i} style={{position: 'absolute', left: 560 + 420 * rndH(i, 3.1) + 40 * Math.sin(frame / 30 + i), top: 1240 - 900 * a, width: 6, height: 6, borderRadius: 3,
+          background: st === 5 ? '#8A6A3A' : '#FFF0C8', opacity: 0.5 * Math.sin(a * Math.PI)}} />;
+      })}
+      <svg width={W} height={1920} style={{position: 'absolute', top: 0}}>
+        {/* righello: piedi e pollici francesi a sinistra, centimetri a destra */}
+        <rect x={150} y={FLOOR - 190 * PX} width={36} height={190 * PX} fill={st === 5 ? '#D8C8A0' : '#E8D9B5'} opacity={0.95} />
+        {ruler(POUCE, 150, -1, (i) => (i % 12 === 0 ? `${i / 12} P` : `${Math.floor(i / 12)}'${i % 12}`), '#F5E9D2', 12)}
+        {st >= 2 ? ruler(10, 186, 1, (i) => `${i * 10}`, '#9FD3EA', 5) : null}
+        {/* (2) il "fantasma": 5 piedi 2 letti in pollici inglesi = 157 cm */}
+        {st === 2 ? <g opacity={sp(dur * 0.35)}>
+          <Bonaparte x={380} h={157} ghost frame={frame} />
+          <g transform={`translate(380 ${FLOOR - 100 * PX}) scale(${sp(dur * 0.65, {damping: 9, stiffness: 160})})`}>
+            <line x1={-120} y1={-120} x2={120} y2={120} stroke="#FF4A3A" strokeWidth={22} strokeLinecap="round" />
+            <line x1={120} y1={-120} x2={-120} y2={120} stroke="#FF4A3A" strokeWidth={22} strokeLinecap="round" />
+          </g>
+        </g> : null}
+        {/* (3) il francese medio */}
+        {st === 3 ? <g opacity={sp(6)} transform={`translate(${(1 - sp(6)) * -200} 0)`}>
+          <Bonaparte x={330} h={165} civil frame={frame + 7} />
+        </g> : null}
+        {/* (4) i granatieri della Guardia */}
+        {st === 4 ? [230, 400, 690, 860].map((x, i) => (
+          <g key={i} opacity={sp(4 + i * 5)} transform={`translate(0 ${(1 - sp(4 + i * 5)) * 120})`}><Grenadier x={x} frame={frame} i={i} /></g>
+        )) : null}
+        {/* NAPOLEONE */}
+        <g opacity={enter} transform={`translate(${(1 - enter) * 160} 0)`}>
+          <Bonaparte x={NX} h={168} s={shrink} shake={tantrum} frame={frame} />
+        </g>
+        {st === 5 ? <g opacity={print} stroke="#2A1E12" strokeWidth={6} fill="none">
+          <ellipse cx={NX} cy={FLOOR + 10} rx={240} ry={50} fill="#E8C4A0" />
+          {[0, 1, 2, 3].map((i) => <path key={i} d={`M${NX - 200 + i * 60} ${FLOOR - 10} q 20 -${60 + 20 * (i % 2)} 40 0`} fill="#E8C4A0" />)}
+          <g transform={`translate(${interpolate(frame, [0, dur * 0.4], [1200, 0], {...clamp, easing: Easing.out(Easing.cubic)})} 0)`}>
+            <path d={`M${NX + 160} ${FLOOR - 520} L1180 ${FLOOR - 700} L1180 ${FLOOR - 560} L${NX + 160} ${FLOOR - 400} Z`} fill="#B08A5A" />
+            <ellipse cx={NX + 160} cy={FLOOR - 460} rx={30} ry={64} fill="#2A1E12" />
+            <circle cx={NX + 160} cy={FLOOR - 460} r={14 + 4 * Math.sin(frame / 5)} fill="#5E8FC8" stroke="none" />
+          </g>
+          <text x={540} y={FLOOR + 160} fill="#2A1E12" stroke="none" fontFamily="Georgia, serif" fontStyle="italic" fontSize={44} textAnchor="middle">{seg.sub || 'vignetta inglese, 1803'}</text>
+        </g> : null}
+        {/* (5) i segni del capriccio */}
+        {st === 5 && tantrum ? [0, 1, 2].map((i) => (
+          <path key={i} d={`M${NX - 60 + i * 60} ${nTop - 40 - 10 * Math.sin(frame / 3 + i)} l10 -30 l10 30`} stroke="#C8262C" strokeWidth={8} fill="none" />
+        )) : null}
+        {/* linea dell'altezza dalla testa al righello */}
+        {st <= 3 ? <g opacity={sp(dur * 0.25)}>
+          <line x1={150} x2={NX + 40} y1={FLOOR - 168 * PX} y2={FLOOR - 168 * PX} stroke={theme.gold} strokeWidth={6} strokeDasharray="18 10" strokeDashoffset={-frame * 2} />
+          <circle cx={150} cy={FLOOR - 168 * PX} r={12} fill={theme.gold} />
+        </g> : null}
+        {/* (2) lente: un pollice francese contro un pollice inglese */}
+        {st === 2 ? <g transform={`translate(700 560) scale(${sp(dur * 0.1)})`}>
+          <circle r={190} fill="rgba(20,18,24,0.88)" stroke="#F5E9D2" strokeWidth={10} />
+          <text x={0} y={-110} fill="#F5E9D2" fontFamily="Anton" fontSize={40} textAnchor="middle">UN POLLICE</text>
+          <rect x={-150} y={-60} width={300 * interpolate(frame, [dur * 0.15, dur * 0.4], [0, 1], clamp)} height={44} fill="#3E6BD8" />
+          <text x={-150} y={20} fill="#9FB8F0" fontFamily="Anton" fontSize={34}>FRANCESE</text>
+          <rect x={-150} y={50} width={300 * 2.54 / 2.707 * interpolate(frame, [dur * 0.2, dur * 0.45], [0, 1], clamp)} height={44} fill="#C8262C" />
+          <text x={-150} y={130} fill="#F09A9A" fontFamily="Anton" fontSize={34}>INGLESE</text>
+        </g> : null}
+      </svg>
+      {/* cartellini che entrano sul posto */}
+      {st === 1 ? <Tag text={seg.title || '5 PIEDI E 2 POLLICI'} x={540} y={300} s={sp(dur * 0.3)} color={theme.gold} /> : null}
+      {st === 3 ? <Tag text={seg.title || '≈ 1,68 M'} x={NX + 40} y={FLOOR - 168 * PX - 90} s={sp(dur * 0.35)} color="#9FD3EA" size={84} /> : null}
+      {st === 4 ? <Tag text={seg.title || 'LA GUARDIA'} x={540} y={300} s={sp(dur * 0.4)} color="#F5E9D2" /> : null}
+      {st === 5 ? <Tag text={seg.title || 'LITTLE BONEY'} x={540} y={330} s={sp(dur * 0.5)} color="#C8262C" size={86} rot={-4} /> : null}
+      {st === 3 ? <div style={{position: 'absolute', left: 300, top: FLOOR + 30, fontFamily: 'Anton', fontSize: 34, color: '#F5E9D2', opacity: sp(12)}}>{seg.sub || 'FRANCESE MEDIO'}</div> : null}
+    </AbsoluteFill>
+  );
+};
+
+const Tag: React.FC<{text: string; x: number; y: number; s: number; color: string; size?: number; rot?: number}> = ({text, x, y, s, color, size = 60, rot = 0}) => (
+  <div style={{position: 'absolute', left: x, top: y, transform: `translate(-50%, -50%) scale(${0.4 + 0.6 * s}) rotate(${rot}deg)`, opacity: Math.min(1, s * 1.4),
+    padding: '14px 30px', borderRadius: 18, background: 'rgba(12,14,18,0.85)', border: `4px solid ${color}`, color, fontFamily: 'Anton',
+    fontSize: size, letterSpacing: 2, whiteSpace: 'nowrap', boxShadow: '0 12px 30px rgba(0,0,0,0.5)'}}>{text}</div>
+);
