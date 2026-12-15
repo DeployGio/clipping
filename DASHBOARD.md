@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 15/12/2026 04:01_
+_Aggiornata: 15/12/2026 05:06_
 
 ## Stato
 
@@ -10,7 +10,7 @@ _Aggiornata: 15/12/2026 04:01_
 | Nicchia | curiosità di storia (fatti sorprendenti, personaggi, invenzioni, civiltà antiche) |
 | Video al giorno | 3 — orari: 12:30, 18:30, 21:00 |
 | Voce | Edge, a rotazione: Diego, Elsa, Isabella |
-| Argomenti in coda | 16 |
+| Argomenti in coda | 25 |
 
 ## Connessioni
 
@@ -167,6 +167,9 @@ La Torre di Pisa doveva essere dritta. Allora, perché pende? Pisa, 1173. La cos
 - La storia deve filare: ogni scena nasce dalla precedente (quindi, così, poi) e il colpo di scena ha il suo perché detto a voce ("ricaricare è lento, così sparano a ondate"). Se serve per capire, meglio 65-70 s chiari che 50 s confusi (campo "durata_max" nel copione, massimo 75).
 - (14/12) Persone vissute prima del 1839: mai fotografie, solo dipinti, stampe o rotoli d'epoca (samurai v2 mostrava una foto ottocentesca come "Oda Nobunaga").
 - Ritratti d'epoca credibili: per persone morte prima della fotografia (prima del 1840) mai un'immagine che sembra una foto. Con "cerca" nomina l'opera o l'autore d'epoca ("Oda Nobunaga Kano Motohide", "Julius Caesar Tusculum bust"); se non sei sicuro, usa l'animazione della storia invece del ritratto. Nel samurai "Oda Nobunaga portrait" ha preso un'immagine che sembrava una foto dell'Ottocento.
+- (15/12, Ada) Le frasi su un concetto astratto ("la madre la cresce lontano dalla poesia") non hanno un'atmosfera che le mostri: la candela stock non diceva niente. In quei casi usa l'animazione principale in una tappa con un cartellino che nomina il concetto, mai una clip.
+- (15/12, Torre di Pisa) Nelle animazioni continue funziona un pannello fisso in basso (anno + misura che cambia con la voce): lo spettatore vede la storia avanzare. Ogni animazione continua nuova ne ha uno (Emù: EMÙ · data · SOLDATI).
+- (15/12, Ada) L'ultimo visual non deve essere un pop-up con didascalia in basso: la frase finale dei sottotitoli lo copre (vetrina "Science Museum" coperta da "curiosità al giorno"). Chiudi con l'animazione principale.
 
 ### Ultima analisi settimanale
 
@@ -176,14 +179,14 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 1. I dieci giorni spariti dal calendario nel 1582 _( cosa succederebbe se )_
 2. Napoleone non era basso _( mito da sfatare )_
-3. L'Università di Oxford è più antica dell'Impero azteco _( confronto di scale )_
-4. La Grande Guerra degli Emù: l'Australia del 1932 perde contro gli uccelli _( fatto singolo )_
-5. La scoperta dell'Esercito di terracotta _( storia di una scoperta )_
-6. Nel Medioevo le persone colte sapevano che la Terra è rotonda _( mito da sfatare )_
-7. Andare dal medico nell'antico Egitto _( cosa succederebbe se )_
-8. Mansa Musa, il re del Mali che fece crollare il prezzo dell'oro _( confronto di scale )_
-9. La Stele di Rosetta trovata dai soldati di Napoleone _( storia di una scoperta )_
-10. La tassa sulla barba di Pietro il Grande _( fatto singolo )_
+3. La Grande Guerra degli Emù: l'Australia del 1932 perde contro gli uccelli _( fatto singolo )_
+4. La scoperta dell'Esercito di terracotta _( storia di una scoperta )_
+5. Nel Medioevo le persone colte sapevano che la Terra è rotonda _( mito da sfatare )_
+6. Andare dal medico nell'antico Egitto _( cosa succederebbe se )_
+7. Mansa Musa, il re del Mali che fece crollare il prezzo dell'oro _( confronto di scale )_
+8. La Stele di Rosetta trovata dai soldati di Napoleone _( storia di una scoperta )_
+9. La tassa sulla barba di Pietro il Grande _( fatto singolo )_
+10. Il pollice verso dei gladiatori non significava 'uccidilo' _( mito da sfatare )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
