@@ -67,14 +67,45 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
     if not 8 <= len(sc["tag"]) <= 12:
         warn.append(f"tag: {len(sc['tag'])} (meglio 8-12)")
     lo, hi = cfg["video"]["durata_secondi"]
-    # un copione può chiedere fino a 75 s se serve per spiegare bene (claude-qui.md); Gio 14/12: chiarezza prima della brevità
-    hi = min(75, int(sc.get("durata_max") or hi))
-    wps = 2.5  # Gio 15/12: voce più veloce
+    omini = "omini" in sc
+    if not omini:  # vecchio stile: poteva chiedere fino a 75 s; gli omini MAI (Gio 15/12: 40-50 s)
+        hi = min(75, int(sc.get("durata_max") or hi))
+    elif sc.get("durata_max"):
+        warn.append("durata_max ignorato: i video omini stanno sempre in 40-50 s")
+    # misurato sui video montati: ~2,0 parole/s con voce +12% (anni e numeri letti per esteso pesano).
+    # Gio 15/12 sera: "sulle parole non per forza, mantieni la durata che ci vuole: aumenta un po' la velocità"
+    # -> omini con voce +20% (~2,3 parole/s): 90-110 parole stanno in ~50 s, errore oltre 115.
+    vel = (sc.get("voce") or {}).get("velocita", "+0%")
+    try:
+        vel_n = int(re.sub(r"[^0-9-]", "", vel) or 0)
+    except ValueError:
+        vel_n = 0
+    wps = 2.3 if omini and vel_n >= 18 else 2.0
     n = sum(len(s.get("testo", "").split()) for s in sc["scene"])
-    if n > hi * wps:
-        err.append(f"troppo lungo: {n} parole, massimo {int(hi * wps)}")
+    if omini and vel_n < 18:
+        warn.append(f'voce "{vel}": per gli omini usa "velocita": "+20%" (Gio: parlare un po\' più veloce invece di tagliare)')
+    if n > round(hi * wps):
+        err.append(f"troppo lungo: {n} parole, massimo {round(hi * wps)} (= {hi} s): taglia i passaggi secondari")
+    elif n > hi * wps - 5:
+        warn.append(f"{n} parole: al limite dei {hi} s, se puoi togli qualche anno o numero letto per esteso")
     elif n < lo * wps:
-        warn.append(f"corto: {n} parole (minimo consigliato {int(lo * wps)})")
+        warn.append(f"corto: {n} parole (minimo consigliato {int(lo * wps)} = {lo} s)")
+    # aggancio nei primi 2 secondi (Gio 15/12): la prima frase porta già la sorpresa o la domanda
+    primo = sc["scene"][0].get("testo", "").strip() if sc["scene"] else ""
+    prima_frase = re.split(r"(?<=[.!?])\s+", primo)[0]
+    np = len(prima_frase.split())
+    if np > 9:
+        err.append(f"aggancio lento: la prima frase ha {np} parole (massimo 9, meglio 4-7 = i primi 2 secondi): "
+                   f"\"{prima_frase}\"")
+    elif np > 7:
+        warn.append(f"aggancio: prima frase di {np} parole, meglio 4-7 (i primi 2 secondi)")
+    if re.match(r"(?i)\s*(oggi|ciao|benvenut|in questo video|ti sei mai chiesto|c'era una volta)", primo):
+        err.append(f"aggancio: niente introduzioni (\"{primo[:30]}...\"): parti subito dalla sorpresa o dalla domanda")
+    if omini:
+        t0 = (sc["omini"].get("tappe") or [{}])[0]
+        late = [x for k in ("omini", "fumetti", "oggetti") for x in t0.get(k, []) if (x.get("ritardo") or 0) > 0.8]
+        if late:
+            warn.append("aggancio: nella prima tappa qualcosa entra dopo 0,8 s: nei primi 2 s deve già succedere tutto")
     if cfg["canale"].get("cta_finale", "").split()[0].lower() not in sc["scene"][-1]["testo"].lower():
         warn.append("l'ultima scena non contiene la frase finale del canale")
     tipi = []

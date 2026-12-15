@@ -14,7 +14,7 @@
 - Primi 2 secondi decisivi (è lì che si decide "guardato" o "scorso via"): la prima frase e il primo visual dicono SUBITO di cosa parla il video e promettono la risposta. Niente introduzioni.
 - Il payoff non va rimandato troppo: la svolta arriva entro i due terzi del video, poi si chiude in fretta.
 - Lo schermo cambia ogni 2-3 secondi (due visual per scena) e ogni visual mostra proprio ciò che la voce dice in quel momento.
-- Durata: la più corta che racconta bene la storia. Meglio 38 secondi densi che 55 lenti.
+- Durata: 40-50 secondi (90-110 parole con voce +20%). I migliori del canale durano 50-53 s; quelli da 66-79 s non vanno meglio.
 - L'ultima frase prima della CTA riprende le parole dell'aggancio, così chi riguarda il video sente un cerchio che si chiude.
 - Pubblico sempre uguale (curiosi di storia): niente argomenti fuori nicchia, così l'algoritmo trova le persone giuste.
 
@@ -33,7 +33,7 @@
 - Loop visivo: il finale riusa il disegno dell'aggancio (falena e lampadina all'inizio e alla fine del bug). Con un'animazione a tappe, l'ultimo visual è la stessa animazione in una tappa che richiama la prima.
 - Aggancio chiaro (Gio 14/12, samurai rifatto): la prima frase dice esattamente il contrasto, in modo affermativo ("Quando pensi ai samurai, pensi alle spade. Ma a cambiare la loro storia sono stati i fucili."). Niente domande vaghe tipo "Pensi alla spada?": chi ascolta una volta sola non capisce dove vuoi arrivare.
 - Scrivere per la voce sintetica: frasi complete con il verbo, niente frasi che sono solo un numero o una data ("1543:"), niente due punti né puntini di sospensione, niente elenchi telegrafici ("Il signore dell'isola, quindici anni,"). La voce le legge con l'intonazione sbagliata.
-- La storia deve filare: ogni scena nasce dalla precedente (quindi, così, poi) e il colpo di scena ha il suo perché detto a voce ("ricaricare è lento, così sparano a ondate"). Se serve per capire, meglio 65-70 s chiari che 50 s confusi (campo "durata_max" nel copione, massimo 75).
+- La storia deve filare: ogni scena nasce dalla precedente (quindi, così, poi) e il colpo di scena ha il suo perché detto a voce ("ricaricare è lento, così sparano a ondate"). Per restare nei 50 s taglia i passaggi secondari, non i "perché".
 - (14/12) Persone vissute prima del 1839: mai fotografie, solo dipinti, stampe o rotoli d'epoca (samurai v2 mostrava una foto ottocentesca come "Oda Nobunaga").
 - Ritratti d'epoca credibili: per persone morte prima della fotografia (prima del 1840) mai un'immagine che sembra una foto. Con "cerca" nomina l'opera o l'autore d'epoca ("Oda Nobunaga Kano Motohide", "Julius Caesar Tusculum bust"); se non sei sicuro, usa l'animazione della storia invece del ritratto. Nel samurai "Oda Nobunaga portrait" ha preso un'immagine che sembrava una foto dell'Ottocento.
 - (15/12, Ada) Le frasi su un concetto astratto ("la madre la cresce lontano dalla poesia") non hanno un'atmosfera che le mostri: la candela stock non diceva niente. In quei casi usa l'animazione principale in una tappa con un cartellino che nomina il concetto, mai una clip.

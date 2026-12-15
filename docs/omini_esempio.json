@@ -8,10 +8,9 @@
   "filo_narrativo": "Nel 1867 la Russia vende l'Alaska agli USA per 7,2 milioni di dollari: era lontana e indifendibile accanto al Canada britannico, dopo la sconfitta in Crimea. Seward firma, i giornali lo deridono ('la ghiacciaia di Seward'). Poi l'oro del Klondike (1896) porta migliaia di cercatori, nel 1968 il petrolio. Tra le isole Diomede Russia e USA distano meno di 4 km.",
   "titolo": "Perché la Russia ha venduto l'Alaska?",
   "musica": "Mountain-King",
-  "durata_max": 60,
   "voce": {
    "voce": "it-IT-DiegoNeural",
-   "velocita": "+12%",
+   "velocita": "+20%",
    "tono": "+0Hz"
   },
   "copertina": [
@@ -60,7 +59,7 @@
   },
   "scene": [
    {
-    "testo": "Nel 1867 la Russia ha venduto l'Alaska agli Stati Uniti.",
+    "testo": "La Russia ha venduto l'Alaska. Perché?",
     "cosa_si_vede": "mappa animata con omini e fumetti",
     "ricerca_video": "old map",
     "ricerche_alternative": [
@@ -90,7 +89,7 @@
     ]
    },
    {
-    "testo": "Per poco più di sette milioni di dollari.",
+    "testo": "Nel 1867, per sette milioni di dollari.",
     "cosa_si_vede": "mappa animata con omini e fumetti",
     "ricerca_video": "old map",
     "ricerche_alternative": [
@@ -120,7 +119,7 @@
     ]
    },
    {
-    "testo": "Ma perché lo zar ha ceduto una terra così grande?",
+    "testo": "Lo zar aveva i suoi motivi.",
     "cosa_si_vede": "mappa animata con omini e fumetti",
     "ricerca_video": "old map",
     "ricerche_alternative": [
@@ -150,7 +149,7 @@
     ]
    },
    {
-    "testo": "Primo: l'Alaska era lontanissima dalla capitale.",
+    "testo": "Primo: l'Alaska era troppo lontana.",
     "cosa_si_vede": "mappa animata con omini e fumetti",
     "ricerca_video": "old map",
     "ricerche_alternative": [
@@ -180,7 +179,7 @@
     ]
    },
    {
-    "testo": "Secondo: accanto c'era il Canada, degli inglesi.",
+    "testo": "Secondo: il Canada accanto era inglese.",
     "cosa_si_vede": "mappa animata con omini e fumetti",
     "ricerca_video": "old map",
     "ricerche_alternative": [
@@ -210,7 +209,7 @@
     ]
    },
    {
-    "testo": "Pochi anni prima, gli inglesi avevano sconfitto la Russia in Crimea.",
+    "testo": "E gli inglesi avevano appena battuto la Russia.",
     "cosa_si_vede": "mappa animata con omini e fumetti",
     "ricerca_video": "old map",
     "ricerche_alternative": [
@@ -240,7 +239,7 @@
     ]
    },
    {
-    "testo": "Con una nuova guerra, l'Alaska poteva finire a loro gratis.",
+    "testo": "Con una guerra, l'Alaska diventava loro.",
     "cosa_si_vede": "mappa animata con omini e fumetti",
     "ricerca_video": "old map",
     "ricerche_alternative": [
@@ -270,7 +269,7 @@
     ]
    },
    {
-    "testo": "Meglio venderla agli americani.",
+    "testo": "Così lo zar la vende agli americani.",
     "cosa_si_vede": "mappa animata con omini e fumetti",
     "ricerca_video": "old map",
     "ricerche_alternative": [
@@ -300,7 +299,7 @@
     ]
    },
    {
-    "testo": "Il ministro americano Seward firma subito.",
+    "testo": "Il ministro Seward firma subito.",
     "cosa_si_vede": "mappa animata con omini e fumetti",
     "ricerca_video": "old map",
     "ricerche_alternative": [
@@ -330,7 +329,7 @@
     ]
    },
    {
-    "testo": "Ma i giornali lo prendono in giro: «La ghiacciaia di Seward!»",
+    "testo": "I giornali ridono: «La ghiacciaia di Seward!»",
     "cosa_si_vede": "mappa animata con omini e fumetti",
     "ricerca_video": "old map",
     "ricerche_alternative": [
@@ -360,7 +359,7 @@
     ]
    },
    {
-    "testo": "Poi, nel 1896, qui accanto trovano l'oro.",
+    "testo": "Poi, nel 1896, qui trovano l'oro.",
     "cosa_si_vede": "mappa animata con omini e fumetti",
     "ricerca_video": "old map",
     "ricerche_alternative": [
@@ -390,7 +389,7 @@
     ]
    },
    {
-    "testo": "E in Alaska arrivano migliaia di cercatori.",
+    "testo": "Arrivano migliaia di cercatori.",
     "cosa_si_vede": "mappa animata con omini e fumetti",
     "ricerca_video": "old map",
     "ricerche_alternative": [
@@ -420,7 +419,7 @@
     ]
    },
    {
-    "testo": "Nel 1968, il petrolio. Oggi quella ghiacciaia vale una fortuna.",
+    "testo": "Nel 1968 trovano anche il petrolio.",
     "cosa_si_vede": "mappa animata con omini e fumetti",
     "ricerca_video": "old map",
     "ricerche_alternative": [
@@ -450,7 +449,7 @@
     ]
    },
    {
-    "testo": "E la Russia? Si vede ancora dall'Alaska.",
+    "testo": "E la Russia? Si vede ancora.",
     "cosa_si_vede": "mappa animata con omini e fumetti",
     "ricerca_video": "old map",
     "ricerche_alternative": [
@@ -480,7 +479,7 @@
     ]
    },
    {
-    "testo": "Tra due isole, in mezzo al mare, ci sono meno di quattro chilometri.",
+    "testo": "Due isole distano meno di quattro chilometri.",
     "cosa_si_vede": "mappa animata con omini e fumetti",
     "ricerca_video": "old map",
     "ricerche_alternative": [
@@ -602,7 +601,7 @@
         69
        ],
        "testo": "Venduta?!",
-       "ritardo": 1.2
+       "ritardo": 0.5
       }
      ]
     },

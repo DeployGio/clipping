@@ -13,7 +13,7 @@ L'API (`ANTHROPIC_API_KEY`) resta solo come riserva automatica se qui qualcosa n
 Gio: "voglio tutte le storie così". Da oggi i 3 video al giorno sono **solo** nello stile del video
 "Perché in Brasile si parla portoghese?" (https://youtube.com/shorts/ezdZiepTDag): mappa su rilievo, paesi colorati con
 una faccia che reagisce, omini cartoon con fumetti scritti a mano, anni che scorrono in alto, frasi brevissime con
-battute dei personaggi, voce Diego +12%. Tutto il resto di questo file vale solo dove non contraddice questa sezione.
+battute dei personaggi, voce Diego +20%. Tutto il resto di questo file vale solo dove non contraddice questa sezione.
 
 1. **Scegli storie raccontabili con gli omini:** succedono su una mappa e hanno personaggi che vogliono qualcosa
    (re, papi, esploratori, soldati, zar, mercanti...). Ottime: "perché qui si parla X", confini strani, vendite e scambi
@@ -24,9 +24,21 @@ battute dei personaggi, voce Diego +12%. Tutto il resto di questo file vale solo
    `video/src/Omini.tsx` fa camera, paesi, facce, omini, fumetti, righe/rotte/frecce, anni, numeri, cartelli, oggetti.
    Se una storia ha davvero bisogno di un pezzo nuovo (un nuovo tipo di omino o oggetto), aggiungilo a `Omini.tsx`
    per tutti (repertorio), non un componente per una storia sola.
-3. **Scrittura:** 12-16 frasi corte (110-140 parole), una tappa per frase, con almeno 4 battute dei personaggi nei
-   fumetti (brevi, buffe, al massimo 2 righe). Domanda chiara all'inizio, risposta a passi, chiusura che torna
-   all'inizio (loop). Voce `{"voce": "it-IT-DiegoNeural", "velocita": "+12%", "tono": "+0Hz"}`.
+3. **Scrittura e durata (Gio 15/12 sera, vale sopra ogni altra regola di durata): 40-50 secondi, MAI di più.**
+   I nostri video migliori duravano 50-53 s; quelli da 66-79 s (Pisa, Brasile, calendario, Alaska) non sono andati
+   meglio. Su YouTube non serve arrivare a 60 s per guadagnare. Gio: "sulle parole non per forza, mantieni la durata
+   che ci vuole, aumenta un po' la velocità": quindi la voce va a **+20%** e il copione ha **90-110 parole** (~2,3
+   parole al secondo con +20%; il validatore dà errore sopra 115). Non tagliare ciò che serve a capire: togli prima
+   gli anni e i numeri letti per esteso ("milleottocentosessantasette" sono 7 sillabe), le ripetizioni e i passaggi
+   secondari. 12-16 frasi corte, una tappa per frase, almeno 3 battute dei personaggi nei fumetti (brevi, buffe, al
+   massimo 2 righe).
+   **Aggancio nei primi 2 secondi:** la PRIMA frase (4-7 parole, il validatore dà errore sopra 9) contiene già la
+   sorpresa o la domanda ("La Russia ha venduto l'Alaska. Perché?"), mai una data o un contesto prima. Niente
+   "Oggi...", "Ciao", "Ti sei mai chiesto", "C'era una volta". Anche la prima tappa mostra subito tutto (paese colorato,
+   faccia, fumetto con `ritardo` al massimo 0,5): nessuno schermo vuoto o lento all'inizio. Risposta a passi, chiusura
+   che torna all'inizio (loop). Voce `{"voce": "it-IT-DiegoNeural", "velocita": "+20%", "tono": "+0Hz"}`.
+   Il rapporto della notte riporta la durata vera dei video montati (`durata_video_s` in `data/esecuzioni.json`):
+   se un video supera 52 s, la notte dopo scrivi i copioni più corti.
 4. **Colori:** mai blu per un paese (sparisce sul mare). Ogni paese/parte ha un colore vivo diverso.
 5. **Prova sempre a fotogrammi** (comando in `docs/omini.md`) e guarda il foglio: niente fumetti tagliati in alto,
    niente omini sopra le facce, la mappa inquadra bene ciò di cui parla la voce.
@@ -86,7 +98,7 @@ forzati ("la cresce a numeri", "il porto è pioggia"), e nomi stranieri letti al
 
 ### 1. Aggiornarsi
 `git pull`, poi leggere per prima cosa `data/prossima_notte.md` (lavoro preparato dalla notte prima) e l'ultimo rapporto in `data/rapporti/`; poi: `data/regole.md`, `data/ispirazione.md`, `data/query_deboli.json`,
-le ultime 6 voci di `data/esecuzioni.json` (campo `qualita`), `data/statistiche.json` se esiste,
+le ultime 6 voci di `data/esecuzioni.json` (campo `qualita`), `data/views.json` (views vere; `data/statistiche.json` solo per la ritenzione, è in ritardo),
 e **guardare con Read le anteprime più recenti** in `data/anteprime/*.jpg` (fotogramma + frase per scena).
 
 ### 2. Imparare dalle anteprime (coerenza testo-immagine)
@@ -177,7 +189,7 @@ Cosa fa e cosa dobbiamo fare anche noi:
   Per noi: ogni copione ha una **animazione principale a tappe costruita apposta** (un componente React con un campo
   `tappa`/`valore` che avanza scena dopo scena) che occupa almeno metà del video; immagini d'epoca e mappe entrano solo
   dove servono davvero. Se costruirla bene richiede tempo, meglio 2-3 video così che 5 normali (vedi 3c).
-- Durata: se serve per spiegare bene si può arrivare a 60-75 s (config `durata_secondi` resta la norma).
+- Durata: 40-50 s per tutti i video (Gio 15/12 sera; la vecchia eccezione 60-75 s non vale più).
 
 ### 3a. Un reel simile fa meglio? (ogni copione, richiesta di Gio 13/12)
 Per ogni copione pronto, prima che venga usato, guarda un video simile che funziona:
@@ -326,13 +338,19 @@ al livello di `data/ispirazione.md`. Niente doppioni con coda e storico.
 Formato: `{"argomento": "...", "angolo": "...", "formato": "...", "aggiunto": "ISO data"}`.
 
 ### 5. Statistiche (ogni notte)
-`data/statistiche.json` ora si aggiorna a ogni partenza del workflow giornaliero (visualizzazioni, retention
-`averageViewPercentage`, like per video, ultimi 28 giorni). Leggilo ogni notte insieme a `data/storico.json`
-e ai voti `qualita` di `data/esecuzioni.json`. **Finché i video hanno pochi giorni e poche visualizzazioni
-(meno di ~200 per video) i numeri non dicono niente: annotali nel rapporto ma non cambiare le regole per loro**
-(Gio: "per il momento dobbiamo pazientare"). Quando ci sono dati veri: confronta i 3 migliori e i 3 peggiori
-(aggancio, struttura, durata, voce, musica, tipi di animazione, orario), aggiorna `data/regole.md` (max 3 regole
-nuove, togli quelle smentite) e scegli le prossime idee in base a ciò che funziona.
+**Le views vere sono in `data/views.json`** (Gio 15/12: usare sempre queste). Si aggiorna a ogni pubblicazione e a
+ogni giornaliero con le visualizzazioni pubbliche di YouTube (le stesse che vede chiunque sotto il video): per ogni
+video `views`, `like`, `commenti`, `durata_s`, `ore_online` e `views_ora`; `letto_il` dice quando sono state lette.
+`storico` tiene le letture passate (per vedere quanto cresce un video in un giorno). Se `letto_il` ha più di 12 ore,
+leggile tu: `python -m clipping.views` non funziona qui (serve il token YouTube), quindi apri
+`https://www.youtube.com/shorts/ID` nel browser o lancia il workflow giornaliero.
+`data/statistiche.json` (YouTube Analytics) arriva con **2-3 giorni di ritardo e sottostima molto**: il 15/12 diceva
+Oxford 225 e gli altri sotto 15, mentre le views vere erano 483 e 200-1250. Usalo SOLO per la ritenzione
+(`averageViewPercentage`) dei video vecchi di almeno 3 giorni, mai per i numeri di views né per dire che un video va male.
+Leggi insieme a `data/storico.json` e ai voti `qualita` di `data/esecuzioni.json`. Confronta views per ora a pari età
+(un video di 3 ore non si confronta con uno di 3 giorni). Con dati veri: confronta i 3 migliori e i 3 peggiori
+(aggancio, durata, storia, orario), aggiorna `data/regole.md` (max 3 regole nuove, togli quelle smentite) e scegli
+le prossime idee in base a ciò che funziona. Nel rapporto metti la tabella delle views vere, non quelle di Analytics.
 
 ### 5b. Ricerca per migliorarsi (ogni notte, 10 minuti)
 Una ricerca web mirata su UN tema alla volta, a rotazione (aggancio nei primi 2 secondi, retention degli Shorts,
@@ -345,7 +363,7 @@ Alla fine scrivi `data/rapporti/AAAA-MM-GG.md` (breve, in italiano semplice: lo 
 - **Aggiunto di mia iniziativa:** il miglioramento non richiesto e perché.
 - **Punti deboli che vedo:** 3-5 cose ancora da migliorare secondo te, in ordine di importanza, con l'anteprima
   o il dato che lo mostra.
-- **Statistiche:** i numeri del giorno e cosa (non) si può ancora concludere.
+- **Statistiche:** tabella delle views vere da `data/views.json` (views, views/ora, durata) e cosa (non) si può ancora concludere.
 - **Dalla ricerca:** il consiglio trovato e la fonte.
 Poi aggiorna `data/prossima_notte.md`: la lista di lavoro per la sessione successiva (punti deboli da attaccare per
 primi, animazioni da costruire, idee da sviluppare, prove lasciate a metà). La sessione successiva la legge al passo 1
