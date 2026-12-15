@@ -7,6 +7,7 @@ import React from 'react';
 import {AbsoluteFill, Easing, interpolate, spring, useCurrentFrame, useVideoConfig} from 'remotion';
 import type {Segment, Theme} from './Short';
 import {TordesillasStory} from './Geo';
+import {OminiStory} from './Omini';
 
 const W = 1080;
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
@@ -936,4 +937,4 @@ export const EmuStory: React.FC<ContinuousProps> = ({keys, theme, t0}) => {
   );
 };
 
-export const CONTINUOUS: Record<string, React.FC<ContinuousProps>> = {liberty: LibertyStory, pisa: PisaStory, emu: EmuStory, tordesillas: TordesillasStory};
+export const CONTINUOUS: Record<string, React.FC<ContinuousProps>> = {liberty: LibertyStory, pisa: PisaStory, emu: EmuStory, tordesillas: TordesillasStory, omini: OminiStory};

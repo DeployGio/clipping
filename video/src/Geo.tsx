@@ -38,12 +38,12 @@ const useFeatures = () => {
 };
 
 // ------------------------------------------------------------------ pezzi riutilizzabili (repertorio)
-const INK = '#24160E';
-const SKIN = '#F7D3B0';
+export const INK = '#24160E';
+export const SKIN = '#F7D3B0';
 
-type Mood = 'happy' | 'angry' | 'shock' | 'sly' | 'sad' | 'calm';
+export type Mood = 'happy' | 'angry' | 'shock' | 'sly' | 'sad' | 'calm';
 
-const Face: React.FC<{mood: Mood; s?: number; look?: number; blink?: boolean}> = ({mood, s = 1, look = 0, blink}) => {
+export const Face: React.FC<{mood: Mood; s?: number; look?: number; blink?: boolean}> = ({mood, s = 1, look = 0, blink}) => {
   // occhi grandi bianchi + pupille, sopracciglia e bocca secondo l'umore (come i paesi "vivi" del modello)
   const ey = mood === 'happy' || mood === 'sly' ? 0 : 1;
   return (
@@ -166,7 +166,7 @@ const Chibi: React.FC<{kind: Kind; mood?: Mood; s?: number; bob?: number; flip?:
 };
 
 // Fumetto bianco scritto a mano (Caveat) con la codina verso chi parla.
-const Bubble: React.FC<{x: number; y: number; text: string; p: number; tail?: 'down' | 'up' | 'left' | 'right'; size?: number}> = ({x, y, text, p, tail = 'down', size = 66}) => {
+export const Bubble: React.FC<{x: number; y: number; text: string; p: number; tail?: 'down' | 'up' | 'left' | 'right'; size?: number}> = ({x, y, text, p, tail = 'down', size = 66}) => {
   if (p <= 0.01) return null;
   const lines = text.split('\n');
   const w = Math.max(...lines.map((l) => l.length)) * size * 0.46 + 70;
@@ -261,7 +261,7 @@ const routePts = (stops: number[][], n = 60) => {
 const COLUMBUS = routePts([P.palos, P.canarie, [-45, 26], P.sanSalvador]);
 const CABRAL = routePts([P.lisbona, P.canarie, P.capoVerde, [-30, 4], P.arco, [-36, -12], P.portoSeguro]);
 
-const Hatch: React.FC<{id: string; color: string}> = ({id, color}) => (
+export const Hatch: React.FC<{id: string; color: string}> = ({id, color}) => (
   <pattern id={id} width={34} height={34} patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <rect width={34} height={34} fill={color} fillOpacity={0.18} />
     <rect width={14} height={34} fill={color} fillOpacity={0.55} />

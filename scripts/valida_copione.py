@@ -14,21 +14,21 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 TYPES = {"video", "titolo", "mappa", "mappa_immagine", "rotta", "orologio", "contatore", "telegramma", "corona",
-         "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro", "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio", "liberta", "torre_pisa", "guerra_emu", "tordesillas", "statura", "terracotta", "sfera", "medico_egizio"}
+         "dipinto", "navi", "fuoco", "bandiera", "linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro", "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio", "liberta", "torre_pisa", "guerra_emu", "tordesillas", "omini", "statura", "terracotta", "sfera", "medico_egizio"}
 VISUAL_KEYS = ["tipo", "righe", "sotto", "cerca", "didascalia", "valore", "luogo1", "luogo2", "ora_da", "ora_a"]
 ATMOSFERE = {"rain", "fire", "flames", "candle", "candles", "sea", "ocean", "waves", "sky", "clouds", "storm", "fog", "mist",
              "smoke", "ruins", "snow", "night", "stars", "sunset", "sunrise", "forest", "desert", "river", "lightning",
              "dust", "embers", "torch", "water", "wind", "moon", "grass", "field", "mountains", "rabbit", "rabbits",
              "birds", "insect", "moth", "butterfly", "flower", "flowers"}
 # animazioni nate per storie specifiche (passo 3b): aggiornare quando se ne aggiunge una
-NUOVE = {"linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro", "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio", "liberta", "torre_pisa", "guerra_emu", "tordesillas", "statura", "terracotta", "sfera", "medico_egizio"}
+NUOVE = {"linea_tempo", "confronto", "pergamena", "pannello", "dettaglio", "vetrina", "falena", "giro", "statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio", "liberta", "torre_pisa", "guerra_emu", "tordesillas", "omini", "statura", "terracotta", "sfera", "medico_egizio"}
 # animazioni a tappe: due di fila sono la stessa scena che si trasforma, non una ripetizione
 # desinenze e forme verbali comuni (euristica: serve solo a segnalare le frasi "telegramma")
 VERBO = (r"^(è|ha|hanno|ho|sono|era|erano|fu|sta|stanno|va|vanno|fa|fanno|c'è|può|deve|vuole|sa|dà|dice)$|"
          r"(ina|iste|ensi|nge|uore|uole|iene|ene|ive|ede|ende|ince|onde|ume|ette|ise|ase|ose|are|ere|ire|ato|ata|ati|ate|uto|uta|ito|ita|ava|avano|eva|evano|iva|ivano|ano|ono|isce|iscono|ò|ì|à)$|"
          r"^(si|ci|lo|la|li|le|gli|ne)$")
-CONTINUI = {"liberta", "torre_pisa", "guerra_emu", "tordesillas"}  # animazioni continue per tutto il video (video/src/Continuo.tsx): 1 visual per scena
-TAPPE = {"statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio", "liberta", "torre_pisa", "guerra_emu", "tordesillas", "statura", "terracotta", "sfera", "medico_egizio"}
+CONTINUI = {"liberta", "torre_pisa", "guerra_emu", "tordesillas", "omini"}  # animazioni continue per tutto il video (video/src/Continuo.tsx): 1 visual per scena
+TAPPE = {"statua", "elmo", "schieramento", "ingranaggi", "macchina_analitica", "calendario", "archibugio", "liberta", "torre_pisa", "guerra_emu", "tordesillas", "omini", "statura", "terracotta", "sfera", "medico_egizio"}
 SCENE_KEYS = ["testo", "cosa_si_vede", "ricerca_video", "ricerche_alternative", "visuals"]
 TOP_KEYS = ["filo_narrativo", "titolo", "descrizione", "tag", "scene"]
 

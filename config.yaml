@@ -39,7 +39,8 @@ budget:
 # Claude "qui" = le sessioni Claude dell'abbonamento (nessun credito API). L'API resta solo come riserva.
 claude_qui:
   copioni: true          # usa i copioni già scritti da Claude qui (data/copioni_pronti/)
-  api_se_mancano: true   # se non c'è un copione pronto, lo scrive l'API (~1 $) per non saltare il video
+  api_se_mancano: false  # Gio 15/12: solo storie con gli omini scritte da Claude qui; niente copioni API nel vecchio stile
+  solo_omini: true       # Gio 15/12: si montano SOLO copioni con il blocco "omini" (docs/omini.md); gli altri restano da parte
   argomenti: true        # nuove idee le aggiunge Claude qui; l'API solo se in coda ne restano meno di 3
   statistiche: true      # l'analisi delle statistiche la fa Claude qui; il workflow salva solo i numeri
 
