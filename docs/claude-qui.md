@@ -13,7 +13,7 @@ L'API (`ANTHROPIC_API_KEY`) resta solo come riserva automatica se qui qualcosa n
 Gio: "voglio tutte le storie così". Da oggi i 3 video al giorno sono **solo** nello stile del video
 "Perché in Brasile si parla portoghese?" (https://youtube.com/shorts/ezdZiepTDag): mappa su rilievo, paesi colorati con
 una faccia che reagisce, omini cartoon con fumetti scritti a mano, anni che scorrono in alto, frasi brevissime con
-battute dei personaggi, voce Diego +12%. Tutto il resto di questo file vale solo dove non contraddice questa sezione.
+battute dei personaggi, voce Diego +20%. Tutto il resto di questo file vale solo dove non contraddice questa sezione.
 
 1. **Scegli storie raccontabili con gli omini:** succedono su una mappa e hanno personaggi che vogliono qualcosa
    (re, papi, esploratori, soldati, zar, mercanti...). Ottime: "perché qui si parla X", confini strani, vendite e scambi
@@ -26,15 +26,17 @@ battute dei personaggi, voce Diego +12%. Tutto il resto di questo file vale solo
    per tutti (repertorio), non un componente per una storia sola.
 3. **Scrittura e durata (Gio 15/12 sera, vale sopra ogni altra regola di durata): 40-50 secondi, MAI di più.**
    I nostri video migliori duravano 50-53 s; quelli da 66-79 s (Pisa, Brasile, calendario, Alaska) non sono andati
-   meglio. Su YouTube non serve arrivare a 60 s per guadagnare. Quindi **80-100 parole in tutto** (misurato sui video
-   montati: ~2 parole al secondo, pause e tappe comprese; il validatore dà errore sopra 100). 12-16 frasi corte, una
-   tappa per frase, almeno 3 battute dei personaggi nei fumetti (brevi, buffe, al massimo 2 righe). Per stare nei 50 s
-   taglia i passaggi secondari, non la chiarezza: meglio una storia con 3 passi chiari che 5 passi di corsa.
+   meglio. Su YouTube non serve arrivare a 60 s per guadagnare. Gio: "sulle parole non per forza, mantieni la durata
+   che ci vuole, aumenta un po' la velocità": quindi la voce va a **+20%** e il copione ha **90-110 parole** (~2,3
+   parole al secondo con +20%; il validatore dà errore sopra 115). Non tagliare ciò che serve a capire: togli prima
+   gli anni e i numeri letti per esteso ("milleottocentosessantasette" sono 7 sillabe), le ripetizioni e i passaggi
+   secondari. 12-16 frasi corte, una tappa per frase, almeno 3 battute dei personaggi nei fumetti (brevi, buffe, al
+   massimo 2 righe).
    **Aggancio nei primi 2 secondi:** la PRIMA frase (4-7 parole, il validatore dà errore sopra 9) contiene già la
    sorpresa o la domanda ("La Russia ha venduto l'Alaska. Perché?"), mai una data o un contesto prima. Niente
    "Oggi...", "Ciao", "Ti sei mai chiesto", "C'era una volta". Anche la prima tappa mostra subito tutto (paese colorato,
    faccia, fumetto con `ritardo` al massimo 0,5): nessuno schermo vuoto o lento all'inizio. Risposta a passi, chiusura
-   che torna all'inizio (loop). Voce `{"voce": "it-IT-DiegoNeural", "velocita": "+12%", "tono": "+0Hz"}`.
+   che torna all'inizio (loop). Voce `{"voce": "it-IT-DiegoNeural", "velocita": "+20%", "tono": "+0Hz"}`.
    Il rapporto della notte riporta la durata vera dei video montati (`durata_video_s` in `data/esecuzioni.json`):
    se un video supera 52 s, la notte dopo scrivi i copioni più corti.
 4. **Colori:** mai blu per un paese (sparisce sul mare). Ogni paese/parte ha un colore vivo diverso.

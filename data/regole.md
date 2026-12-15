@@ -14,7 +14,7 @@
 - Primi 2 secondi decisivi (è lì che si decide "guardato" o "scorso via"): la prima frase e il primo visual dicono SUBITO di cosa parla il video e promettono la risposta. Niente introduzioni.
 - Il payoff non va rimandato troppo: la svolta arriva entro i due terzi del video, poi si chiude in fretta.
 - Lo schermo cambia ogni 2-3 secondi (due visual per scena) e ogni visual mostra proprio ciò che la voce dice in quel momento.
-- Durata: 40-50 secondi (80-100 parole). I migliori del canale durano 50-53 s; quelli da 66-79 s non vanno meglio.
+- Durata: 40-50 secondi (90-110 parole con voce +20%). I migliori del canale durano 50-53 s; quelli da 66-79 s non vanno meglio.
 - L'ultima frase prima della CTA riprende le parole dell'aggancio, così chi riguarda il video sente un cerchio che si chiude.
 - Pubblico sempre uguale (curiosi di storia): niente argomenti fuori nicchia, così l'algoritmo trova le persone giuste.
 

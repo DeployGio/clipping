@@ -72,11 +72,22 @@ def check(path: Path, cfg: dict) -> tuple[list[str], list[str]]:
         hi = min(75, int(sc.get("durata_max") or hi))
     elif sc.get("durata_max"):
         warn.append("durata_max ignorato: i video omini stanno sempre in 40-50 s")
-    # misurato sui video montati (pause tra frasi e tappe comprese): 1,7-2,2 parole/s, media ~2,0
-    wps = 2.0
+    # misurato sui video montati: ~2,0 parole/s con voce +12% (anni e numeri letti per esteso pesano).
+    # Gio 15/12 sera: "sulle parole non per forza, mantieni la durata che ci vuole: aumenta un po' la velocità"
+    # -> omini con voce +20% (~2,3 parole/s): 90-110 parole stanno in ~50 s, errore oltre 115.
+    vel = (sc.get("voce") or {}).get("velocita", "+0%")
+    try:
+        vel_n = int(re.sub(r"[^0-9-]", "", vel) or 0)
+    except ValueError:
+        vel_n = 0
+    wps = 2.3 if omini and vel_n >= 18 else 2.0
     n = sum(len(s.get("testo", "").split()) for s in sc["scene"])
+    if omini and vel_n < 18:
+        warn.append(f'voce "{vel}": per gli omini usa "velocita": "+20%" (Gio: parlare un po\' più veloce invece di tagliare)')
     if n > hi * wps:
-        err.append(f"troppo lungo: {n} parole, massimo {int(hi * wps)} (= {hi} s): taglia frasi, non la storia")
+        err.append(f"troppo lungo: {n} parole, massimo {int(hi * wps)} (= {hi} s): taglia i passaggi secondari")
+    elif n > hi * wps - 5:
+        warn.append(f"{n} parole: al limite dei {hi} s, se puoi togli qualche anno o numero letto per esteso")
     elif n < lo * wps:
         warn.append(f"corto: {n} parole (minimo consigliato {int(lo * wps)} = {lo} s)")
     # aggancio nei primi 2 secondi (Gio 15/12): la prima frase porta già la sorpresa o la domanda
