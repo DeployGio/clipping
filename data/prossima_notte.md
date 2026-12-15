@@ -1,4 +1,5 @@
 # Lavoro per la prossima notte
+- **Gio 15/12 notte: TRE FASCE (vedi docs/claude-qui.md, sezione in cima). Stanotte la scorta va rifatta così: 2 copioni `storia` (12:30), 2 `crimine` (18:30), 2 `relax` (21:00), ognuno con `"fascia"` al primo livello. Per il crimine: 3+ fonti, niente violenza esplicita, niente nomi di vivi non condannati. Usa i nuovi omini/oggetti (mafioso, poliziotto, giudice, sirena, giornale, tribunale, animali) e prova a fotogrammi ogni copione.**
 - **Gio 15/12 sera: da stanotte copioni omini da 90-110 parole con voce Diego +20% (40-50 s), prima frase di 4-7 parole con la sorpresa o la domanda. Statistiche: usare data/views.json (views vere), non statistiche.json.**
 
 (La sessione notturna aggiorna questo file alla fine; quella dopo parte da qui.)

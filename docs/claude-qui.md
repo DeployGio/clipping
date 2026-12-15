@@ -7,7 +7,74 @@ L'API (`ANTHROPIC_API_KEY`) resta solo come riserva automatica se qui qualcosa n
 ## Regole fisse
 - Mai usare chiavi API, mai lanciare `python -m clipping.main` (spende crediti), mai spendere soldi.
 - Toccare solo il repo DeployGio/clipping. Lavorare su `main`, commit piccoli e chiari.
-- Lingua dei video: italiano. Stile "story time", nicchia curiosità di storia.
+- Lingua dei video: italiano. Stile "story time" con gli omini, tre fasce al giorno (vedi sotto).
+
+## TRE FASCE AL GIORNO (Gio 15/12 notte, vale sopra TUTTO il resto del file)
+Gio: "fai uno la mattina una storia come fai mo, il pomeriggio roba illegale tipo mafia, scontri ecc, senza mostrare
+scene eccessive, e uno la sera relax divertente". Tutti restano in stile omini (sezione sotto), con omini più curati e
+animazioni più dettagliate che seguono il copione. Ogni orario usa SOLO copioni della sua fascia (`config video.fasce`):
+
+| orario | `"fascia"` | cosa racconta |
+|---|---|---|
+| 12:30 | `storia` | una curiosità di storia come finora ("assurda ma vera", mappa + personaggi) |
+| 18:30 | `crimine` | crimine e scontri veri: mafia, clan, gang, colpi famosi, mafia e politica, latitanti. Anche fatti recenti (2000-2025), non solo storia antica |
+| 21:00 | `relax` | storia leggera e divertente che fa sorridere: guerre buffe, confini strani, animali con un grado, errori innocui |
+
+- **Il campo `"fascia"` va al primo livello del copione** (accanto ad `"argomento"`); il validatore dà errore se manca.
+  Nel nome del file metti la fascia: `AAAAMMGG-HHMM-crimine-slug.json`. Gli argomenti in `data/argomenti.json` hanno
+  già la loro `"fascia"`: prendi in ordine quelli della fascia che ti serve.
+- **Scorta: 2 copioni per fascia** (6 in tutto: uno per domani e uno di riserva per ogni orario). Se una fascia è a 0,
+  il montaggio usa il primo copione pronto di un'altra fascia: il video esce lo stesso ma nel tipo sbagliato, quindi
+  non lasciare mai una fascia vuota.
+- **Idee nuove (passo 4):** almeno 5 per fascia in coda. Per `crimine` cerca le storie che su YouTube hanno migliaia
+  di video (es. guerre tra clan a Marsiglia, French Connection, Cosa Nostra e il Maxiprocesso, Crips e Bloods, colpi
+  famosi, evasioni, truffatori come chi vendette la Torre Eiffel); per `relax` storie tenere o assurde senza morti.
+
+- **Mai lo stesso video due volte (Gio 15/12 notte).** Prima di scegliere un argomento controlla `data/storico.json`,
+  `data/copioni_pronti/` e `data/copioni_vecchio_stile/`. Si può tornare sulla stessa persona o entità (Napoleone,
+  Cosa Nostra, Marsiglia...) solo con una storia diversa e interessante: un altro episodio, un altro colpo di scena,
+  non lo stesso fatto detto con altre parole. Il validatore dà errore se argomento o titolo somigliano a un video già
+  fatto e avvisa se ritornano gli stessi nomi: in quel caso scrivi in `problemi_corretti` perché la storia è nuova.
+
+### Regole per la fascia `crimine` (18:30): YouTube deve restare monetizzabile
+1. **Fatti veri e controllati:** almeno 3 fonti affidabili in `ricerca.fonti` (giornali seri, sentenze, libri,
+   Wikipedia solo come punto di partenza). Numeri, date e condanne esattamente come nelle fonti. Se le fonti non
+   sono d'accordo dillo ("secondo la polizia", "almeno").
+2. **Persone vive:** nominale solo se sono personaggi pubblici e solo per fatti accertati (condanne definitive,
+   fatti riportati da più giornali). Un indagato o imputato non è un colpevole: "accusato di", "secondo l'accusa".
+   Membri di clan/gang non condannati: niente nomi, solo "un clan", "un boss", "un ragazzo del quartiere". Metti in
+   `ricerca.persone_vive` la lista (nome + "condannato in via definitiva" / "solo fatti pubblici"), oppure `["nessuna"]`.
+   Mai vittime private per nome, mai minorenni.
+3. **Niente violenza esplicita:** si racconta CHE cosa è successo, non COME nel dettaglio. Niente sangue, cadaveri,
+   torture, armi puntate contro qualcuno, parolacce (il validatore blocca le parole crude). Gli scontri si mostrano con
+   simboli: `x` su un paese o un quartiere, `esplosione` piccola su una mappa lontana, `sirena`, `giornale` col titolo,
+   `numeri` che contano, `sbarre`, `manette`, `tribunale`. Al massimo 2 omini con un'arma in mano in tutto il video.
+4. **Mai glorificare:** il crimine non è figo. Il racconto segue la caccia, l'errore che li tradisce, il prezzo pagato,
+   chi li ha fermati (poliziotti, giudici, giornalisti), le conseguenze su una città. Niente simboli o colori di gang
+   mostrati come trofei, niente "come si fa" (droga, armi, truffe passo per passo).
+5. **Titolo e copertina** curiosi ma puliti: "Al Capone tradito dalle tasse", non "Il massacro di...". Niente
+   "uccide", "sparatoria", "omicidio" in copertina; nel testo si possono dire una volta, senza dettagli.
+6. **Aggancio:** il paradosso o la svolta ("Il boss più temuto d'America cade per le tasse."), poi la caccia in 3-4
+   tappe e la chiusura che torna all'inizio. Tono da racconto serio con un pizzico di ironia, mai sulle vittime.
+7. Musica tesa ma non horror; colori più scuri (notte, città, grigio) sono ok, ma i paesi restano colori vivi.
+
+### Regole per la fascia `relax` (21:00)
+- Storie leggere: niente morti, niente guerre vere sanguinose (le guerre "buffe" senza vittime vanno bene).
+- Più battute e reazioni degli omini (almeno 4 fumetti buffi), animali e oggetti simpatici (`maiale`, `cane`,
+  `gatto`), finale con un sorriso. Ritmo un filo più morbido ma sempre 40-50 s e un evento ogni 2 secondi.
+- Voce Diego come gli altri; musica leggera.
+
+### Omini più curati e animazioni più ricche (tutte le fasce)
+- Ogni personaggio ha il **tipo giusto** (lista in `docs/omini.md`: ora anche mafioso, poliziotto, giudice, politico,
+  detective, carcerato, ragazzo, giornalista) e un **oggetto in mano** che racconta chi è (valigetta, manette,
+  giornale, microfono, telefono, lente, martelletto, pizza...). Gli omini ora hanno scarpe che camminano: falli muovere
+  con `verso` in almeno 1 tappa su 3.
+- **Ogni tappa illustra la frase**: se la voce dice "la polizia arriva", entra un omino `poliziotto` con la `sirena`;
+  se dice "i giornali ne parlano", c'è un `giornale` con il titolo; se dice "condannato", `tribunale` + `martelletto`.
+  Almeno 2 elementi in movimento per tappa (omino che cammina, numero che conta, rotta, oggetto che entra).
+- Oggetti nuovi: `auto` (colori = carrozzeria, le ruote girano), `sirena` (lampeggia), `sbarre`, `tribunale`,
+  `palazzo` (testo = nome), `giornale` (sopra = testata, testo = titolo), `valigetta`, `diamante`, `manette`, `pizza`,
+  `maiale`, `cane`, `gatto` (colori = pelo). Se serve altro, aggiungilo a `video/src/Omini.tsx` per tutti.
 
 ## SOLO STORIE CON GLI OMINI (Gio 15/12, vale sopra TUTTE le regole qui sotto)
 Gio: "voglio tutte le storie così". Da oggi i 3 video al giorno sono **solo** nello stile del video
@@ -42,7 +109,7 @@ battute dei personaggi, voce Diego +20%. Tutto il resto di questo file vale solo
 4. **Colori:** mai blu per un paese (sparisce sul mare). Ogni paese/parte ha un colore vivo diverso.
 5. **Prova sempre a fotogrammi** (comando in `docs/omini.md`) e guarda il foglio: niente fumetti tagliati in alto,
    niente omini sopra le facce, la mappa inquadra bene ciò di cui parla la voce.
-6. **Scorta:** 6 copioni omini in `data/copioni_pronti/` (3 per domani + 3 di riserva). Il montaggio usa SOLO copioni
+6. **Scorta:** 6 copioni omini in `data/copioni_pronti/` (2 per fascia: storia, crimine, relax; vedi la sezione in cima). Il montaggio usa SOLO copioni
    con il blocco `"omini"` (`config claude_qui.solo_omini`); quelli vecchio stile finiscono in
    `data/copioni_vecchio_stile/` (non cancellarli). L'API non scrive più copioni (`api_se_mancano: false`).
 7. **Copione di esempio completo:** `docs/omini_esempio.json` (Alaska, 15/12).
