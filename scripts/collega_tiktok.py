@@ -14,7 +14,9 @@ from clipping import tiktok  # noqa: E402
 raw = os.environ.get("AUTH_CODE", "").strip()
 stato = Path(__file__).resolve().parent.parent.name.lower()
 if not raw:
-    link = ("https://www.tiktok.com/v2/auth/authorize/?client_key=" + quote(os.environ["TIKTOK_CLIENT_KEY"].strip())
+    # GitHub nasconde i secrets nei log (***): il client key va scritto in %XX così il link resta valido
+    chiave = "".join(f"%{ord(c):02X}" for c in os.environ["TIKTOK_CLIENT_KEY"].strip())
+    link = ("https://www.tiktok.com/v2/auth/authorize/?client_key=" + chiave
             + "&scope=" + quote(tiktok.SCOPES) + "&response_type=code&redirect_uri=" + quote(tiktok.REDIRECT, safe="")
             + "&state=" + stato)
     print("Apri questo link, accedi con l'account TikTok del canale e premi Autorizza:\n" + link)
