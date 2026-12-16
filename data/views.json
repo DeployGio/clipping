@@ -29,7 +29,7 @@
   },
   {
    "id": "JBIU2mRuScw",
-   "views": 344,
+   "views": 345,
    "like": 9,
    "commenti": 0,
    "durata_s": 44,
@@ -37,7 +37,7 @@
    "uscito": "2026-12-16T06:58:04Z",
    "privacy": "public",
    "ore_online": 9.0,
-   "views_ora": 38.1
+   "views_ora": 38.2
   },
   {
    "id": "VqvbnF5hc1Y",
@@ -53,7 +53,7 @@
   },
   {
    "id": "ayt_Ni1gkQQ",
-   "views": 1091,
+   "views": 1104,
    "like": 14,
    "commenti": 1,
    "durata_s": 67,
@@ -61,11 +61,11 @@
    "uscito": "2026-12-15T17:27:47Z",
    "privacy": "public",
    "ore_online": 22.5,
-   "views_ora": 48.4
+   "views_ora": 49.0
   },
   {
    "id": "0ajUp6TMCpg",
-   "views": 1551,
+   "views": 1510,
    "like": 38,
    "commenti": 0,
    "durata_s": 70,
@@ -73,11 +73,11 @@
    "uscito": "2026-12-15T11:39:24Z",
    "privacy": "public",
    "ore_online": 28.3,
-   "views_ora": 54.7
+   "views_ora": 53.3
   },
   {
    "id": "ezdZiepTDag",
-   "views": 1010,
+   "views": 1011,
    "like": 16,
    "commenti": 0,
    "durata_s": 69,
@@ -85,11 +85,11 @@
    "uscito": "2026-12-15T07:27:29Z",
    "privacy": "public",
    "ore_online": 32.5,
-   "views_ora": 31.0
+   "views_ora": 31.1
   },
   {
    "id": "feEXeNr02bU",
-   "views": 1221,
+   "views": 1197,
    "like": 16,
    "commenti": 0,
    "durata_s": 79,
@@ -97,7 +97,7 @@
    "uscito": "2026-12-14T23:25:29Z",
    "privacy": "public",
    "ore_online": 40.6,
-   "views_ora": 30.1
+   "views_ora": 29.5
   },
   {
    "id": "33b_EAGtzF0",
@@ -113,7 +113,7 @@
   },
   {
    "id": "a8_btGuKmQc",
-   "views": 934,
+   "views": 932,
    "like": 18,
    "commenti": 0,
    "durata_s": 46,
@@ -121,7 +121,7 @@
    "uscito": "2026-12-14T22:25:53Z",
    "privacy": "public",
    "ore_online": 41.6,
-   "views_ora": 22.5
+   "views_ora": 22.4
   },
   {
    "id": "aH4WYyYJhaI",
@@ -470,16 +470,15 @@
   {
    "il": "2026-12-16T15:59+00:00",
    "views": {
-    "4YiS0JMm-bU": 0,
     "U4hNn0EnaZ8": 224,
-    "JBIU2mRuScw": 344,
+    "JBIU2mRuScw": 345,
     "VqvbnF5hc1Y": 1037,
-    "ayt_Ni1gkQQ": 1091,
-    "0ajUp6TMCpg": 1551,
-    "ezdZiepTDag": 1010,
-    "feEXeNr02bU": 1221,
+    "ayt_Ni1gkQQ": 1104,
+    "0ajUp6TMCpg": 1510,
+    "ezdZiepTDag": 1011,
+    "feEXeNr02bU": 1197,
     "33b_EAGtzF0": 998,
-    "a8_btGuKmQc": 934,
+    "a8_btGuKmQc": 932,
     "aH4WYyYJhaI": 282,
     "PKrom0iuLeQ": 981,
     "jrOA_J9PxSs": 482,
