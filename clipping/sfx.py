@@ -404,9 +404,10 @@ def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
         if 0 <= i < len(track):
             track[i:j] += vol * sound[: j - i]
 
-    # entrata comune (video/src/Entrata.tsx): oblò che si apre in 0,8 s -> risucchio + colpo
-    add(_riser(rng, 0.5)[::-1], 0.0, 0.22)
-    add(pop, 0.62, 0.35)
+    # entrata comune (video/src/Entrata.tsx): volo dal globo in 1 s -> aria che sale nella picchiata + atterraggio
+    add(_riser(rng, 0.75), 0.1, 0.22)
+    add(whoosh[0], 0.45, 0.3)
+    add(_boom(0.45), 0.86, 0.22)
     prev = ""
     for k, s in enumerate(segs):
         tipo = s.get("testo", "").split("]")[0].lstrip("[")

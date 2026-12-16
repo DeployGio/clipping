@@ -551,7 +551,11 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
   const ry = CY + kk * merc(lat) - K0 * merc(RTOP) * s;
   const bob = frame / 6;
   const blink = frame % 90 < 4;
-  const where = (w: Where | undefined): [number, number] => (w?.schermo ? w.schermo : w?.dove ? (pt(w.dove) as [number, number]) : [W / 2, CY]);
+  // Gio 16/12 (video di riferimento): centrare bene le cose. Niente attaccato o tagliato ai bordi: stesso margine a
+  // sinistra e a destra, così la scena resta centrata.
+  const MX = 90;
+  const centra = ([x, y]: [number, number]): [number, number] => [Math.max(MX, Math.min(W - MX, x)), y];
+  const where = (w: Where | undefined): [number, number] => centra(w?.schermo ? w.schermo : w?.dove ? (pt(w.dove) as [number, number]) : [W / 2, CY]);
   // compare con una molla quando la tappa inizia; svanisce nei primi 0,3 s della tappa dopo
   const pop = (here: boolean, before: boolean, delay = 0.15, cfg: any = {damping: 10, stiffness: 150}) =>
     here ? (before ? 1 : sp(delay, cfg)) : before ? interpolate(local, [0, 0.3], [1, 0], clamp) : 0;
@@ -724,8 +728,8 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
           const f = byName(n);
           const at = src.dove || (f ? [f.properties.lx, f.properties.ly] : null);
           if (!at) return null;
-          let [x, y] = pt(at);
-          if (here && before && Q?.dove && P?.dove) { const [qx, qy] = pt(Q.dove); const q = interpolate(local, [0, 1], [0, 1], clamp); x = qx + (x - qx) * q; y = qy + (y - qy) * q; }
+          let [x, y] = centra(pt(at) as [number, number]);
+          if (here && before && Q?.dove && P?.dove) { const [qx, qy] = centra(pt(Q.dove) as [number, number]); const q = interpolate(local, [0, 1], [0, 1], clamp); x = qx + (x - qx) * q; y = qy + (y - qy) * q; }
           const moodChange = here && before && Q?.faccia !== P?.faccia ? 1 + 0.18 * Math.sin(Math.min(1, local / 0.35) * Math.PI) : 1;
           const sc = zs * (src.scala ?? 1) * Math.max(0, p) * moodChange;
           const bubble = here && P?.fumetto ? sp(0.6, {damping: 10, stiffness: 150}) : !here && Q?.fumetto ? interpolate(local, [0, 0.3], [1, 0], clamp) : (here && before && P?.fumetto && P.fumetto === Q?.fumetto ? 1 : 0);
@@ -756,7 +760,7 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
           const p = pop(!!o, !!ob, (o?.ritardo ?? 0.15) + ci * 0.12, {damping: 9, stiffness: 150});
           if (p < 0.01) return null;
           const me = (o || ob)!;
-          const endOf = (q: OminoSpec): [number, number] => (q.verso_schermo ? q.verso_schermo : q.verso ? (pt(q.verso) as [number, number]) : where(q));
+          const endOf = (q: OminoSpec): [number, number] => centra(q.verso_schermo ? q.verso_schermo : q.verso ? (pt(q.verso) as [number, number]) : where(q));
           let [x, y] = o ? where(o) : endOf(ob!);
           if (o && (o.verso || o.verso_schermo)) {
             const [ex, ey] = endOf(o);
@@ -814,7 +818,7 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
         if (!src || p < 0.01) return null;
         const [x, y] = src.schermo || src.dove ? where(src) : [W / 2, 300];
         return (
-          <div style={{position: 'absolute', left: Math.max(30, Math.min(W - 30, x)), top: y, transform: `translate(-50%, -100%) scale(${p})`, transformOrigin: '50% 100%',
+          <div style={{position: 'absolute', left: Math.max(MX + 150, Math.min(W - MX - 150, x)), top: y, transform: `translate(-50%, -100%) scale(${p})`, transformOrigin: '50% 100%',
             background: src.colore || '#1E4FA3', border: `6px solid ${INK}`, borderRadius: 16, padding: '12px 30px', boxShadow: '0 14px 30px rgba(0,0,0,0.5)', textAlign: 'center', whiteSpace: 'nowrap'}}>
             {src.sopra ? <div style={{fontFamily: 'Montserrat', fontWeight: 800, fontSize: 26, color: '#CFE0FF', letterSpacing: 3}}>{src.sopra}</div> : null}
             <div style={{fontFamily: 'Anton', fontSize: 64, color: 'white', letterSpacing: 2}}>{src.testo}</div>
