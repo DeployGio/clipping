@@ -3908,5 +3908,104 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-16T15:26:59.382477+00:00",
+  "argomento": "Al Capone, il boss più temuto d'America, finisce in prigione per le tasse",
+  "formato": "fatto singolo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 9.0,
+   "sottotitoli": 39.1,
+   "remotion": 510.7,
+   "controllo qualità": 5.3
+  },
+  "esito": "in uscita 17/12 12:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il boss più temuto d'America, preso per le tasse",
+  "descrizione": "Nessuno riusciva a incastrare Al Capone. Poi arrivò un agente delle tasse con una lente e due milioni di documenti. #alcapone #crimine #shorts",
+  "tag": [
+   "al capone",
+   "chicago",
+   "proibizionismo",
+   "frank wilson",
+   "evasione fiscale",
+   "alcatraz",
+   "1931",
+   "mafia",
+   "crimine vero",
+   "storia"
+  ],
+  "testo": "Al Capone cade per le tasse. Negli anni Venti in America l'alcol è vietato. Al Capone lo vende di nascosto e diventa ricchissimo. La polizia non riesce a fermarlo. E nessuno ha il coraggio di testimoniare. Allora entra in scena un agente delle tasse. Si chiama Frank Wilson. Capone non ha conti in banca a suo nome. Wilson controlla montagne di carte per anni. Alla fine trova dei registri con pagamenti a Capone. Sono soldi mai dichiarati al fisco. Nel 1931 il giudice lo condanna a undici anni. E Capone finisce perfino ad Alcatraz. Il boss più temuto d'America cade per le tasse.",
+  "ricerche_clip": [
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map"
+  ],
+  "correzioni_fatti": [
+   "Cifra dei guadagni di Capone incerta (stime fino a 100 milioni l'anno): tolto il contatore con la cifra",
+   "'Due milioni di documenti' (History.com): detto 'montagne di carte' e numero 2 milioni a schermo",
+   "Condanna: 11 anni e 80.000 dollari tra multe e spese (National Archives)",
+   "Alcatraz dal 1934 (prima Atlanta): detto 'finisce perfino ad Alcatraz'",
+   "Niente sparatorie né armi: la storia segue la caccia e la condanna; Capone non è glorificato",
+   "Nessuna persona viva nominata"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 43.6,
+  "tema": "notte_blu",
+  "motore": "remotion",
+  "numero_clip": 14,
+  "tipi_visual": [
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini"
+  ],
+  "anteprima": "data/anteprime/20261216-1526-al-capone-il-boss-pi-temuto-d-america-finisce-in-p.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.9,
+   "durata_s": 43.6,
+   "parole_al_secondo": 2.36,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "pubblicazione": "2026-12-17T12:00:00+01:00",
+  "durata_totale_s": 575.7,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]

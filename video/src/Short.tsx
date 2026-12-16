@@ -148,7 +148,7 @@ export const Short: React.FC<ShortProps> = ({audio, theme, segments, captions, c
           </Sequence>
         );
       })}
-      <Entrata accent={theme.gold} accent2={theme.red} />
+      <Entrata accent={theme.gold} accent2={theme.red} target={(segments[0] as any)?.spec?.camera || null} />
       <Overlay />
       <Captions groups={captions} theme={theme} />
       {audio ? <Audio src={staticFile(audio)} /> : null}

@@ -44,6 +44,8 @@ Opzioni: `colori` [veste, dettaglio], `pelle`, `capelli`, `barba`, `baffi`.
 
 `dove` = [lon, lat] sulla mappa; `schermo` = [x, y] in pixel (1080x1920). Le facce stanno sul punto dell'etichetta del
 paese se manca `dove`. I sottotitoli stanno da y 1250 in giù: personaggi a schermo con i piedi entro y ~1150.
+Centrare bene (Gio 16/12): la scena deve stare centrata, con lo stesso margine a sinistra e a destra; niente omini,
+facce o fumetti attaccati o tagliati al bordo (il motore riporta dentro tutto ciò che sta entro 90 px dal bordo).
 Le isole piccole (Sant'Elena, Diomede) non ci sono nella mappa: usare l'oggetto `isola`.
 
 Suoni: automatici da cosa cambia tra le tappe (`sfx._omini`): whoosh se la camera si sposta, pop per omini, facce e

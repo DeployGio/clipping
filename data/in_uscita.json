@@ -1,37 +1,5 @@
 [
   {
-    "file": "20261216-0212-la-guerra-del-maiale-nel-1859-un-maiale-ucciso-qua.mp4",
-    "ora": "2026-12-16T17:00:00+01:00",
-    "ora_locale": "2026-12-16 17:00",
-    "item": {
-      "argomento": "La Guerra del Maiale: nel 1859 un maiale ucciso quasi fa scoppiare una guerra tra Stati Uniti e Impero britannico",
-      "angolo": "Isole San Juan, tra Canada e USA: un colono americano spara a un maiale irlandese che mangia le sue patate. Arrivano soldati e navi da entrambe le parti. Per 12 anni le due truppe convivono sull'isola. Unico morto: il maiale.",
-      "formato": "fatto singolo",
-      "aggiunto": "2026-12-15T19:06:52.628554+00:00",
-      "nota": "Gio 15/12: storie più interessanti (posta in gioco, assurdo, mappa+personaggi)",
-      "fascia": "relax"
-    },
-    "copione": {
-      "titolo": "Il maiale che quasi scatenò una guerra",
-      "descrizione": "Nel 1859 un maiale mangia le patate sbagliate e Stati Uniti e Impero britannico arrivano a un passo dalla guerra.\n\n#shorts #storia #curiosità #guerradelmaiale #pigwar #sanjuan #1859 #statiuniti",
-      "tag": [
-        "guerra del maiale",
-        "pig war",
-        "san juan",
-        "1859",
-        "stati uniti",
-        "inghilterra",
-        "canada",
-        "storie buffe",
-        "storia",
-        "curiosità storiche"
-      ],
-      "credits": null,
-      "formato": null,
-      "voto_revisione": 8
-    }
-  },
-  {
     "file": "20261216-0749-la-tassa-sulla-barba-di-pietro-il-grande.mp4",
     "ora": "2026-12-17T08:00:00+01:00",
     "ora_locale": "2026-12-17 08:00",
@@ -56,6 +24,38 @@
         "curiosità storiche",
         "tasse strane",
         "storia russa"
+      ],
+      "credits": null,
+      "formato": null,
+      "voto_revisione": 8
+    }
+  },
+  {
+    "file": "20261216-1526-al-capone-il-boss-pi-temuto-d-america-finisce-in-p.mp4",
+    "ora": "2026-12-17T12:00:00+01:00",
+    "ora_locale": "2026-12-17 12:00",
+    "item": {
+      "argomento": "Al Capone, il boss più temuto d'America, finisce in prigione per le tasse",
+      "angolo": "Chicago, anni '20: nessuno riesce a provare i suoi crimini. Un piccolo gruppo di agenti del fisco ricostruisce le sue spese. Nel 1931 viene condannato a 11 anni per evasione fiscale e finisce ad Alcatraz. Mappa Chicago, omini mafioso + contabile con libro dei conti.",
+      "formato": "fatto singolo",
+      "fascia": "crimine",
+      "aggiunto": "2026-12-15T23:15:40.531690+00:00",
+      "nota": "Gio 15/12 notte: fascia 18:30 crimine vero (fatti da verificare con 3+ fonti, niente dettagli violenti)"
+    },
+    "copione": {
+      "titolo": "Il boss più temuto d'America, preso per le tasse",
+      "descrizione": "Nessuno riusciva a incastrare Al Capone. Poi arrivò un agente delle tasse con una lente e due milioni di documenti.\n\n#shorts #storia #curiosità #alcapone #chicago #proibizionismo #frankwilson #evasionefiscale",
+      "tag": [
+        "al capone",
+        "chicago",
+        "proibizionismo",
+        "frank wilson",
+        "evasione fiscale",
+        "alcatraz",
+        "1931",
+        "mafia",
+        "crimine vero",
+        "storia"
       ],
       "credits": null,
       "formato": null,
