@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 16/12/2026 07:59_
+_Aggiornata: 16/12/2026 08:58_
 
 ## Stato
 
@@ -10,43 +10,43 @@ _Aggiornata: 16/12/2026 07:59_
 | Nicchia | storie vere raccontate con gli omini: curiosità di storia (08:00), crimini e scontri veri (12:00), storie buffe e rilassanti (17:00) |
 | Video al giorno | 3 — orari: 08:00, 12:00, 17:00 |
 | Voce | Edge, a rotazione: Diego, Elsa, Isabella |
-| Argomenti in coda | 45 |
+| Argomenti in coda | 44 |
 
 ## 📈 Views vere
 
-_Contatore pubblico di YouTube, letto il 16/12 07:59. (Le statistiche di Analytics arrivano con 2-3 giorni di ritardo: non usate qui.)_
+_Contatore pubblico di YouTube, letto il 16/12 08:58. (Le statistiche di Analytics arrivano con 2-3 giorni di ritardo: non usate qui.)_
 
-**15.622 views** su 20 video · media 781 a video · migliori: Dieci giorni del 1582 non sono mai  (1.391), Einstein presidente di Israele? Dis (1.261), Perché la Torre di Pisa pende (e no (1.134)
+**15.594 views** su 20 video · media 779 a video · migliori: Dieci giorni del 1582 non sono mai  (1.391), Einstein presidente di Israele? Dis (1.260), Perché la Torre di Pisa pende (e no (1.131)
 
 | Uscito | Titolo | Durata | Views | Views/ora | Like | Link |
 |---|---|---|---|---|---|---|
 | 16/12 07:58 | Il re che fece crollare il prezzo dell'oro | 44 s | **0** | — | 0 | [▶️](https://youtube.com/shorts/JBIU2mRuScw) |
-| 15/12 20:57 | Napoleone non era basso: colpa di un righello | 59 s | **988** | 89.5 | 17 | [▶️](https://youtube.com/shorts/VqvbnF5hc1Y) |
-| 15/12 18:27 | Perché la Russia ha venduto l'Alaska? | 67 s | **1.070** | 79.1 | 14 | [▶️](https://youtube.com/shorts/ayt_Ni1gkQQ) |
-| 15/12 12:39 | Dieci giorni del 1582 non sono mai esistiti | 70 s | **1.391** | 71.9 | 37 | [▶️](https://youtube.com/shorts/0ajUp6TMCpg) |
-| 15/12 08:27 | Perché in Brasile si parla portoghese? | 69 s | **1.004** | 42.7 | 16 | [▶️](https://youtube.com/shorts/ezdZiepTDag) |
-| 15/12 00:25 | Perché la Torre di Pisa pende (e non cade) | 79 s | **1.134** | 35.9 | 15 | [▶️](https://youtube.com/shorts/feEXeNr02bU) |
-| 14/12 23:48 | La Statua della Libertà non era verde | 61 s | **999** | 31.0 | 18 | [▶️](https://youtube.com/shorts/33b_EAGtzF0) |
-| 14/12 23:25 | Il computer di 2000 anni fa uscito dal mare | 46 s | **924** | 28.4 | 18 | [▶️](https://youtube.com/shorts/a8_btGuKmQc) |
-| 14/12 21:00 | I samurai vincevano col fucile, non con la spada | 63 s | **261** | 7.5 | 5 | [▶️](https://youtube.com/shorts/aH4WYyYJhaI) |
-| 14/12 18:30 | Napoleone sconfitto dai conigli | 51 s | **943** | 25.2 | 16 | [▶️](https://youtube.com/shorts/PKrom0iuLeQ) |
-| 14/12 12:30 | Il tuo cuore pesato contro una piuma | 48 s | **466** | 10.7 | 12 | [▶️](https://youtube.com/shorts/jrOA_J9PxSs) |
-| 14/12 09:00 | Il primo bug informatico era una falena vera | 42 s | **316** | 6.7 | 4 | [▶️](https://youtube.com/shorts/MAIxj5-EgS8) |
-| 13/12 22:00 | Il primo selfie della storia è del 1839 | 53 s | **508** | 8.8 | 10 | [▶️](https://youtube.com/shorts/Qbtm-oaLI34) |
-| 13/12 21:00 | Le carote erano viola: chi le ha fatte arancioni? | 48 s | **872** | 14.8 | 15 | [▶️](https://youtube.com/shorts/dO9ZMXMSi90) |
-| 13/12 12:54 | La Torre Eiffel aveva una data di scadenza | 54 s | **691** | 10.3 | 13 | [▶️](https://youtube.com/shorts/y7diY4xOWsA) |
-| 13/12 12:24 | Einstein presidente di Israele? Disse no | 50 s | **1.261** | 18.7 | 19 | [▶️](https://youtube.com/shorts/4Hvl-i8dFVg) |
-| 13/12 12:19 | La guerra più breve della storia: 38 minuti | 53 s | **1.095** | 16.2 | 18 | [▶️](https://youtube.com/shorts/8KeFodzve2k) |
-| 13/12 12:19 | Pipì sui denti? I Romani ridevano… ma la tassavano | 52 s | **1.002** | 14.8 | 13 | [▶️](https://youtube.com/shorts/-PIVrEC0TQU) |
+| 15/12 20:57 | Napoleone non era basso: colpa di un righello | 59 s | **987** | 82.1 | 17 | [▶️](https://youtube.com/shorts/VqvbnF5hc1Y) |
+| 15/12 18:27 | Perché la Russia ha venduto l'Alaska? | 67 s | **1.070** | 73.7 | 14 | [▶️](https://youtube.com/shorts/ayt_Ni1gkQQ) |
+| 15/12 12:39 | Dieci giorni del 1582 non sono mai esistiti | 70 s | **1.391** | 68.5 | 37 | [▶️](https://youtube.com/shorts/0ajUp6TMCpg) |
+| 15/12 08:27 | Perché in Brasile si parla portoghese? | 69 s | **1.004** | 40.9 | 16 | [▶️](https://youtube.com/shorts/ezdZiepTDag) |
+| 15/12 00:25 | Perché la Torre di Pisa pende (e non cade) | 79 s | **1.131** | 34.7 | 15 | [▶️](https://youtube.com/shorts/feEXeNr02bU) |
+| 14/12 23:48 | La Statua della Libertà non era verde | 61 s | **999** | 30.1 | 18 | [▶️](https://youtube.com/shorts/33b_EAGtzF0) |
+| 14/12 23:25 | Il computer di 2000 anni fa uscito dal mare | 46 s | **921** | 27.5 | 18 | [▶️](https://youtube.com/shorts/a8_btGuKmQc) |
+| 14/12 21:00 | I samurai vincevano col fucile, non con la spada | 63 s | **261** | 7.3 | 5 | [▶️](https://youtube.com/shorts/aH4WYyYJhaI) |
+| 14/12 18:30 | Napoleone sconfitto dai conigli | 51 s | **931** | 24.2 | 16 | [▶️](https://youtube.com/shorts/PKrom0iuLeQ) |
+| 14/12 12:30 | Il tuo cuore pesato contro una piuma | 48 s | **458** | 10.3 | 12 | [▶️](https://youtube.com/shorts/jrOA_J9PxSs) |
+| 14/12 09:00 | Il primo bug informatico era una falena vera | 42 s | **316** | 6.6 | 4 | [▶️](https://youtube.com/shorts/MAIxj5-EgS8) |
+| 13/12 22:00 | Il primo selfie della storia è del 1839 | 53 s | **508** | 8.6 | 10 | [▶️](https://youtube.com/shorts/Qbtm-oaLI34) |
+| 13/12 21:00 | Le carote erano viola: chi le ha fatte arancioni? | 48 s | **872** | 14.5 | 15 | [▶️](https://youtube.com/shorts/dO9ZMXMSi90) |
+| 13/12 12:54 | La Torre Eiffel aveva una data di scadenza | 54 s | **691** | 10.2 | 13 | [▶️](https://youtube.com/shorts/y7diY4xOWsA) |
+| 13/12 12:24 | Einstein presidente di Israele? Disse no | 50 s | **1.260** | 18.4 | 19 | [▶️](https://youtube.com/shorts/4Hvl-i8dFVg) |
+| 13/12 12:19 | La guerra più breve della storia: 38 minuti | 53 s | **1.095** | 15.9 | 18 | [▶️](https://youtube.com/shorts/8KeFodzve2k) |
+| 13/12 12:19 | Pipì sui denti? I Romani ridevano… ma la tassavano | 52 s | **1.002** | 14.6 | 13 | [▶️](https://youtube.com/shorts/-PIVrEC0TQU) |
 | 12/12 21:42 | Cento unicorni d'oro in tasca a un inglese | 53 s | **215** | 2.6 | 7 | [▶️](https://youtube.com/shorts/So3tevIDiSc) |
-| 12/12 20:50 | Oxford faceva lezione prima che nascesse Tenochtitlan | 65 s | **482** | 5.8 | 7 | [▶️](https://youtube.com/shorts/yPp9jTOFziU) |
+| 12/12 20:50 | Oxford faceva lezione prima che nascesse Tenochtitlan | 65 s | **482** | 5.7 | 7 | [▶️](https://youtube.com/shorts/yPp9jTOFziU) |
 
 ## Connessioni
 
 | Servizio | A cosa serve | Stato |
 |---|---|---|
-| Claude (Anthropic) | copioni, controllo fatti, analisi | ❌ |
-| Pixabay | clip video gratuite | ❌ |
+| Claude (Anthropic) | copioni, controllo fatti, analisi | ✅ |
+| Pixabay | clip video gratuite | ✅ |
 | Voce Edge | narrazione (gratis) | ✅ |
 | YouTube | upload + statistiche | ✅ |
 | GitHub Actions | esecuzione giornaliera e settimanale | ✅ |
@@ -60,8 +60,8 @@ _Contatore pubblico di YouTube, letto il 16/12 07:59. (Le statistiche di Analyti
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
 | Costo medio per video | 0.22 $ |
-| Previsione a fine mese | 20.03 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~412 |
+| Previsione a fine mese | 19.79 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~422 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -70,7 +70,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 14 |
-| Esecuzioni totali | 41 (errori: 5, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 42 (errori: 5, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 8.7 min |
 | Costo Claude stimato | 9.04 $ totali — 0.22 $ a video |
 
@@ -84,6 +84,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 16/12 08:49 | Lo zar che faceva pagare la barba | fatto singolo | 46.3 s | in uscita 17/12 08:00 | 17/12 08:00 | — |
 | 16/12 03:12 | Il maiale che quasi scatenò una guerra | fatto singolo | 50.2 s | in uscita 16/12 17:00 | 16/12 17:00 | — |
 | 16/12 03:02 | Il truffatore che vendette la Torre Eiffel | fatto singolo | 49.8 s | in uscita 16/12 12:00 | 16/12 12:00 | — |
 | 16/12 02:53 | Il re che fece crollare il prezzo dell'oro | confronto di scale | 43.4 s | in uscita 16/12 08:00 | 16/12 08:00 | — |
@@ -103,29 +104,28 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 13/12 23:33 | Il primo bug informatico era una falena vera | storia di una scoperta | 47.1 s | generato (non caricato) | — | — |
 | 13/12 23:24 | Il primo bug informatico era una falena vera | storia di una scoperta | 48.7 s | generato (non caricato) | — | — |
 | 13/12 23:15 | Il primo bug informatico era una falena vera | storia di una scoperta | 41.6 s | generato (non caricato) | — | — |
-| 13/12 22:34 | Il primo bug informatico era una falena vera | fatto singolo | 47.1 s | caricato | 14/12 09:00 | [▶️ guarda](https://youtube.com/shorts/U64zRoRgolM) |
 
 ## Dettaglio dell'ultimo video
 
-**Il maiale che quasi scatenò una guerra**
+**Lo zar che faceva pagare la barba**
 
-- Argomento: La Guerra del Maiale: nel 1859 un maiale ucciso quasi fa scoppiare una guerra tra Stati Uniti e Impero britannico
-- Voce: edge · Clip: pixabay (14 clip)
-- Tempi: copione 0.0s, voce 8.1s, sottotitoli 19.6s, remotion 587.7s, controllo qualità 6.1s
+- Argomento: La tassa sulla barba di Pietro il Grande
+- Voce: edge · Clip: pixabay (15 clip)
+- Tempi: copione 0.0s, voce 15.3s, sottotitoli 16.4s, remotion 483.3s, controllo qualità 6.2s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 50.2s · 2.21 parole/s · Volume -16.0 LUFS
+- Voto copione: 8/10 · Durata 46.3s · 2.29 parole/s · Volume -15.7 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261216-0212-la-guerra-del-maiale-nel-1859-un-maiale-ucciso-qua.jpg)
+![Anteprima scene](data/anteprime/20261216-0749-la-tassa-sulla-barba-di-pietro-il-grande.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Un maiale quasi scatena una guerra. Nel 1859 un'isola è contesa tra americani e inglesi. Un giorno un maiale inglese mangia le patate di un americano. L'americano perde la pazienza. E il maiale ci rimette. Lui offre dieci dollari, ma il padrone ne vuole cento. Gli inglesi minacciano di arrestarlo. Gli americani mandano sessantaquattro soldati. Gli inglesi rispondono con le navi da guerra. Alla fine ci sono centinaia di soldati e decine di cannoni. Ma l'ammiraglio inglese dice di no. «Non faccio una guerra per un maiale.» Così l'isola resta divisa per dodici anni. Nel 1872 il Kaiser tedesco la dà agli americani. E l'unica vittima della guerra è il maiale.
+Lo zar fa pagare la barba. Siamo nel 1698, in Russia. Pietro il Grande torna dall'Europa. Lì gli uomini importanti hanno il viso rasato. Lui vuole una Russia moderna come loro. Così taglia lui stesso la barba ai nobili. Ma per molti russi la barba è sacra. Allora Pietro trova un'altra strada: una tassa. Chi vuole tenerla deve pagare ogni anno. Un mercante ricco paga cento rubli. Un contadino paga a ogni ingresso in città. In cambio riceve un gettone di rame. Su uno c'è scritto che la barba è un peso inutile. La tassa dura fino al 1772. Per oltre settant'anni la barba si paga.
 
 </details>
 
@@ -145,16 +145,16 @@ Un maiale quasi scatena una guerra. Nel 1859 un'isola è contesa tra americani e
 12. old map
 13. old map
 14. old map
+15. old map
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Il maiale apparteneva alla Compagnia della Baia di Hudson (inglese): detto 'un maiale inglese' e 'il padrone'
-- Numeri finali: 461 americani e 14 cannoni contro navi con decine di cannoni: detto 'centinaia' e 'decine' per non leggere cifre
-- Morte del maiale detta con leggerezza ('ci rimette'), niente spari mostrati: fascia relax
-- Citazione di Baynes resa in italiano parlato, non letterale
-- Kaiser Guglielmo I: arbitrato deciso il 21 ottobre 1872
+- Introduzione: le fonti danno 1698 (rasatura dei boiardi al ritorno) e 1705 (decreto generale della tassa): detto 1698 per il ritorno, anno 1705 sullo schermo per la tassa
+- Tariffe: 100 rubli i mercanti ricchi, i contadini pagano a ogni ingresso in città (Wikipedia, JSTOR Daily)
+- La scritta 'la barba è un peso inutile' è sul gettone del 1724-25: detto 'su un gettone'
+- Abolita nel 1772: 'oltre settant'anni' dal 1698 (74 anni sullo schermo)
 
 </details>
 
@@ -216,13 +216,13 @@ _Arriverà dopo i primi 5 video pubblicati._
 1. La Grande Guerra degli Emù: l'Australia del 1932 perde contro gli uccelli _( fatto singolo )_
 2. L'Isola dei Fagiani: cambia nazione ogni sei mesi _( fatto singolo )_
 3. Llívia: un pezzo di Spagna dentro la Francia per colpa di una parola _( storia di una scoperta )_
-4. La tassa sulla barba di Pietro il Grande _( fatto singolo )_
-5. La guerra del whisky: Danimarca e Canada si contendono un'isola lasciando bottiglie _( fatto singolo )_
-6. L'epidemia di ballo di Strasburgo del 1518 _( fatto singolo )_
-7. La guerra del secchio: nel 1325 Modena ruba un secchio a Bologna _( fatto singolo )_
-8. La tulipomania: nel 1637 un bulbo di tulipano costa come una casa _( confronto di scale )_
-9. L'imperatore Norton: nel 1859 un uomo si proclama imperatore degli Stati Uniti e San Francisco gli dà ragione _( fatto singolo )_
-10. Il Grande Incendio di Londra del 1666 parte da una panetteria _( fatto singolo )_
+4. La guerra del whisky: Danimarca e Canada si contendono un'isola lasciando bottiglie _( fatto singolo )_
+5. L'epidemia di ballo di Strasburgo del 1518 _( fatto singolo )_
+6. La guerra del secchio: nel 1325 Modena ruba un secchio a Bologna _( fatto singolo )_
+7. La tulipomania: nel 1637 un bulbo di tulipano costa come una casa _( confronto di scale )_
+8. L'imperatore Norton: nel 1859 un uomo si proclama imperatore degli Stati Uniti e San Francisco gli dà ragione _( fatto singolo )_
+9. Il Grande Incendio di Londra del 1666 parte da una panetteria _( fatto singolo )_
+10. Napoleone non era basso _( mito da sfatare )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.

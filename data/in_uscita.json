@@ -62,5 +62,36 @@
       "formato": null,
       "voto_revisione": 8
     }
+  },
+  {
+    "file": "20261216-0749-la-tassa-sulla-barba-di-pietro-il-grande.mp4",
+    "ora": "2026-12-17T08:00:00+01:00",
+    "ora_locale": "2026-12-17 08:00",
+    "item": {
+      "argomento": "La tassa sulla barba di Pietro il Grande",
+      "angolo": "Nel 1698 lo zar vuole una Russia 'europea'. Chi vuole tenere la barba paga una tassa e riceve un gettone come ricevuta da portare con sé.",
+      "formato": "fatto singolo",
+      "aggiunto": "2026-12-12T17:41:45.050671+00:00",
+      "fascia": "storia"
+    },
+    "copione": {
+      "titolo": "Lo zar che faceva pagare la barba",
+      "descrizione": "Nel 1698 Pietro il Grande taglia la barba ai nobili russi. Chi vuole tenerla deve pagare una tassa e ricevere un gettone.\n\n#shorts #storia #curiosità #pietroilgrande #tassasullabarba #russia #zar #1698",
+      "tag": [
+        "pietro il grande",
+        "tassa sulla barba",
+        "russia",
+        "zar",
+        "1698",
+        "barba",
+        "storia",
+        "curiosità storiche",
+        "tasse strane",
+        "storia russa"
+      ],
+      "credits": null,
+      "formato": null,
+      "voto_revisione": 8
+    }
   }
 ]
