@@ -1,0 +1,1288 @@
+{
+  "fascia": "storia",
+  "argomento": "Al Capone, il boss più temuto d'America, finisce in prigione per le tasse",
+  "angolo": "nessuna prova per i suoi crimini, ma un agente del fisco trova i registri",
+  "formato": "caccia al boss",
+  "scritto_da": "claude_qui",
+  "data": "2026-12-16",
+  "copione": {
+    "filo_narrativo": "Durante il proibizionismo Al Capone si arricchisce col commercio illegale di alcol a Chicago. Polizia e testimoni non riescono a incastrarlo. L'agente speciale del fisco Frank Wilson passa anni su circa due milioni di documenti e trova registri con pagamenti a Capone mai dichiarati. Il 17 ottobre 1931 Capone è condannato per evasione fiscale a 11 anni e 80.000 dollari; passa da Atlanta ad Alcatraz (1934) ed esce nel 1939.",
+    "titolo": "Il boss più temuto d'America, preso per le tasse",
+    "musica": "Bald-Mountain",
+    "voce": {
+      "voce": "it-IT-DiegoNeural",
+      "velocita": "+20%",
+      "tono": "+0Hz"
+    },
+    "copertina": [
+      "AL CAPONE",
+      "PER LE TASSE"
+    ],
+    "descrizione": "Nessuno riusciva a incastrare Al Capone. Poi arrivò un agente delle tasse con una lente e due milioni di documenti. #alcapone #crimine #shorts",
+    "tag": [
+      "al capone",
+      "chicago",
+      "proibizionismo",
+      "frank wilson",
+      "evasione fiscale",
+      "alcatraz",
+      "1931",
+      "mafia",
+      "crimine vero",
+      "storia"
+    ],
+    "pronuncia": {
+      "Frank Wilson": "Frank Uìlson",
+      "Wilson": "Uìlson",
+      "Alcatraz": "Àlcatraz",
+      "Al Capone": "Al Capòne"
+    },
+    "voto_revisione": 8,
+    "problemi_corretti": [
+      "Cifra dei guadagni di Capone incerta (stime fino a 100 milioni l'anno): tolto il contatore con la cifra",
+      "'Due milioni di documenti' (History.com): detto 'montagne di carte' e numero 2 milioni a schermo",
+      "Condanna: 11 anni e 80.000 dollari tra multe e spese (National Archives)",
+      "Alcatraz dal 1934 (prima Atlanta): detto 'finisce perfino ad Alcatraz'",
+      "Niente sparatorie né armi: la storia segue la caccia e la condanna; Capone non è glorificato",
+      "Nessuna persona viva nominata"
+    ],
+    "ricerca": {
+      "storia_vera": "Al Capone domina il contrabbando di alcol a Chicago durante il proibizionismo (1920-1933). L'agente speciale dell'IRS Frank J. Wilson esamina circa 2 milioni di documenti e trova registri contabili con pagamenti a Capone non dichiarati. Incriminato nel giugno 1931, il 17 ottobre 1931 viene condannato per evasione fiscale (anni 1925-1929): 11 anni di prigione e 80.000 dollari tra multe e spese. Sconta la pena ad Atlanta e poi ad Alcatraz; esce nel 1939.",
+      "fatti": [
+        "Proibizionismo negli USA dal 1920 al 1933",
+        "Frank J. Wilson, agente speciale IRS, esamina circa 2 milioni di documenti",
+        "Registri con pagamenti a Capone mai dichiarati",
+        "17 ottobre 1931: condannato per evasione fiscale",
+        "Pena: 11 anni e 80.000 dollari di multe e spese",
+        "Atlanta, poi Alcatraz; rilasciato nel 1939"
+      ],
+      "fonti": [
+        "https://www.archives.gov/exhibits/american_originals/capone.html",
+        "https://www.history.com/articles/frank-wilson",
+        "https://www.irs.gov/privacy-disclosure/historical-documents-relating-to-alphonse-al-capone-chicago",
+        "https://prohibition.themobmuseum.org/the-history/enforcing-the-prohibition-laws/prohibition-mob-bosses-tripped-tax-laws/"
+      ],
+      "persone_vive": [
+        "nessuna"
+      ]
+    },
+    "scene": [
+      {
+        "testo": "Al Capone cade per le tasse.",
+        "cosa_si_vede": "mappa animata con omini e fumetti",
+        "ricerca_video": "old map",
+        "ricerche_alternative": [
+          "ocean waves"
+        ],
+        "visuals": [
+          {
+            "tipo": "omini",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 0,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Negli anni Venti in America l'alcol è vietato.",
+        "cosa_si_vede": "mappa animata con omini e fumetti",
+        "ricerca_video": "old map",
+        "ricerche_alternative": [
+          "ocean waves"
+        ],
+        "visuals": [
+          {
+            "tipo": "omini",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 1,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Al Capone lo vende di nascosto e diventa ricchissimo.",
+        "cosa_si_vede": "mappa animata con omini e fumetti",
+        "ricerca_video": "old map",
+        "ricerche_alternative": [
+          "ocean waves"
+        ],
+        "visuals": [
+          {
+            "tipo": "omini",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 2,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "La polizia non riesce a fermarlo.",
+        "cosa_si_vede": "mappa animata con omini e fumetti",
+        "ricerca_video": "old map",
+        "ricerche_alternative": [
+          "ocean waves"
+        ],
+        "visuals": [
+          {
+            "tipo": "omini",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 3,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "E nessuno ha il coraggio di testimoniare.",
+        "cosa_si_vede": "mappa animata con omini e fumetti",
+        "ricerca_video": "old map",
+        "ricerche_alternative": [
+          "ocean waves"
+        ],
+        "visuals": [
+          {
+            "tipo": "omini",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 4,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Allora entra in scena un agente delle tasse.",
+        "cosa_si_vede": "mappa animata con omini e fumetti",
+        "ricerca_video": "old map",
+        "ricerche_alternative": [
+          "ocean waves"
+        ],
+        "visuals": [
+          {
+            "tipo": "omini",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 5,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Si chiama Frank Wilson.",
+        "cosa_si_vede": "mappa animata con omini e fumetti",
+        "ricerca_video": "old map",
+        "ricerche_alternative": [
+          "ocean waves"
+        ],
+        "visuals": [
+          {
+            "tipo": "omini",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 6,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Capone non ha conti in banca a suo nome.",
+        "cosa_si_vede": "mappa animata con omini e fumetti",
+        "ricerca_video": "old map",
+        "ricerche_alternative": [
+          "ocean waves"
+        ],
+        "visuals": [
+          {
+            "tipo": "omini",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 7,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Wilson controlla montagne di carte per anni.",
+        "cosa_si_vede": "mappa animata con omini e fumetti",
+        "ricerca_video": "old map",
+        "ricerche_alternative": [
+          "ocean waves"
+        ],
+        "visuals": [
+          {
+            "tipo": "omini",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 8,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Alla fine trova dei registri con pagamenti a Capone.",
+        "cosa_si_vede": "mappa animata con omini e fumetti",
+        "ricerca_video": "old map",
+        "ricerche_alternative": [
+          "ocean waves"
+        ],
+        "visuals": [
+          {
+            "tipo": "omini",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 9,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Sono soldi mai dichiarati al fisco.",
+        "cosa_si_vede": "mappa animata con omini e fumetti",
+        "ricerca_video": "old map",
+        "ricerche_alternative": [
+          "ocean waves"
+        ],
+        "visuals": [
+          {
+            "tipo": "omini",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 10,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Nel 1931 il giudice lo condanna a undici anni.",
+        "cosa_si_vede": "mappa animata con omini e fumetti",
+        "ricerca_video": "old map",
+        "ricerche_alternative": [
+          "ocean waves"
+        ],
+        "visuals": [
+          {
+            "tipo": "omini",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 11,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "E Capone finisce perfino ad Alcatraz.",
+        "cosa_si_vede": "mappa animata con omini e fumetti",
+        "ricerca_video": "old map",
+        "ricerche_alternative": [
+          "ocean waves"
+        ],
+        "visuals": [
+          {
+            "tipo": "omini",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 12,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      },
+      {
+        "testo": "Il boss più temuto d'America cade per le tasse.",
+        "cosa_si_vede": "mappa animata con omini e fumetti",
+        "ricerca_video": "old map",
+        "ricerche_alternative": [
+          "ocean waves"
+        ],
+        "visuals": [
+          {
+            "tipo": "omini",
+            "righe": [],
+            "sotto": "",
+            "cerca": "",
+            "didascalia": "",
+            "valore": 13,
+            "luogo1": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "luogo2": {
+              "nome": "",
+              "lon": 0,
+              "lat": 0
+            },
+            "ora_da": "",
+            "ora_a": ""
+          }
+        ]
+      }
+    ],
+    "omini": {
+      "personaggi": {
+        "capone": {
+          "tipo": "mafioso",
+          "capelli": "#2B2B2B",
+          "colori": [
+            "#3A3A44",
+            "#E8E8E8"
+          ]
+        },
+        "wilson": {
+          "tipo": "detective",
+          "baffi": true,
+          "colori": [
+            "#8B6B3E",
+            "#5A3A1E"
+          ]
+        },
+        "giudice": {
+          "tipo": "giudice",
+          "capelli": "#DDDDDD"
+        },
+        "poliziotto": {
+          "tipo": "poliziotto"
+        },
+        "testimone": {
+          "tipo": "generico",
+          "colori": [
+            "#6C757D",
+            "#333333"
+          ]
+        },
+        "carcerato": {
+          "tipo": "carcerato",
+          "capelli": "#2B2B2B"
+        }
+      },
+      "tappe": [
+        {
+          "camera": [
+            -95,
+            40,
+            40
+          ],
+          "anno": 1931,
+          "paesi": {
+            "Stati Uniti d'America": {
+              "colore": "#8E5BE8",
+              "faccia": "shock",
+              "dove": [
+                -82.5,
+                43.2
+              ]
+            }
+          },
+          "omini": [
+            {
+              "chi": "capone",
+              "schermo": [
+                300,
+                1000
+              ],
+              "umore": "shock",
+              "fumetto": "Per le\ntasse?!",
+              "ritardo": 0.1
+            },
+            {
+              "chi": "wilson",
+              "schermo": [
+                780,
+                1000
+              ],
+              "umore": "sly",
+              "gira": true,
+              "oggetto": "libro"
+            }
+          ],
+          "oggetti": [
+            {
+              "tipo": "sbarre",
+              "schermo": [
+                540,
+                520
+              ],
+              "scala": 0.9
+            },
+            {
+              "tipo": "!",
+              "schermo": [
+                540,
+                300
+              ],
+              "ritardo": 0.3
+            }
+          ]
+        },
+        {
+          "camera": [
+            -87.6,
+            42.5,
+            12
+          ],
+          "anno": 1925,
+          "paesi": {
+            "Stati Uniti d'America": {
+              "colore": "#8E5BE8",
+              "faccia": "sad",
+              "dove": [
+                -82.5,
+                43.2
+              ]
+            }
+          },
+          "etichette": [
+            {
+              "dove": [
+                -84.8,
+                41.2
+              ],
+              "testo": "CHICAGO"
+            }
+          ],
+          "cartello": {
+            "sopra": "LEGGE FEDERALE",
+            "testo": "ALCOL VIETATO",
+            "schermo": [
+              540,
+              1150
+            ],
+            "colore": "#14110F"
+          },
+          "omini": [
+            {
+              "chi": "poliziotto",
+              "schermo": [
+                300,
+                1000
+              ],
+              "umore": "angry",
+              "fumetto": "Vietato!"
+            }
+          ],
+          "oggetti": [
+            {
+              "tipo": "x",
+              "schermo": [
+                760,
+                860
+              ],
+              "scala": 0.6
+            }
+          ]
+        },
+        {
+          "camera": [
+            -87.6,
+            42.5,
+            12
+          ],
+          "paesi": {
+            "Stati Uniti d'America": {
+              "colore": "#8E5BE8",
+              "faccia": "sly",
+              "dove": [
+                -82.5,
+                43.2
+              ]
+            }
+          },
+          "omini": [
+            {
+              "chi": "capone",
+              "dove": [
+                -91.378,
+                40.921
+              ],
+              "verso": [
+                -89.378,
+                40.921
+              ],
+              "umore": "sly",
+              "oggetto": "valigetta"
+            }
+          ],
+          "oggetti": [
+            {
+              "tipo": "auto",
+              "schermo": [
+                780,
+                960
+              ],
+              "scala": 0.9,
+              "colori": [
+                "#1A1A1A"
+              ]
+            },
+            {
+              "tipo": "soldi",
+              "schermo": [
+                620,
+                560
+              ],
+              "scala": 1.0,
+              "ritardo": 0.3
+            },
+            {
+              "tipo": "soldi",
+              "schermo": [
+                800,
+                520
+              ],
+              "scala": 1.2,
+              "ritardo": 0.7
+            }
+          ],
+          "cartello": {
+            "sopra": "AFFARI ILLEGALI",
+            "testo": "RICCHISSIMO",
+            "schermo": [
+              540,
+              1150
+            ],
+            "colore": "#14110F"
+          }
+        },
+        {
+          "camera": [
+            -87.6,
+            42.5,
+            12
+          ],
+          "paesi": {
+            "Stati Uniti d'America": {
+              "colore": "#8E5BE8",
+              "faccia": "angry",
+              "dove": [
+                -82.5,
+                43.2
+              ]
+            }
+          },
+          "omini": [
+            {
+              "chi": "capone",
+              "dove": [
+                -89.378,
+                40.921
+              ],
+              "umore": "happy",
+              "fumetto": "Prove?\nNessuna!"
+            },
+            {
+              "chi": "poliziotto",
+              "schermo": [
+                800,
+                1000
+              ],
+              "umore": "sad",
+              "gira": true
+            }
+          ],
+          "oggetti": [
+            {
+              "tipo": "sirena",
+              "schermo": [
+                800,
+                760
+              ],
+              "scala": 0.8
+            },
+            {
+              "tipo": "?",
+              "schermo": [
+                620,
+                600
+              ]
+            }
+          ]
+        },
+        {
+          "camera": [
+            -87.6,
+            42.5,
+            12
+          ],
+          "paesi": {
+            "Stati Uniti d'America": {
+              "colore": "#8E5BE8",
+              "dove": [
+                -82.5,
+                43.2
+              ]
+            }
+          },
+          "omini": [
+            {
+              "chi": "capone",
+              "dove": [
+                -89.378,
+                40.921
+              ],
+              "umore": "sly"
+            },
+            {
+              "chi": "testimone",
+              "schermo": [
+                800,
+                1000
+              ],
+              "umore": "shock",
+              "gira": true,
+              "fumetto": "Io non ho\nvisto niente!"
+            }
+          ],
+          "oggetti": [
+            {
+              "tipo": "tribunale",
+              "schermo": [
+                540,
+                520
+              ],
+              "scala": 0.9
+            }
+          ]
+        },
+        {
+          "camera": [
+            -87.6,
+            42.5,
+            12
+          ],
+          "paesi": {
+            "Stati Uniti d'America": {
+              "colore": "#8E5BE8",
+              "dove": [
+                -82.5,
+                43.2
+              ]
+            }
+          },
+          "omini": [
+            {
+              "chi": "wilson",
+              "dove": [
+                -82.489,
+                40.921
+              ],
+              "verso": [
+                -85.156,
+                40.921
+              ],
+              "umore": "calm",
+              "gira": true,
+              "oggetto": "lente",
+              "fumetto": "Fisco!\nPermesso?"
+            },
+            {
+              "chi": "capone",
+              "dove": [
+                -89.378,
+                40.921
+              ],
+              "umore": "shock"
+            }
+          ]
+        },
+        {
+          "camera": [
+            -87.6,
+            42.5,
+            12
+          ],
+          "paesi": {
+            "Stati Uniti d'America": {
+              "colore": "#8E5BE8",
+              "dove": [
+                -82.5,
+                43.2
+              ]
+            }
+          },
+          "omini": [
+            {
+              "chi": "wilson",
+              "dove": [
+                -85.156,
+                40.921
+              ],
+              "umore": "happy",
+              "gira": true,
+              "oggetto": "lente"
+            }
+          ],
+          "cartello": {
+            "sopra": "AGENTE DEL FISCO",
+            "testo": "FRANK WILSON",
+            "schermo": [
+              540,
+              1150
+            ],
+            "colore": "#1F5A3A"
+          },
+          "oggetti": [
+            {
+              "tipo": "palazzo",
+              "schermo": [
+                400,
+                560
+              ],
+              "testo": "UFFICIO TASSE",
+              "scala": 0.9
+            }
+          ]
+        },
+        {
+          "camera": [
+            -87.6,
+            42.5,
+            12
+          ],
+          "paesi": {
+            "Stati Uniti d'America": {
+              "colore": "#8E5BE8",
+              "faccia": "sly",
+              "dove": [
+                -82.5,
+                43.2
+              ]
+            }
+          },
+          "omini": [
+            {
+              "chi": "capone",
+              "dove": [
+                -90.267,
+                40.921
+              ],
+              "umore": "sly",
+              "fumetto": "Banca?\nMai avuta!"
+            },
+            {
+              "chi": "wilson",
+              "dove": [
+                -85.156,
+                40.921
+              ],
+              "umore": "angry",
+              "gira": true,
+              "oggetto": "lente"
+            }
+          ],
+          "oggetti": [
+            {
+              "tipo": "x",
+              "schermo": [
+                540,
+                560
+              ],
+              "scala": 0.6
+            }
+          ]
+        },
+        {
+          "camera": [
+            -87.6,
+            42.5,
+            12
+          ],
+          "anno": 1930,
+          "paesi": {
+            "Stati Uniti d'America": {
+              "colore": "#8E5BE8",
+              "dove": [
+                -82.5,
+                43.2
+              ]
+            }
+          },
+          "omini": [
+            {
+              "chi": "wilson",
+              "dove": [
+                -85.156,
+                40.921
+              ],
+              "umore": "calm",
+              "gira": true,
+              "oggetto": "lente"
+            }
+          ],
+          "oggetti": [
+            {
+              "tipo": "giornale",
+              "schermo": [
+                330,
+                900
+              ],
+              "sopra": "REGISTRO",
+              "testo": "ENTRATE",
+              "scala": 0.6
+            },
+            {
+              "tipo": "giornale",
+              "schermo": [
+                360,
+                820
+              ],
+              "sopra": "REGISTRO",
+              "testo": "USCITE",
+              "scala": 0.6,
+              "ritardo": 0.4
+            },
+            {
+              "tipo": "giornale",
+              "schermo": [
+                320,
+                740
+              ],
+              "sopra": "REGISTRO",
+              "testo": "1927",
+              "scala": 0.6,
+              "ritardo": 0.8
+            }
+          ],
+          "numeri": [
+            {
+              "id": "carte",
+              "a": 2,
+              "testo": "MILIONI DI CARTE",
+              "schermo": [
+                540,
+                1150
+              ]
+            }
+          ]
+        },
+        {
+          "camera": [
+            -87.6,
+            42.5,
+            12
+          ],
+          "paesi": {
+            "Stati Uniti d'America": {
+              "colore": "#8E5BE8",
+              "faccia": "shock",
+              "dove": [
+                -82.5,
+                43.2
+              ]
+            }
+          },
+          "omini": [
+            {
+              "chi": "wilson",
+              "dove": [
+                -85.156,
+                40.921
+              ],
+              "umore": "happy",
+              "gira": true,
+              "oggetto": "libro",
+              "fumetto": "Eccoli!"
+            }
+          ],
+          "oggetti": [
+            {
+              "tipo": "giornale",
+              "schermo": [
+                360,
+                820
+              ],
+              "sopra": "REGISTRO",
+              "testo": "PAGATO A CAPONE",
+              "scala": 0.9
+            },
+            {
+              "tipo": "spunta",
+              "schermo": [
+                560,
+                600
+              ],
+              "scala": 0.6,
+              "ritardo": 0.5
+            }
+          ]
+        },
+        {
+          "camera": [
+            -87.6,
+            42.5,
+            12
+          ],
+          "paesi": {
+            "Stati Uniti d'America": {
+              "colore": "#8E5BE8",
+              "dove": [
+                -82.5,
+                43.2
+              ]
+            }
+          },
+          "omini": [
+            {
+              "chi": "capone",
+              "dove": [
+                -90.267,
+                40.921
+              ],
+              "umore": "shock",
+              "oggetto": "soldi"
+            },
+            {
+              "chi": "wilson",
+              "dove": [
+                -85.156,
+                40.921
+              ],
+              "umore": "sly",
+              "gira": true,
+              "oggetto": "libro",
+              "fumetto": "E le\ntasse?"
+            }
+          ],
+          "oggetti": [
+            {
+              "tipo": "soldi",
+              "schermo": [
+                540,
+                600
+              ],
+              "scala": 1.0
+            }
+          ]
+        },
+        {
+          "camera": [
+            -87.6,
+            42.5,
+            12
+          ],
+          "anno": 1931,
+          "paesi": {
+            "Stati Uniti d'America": {
+              "colore": "#8E5BE8",
+              "faccia": "happy",
+              "dove": [
+                -82.5,
+                43.2
+              ]
+            }
+          },
+          "oggetti": [
+            {
+              "tipo": "tribunale",
+              "schermo": [
+                540,
+                520
+              ],
+              "scala": 1.0
+            }
+          ],
+          "omini": [
+            {
+              "chi": "giudice",
+              "schermo": [
+                760,
+                1000
+              ],
+              "umore": "angry",
+              "gira": true,
+              "oggetto": "martelletto",
+              "fumetto": "Colpevole!"
+            },
+            {
+              "chi": "capone",
+              "dove": [
+                -90.267,
+                40.921
+              ],
+              "umore": "sad"
+            }
+          ],
+          "numeri": [
+            {
+              "id": "anni",
+              "a": 11,
+              "testo": "ANNI",
+              "schermo": [
+                540,
+                1150
+              ]
+            }
+          ]
+        },
+        {
+          "camera": [
+            -122.4,
+            37.8,
+            3
+          ],
+          "anno": 1934,
+          "paesi": {
+            "Stati Uniti d'America": {
+              "colore": "#8E5BE8",
+              "dove": [
+                -121.5,
+                38.8
+              ]
+            }
+          },
+          "oggetti": [
+            {
+              "tipo": "isola",
+              "schermo": [
+                540,
+                620
+              ],
+              "testo": "ALCATRAZ",
+              "colori": [
+                "#6C757D"
+              ]
+            },
+            {
+              "tipo": "sbarre",
+              "schermo": [
+                540,
+                520
+              ],
+              "scala": 0.7,
+              "ritardo": 0.3
+            }
+          ],
+          "omini": [
+            {
+              "chi": "carcerato",
+              "schermo": [
+                280,
+                1000
+              ],
+              "umore": "sad",
+              "fumetto": "Tutto per\nle tasse..."
+            }
+          ]
+        },
+        {
+          "camera": [
+            -95,
+            40,
+            40
+          ],
+          "anno": 1931,
+          "paesi": {
+            "Stati Uniti d'America": {
+              "colore": "#8E5BE8",
+              "faccia": "shock",
+              "dove": [
+                -82.5,
+                43.2
+              ]
+            }
+          },
+          "omini": [
+            {
+              "chi": "capone",
+              "schermo": [
+                300,
+                1000
+              ],
+              "umore": "shock",
+              "fumetto": "Per le\ntasse?!"
+            },
+            {
+              "chi": "wilson",
+              "schermo": [
+                780,
+                1000
+              ],
+              "umore": "sly",
+              "gira": true,
+              "oggetto": "libro"
+            }
+          ],
+          "oggetti": [
+            {
+              "tipo": "sbarre",
+              "schermo": [
+                540,
+                520
+              ],
+              "scala": 0.9
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

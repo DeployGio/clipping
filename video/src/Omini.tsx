@@ -76,9 +76,11 @@ const DEFAULT_COLORS: Record<string, [string, string]> = {
   // Gio 15/12 notte: storie di crimine vero (18:30) e storie buffe di oggi (21:00)
   mafioso: ['#2B2B30', '#B3261E'], poliziotto: ['#1F2F5A', '#E8C14A'], giudice: ['#161616', '#E8C14A'], politico: ['#34405A', '#B3261E'],
   detective: ['#B08D57', '#5B3A1E'], carcerato: ['#F2F2F2', '#1A1A1A'], ragazzo: ['#5E8C31', '#F2F2F2'], giornalista: ['#6D4C8D', '#F2C14E'],
+  // Gio 16/12: crimine di oggi (hacker, cripto) e storie da tutta la storia della Terra (preistoria)
+  hacker: ['#2A2D34', '#39FF88'], cavernicolo: ['#C98B3E', '#5B3A1E'],
 };
 const SUIT = new Set(['mafioso', 'politico', 'detective', 'giornalista']);
-const PANTS: Record<string, string> = {mafioso: '#1E1E22', politico: '#283247', poliziotto: '#16223F', detective: '#4A3A28', ragazzo: '#2F3E5C', giornalista: '#3A3A3A'};
+const PANTS: Record<string, string> = {hacker: '#22252B', mafioso: '#1E1E22', politico: '#283247', poliziotto: '#16223F', detective: '#4A3A28', ragazzo: '#2F3E5C', giornalista: '#3A3A3A'};
 
 const Omino: React.FC<{tipo?: string; colori?: string[]; pelle?: string; barba?: boolean; baffi?: boolean; capelli?: string; mood?: Mood; bob?: number; flip?: boolean; prop?: string; propColors?: string[]; walk?: boolean}> = (
   {tipo = 'generico', colori, pelle = SKIN, barba, baffi, capelli = '#3B2412', mood = 'calm', bob = 0, flip, prop, walk}) => {
@@ -143,6 +145,7 @@ const Omino: React.FC<{tipo?: string; colori?: string[]; pelle?: string; barba?:
       <ellipse cx={58} cy={-62} rx={16} ry={30} fill={robe} stroke={INK} strokeWidth={5} transform="rotate(-18 58 -62)" />
       <circle cx={-64} cy={-34} r={12} fill={pelle} stroke={INK} strokeWidth={4} />
       <circle cx={64} cy={-34} r={12} fill={pelle} stroke={INK} strokeWidth={4} />
+      {tipo === 'hacker' ? <path d="M-84,-160 Q-90,-262 0,-264 Q90,-262 84,-160 Q80,-110 40,-108 L-40,-108 Q-80,-110 -84,-160 Z" fill={robe} stroke={INK} strokeWidth={6} /> : null}
       {/* testa */}
       <circle cx={0} cy={-178} r={66} fill={pelle} stroke={INK} strokeWidth={6} />
       <path d="M-40,-218 Q-64,-196 -60,-160" fill="none" stroke="white" strokeOpacity={0.35} strokeWidth={8} strokeLinecap="round" />
@@ -150,6 +153,11 @@ const Omino: React.FC<{tipo?: string; colori?: string[]; pelle?: string; barba?:
         <path d={tipo === 'scienziato' ? 'M-70,-170 Q-80,-230 -40,-226 M70,-170 Q80,-230 40,-226' : 'M-64,-196 Q-50,-262 0,-250 Q54,-262 64,-196 Q36,-226 0,-224 Q-36,-226 -64,-196 Z'}
           fill={tipo === 'scienziato' ? 'none' : hair} stroke={tipo === 'scienziato' ? hair : INK} strokeWidth={tipo === 'scienziato' ? 18 : 5} strokeLinecap="round" />
       ) : null}
+      {tipo === 'hacker' ? <><path d="M-70,-200 Q-60,-252 0,-252 Q60,-252 70,-200 Q40,-236 0,-234 Q-40,-236 -70,-200 Z" fill={robe} stroke={INK} strokeWidth={5} />
+        <path d="M-14,-108 L-18,-60 M14,-108 L18,-60" stroke={det} strokeWidth={5} strokeLinecap="round" /><path d="M-40,-40 H40" stroke="black" strokeOpacity={0.25} strokeWidth={14} /></> : null}
+      {tipo === 'cavernicolo' ? <><path d="M-70,-180 Q-86,-250 -30,-258 Q0,-280 34,-258 Q90,-250 72,-180 L60,-206 L46,-186 L30,-214 L10,-196 L-10,-218 L-28,-194 L-46,-214 L-58,-186 Z" fill={hair} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+        {[[-34, -86], [10, -96], [30, -50], [-16, -40], [-44, -30], [40, -88]].map(([x, y], i) => <ellipse key={i} cx={x} cy={y} rx={9} ry={7} fill={det} />)}
+        <path d="M-40,-118 L40,-20" stroke={det} strokeWidth={10} /></> : null}
       {tipo === 'monaco' ? <path d="M-66,-180 Q-70,-120 -36,-118 L36,-118 Q70,-120 66,-180 Q60,-258 0,-254 Q-60,-258 -66,-180 Z M-46,-182 Q0,-224 46,-182 Q46,-130 0,-128 Q-46,-130 -46,-182 Z" fill={robe} stroke={INK} strokeWidth={5} fillRule="evenodd" /> : null}
       <circle cx={-38} cy={-160} r={11} fill="#F29A8A" opacity={0.7} />
       <circle cx={38} cy={-160} r={11} fill="#F29A8A" opacity={0.7} />
@@ -481,6 +489,76 @@ const Oggetto: React.FC<{o: OggettoSpec; frame: number; num?: string}> = ({o, fr
         </g>
       );
     }
+    // Gio 16/12: crimine di oggi e storie da tutta la storia della Terra
+    case 'computer': {
+      const lines = [0, 1, 2, 3, 4].map((i) => ((i * 37 + Math.floor(frame / 3) * 13) % 60) + 30);
+      return (
+        <g>
+          <path d="M-130,50 H130 L150,78 H-150 Z" fill="#9AA3AD" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+          <rect x={-118} y={-110} width={236} height={160} rx={10} fill="#2A2D34" stroke={INK} strokeWidth={6} />
+          <rect x={-104} y={-96} width={208} height={132} fill="#0B1410" />
+          {lines.map((w, i) => <rect key={i} x={-94} y={-86 + i * 24} width={w * 2.4} height={10} rx={4} fill={o.colori?.[0] || '#39FF88'} opacity={0.85} />)}
+          {o.testo ? <text x={0} y={-30} textAnchor="middle" dominantBaseline="central" fontFamily="Anton" fontSize={40} fill="#FF4D4D" stroke="#0B1410" strokeWidth={8} paintOrder="stroke" opacity={0.5 + 0.5 * Math.sin(frame / 3)}>{o.testo}</text> : null}
+        </g>
+      );
+    }
+    case 'bitcoin': {
+      const sx = Math.abs(Math.cos(frame / 14)) * 0.75 + 0.25;
+      return (
+        <g transform={`scale(${sx} 1)`}>
+          <circle r={100} fill="#F7931A" stroke={INK} strokeWidth={7} />
+          <circle r={80} fill="none" stroke="#FFC46B" strokeWidth={5} />
+          <g fill="none" stroke="white" strokeWidth={16} strokeLinejoin="round" strokeLinecap="round">
+            <path d="M-26,-50 V50 M-26,-50 H14 Q42,-50 42,-26 Q42,-2 14,-2 H-26 M-26,-2 H20 Q48,-2 48,24 Q48,50 20,50 H-26" />
+            <path d="M-10,-66 V-50 M14,-66 V-50 M-10,50 V66 M14,50 V66" strokeWidth={10} />
+          </g>
+        </g>
+      );
+    }
+    case 'dinosauro': {
+      const c = col[0] || '#5FA84A';
+      const t = frame / 5;
+      const jaw = Math.max(0, Math.sin(frame / 7)) * 16;
+      return (
+        <g transform={`translate(0 ${-Math.abs(Math.sin(t)) * 8})`}>
+          <ellipse cx={0} cy={118} rx={130} ry={16} fill="black" opacity={0.25} />
+          <path d="M-40,20 Q-150,10 -210,-20 Q-150,40 -60,70 Z" fill={c} stroke={INK} strokeWidth={6} strokeLinejoin="round" transform={`rotate(${Math.sin(t) * 4} -40 40)`} />
+          {[-30, 40].map((x, i) => <path key={x} d={`M${x - 26},40 L${x - 20 + (i ? 1 : -1) * Math.sin(t * 2) * 10},112 H${x + 24 + (i ? 1 : -1) * Math.sin(t * 2) * 10} L${x + 30},40 Z`} fill={c} stroke={INK} strokeWidth={6} strokeLinejoin="round" />)}
+          <ellipse cx={10} cy={20} rx={100} ry={70} fill={c} stroke={INK} strokeWidth={6} />
+          <path d="M-20,40 Q10,80 60,40" fill="none" stroke="#F4E3A1" strokeWidth={18} strokeLinecap="round" opacity={0.7} />
+          {[-40, -10, 20, 50].map((x) => <path key={x} d={`M${x},-46 l14,-26 l14,26 Z`} fill={col[1] || '#E8C14A'} stroke={INK} strokeWidth={4} strokeLinejoin="round" />)}
+          <path d="M70,30 Q100,40 92,60" fill="none" stroke={INK} strokeWidth={6} strokeLinecap="round" />
+          <g transform="translate(110 -40)">
+            <path d={`M-30,20 Q-40,-50 30,-56 Q100,-58 106,-10 L106,4 L-10,10 Z`} fill={c} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+            <path d={`M-10,10 L100,8 Q96,${36 + jaw} 40,${34 + jaw} Q0,${34 + jaw} -20,22 Z`} fill={c} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+            {[20, 40, 60, 80].map((x) => <path key={x} d={`M${x},6 l6,12 l6,-12`} fill="white" stroke={INK} strokeWidth={2} />)}
+            <circle cx={30} cy={-24} r={16} fill="white" stroke={INK} strokeWidth={4} /><circle cx={34} cy={-24} r={7} fill={INK} />
+          </g>
+        </g>
+      );
+    }
+    case 'meteorite': {
+      const sp = frame * 4;
+      return (
+        <g>
+          <path d="M-20,-30 L-260,-250 L-40,20 Z" fill="#FFB347" opacity={0.55} />
+          <path d="M-10,-20 L-190,-200 L-30,10 Z" fill="#FFE27A" opacity={0.8} />
+          <g transform={`rotate(${sp})`}>
+            <path d="M-60,-20 Q-50,-64 0,-62 Q56,-60 62,-6 Q60,50 4,58 Q-56,56 -60,-20 Z" fill="#6B5B4E" stroke={INK} strokeWidth={6} />
+            <circle cx={-14} cy={-18} r={13} fill="#4A3F36" /><circle cx={24} cy={18} r={9} fill="#4A3F36" /><circle cx={-20} cy={28} r={7} fill="#4A3F36" />
+          </g>
+        </g>
+      );
+    }
+    case 'osso': return (
+      <g transform={`rotate(${-20 + Math.sin(frame / 10) * 6})`}>
+        <path d="M-90,-14 H90 M-90,14 H90" stroke={INK} strokeWidth={6} />
+        <rect x={-90} y={-16} width={180} height={32} fill="#F3E9D2" />
+        {[-1, 1].map((s) => <g key={s}>{[-1, 1].map((v) => <circle key={v} cx={s * 100} cy={v * 22} r={26} fill="#F3E9D2" stroke={INK} strokeWidth={6} />)}</g>)}
+        <rect x={-90} y={-16} width={180} height={32} fill="#F3E9D2" />
+        <path d="M-90,-16 H90 M-90,16 H90" stroke={INK} strokeWidth={6} />
+      </g>
+    );
     case '?': case '!': return (
       <text x={0} y={0} textAnchor="middle" dominantBaseline="central" fontFamily="Anton" fontSize={170} fill="white" stroke={INK} strokeWidth={10} paintOrder="stroke"
         transform={`rotate(${Math.sin(frame / 8) * 8})`}>{o.tipo}</text>

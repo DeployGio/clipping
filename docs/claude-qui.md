@@ -19,19 +19,28 @@ animazioni più dettagliate che seguono il copione. Ogni orario usa SOLO copioni
 
 | orario | `"fascia"` | cosa racconta |
 |---|---|---|
-| 08:00 | `storia` | una curiosità di storia come finora ("assurda ma vera", mappa + personaggi) |
-| 12:00 | `crimine` | crimine e scontri veri: mafia, clan, gang, colpi famosi, mafia e politica, latitanti. Anche fatti recenti (2000-2025), non solo storia antica |
+| 08:00 | `storia` | una curiosità "assurda ma vera" da **tutta la storia della Terra**: formazione del pianeta, dinosauri, preistoria, antichità, Medioevo, età moderna, Novecento, fino agli anni 2000. Vedi la regola sotto |
+| 12:00 | `crimine` | crimine **attuale** (Gio 16/12): fatti dagli anni '90 a oggi, meglio se degli ultimi 15 anni. Hacker, furti di cripto, truffe online e deepfake, ransomware, dark web, colpi e furti famosi, evasioni, cartelli, mafie di oggi, latitanti presi. Non serve un omicidio: qualsiasi cosa del mondo criminale purché sia vera e interessante |
 | 17:00 | `relax` | storia leggera e divertente che fa sorridere: guerre buffe, confini strani, animali con un grado, errori innocui |
 
+- **Epoche (Gio 16/12):** "puoi prendere qualsiasi anno, anche i dinosauri". Per `storia` non restare tra il 1500 e il 1900:
+  gira su tutta la storia della Terra e non mettere mai due giorni di fila la stessa epoca (miliardi/milioni di anni fa,
+  preistoria, antichità, Medioevo, 1500-1800, 1900-oggi). Scegli sempre l'idea più interessante, non quella più facile.
+  Per la preistoria la mappa di oggi va bene (dove è successo, dove si trovano i fossili) con `anno` scritto come testo
+  ("66 milioni di anni fa"); omini e oggetti per queste storie: `cavernicolo`, `scienziato`, `dinosauro`, `meteorite`, `osso`.
+- **Crimine attuale (Gio 16/12):** i casi prima del 1980 (Al Capone, Lustig, Alcatraz, Gioconda...) NON vanno più nella
+  fascia `crimine`: se sono belli diventano `storia`. Per i casi informatici usa `hacker`, `computer`, `bitcoin`,
+  `telefono`, `soldi`, `manette`, `tribunale`. Le regole sulle persone vive qui sotto valgono ancora di più: tanti casi
+  recenti hanno solo indagati, quindi niente nomi se non c'è una condanna o una dichiarazione di colpevolezza.
 - **Il campo `"fascia"` va al primo livello del copione** (accanto ad `"argomento"`); il validatore dà errore se manca.
   Nel nome del file metti la fascia: `AAAAMMGG-HHMM-crimine-slug.json`. Gli argomenti in `data/argomenti.json` hanno
   già la loro `"fascia"`: prendi in ordine quelli della fascia che ti serve.
 - **Scorta: 2 copioni per fascia** (6 in tutto: uno per domani e uno di riserva per ogni orario). Se una fascia è a 0,
   il montaggio usa il primo copione pronto di un'altra fascia: il video esce lo stesso ma nel tipo sbagliato, quindi
   non lasciare mai una fascia vuota.
-- **Idee nuove (passo 4):** almeno 5 per fascia in coda. Per `crimine` cerca le storie che su YouTube hanno migliaia
-  di video (es. guerre tra clan a Marsiglia, French Connection, Cosa Nostra e il Maxiprocesso, Crips e Bloods, colpi
-  famosi, evasioni, truffatori come chi vendette la Torre Eiffel); per `relax` storie tenere o assurde senza morti.
+- **Idee nuove (passo 4):** almeno 5 per fascia in coda. Per `crimine` cerca casi recenti che su YouTube hanno migliaia
+  di video (es. furti di cripto, attacchi hacker, truffe deepfake, guerre tra clan a Marsiglia oggi, il furto al Louvre del
+  2025, latitanti presi dopo decenni, colpi e evasioni recenti); per `relax` storie tenere o assurde senza morti.
 
 - **Mai lo stesso video due volte (Gio 15/12 notte).** Prima di scegliere un argomento controlla `data/storico.json`,
   `data/copioni_pronti/` e `data/copioni_vecchio_stile/`. Si può tornare sulla stessa persona o entità (Napoleone,
