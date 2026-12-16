@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 16/12/2026 03:23_
+_Aggiornata: 16/12/2026 05:20_
 
 ## Stato
 
@@ -14,31 +14,31 @@ _Aggiornata: 16/12/2026 03:23_
 
 ## 📈 Views vere
 
-_Contatore pubblico di YouTube, letto il 16/12 03:23. (Le statistiche di Analytics arrivano con 2-3 giorni di ritardo: non usate qui.)_
+_Contatore pubblico di YouTube, letto il 16/12 05:20. (Le statistiche di Analytics arrivano con 2-3 giorni di ritardo: non usate qui.)_
 
-**15.494 views** su 19 video · media 815 a video · migliori: Dieci giorni del 1582 non sono mai  (1.369), Einstein presidente di Israele? Dis (1.258), Perché la Torre di Pisa pende (e no (1.107)
+**15.571 views** su 19 video · media 819 a video · migliori: Dieci giorni del 1582 non sono mai  (1.384), Einstein presidente di Israele? Dis (1.261), Perché la Torre di Pisa pende (e no (1.122)
 
 | Uscito | Titolo | Durata | Views | Views/ora | Like | Link |
 |---|---|---|---|---|---|---|
-| 15/12 20:57 | Napoleone non era basso: colpa di un righello | 59 s | **987** | 153.4 | 17 | [▶️](https://youtube.com/shorts/VqvbnF5hc1Y) |
-| 15/12 18:27 | Perché la Russia ha venduto l'Alaska? | 67 s | **1.067** | 119.5 | 14 | [▶️](https://youtube.com/shorts/ayt_Ni1gkQQ) |
-| 15/12 12:39 | Dieci giorni del 1582 non sono mai esistiti | 70 s | **1.369** | 92.9 | 36 | [▶️](https://youtube.com/shorts/0ajUp6TMCpg) |
-| 15/12 08:27 | Perché in Brasile si parla portoghese? | 69 s | **997** | 52.7 | 15 | [▶️](https://youtube.com/shorts/ezdZiepTDag) |
-| 15/12 00:25 | Perché la Torre di Pisa pende (e non cade) | 79 s | **1.107** | 41.0 | 15 | [▶️](https://youtube.com/shorts/feEXeNr02bU) |
-| 14/12 23:48 | La Statua della Libertà non era verde | 61 s | **999** | 36.2 | 18 | [▶️](https://youtube.com/shorts/33b_EAGtzF0) |
-| 14/12 23:25 | Il computer di 2000 anni fa uscito dal mare | 46 s | **908** | 32.5 | 18 | [▶️](https://youtube.com/shorts/a8_btGuKmQc) |
-| 14/12 21:00 | I samurai vincevano col fucile, non con la spada | 63 s | **259** | 8.5 | 4 | [▶️](https://youtube.com/shorts/aH4WYyYJhaI) |
-| 14/12 18:30 | Napoleone sconfitto dai conigli | 51 s | **921** | 28.0 | 15 | [▶️](https://youtube.com/shorts/PKrom0iuLeQ) |
-| 14/12 12:30 | Il tuo cuore pesato contro una piuma | 48 s | **449** | 11.5 | 12 | [▶️](https://youtube.com/shorts/jrOA_J9PxSs) |
-| 14/12 09:00 | Il primo bug informatico era una falena vera | 42 s | **309** | 7.3 | 4 | [▶️](https://youtube.com/shorts/MAIxj5-EgS8) |
-| 13/12 22:00 | Il primo selfie della storia è del 1839 | 53 s | **508** | 9.5 | 10 | [▶️](https://youtube.com/shorts/Qbtm-oaLI34) |
-| 13/12 21:00 | Le carote erano viola: chi le ha fatte arancioni? | 48 s | **872** | 16.0 | 15 | [▶️](https://youtube.com/shorts/dO9ZMXMSi90) |
-| 13/12 12:54 | La Torre Eiffel aveva una data di scadenza | 54 s | **691** | 11.1 | 13 | [▶️](https://youtube.com/shorts/y7diY4xOWsA) |
-| 13/12 12:24 | Einstein presidente di Israele? Disse no | 50 s | **1.258** | 20.0 | 19 | [▶️](https://youtube.com/shorts/4Hvl-i8dFVg) |
-| 13/12 12:19 | La guerra più breve della storia: 38 minuti | 53 s | **1.094** | 17.3 | 18 | [▶️](https://youtube.com/shorts/8KeFodzve2k) |
-| 13/12 12:19 | Pipì sui denti? I Romani ridevano… ma la tassavano | 52 s | **1.002** | 15.9 | 13 | [▶️](https://youtube.com/shorts/-PIVrEC0TQU) |
-| 12/12 21:42 | Cento unicorni d'oro in tasca a un inglese | 53 s | **215** | 2.8 | 7 | [▶️](https://youtube.com/shorts/So3tevIDiSc) |
-| 12/12 20:50 | Oxford faceva lezione prima che nascesse Tenochtitlan | 65 s | **482** | 6.1 | 7 | [▶️](https://youtube.com/shorts/yPp9jTOFziU) |
+| 15/12 20:57 | Napoleone non era basso: colpa di un righello | 59 s | **987** | 117.7 | 17 | [▶️](https://youtube.com/shorts/VqvbnF5hc1Y) |
+| 15/12 18:27 | Perché la Russia ha venduto l'Alaska? | 67 s | **1.070** | 98.4 | 14 | [▶️](https://youtube.com/shorts/ayt_Ni1gkQQ) |
+| 15/12 12:39 | Dieci giorni del 1582 non sono mai esistiti | 70 s | **1.384** | 83.0 | 36 | [▶️](https://youtube.com/shorts/0ajUp6TMCpg) |
+| 15/12 08:27 | Perché in Brasile si parla portoghese? | 69 s | **999** | 47.8 | 15 | [▶️](https://youtube.com/shorts/ezdZiepTDag) |
+| 15/12 00:25 | Perché la Torre di Pisa pende (e non cade) | 79 s | **1.122** | 38.8 | 15 | [▶️](https://youtube.com/shorts/feEXeNr02bU) |
+| 14/12 23:48 | La Statua della Libertà non era verde | 61 s | **999** | 33.8 | 18 | [▶️](https://youtube.com/shorts/33b_EAGtzF0) |
+| 14/12 23:25 | Il computer di 2000 anni fa uscito dal mare | 46 s | **921** | 30.8 | 18 | [▶️](https://youtube.com/shorts/a8_btGuKmQc) |
+| 14/12 21:00 | I samurai vincevano col fucile, non con la spada | 63 s | **261** | 8.1 | 4 | [▶️](https://youtube.com/shorts/aH4WYyYJhaI) |
+| 14/12 18:30 | Napoleone sconfitto dai conigli | 51 s | **932** | 26.8 | 16 | [▶️](https://youtube.com/shorts/PKrom0iuLeQ) |
+| 14/12 12:30 | Il tuo cuore pesato contro una piuma | 48 s | **459** | 11.2 | 12 | [▶️](https://youtube.com/shorts/jrOA_J9PxSs) |
+| 14/12 09:00 | Il primo bug informatico era una falena vera | 42 s | **312** | 7.0 | 4 | [▶️](https://youtube.com/shorts/MAIxj5-EgS8) |
+| 13/12 22:00 | Il primo selfie della storia è del 1839 | 53 s | **508** | 9.2 | 10 | [▶️](https://youtube.com/shorts/Qbtm-oaLI34) |
+| 13/12 21:00 | Le carote erano viola: chi le ha fatte arancioni? | 48 s | **872** | 15.5 | 15 | [▶️](https://youtube.com/shorts/dO9ZMXMSi90) |
+| 13/12 12:54 | La Torre Eiffel aveva una data di scadenza | 54 s | **691** | 10.7 | 13 | [▶️](https://youtube.com/shorts/y7diY4xOWsA) |
+| 13/12 12:24 | Einstein presidente di Israele? Disse no | 50 s | **1.261** | 19.4 | 19 | [▶️](https://youtube.com/shorts/4Hvl-i8dFVg) |
+| 13/12 12:19 | La guerra più breve della storia: 38 minuti | 53 s | **1.094** | 16.8 | 18 | [▶️](https://youtube.com/shorts/8KeFodzve2k) |
+| 13/12 12:19 | Pipì sui denti? I Romani ridevano… ma la tassavano | 52 s | **1.002** | 15.4 | 13 | [▶️](https://youtube.com/shorts/-PIVrEC0TQU) |
+| 12/12 21:42 | Cento unicorni d'oro in tasca a un inglese | 53 s | **215** | 2.7 | 7 | [▶️](https://youtube.com/shorts/So3tevIDiSc) |
+| 12/12 20:50 | Oxford faceva lezione prima che nascesse Tenochtitlan | 65 s | **482** | 6.0 | 7 | [▶️](https://youtube.com/shorts/yPp9jTOFziU) |
 
 ## Connessioni
 
@@ -204,6 +204,7 @@ Un maiale quasi scatena una guerra. Nel 1859 un'isola è contesa tra americani e
 - (15/12, Ada) Le frasi su un concetto astratto ("la madre la cresce lontano dalla poesia") non hanno un'atmosfera che le mostri: la candela stock non diceva niente. In quei casi usa l'animazione principale in una tappa con un cartellino che nomina il concetto, mai una clip.
 - (15/12, Torre di Pisa) Nelle animazioni continue funziona un pannello fisso in basso (anno + misura che cambia con la voce): lo spettatore vede la storia avanzare. Ogni animazione continua nuova ne ha uno (Emù: EMÙ · data · SOLDATI).
 - (15/12, Ada) L'ultimo visual non deve essere un pop-up con didascalia in basso: la frase finale dei sottotitoli lo copre (vetrina "Science Museum" coperta da "curiosità al giorno"). Chiudi con l'animazione principale.
+- (16/12, views) Gli omini rendono molto di più: 60-226 views/ora nelle prime ore (Napoleone basso, Alaska, calendario) contro 10-45 dello stile vecchio a pari età. Anche a 59-70 s: la storia e il movimento contano più dei secondi.
 
 ### Ultima analisi settimanale
 
