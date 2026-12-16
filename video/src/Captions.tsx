@@ -16,7 +16,7 @@ export const Captions: React.FC<{groups: CaptionGroup[]; theme: Theme}> = ({grou
   return (
     <AbsoluteFill style={{justifyContent: 'flex-start', alignItems: 'center'}}>
       <div style={{
-        position: 'absolute', top: 1250, left: 50, width: 840, /* zona sicura: a destra i pulsanti di YouTube */ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', rowGap: 4,
+        position: 'absolute', top: 1250, width: 1000, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', rowGap: 4,
         transform: `scale(${0.85 + 0.15 * enter})`, opacity: enter,
       }}>
         {g.words.map((w, i) => {

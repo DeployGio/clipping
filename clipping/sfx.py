@@ -43,30 +43,6 @@ def _key(rng: np.random.Generator) -> np.ndarray:
     return (0.6 * rng.standard_normal(n) * np.exp(-t * 260) + 0.5 * np.sin(2 * np.pi * 1500 * t) * np.exp(-t * 200))
 
 
-def _scrib(rng: np.random.Generator, dur: float) -> np.ndarray:
-    """Pennarello sulla carta (fumetto che si scrive): fruscio a colpetti, un tratto ogni ~0,09 s."""
-    n = max(1, int(SR * dur))
-    t = np.arange(n) / SR
-    noise = rng.standard_normal(n)
-    hp = np.diff(noise, prepend=0.0)  # via i bassi: suono "secco" di carta
-    strokes = 0.55 + 0.45 * np.abs(np.sin(np.pi * t / (0.09 + 0.02 * rng.random())))
-    env = np.minimum(1, t / 0.02) * np.minimum(1, (dur - t) / 0.05).clip(0, 1)
-    out = hp * strokes * env
-    return out / (np.abs(out).max() + 1e-9)
-
-
-def fumetto_dur(text: str) -> float:
-    """Stessa durata di fumettoDur in video/src/Geo.tsx."""
-    return min(1.15, 0.38 + 0.032 * len(str(text).replace("\n", "")))
-
-
-def _fumetto(add, rng, text: str, t: float) -> None:
-    """Il fumetto si disegna: tratto del contorno, poi la scritta col pennarello."""
-    d = fumetto_dur(text)
-    add(_scrib(rng, 0.3 * d), t, 0.10)
-    add(_scrib(rng, 0.64 * d), t + 0.36 * d, 0.13)
-
-
 def _boom(dur: float = 0.7) -> np.ndarray:
     """Colpo profondo da trailer: per titoli e colpi di scena."""
     t = np.linspace(0, dur, int(SR * dur), endpoint=False)
@@ -351,16 +327,14 @@ def _omini(add, sp: dict, pv: dict, t0: float, dur: float, rng, whoosh, pop, boo
         if o.get("chi") not in old:
             add(pop, t0 + 0.15 + i * 0.12, 0.42)
         if o.get("fumetto") and o.get("fumetto") not in [q.get("fumetto") for q in pv.get("omini") or []]:
-            _fumetto(add, rng, o["fumetto"], t0 + float(o.get("ritardo", 0.55)))
+            add(pop, t0 + float(o.get("ritardo", 0.55)), 0.3)
         if o.get("umore") == "angry":
             add(_boom(0.35), t0 + 0.4, 0.25)
         if o.get("verso") or o.get("verso_schermo"):
             for j in range(int(dur * 4)):
                 add(_hoof(rng) * 0.5, t0 + 0.3 + j / 4, 0.07)
-    pb = [q.get("testo") for q in pv.get("fumetti") or []]
     for i, b2 in enumerate(sp.get("fumetti") or []):
-        if b2.get("testo") and b2.get("testo") not in pb:
-            _fumetto(add, rng, b2["testo"], t0 + float(b2.get("ritardo", 0.3 + i * 0.45)))
+        add(pop, t0 + float(b2.get("ritardo", 0.3 + i * 0.35)), 0.35)
     pf = {n: (v.get("faccia") if isinstance(v, dict) else None) for n, v in (pv.get("paesi") or {}).items()}
     for n, v in (sp.get("paesi") or {}).items():
         f = v.get("faccia") if isinstance(v, dict) else None
@@ -368,9 +342,8 @@ def _omini(add, sp: dict, pv: dict, t0: float, dur: float, rng, whoosh, pop, boo
             add(pop, t0 + 0.2, 0.35)
             if f == "shock":
                 add(_chime(1320), t0 + 0.3, 0.18)
-        pvv = (pv.get("paesi") or {}).get(n)
-        if isinstance(v, dict) and v.get("fumetto") and not (isinstance(pvv, dict) and pvv.get("fumetto") == v.get("fumetto")):
-            _fumetto(add, rng, v["fumetto"], t0 + 0.6)
+        if isinstance(v, dict) and v.get("fumetto"):
+            add(pop, t0 + 0.6, 0.3)
     if set(sp.get("paesi") or {}) - set(pv.get("paesi") or {}):
         add(_chime(784), t0 + 0.35, 0.16)  # nuovi paesi colorati
     pl = [str(l.get("punti")) for l in pv.get("linee") or []]

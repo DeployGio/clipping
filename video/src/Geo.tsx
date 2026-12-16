@@ -165,65 +165,26 @@ const Chibi: React.FC<{kind: Kind; mood?: Mood; s?: number; bob?: number; flip?:
   );
 };
 
-// Fumetto che si DISEGNA a mano (Gio 16/12: "cambiamo l'animazione del fumetto"): niente più "pop" che rimbalza.
-// Entrata (p 0→1, lineare nel tempo, vedi fumettoDur): il pennarello traccia il contorno partendo dalla codina,
-// la carta si riempie, poi la battuta si scrive da sinistra a destra, riga per riga, con la punta del pennarello
-// che corre sul testo. Uscita (out): si accartoccia un attimo e sparisce verso l'alto.
-// Fuori dai bordi: resta sempre nella zona sicura (niente sotto i pulsanti di YouTube a destra).
-export const SAFE = {x0: 40, x1: 900, y0: 380, y1: 1160};
-export const fumettoDur = (text: string) => Math.min(1.15, 0.38 + 0.032 * text.replace(/\n/g, '').length);
-const easeO = (x: number) => 1 - Math.pow(1 - Math.max(0, Math.min(1, x)), 3);
-const cl01 = (x: number) => Math.max(0, Math.min(1, x));
-let bubbleSeq = 0;
-export const Bubble: React.FC<{x: number; y: number; text: string; p: number; tail?: 'down' | 'up' | 'left' | 'right'; size?: number; out?: boolean}> = ({x, y, text, p, tail = 'down', size = 66, out = false}) => {
-  const [uid] = React.useState(() => `fm${bubbleSeq++}`);
+// Fumetto bianco scritto a mano (Caveat) con la codina verso chi parla.
+export const Bubble: React.FC<{x: number; y: number; text: string; p: number; tail?: 'down' | 'up' | 'left' | 'right'; size?: number}> = ({x, y, text, p, tail = 'down', size = 66}) => {
   if (p <= 0.01) return null;
   const lines = text.split('\n');
   const w = Math.max(...lines.map((l) => l.length)) * size * 0.46 + 70;
   const h = lines.length * size * 1.08 + 40;
-  const bx = Math.max(SAFE.x0 + w / 2, Math.min(SAFE.x1 - w / 2, x));
-  const by = Math.max(SAFE.y0 + h / 2, y);
+  const bx = Math.max(20 + w / 2, Math.min(W - 20 - w / 2, x));
   const tx = Math.max(-w / 2 + 40, Math.min(w / 2 - 40, x - bx));
-  const r = 26, hw = w / 2, hh = h / 2;
-  // contorno unico (bolla + codina) così il pennarello lo traccia in un solo gesto, partendo dalla punta della codina
-  const d = tail === 'up'
-    ? `M${tx},${-hh - 40} L${tx + 26},${-hh} H${hw - r} Q${hw},${-hh} ${hw},${-hh + r} V${hh - r} Q${hw},${hh} ${hw - r},${hh} H${-hw + r} Q${-hw},${hh} ${-hw},${hh - r} V${-hh + r} Q${-hw},${-hh} ${-hw + r},${-hh} H${tx - 22} Z`
-    : `M${tx},${hh + 40} L${tx - 22},${hh} H${-hw + r} Q${-hw},${hh} ${-hw},${hh - r} V${-hh + r} Q${-hw},${-hh} ${-hw + r},${-hh} H${hw - r} Q${hw},${-hh} ${hw},${-hh + r} V${hh - r} Q${hw},${hh} ${hw - r},${hh} H${tx + 26} Z`;
-  // tempi dell'entrata
-  const a = out ? 1 : cl01(p);
-  const stroke = easeO(a / 0.4);
-  const fill = cl01((a - 0.18) / 0.25);
-  const write = cl01((a - 0.36) / 0.64);
-  const total = lines.reduce((n, l) => n + Math.max(1, l.length), 0);
-  let done = 0;
-  const lineP = lines.map((l) => { const L = Math.max(1, l.length); const q = cl01((write * total - done) / L); done += L; return q; });
-  const cur = lineP.findIndex((q) => q < 1);
-  // uscita: piccola strizzata e via verso l'alto
-  const o = out ? cl01(p) : 1;
-  const sc = out ? 0.8 + 0.2 * o : 0.94 + 0.06 * easeO(a / 0.5);
-  const lift = out ? -28 * (1 - o) : 0;
-  const lineY = (i: number) => (i - (lines.length - 1) / 2) * size * 1.05;
   return (
-    <g transform={`translate(${bx} ${by + lift}) scale(${sc}) rotate(${out ? 4 * (1 - o) : 0})`} opacity={out ? o : 1}>
-      <defs>
-        {lines.map((_, i) => (
-          <clipPath key={i} id={`${uid}l${i}`}><rect x={-hw} y={lineY(i) - size * 0.7} width={w * lineP[i]} height={size * 1.4} /></clipPath>
-        ))}
-      </defs>
-      <path d={d} transform="translate(6 10)" fill="black" opacity={0.25 * fill} />
-      <path d={d} fill="white" fillOpacity={fill} stroke="none" />
-      <path d={d} fill="none" stroke={INK} strokeWidth={6} strokeLinejoin="round" strokeLinecap="round" pathLength={1}
-        strokeDasharray="1 1" strokeDashoffset={1 - stroke} />
+    <g transform={`translate(${bx} ${y}) scale(${Math.max(0, p)})`} opacity={Math.min(1, p * 2)}>
+      <rect x={-w / 2 + 6} y={-h / 2 + 10} width={w} height={h} rx={26} fill="black" opacity={0.25} />
+      {tail === 'down' ? <path d={`M${tx - 22},${h / 2 - 4} L${tx},${h / 2 + 40} L${tx + 26},${h / 2 - 4}`} fill="white" stroke={INK} strokeWidth={6} strokeLinejoin="round" /> : null}
+      {tail === 'up' ? <path d={`M${tx - 22},${-h / 2 + 4} L${tx},${-h / 2 - 40} L${tx + 26},${-h / 2 + 4}`} fill="white" stroke={INK} strokeWidth={6} strokeLinejoin="round" /> : null}
+      <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={26} fill="white" stroke={INK} strokeWidth={6} />
+      {tail === 'down' ? <rect x={tx - 20} y={h / 2 - 8} width={44} height={10} fill="white" /> : null}
+      {tail === 'up' ? <rect x={tx - 20} y={-h / 2 - 2} width={44} height={10} fill="white" /> : null}
       {lines.map((l, i) => (
-        <text key={i} x={0} y={lineY(i)} textAnchor="middle" dominantBaseline="central" clipPath={`url(#${uid}l${i})`}
+        <text key={i} x={0} y={(i - (lines.length - 1) / 2) * size * 1.05} textAnchor="middle" dominantBaseline="central"
           fontFamily="Caveat" fontWeight={700} fontSize={size} fill={INK}>{l}</text>
       ))}
-      {!out && write > 0 && write < 1 && cur >= 0 ? (
-        <g transform={`translate(${-hw + w * lineP[cur]} ${lineY(cur) + size * 0.28}) rotate(28)`}>
-          <rect x={-5} y={-46} width={12} height={44} rx={3} fill="#E63946" stroke={INK} strokeWidth={3} />
-          <path d="M-5,-4 L1,8 L7,-4 Z" fill={INK} />
-        </g>
-      ) : null}
     </g>
   );
 };

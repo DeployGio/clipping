@@ -10,20 +10,12 @@ import {AbsoluteFill, Easing, Img, continueRender, delayRender, interpolate, sta
 import type {Segment} from './Short';
 import {useStageClock} from './Continuo';
 import type {ContinuousProps} from './Continuo';
-import {Bubble, Face, Hatch, INK, SKIN, SAFE, fumettoDur} from './Geo';
+import {Bubble, Face, Hatch, INK, SKIN} from './Geo';
 import type {Mood} from './Geo';
 
 const W = 1080, H = 1920;
 const DEG = Math.PI / 180;
-// "Ogni cosa ha il suo posto" (Gio 16/12, dal video di riferimento sulle zone dello schermo), adattato ai nostri Shorts:
-//   y 0-230     barra di YouTube in alto: niente di importante (l'anno sta subito sotto, y 235-375)
-//   y 380-1160  PALCO: omini, fumetti, oggetti, facce; x 40-900 (a destra di 900 ci sono like/commenti/condividi)
-//   y 1160      pillole e cartelli, appoggiati sopra i sottotitoli
-//   y 1250-1460 sottotitoli (Captions.tsx), centrati sul palco
-//   y > 1480    titolo, canale e "iscriviti" di YouTube: solo mappa
-// Il centro della scena è spostato a sinistra (CX) così niente finisce sotto la colonna dei pulsanti.
-const CX = 470;
-const CY = 720; // centro della mappa sullo schermo
+const CY = 700; // centro della mappa sullo schermo (i sottotitoli stanno sotto, da y 1250)
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const RW = 6000, RH = 3409, RTOP = 78, K0 = RW / (2 * Math.PI);
 const merc = (latDeg: number) => Math.log(Math.tan(Math.PI / 4 + (Math.max(-85, Math.min(85, latDeg)) * DEG) / 2));
@@ -550,24 +542,20 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
   const lat = c.blend((_, i) => cams[i][1], tr);
   const span = Math.exp(c.blend((_, i) => Math.log(cams[i][2]), tr)) * (1 - 0.015 * Math.sin(frame / 70));
   const kk = W / (span * DEG);
-  const proj = geoMercator().center([lon, lat]).scale(kk).translate([CX, CY]).clipExtent([[-80, -80], [W + 80, H + 80]]);
+  const proj = geoMercator().center([lon, lat]).scale(kk).translate([W / 2, CY]).clipExtent([[-80, -80], [W + 80, H + 80]]);
   const path = geoPath(proj);
   const pt = (p: number[]) => proj(p as [number, number]) || [-999, -999];
   const zs = Math.max(0.5, Math.min(1.2, 48 / span));
   const s = kk / K0;
-  const rx = CX - kk * lon * DEG - (RW / 2) * s;
+  const rx = W / 2 - kk * lon * DEG - (RW / 2) * s;
   const ry = CY + kk * merc(lat) - K0 * merc(RTOP) * s;
   const bob = frame / 6;
   const blink = frame % 90 < 4;
-  // `schermo` nei copioni è pensato su 1080 di larghezza: lo spostiamo come la mappa (centro in CX), così resta tutto allineato
-  const scr = (v: [number, number]): [number, number] => [v[0] + CX - W / 2, v[1]];
-  const raw = (w: Where | undefined): [number, number] => (w?.schermo ? scr(w.schermo) : w?.dove ? (pt(w.dove) as [number, number]) : [CX, CY]);
-  // tutto quello che va letto resta nel palco (zona sicura), anche se il copione o la mappa lo mettono sul bordo
-  const inSafe = ([x, y]: [number, number], top = SAFE.y0, bottom = SAFE.y1, mx = 70): [number, number] =>
-    [Math.max(SAFE.x0 + mx, Math.min(SAFE.x1 - mx, x)), Math.max(top, Math.min(bottom, y))];
-  const where = (w: Where | undefined): [number, number] => inSafe(raw(w));
-  // il fumetto si scrive in fumettoDur secondi dopo il ritardo
-  const scrivi = (delay: number, text: string) => interpolate(local, [delay, delay + fumettoDur(text)], [0, 1], clamp);
+  // Gio 16/12 (video di riferimento): centrare bene le cose. Niente attaccato o tagliato ai bordi: stesso margine a
+  // sinistra e a destra, così la scena resta centrata.
+  const MX = 90;
+  const centra = ([x, y]: [number, number]): [number, number] => [Math.max(MX, Math.min(W - MX, x)), y];
+  const where = (w: Where | undefined): [number, number] => centra(w?.schermo ? w.schermo : w?.dove ? (pt(w.dove) as [number, number]) : [W / 2, CY]);
   // compare con una molla quando la tappa inizia; svanisce nei primi 0,3 s della tappa dopo
   const pop = (here: boolean, before: boolean, delay = 0.15, cfg: any = {damping: 10, stiffness: 150}) =>
     here ? (before ? 1 : sp(delay, cfg)) : before ? interpolate(local, [0, 0.3], [1, 0], clamp) : 0;
@@ -740,16 +728,16 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
           const f = byName(n);
           const at = src.dove || (f ? [f.properties.lx, f.properties.ly] : null);
           if (!at) return null;
-          let [x, y] = inSafe(pt(at) as [number, number], SAFE.y0 + 60, SAFE.y1 - 60, 60);
-          if (here && before && Q?.dove && P?.dove) { const [qx, qy] = inSafe(pt(Q.dove) as [number, number], SAFE.y0 + 60, SAFE.y1 - 60, 60); const q = interpolate(local, [0, 1], [0, 1], clamp); x = qx + (x - qx) * q; y = qy + (y - qy) * q; }
+          let [x, y] = centra(pt(at) as [number, number]);
+          if (here && before && Q?.dove && P?.dove) { const [qx, qy] = centra(pt(Q.dove) as [number, number]); const q = interpolate(local, [0, 1], [0, 1], clamp); x = qx + (x - qx) * q; y = qy + (y - qy) * q; }
           const moodChange = here && before && Q?.faccia !== P?.faccia ? 1 + 0.18 * Math.sin(Math.min(1, local / 0.35) * Math.PI) : 1;
           const sc = zs * (src.scala ?? 1) * Math.max(0, p) * moodChange;
-          const bubble = here && P?.fumetto ? (before && Q?.fumetto === P.fumetto ? 1 : scrivi(0.6, P.fumetto)) : !here && Q?.fumetto ? interpolate(local, [0, 0.3], [1, 0], clamp) : (here && before && P?.fumetto && P.fumetto === Q?.fumetto ? 1 : 0);
+          const bubble = here && P?.fumetto ? sp(0.6, {damping: 10, stiffness: 150}) : !here && Q?.fumetto ? interpolate(local, [0, 0.3], [1, 0], clamp) : (here && before && P?.fumetto && P.fumetto === Q?.fumetto ? 1 : 0);
           const text = (here ? P?.fumetto : Q?.fumetto) || '';
           return (
             <g key={`f${n}`}>
               <g transform={`translate(${x} ${y}) scale(${sc})`}><Face mood={src.faccia as Mood} blink={blink && src.faccia !== 'happy'} s={1.2} /></g>
-              {text ? <Bubble x={x + 30} y={Math.max(300 + text.split('\n').length * 34, y - 170 * zs - 60)} text={text} p={bubble} size={64} out={!here} /> : null}
+              {text ? <Bubble x={x + 30} y={Math.max(300 + text.split('\n').length * 34, y - 170 * zs - 60)} text={text} p={bubble} size={64} /> : null}
             </g>
           );
         })}
@@ -757,13 +745,12 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
         {/* fumetti liberi (paesi, città, voci) */}
         {(cur.fumetti || []).map((b, i) => {
           const [x, y] = where(b);
-          return <Bubble key={`b${i}`} x={x} y={Math.max(300, y - 70)} text={b.testo} p={(prevT?.fumetti || []).find((q) => q.testo === b.testo) ? 1 : scrivi(b.ritardo ?? 0.3 + i * 0.45, b.testo)} size={58} />;
+          return <Bubble key={`b${i}`} x={x} y={Math.max(300, y - 70)} text={b.testo} p={sp(b.ritardo ?? 0.3 + i * 0.35, {damping: 10, stiffness: 150})} size={58} />;
         })}
         {(prevT?.fumetti || []).map((b, i) => {
           const [x, y] = where(b);
-          if ((cur.fumetti || []).find((q) => q.testo === b.testo)) return null;
           const p = interpolate(local, [0, 0.3], [1, 0], clamp);
-          return p > 0.01 ? <Bubble key={`bp${i}`} x={x} y={Math.max(300, y - 70)} text={b.testo} p={p} size={58} out /> : null;
+          return p > 0.01 ? <Bubble key={`bp${i}`} x={x} y={Math.max(300, y - 70)} text={b.testo} p={p} size={58} /> : null;
         })}
 
         {/* omini */}
@@ -773,9 +760,8 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
           const p = pop(!!o, !!ob, (o?.ritardo ?? 0.15) + ci * 0.12, {damping: 9, stiffness: 150});
           if (p < 0.01) return null;
           const me = (o || ob)!;
-          const feet = (v: [number, number]) => inSafe(v, SAFE.y0 + 480, SAFE.y1 - 10, 80); // piedi: la testa e il fumetto devono stare nel palco
-          const endOf = (q: OminoSpec): [number, number] => feet(q.verso_schermo ? scr(q.verso_schermo) : q.verso ? (pt(q.verso) as [number, number]) : raw(q));
-          let [x, y] = o ? feet(raw(o)) : endOf(ob!);
+          const endOf = (q: OminoSpec): [number, number] => centra(q.verso_schermo ? q.verso_schermo : q.verso ? (pt(q.verso) as [number, number]) : where(q));
+          let [x, y] = o ? where(o) : endOf(ob!);
           if (o && (o.verso || o.verso_schermo)) {
             const [ex, ey] = endOf(o);
             const q = interpolate(local, [0.3, len], [0, 1], clamp);
@@ -790,7 +776,7 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
           const look = cast[chi] || {};
           const walking = !!(o && (o.verso || o.verso_schermo));
           const scl = 1.2 * (me.scala ?? 1) * Math.max(0, p);
-          const bubP = o?.fumetto ? (ob?.fumetto === o.fumetto ? 1 : scrivi(o.ritardo ?? 0.55, o.fumetto)) : ob?.fumetto ? interpolate(local, [0, 0.3], [1, 0], clamp) : 0;
+          const bubP = o?.fumetto ? (ob?.fumetto === o.fumetto ? 1 : sp(o.ritardo ?? 0.55, {damping: 10, stiffness: 150})) : ob?.fumetto ? interpolate(local, [0, 0.3], [1, 0], clamp) : 0;
           const text = (o ? o.fumetto : ob?.fumetto) || '';
           const lines = text.split('\n').length;
           return (
@@ -799,7 +785,7 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
                 <Omino tipo={look.tipo} colori={look.colori} pelle={look.pelle} barba={look.barba} baffi={look.baffi} capelli={look.capelli}
                   mood={me.umore || 'calm'} bob={walking ? bob * 1.6 + ci : bob * 0.6 + ci} flip={me.gira} prop={me.oggetto} walk={walking} />
               </g>
-              {text ? <Bubble x={x} y={Math.max(290 + (lines * 64 * 1.08 + 40) / 2, y - 330 * 1.2 * (me.scala ?? 1) - (lines * 64 * 1.08 + 40) / 2 - 44)} text={text} p={bubP} size={64} out={!o?.fumetto} /> : null}
+              {text ? <Bubble x={x} y={Math.max(290 + (lines * 64 * 1.08 + 40) / 2, y - 330 * 1.2 * (me.scala ?? 1) - (lines * 64 * 1.08 + 40) / 2 - 44)} text={text} p={bubP} size={64} /> : null}
             </g>
           );
         })}
@@ -830,9 +816,9 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
         const p = ct ? (same ? 1 : sp(0.15, {damping: 10, stiffness: 150})) : cp ? interpolate(local, [0, 0.3], [1, 0], clamp) : 0;
         const src = ct || cp;
         if (!src || p < 0.01) return null;
-        const [x, y] = src.schermo || src.dove ? inSafe(raw(src), SAFE.y0 + 140, SAFE.y1, 220) : [CX, SAFE.y1];
+        const [x, y] = src.schermo || src.dove ? where(src) : [W / 2, 300];
         return (
-          <div style={{position: 'absolute', left: x, top: y, maxWidth: SAFE.x1 - SAFE.x0, transform: `translate(-50%, -100%) scale(${p})`, transformOrigin: '50% 100%',
+          <div style={{position: 'absolute', left: Math.max(MX + 150, Math.min(W - MX - 150, x)), top: y, transform: `translate(-50%, -100%) scale(${p})`, transformOrigin: '50% 100%',
             background: src.colore || '#1E4FA3', border: `6px solid ${INK}`, borderRadius: 16, padding: '12px 30px', boxShadow: '0 14px 30px rgba(0,0,0,0.5)', textAlign: 'center', whiteSpace: 'nowrap'}}>
             {src.sopra ? <div style={{fontFamily: 'Montserrat', fontWeight: 800, fontSize: 26, color: '#CFE0FF', letterSpacing: 3}}>{src.sopra}</div> : null}
             <div style={{fontFamily: 'Anton', fontSize: 64, color: 'white', letterSpacing: 2}}>{src.testo}</div>
@@ -842,7 +828,7 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
 
       {/* anno in alto */}
       {yrP > 0.01 && yrText ? (
-        <div style={{position: 'absolute', top: 228, left: 0, width: CX * 2, textAlign: 'center', transform: `scale(${0.6 + 0.4 * Math.min(1, yrP)})`, opacity: Math.min(1, yrP * 1.5)}}>
+        <div style={{position: 'absolute', top: 110, left: 0, right: 0, textAlign: 'center', transform: `scale(${0.6 + 0.4 * Math.min(1, yrP)})`, opacity: Math.min(1, yrP * 1.5)}}>
           <span style={{fontFamily: 'Anton', fontSize: 120, color: '#FFE54C', WebkitTextStroke: '12px #24160E', paintOrder: 'stroke fill', letterSpacing: 3, textShadow: '0 10px 24px rgba(0,0,0,0.5)'}}>{yrText}</span>
         </div>
       ) : null}
