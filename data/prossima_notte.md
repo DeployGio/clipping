@@ -1,4 +1,7 @@
 # Lavoro per la prossima notte
+- **16/12 notte: scorta già pronta per il 17/12 (barba, Al Capone, Isola dei Fagiani). Stanotte scrivi i 3 copioni per il 18/12 (uno per fascia) e, se resta tempo, migliora gli zoom stretti (punto 2 del rapporto 16/12).**
+- Prossimi dalla coda: storia = Grande Incendio di Londra / Terracotta / Stele di Rosetta (Napoleone basso già fatto); crimine = colpo di Anversa 2003, French Connection; relax = Llívia, guerra del whisky, guerra del secchio.
+- Prima di scrivere leggi la sezione "Trappole" in docs/omini.md (verso in gradi, numeri e cartelli in basso).
 - **Gio 15/12 notte: TRE FASCE (vedi docs/claude-qui.md, sezione in cima). Stanotte la scorta va rifatta così: 2 copioni `storia` (08:00), 2 `crimine` (12:00), 2 `relax` (17:00) — orari nuovi da 16/12; push e avvio del workflow entro le 05:30, ognuno con `"fascia"` al primo livello. Per il crimine: 3+ fonti, niente violenza esplicita, niente nomi di vivi non condannati. Usa i nuovi omini/oggetti (mafioso, poliziotto, giudice, sirena, giornale, tribunale, animali) e prova a fotogrammi ogni copione.**
 - **Gio 15/12 sera: da stanotte copioni omini da 90-110 parole con voce Diego +20% (40-50 s), prima frase di 4-7 parole con la sorpresa o la domanda. Statistiche: usare data/views.json (views vere), non statistiche.json.**
 

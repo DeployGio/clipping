@@ -40,3 +40,4 @@
 - (15/12, Ada) Le frasi su un concetto astratto ("la madre la cresce lontano dalla poesia") non hanno un'atmosfera che le mostri: la candela stock non diceva niente. In quei casi usa l'animazione principale in una tappa con un cartellino che nomina il concetto, mai una clip.
 - (15/12, Torre di Pisa) Nelle animazioni continue funziona un pannello fisso in basso (anno + misura che cambia con la voce): lo spettatore vede la storia avanzare. Ogni animazione continua nuova ne ha uno (Emù: EMÙ · data · SOLDATI).
 - (15/12, Ada) L'ultimo visual non deve essere un pop-up con didascalia in basso: la frase finale dei sottotitoli lo copre (vetrina "Science Museum" coperta da "curiosità al giorno"). Chiudi con l'animazione principale.
+- (16/12, views) Gli omini rendono molto di più: 60-226 views/ora nelle prime ore (Napoleone basso, Alaska, calendario) contro 10-45 dello stile vecchio a pari età. Anche a 59-70 s: la storia e il movimento contano più dei secondi.

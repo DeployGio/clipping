@@ -51,3 +51,11 @@ fumetti, tic per anni e numeri, fruscio+colpo per righe e frecce, onde per le na
 ## Prova a fotogrammi (0 crediti)
 `cd video && npm ci` (una volta), poi `python3 scripts/prova_omini.py data/copioni_pronti/COPIONE.json` e guarda
 `/tmp/omini-foglio.jpg` (un fotogramma per tappa, ~30 s di render).
+
+## Trappole viste nelle prove (16/12)
+- `verso` è sempre [lon, lat], anche se l'omino usa `schermo`: con `schermo` + `verso` in pixel l'omino sparisce dallo
+  schermo. Per farlo camminare usa `dove` + `verso` in gradi.
+- Pillole `numeri` e `cartello` in basso (`schermo` [540, 1150]): a metà schermo coprono i fumetti degli omini.
+- La faccia di un paese sta su `dove`: mettila lontana dagli omini (y ~1000) e dagli oggetti grandi, se no si sovrappone.
+- Le scritte di `isola`/`torre` stanno sotto l'oggetto: tienilo sopra y ~500 se in basso ci sono omini.
+- Zoom stretto su un solo paese (camera 5-12) = schermo tutto di un colore: preferisci un'inquadratura con un po' di mare o un vicino.
