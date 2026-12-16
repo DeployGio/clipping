@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 16/12/2026 08:58_
+_Aggiornata: 16/12/2026 11:59_
 
 ## Stato
 
@@ -14,39 +14,40 @@ _Aggiornata: 16/12/2026 08:58_
 
 ## 📈 Views vere
 
-_Contatore pubblico di YouTube, letto il 16/12 08:58. (Le statistiche di Analytics arrivano con 2-3 giorni di ritardo: non usate qui.)_
+_Contatore pubblico di YouTube, letto il 16/12 11:59. (Le statistiche di Analytics arrivano con 2-3 giorni di ritardo: non usate qui.)_
 
-**15.594 views** su 20 video · media 779 a video · migliori: Dieci giorni del 1582 non sono mai  (1.391), Einstein presidente di Israele? Dis (1.260), Perché la Torre di Pisa pende (e no (1.131)
+**15.924 views** su 21 video · media 758 a video · migliori: Dieci giorni del 1582 non sono mai  (1.493), Einstein presidente di Israele? Dis (1.261), Perché la Torre di Pisa pende (e no (1.175)
 
 | Uscito | Titolo | Durata | Views | Views/ora | Like | Link |
 |---|---|---|---|---|---|---|
-| 16/12 07:58 | Il re che fece crollare il prezzo dell'oro | 44 s | **0** | — | 0 | [▶️](https://youtube.com/shorts/JBIU2mRuScw) |
-| 15/12 20:57 | Napoleone non era basso: colpa di un righello | 59 s | **987** | 82.1 | 17 | [▶️](https://youtube.com/shorts/VqvbnF5hc1Y) |
-| 15/12 18:27 | Perché la Russia ha venduto l'Alaska? | 67 s | **1.070** | 73.7 | 14 | [▶️](https://youtube.com/shorts/ayt_Ni1gkQQ) |
-| 15/12 12:39 | Dieci giorni del 1582 non sono mai esistiti | 70 s | **1.391** | 68.5 | 37 | [▶️](https://youtube.com/shorts/0ajUp6TMCpg) |
-| 15/12 08:27 | Perché in Brasile si parla portoghese? | 69 s | **1.004** | 40.9 | 16 | [▶️](https://youtube.com/shorts/ezdZiepTDag) |
-| 15/12 00:25 | Perché la Torre di Pisa pende (e non cade) | 79 s | **1.131** | 34.7 | 15 | [▶️](https://youtube.com/shorts/feEXeNr02bU) |
-| 14/12 23:48 | La Statua della Libertà non era verde | 61 s | **999** | 30.1 | 18 | [▶️](https://youtube.com/shorts/33b_EAGtzF0) |
-| 14/12 23:25 | Il computer di 2000 anni fa uscito dal mare | 46 s | **921** | 27.5 | 18 | [▶️](https://youtube.com/shorts/a8_btGuKmQc) |
-| 14/12 21:00 | I samurai vincevano col fucile, non con la spada | 63 s | **261** | 7.3 | 5 | [▶️](https://youtube.com/shorts/aH4WYyYJhaI) |
-| 14/12 18:30 | Napoleone sconfitto dai conigli | 51 s | **931** | 24.2 | 16 | [▶️](https://youtube.com/shorts/PKrom0iuLeQ) |
-| 14/12 12:30 | Il tuo cuore pesato contro una piuma | 48 s | **458** | 10.3 | 12 | [▶️](https://youtube.com/shorts/jrOA_J9PxSs) |
-| 14/12 09:00 | Il primo bug informatico era una falena vera | 42 s | **316** | 6.6 | 4 | [▶️](https://youtube.com/shorts/MAIxj5-EgS8) |
-| 13/12 22:00 | Il primo selfie della storia è del 1839 | 53 s | **508** | 8.6 | 10 | [▶️](https://youtube.com/shorts/Qbtm-oaLI34) |
-| 13/12 21:00 | Le carote erano viola: chi le ha fatte arancioni? | 48 s | **872** | 14.5 | 15 | [▶️](https://youtube.com/shorts/dO9ZMXMSi90) |
-| 13/12 12:54 | La Torre Eiffel aveva una data di scadenza | 54 s | **691** | 10.2 | 13 | [▶️](https://youtube.com/shorts/y7diY4xOWsA) |
-| 13/12 12:24 | Einstein presidente di Israele? Disse no | 50 s | **1.260** | 18.4 | 19 | [▶️](https://youtube.com/shorts/4Hvl-i8dFVg) |
-| 13/12 12:19 | La guerra più breve della storia: 38 minuti | 53 s | **1.095** | 15.9 | 18 | [▶️](https://youtube.com/shorts/8KeFodzve2k) |
-| 13/12 12:19 | Pipì sui denti? I Romani ridevano… ma la tassavano | 52 s | **1.002** | 14.6 | 13 | [▶️](https://youtube.com/shorts/-PIVrEC0TQU) |
-| 12/12 21:42 | Cento unicorni d'oro in tasca a un inglese | 53 s | **215** | 2.6 | 7 | [▶️](https://youtube.com/shorts/So3tevIDiSc) |
-| 12/12 20:50 | Oxford faceva lezione prima che nascesse Tenochtitlan | 65 s | **482** | 5.7 | 7 | [▶️](https://youtube.com/shorts/yPp9jTOFziU) |
+| 16/12 11:57 | Il truffatore che vendette la Torre Eiffel | 51 s | **0** | — | 0 | [▶️](https://youtube.com/shorts/U4hNn0EnaZ8) |
+| 16/12 07:58 | Il re che fece crollare il prezzo dell'oro | 44 s | **98** | 24.4 | 0 | [▶️](https://youtube.com/shorts/JBIU2mRuScw) |
+| 15/12 20:57 | Napoleone non era basso: colpa di un righello | 59 s | **1.006** | 66.9 | 17 | [▶️](https://youtube.com/shorts/VqvbnF5hc1Y) |
+| 15/12 18:27 | Perché la Russia ha venduto l'Alaska? | 67 s | **1.072** | 61.2 | 14 | [▶️](https://youtube.com/shorts/ayt_Ni1gkQQ) |
+| 15/12 12:39 | Dieci giorni del 1582 non sono mai esistiti | 70 s | **1.493** | 64.0 | 37 | [▶️](https://youtube.com/shorts/0ajUp6TMCpg) |
+| 15/12 08:27 | Perché in Brasile si parla portoghese? | 69 s | **1.008** | 36.6 | 16 | [▶️](https://youtube.com/shorts/ezdZiepTDag) |
+| 15/12 00:25 | Perché la Torre di Pisa pende (e non cade) | 79 s | **1.175** | 33.0 | 15 | [▶️](https://youtube.com/shorts/feEXeNr02bU) |
+| 14/12 23:48 | La Statua della Libertà non era verde | 61 s | **999** | 27.6 | 18 | [▶️](https://youtube.com/shorts/33b_EAGtzF0) |
+| 14/12 23:25 | Il computer di 2000 anni fa uscito dal mare | 46 s | **932** | 25.5 | 18 | [▶️](https://youtube.com/shorts/a8_btGuKmQc) |
+| 14/12 21:00 | I samurai vincevano col fucile, non con la spada | 63 s | **261** | 6.7 | 5 | [▶️](https://youtube.com/shorts/aH4WYyYJhaI) |
+| 14/12 18:30 | Napoleone sconfitto dai conigli | 51 s | **957** | 23.1 | 17 | [▶️](https://youtube.com/shorts/PKrom0iuLeQ) |
+| 14/12 12:30 | Il tuo cuore pesato contro una piuma | 48 s | **478** | 10.1 | 13 | [▶️](https://youtube.com/shorts/jrOA_J9PxSs) |
+| 14/12 09:00 | Il primo bug informatico era una falena vera | 42 s | **317** | 6.2 | 4 | [▶️](https://youtube.com/shorts/MAIxj5-EgS8) |
+| 13/12 22:00 | Il primo selfie della storia è del 1839 | 53 s | **508** | 8.2 | 10 | [▶️](https://youtube.com/shorts/Qbtm-oaLI34) |
+| 13/12 21:00 | Le carote erano viola: chi le ha fatte arancioni? | 48 s | **873** | 13.9 | 15 | [▶️](https://youtube.com/shorts/dO9ZMXMSi90) |
+| 13/12 12:54 | La Torre Eiffel aveva una data di scadenza | 54 s | **691** | 9.7 | 13 | [▶️](https://youtube.com/shorts/y7diY4xOWsA) |
+| 13/12 12:24 | Einstein presidente di Israele? Disse no | 50 s | **1.261** | 17.6 | 19 | [▶️](https://youtube.com/shorts/4Hvl-i8dFVg) |
+| 13/12 12:19 | La guerra più breve della storia: 38 minuti | 53 s | **1.096** | 15.3 | 18 | [▶️](https://youtube.com/shorts/8KeFodzve2k) |
+| 13/12 12:19 | Pipì sui denti? I Romani ridevano… ma la tassavano | 52 s | **1.002** | 14.0 | 13 | [▶️](https://youtube.com/shorts/-PIVrEC0TQU) |
+| 12/12 21:42 | Cento unicorni d'oro in tasca a un inglese | 53 s | **215** | 2.5 | 7 | [▶️](https://youtube.com/shorts/So3tevIDiSc) |
+| 12/12 20:50 | Oxford faceva lezione prima che nascesse Tenochtitlan | 65 s | **482** | 5.5 | 7 | [▶️](https://youtube.com/shorts/yPp9jTOFziU) |
 
 ## Connessioni
 
 | Servizio | A cosa serve | Stato |
 |---|---|---|
-| Claude (Anthropic) | copioni, controllo fatti, analisi | ✅ |
-| Pixabay | clip video gratuite | ✅ |
+| Claude (Anthropic) | copioni, controllo fatti, analisi | ❌ |
+| Pixabay | clip video gratuite | ❌ |
 | Voce Edge | narrazione (gratis) | ✅ |
 | YouTube | upload + statistiche | ✅ |
 | GitHub Actions | esecuzione giornaliera e settimanale | ✅ |
