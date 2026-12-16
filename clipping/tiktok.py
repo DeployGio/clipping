@@ -180,7 +180,7 @@ def invia_coda() -> int:
     fatti = 0
     with tempfile.TemporaryDirectory() as d:
         for it in da_fare:
-            r = _gh("release", "download", TAG, "-p", it["file"], "-D", d, "--clobber")
+            r = _gh("release", "download", it.get("release", TAG), "-p", it["file"], "-D", d, "--clobber")
             path = Path(d) / it["file"]
             if r.returncode != 0 or not path.exists():
                 it["tentativi"] = it.get("tentativi", 0) + 1
@@ -198,7 +198,8 @@ def invia_coda() -> int:
                 continue
             it["inviato"] = datetime.now(timezone.utc).isoformat()
             it.pop("errore", None)
-            _gh("release", "delete-asset", TAG, it["file"], "-y")
+            if it.get("release", TAG) == TAG:
+                _gh("release", "delete-asset", TAG, it["file"], "-y")
             fatti += 1
             print(f"TikTok: '{it['titolo']}' è nelle bozze. Didascalia: {it['didascalia']}")
             time.sleep(12)  # limite: 6 richieste al minuto
@@ -206,5 +207,22 @@ def invia_coda() -> int:
     return fatti
 
 
-if __name__ == "__main__":  # python -m clipping.tiktok (workflow "Bozze TikTok")
+def prova(nome: str) -> None:
+    """Manda nelle bozze un video già montato della release "anteprime" (nome del file, oppure "ultimo")."""
+    if nome == "ultimo":
+        r = _gh("release", "view", "anteprime", "--json", "assets", "-q", "[.assets[]|select(.name|endswith(\".mp4\"))]|sort_by(.createdAt)|.[-1].name")
+        nome = r.stdout.strip()
+    if not nome.endswith(".mp4"):
+        nome += ".mp4"
+    items = _load()
+    items.append({"file": nome, "release": "anteprime", "titolo": nome[:-4], "didascalia": "", "youtube": None,
+                  "quando": datetime.now(timezone.utc).isoformat(), "tentativi": 0})
+    _save(items)
+    print(f"TikTok: prova con {nome}")
+
+
+if __name__ == "__main__":  # python -m clipping.tiktok [video-di-prova] (workflow "Bozze TikTok")
+    import sys
+    if len(sys.argv) > 1 and sys.argv[1].strip():
+        prova(sys.argv[1].strip())
     invia_coda()
