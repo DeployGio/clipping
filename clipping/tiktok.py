@@ -112,6 +112,16 @@ def access_token() -> str:
     return j["access_token"]
 
 
+def nome_account(token: str) -> str:
+    """Nome dell'account TikTok collegato (per controllare che sia quello giusto)."""
+    try:
+        j = requests.get(f"{API}/user/info/", params={"fields": "open_id,display_name"},
+                         headers={"Authorization": f"Bearer {token}"}, timeout=30).json()
+        return (j.get("data") or {}).get("user", {}).get("display_name") or "?"
+    except Exception:  # noqa: BLE001
+        return "?"
+
+
 # ---------- caricamento ----------
 
 def _pezzi(size: int) -> tuple[int, int]:
@@ -166,6 +176,7 @@ def invia_coda() -> int:
         print("TikTok non collegato: lancia il workflow 'Collega TikTok'.")
         return 0
     token = access_token()
+    print(f"TikTok: account collegato = {nome_account(token)}")
     fatti = 0
     with tempfile.TemporaryDirectory() as d:
         for it in da_fare:

@@ -31,4 +31,8 @@ if "refresh_token" not in j:
     print("Se dice invalid_grant: il codice è scaduto (dura pochi minuti) o già usato. Riapri il link e riprova.")
     sys.exit(1)
 tiktok.salva_refresh(j["refresh_token"])
-print(f"TikTok collegato (permessi: {j.get('scope')}). Token salvato cifrato.")
+nome = tiktok.nome_account(j.get("access_token", ""))
+msg = f"TikTok collegato all'account: **{nome}** (permessi: {j.get('scope')}). Token salvato cifrato."
+print(msg)
+with open(os.environ.get("GITHUB_STEP_SUMMARY", "/dev/null"), "a") as f:
+    f.write(f"### {msg}\n\nSe non è l'account giusto: esci da TikTok nel browser, rifai il link ed entra con l'altro account.\n")
