@@ -4007,5 +4007,103 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-16T19:28:36.293241+00:00",
+  "argomento": "L'Isola dei Fagiani: cambia nazione ogni sei mesi",
+  "formato": "fatto singolo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 10.2,
+   "sottotitoli": 19.0,
+   "remotion": 507.1,
+   "controllo qualità": 6.0
+  },
+  "esito": "in uscita 17/12 17:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "L'isola che cambia paese ogni sei mesi",
+  "descrizione": "Sei mesi spagnola, sei mesi francese: l'Isola dei Fagiani cambia paese dal 1659. #storia #curiosità #shorts",
+  "tag": [
+   "isola dei fagiani",
+   "bidasoa",
+   "spagna",
+   "francia",
+   "1659",
+   "pace dei pirenei",
+   "luigi xiv",
+   "confini strani",
+   "storie buffe",
+   "curiosità storiche"
+  ],
+  "testo": "Questa isola cambia paese ogni sei mesi. Si chiama Isola dei Fagiani. Sta in un fiume tra Spagna e Francia. Ed è lunga appena duecento metri. Da febbraio a luglio è spagnola. Da agosto a gennaio diventa francese. E va avanti così dal 1659. Qui Francia e Spagna firmano la pace, dopo anni di guerra. Un anno dopo qui il re di Spagna affida la figlia al re di Francia. Oggi nessuno può visitarla. Ci vanno solo i giardinieri delle due città vicine. E due comandanti di marina la controllano a turno. Ma il fiume se la sta mangiando, piano piano. È un'isola minuscola con due padroni che si danno il cambio.",
+  "ricerche_clip": [
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map"
+  ],
+  "correzioni_fatti": [
+   "Date esatte del turno: Spagna 1 febbraio-31 luglio, Francia 1 agosto-31 gennaio (Wikipedia)",
+   "1660: incontro sull'isola in cui Filippo IV affida Maria Teresa a Luigi XIV; il matrimonio si celebra poi a Saint-Jean-de-Luz: detto 'affida sua figlia', non 'sposa qui'",
+   "Dimensioni: circa 200 m per 40 (2018) ed erosione: detto 'appena duecento metri'",
+   "Accesso vietato salvo rare giornate del patrimonio: detto 'nessuno può visitarla' (semplificazione prudente)",
+   "Nessun nome straniero difficile letto dalla voce"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 45.0,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 14,
+  "tipi_visual": [
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini"
+  ],
+  "anteprima": "data/anteprime/20261216-1928-l-isola-dei-fagiani-cambia-nazione-ogni-sei-mesi.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -16.1,
+   "durata_s": 45.0,
+   "parole_al_secondo": 2.49,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "pubblicazione": "2026-12-17T17:00:00+01:00",
+  "durata_totale_s": 552.9,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
