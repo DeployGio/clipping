@@ -1,0 +1,1579 @@
+{
+ "fascia": "relax",
+ "argomento": "L'Isola dei Fagiani: cambia nazione ogni sei mesi",
+ "angolo": "un'isoletta in un fiume che è spagnola sei mesi e francese gli altri sei, dal 1659",
+ "formato": "luogo strano",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-16",
+ "copione": {
+  "filo_narrativo": "L'Isola dei Fagiani, nel fiume Bidasoa tra Spagna e Francia, è un condominio: spagnola dal 1° febbraio al 31 luglio, francese dal 1° agosto al 31 gennaio. Dal 1659, quando vi si firma la pace dei Pirenei. Nel 1660 Filippo IV vi affida la figlia Maria Teresa a Luigi XIV. Oggi è vietata al pubblico, ci vanno i giardinieri di Irun e Hendaye, la sorvegliano a turno i comandi di marina, e l'erosione la riduce (circa 200 m per 40).",
+  "titolo": "L'isola che cambia paese ogni sei mesi",
+  "musica": "Patrikios - Away",
+  "voce": {
+   "voce": "it-IT-DiegoNeural",
+   "velocita": "+20%",
+   "tono": "+0Hz"
+  },
+  "copertina": [
+   "UN'ISOLA",
+   "DUE PADRONI"
+  ],
+  "descrizione": "Sei mesi spagnola, sei mesi francese: l'Isola dei Fagiani cambia paese dal 1659. #storia #curiosità #shorts",
+  "tag": [
+   "isola dei fagiani",
+   "bidasoa",
+   "spagna",
+   "francia",
+   "1659",
+   "pace dei pirenei",
+   "luigi xiv",
+   "confini strani",
+   "storie buffe",
+   "curiosità storiche"
+  ],
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "Date esatte del turno: Spagna 1 febbraio-31 luglio, Francia 1 agosto-31 gennaio (Wikipedia)",
+   "1660: incontro sull'isola in cui Filippo IV affida Maria Teresa a Luigi XIV; il matrimonio si celebra poi a Saint-Jean-de-Luz: detto 'affida sua figlia', non 'sposa qui'",
+   "Dimensioni: circa 200 m per 40 (2018) ed erosione: detto 'appena duecento metri'",
+   "Accesso vietato salvo rare giornate del patrimonio: detto 'nessuno può visitarla' (semplificazione prudente)",
+   "Nessun nome straniero difficile letto dalla voce"
+  ],
+  "ricerca": {
+   "storia_vera": "L'Isola dei Fagiani è un'isola disabitata del fiume Bidasoa, condominio franco-spagnolo dal Trattato dei Pirenei (1659), firmato proprio lì dopo 24 conferenze tra Mazzarino e Luis de Haro. È amministrata dalla Spagna dal 1 febbraio al 31 luglio e dalla Francia dal 1 agosto al 31 gennaio. Nel 1660 vi avviene l'incontro in cui Filippo IV saluta la figlia Maria Teresa, che passa in Francia per sposare Luigi XIV. L'accesso è vietato al pubblico tranne rare giornate; ci vanno i giardinieri di Irun e Hendaye; i comandi di marina di San Sebastián e Bayonne la controllano. Misura circa 200 x 40 m ed è erosa dal fiume.",
+   "fatti": [
+    "Nel fiume Bidasoa, tra Spagna e Francia",
+    "Spagnola dal 1 febbraio al 31 luglio, francese dal 1 agosto al 31 gennaio",
+    "Condominio dal Trattato dei Pirenei del 1659, firmato sull'isola",
+    "1660: Filippo IV affida Maria Teresa a Luigi XIV sull'isola",
+    "Circa 200 m di lunghezza e 40 di larghezza (2018), in erosione",
+    "Accesso vietato; vanno solo gli addetti di Irun e Hendaye"
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Pheasant_Island",
+    "https://www.connexionfrance.com/article/Mag/Explore-France/The-tiny-Basque-island-that-is-both-French-and-Spanish",
+    "https://www.thelocal.es/20230522/the-tiny-island-that-is-spanish-for-half-the-year-and-french-the-other-half",
+    "https://www.amusingplanet.com/2016/10/pheasant-island-island-that-changes.html"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "Questa isola cambia paese ogni sei mesi.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Si chiama Isola dei Fagiani.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 1,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Sta in un fiume tra Spagna e Francia.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 2,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ed è lunga appena duecento metri.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 3,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Da febbraio a luglio è spagnola.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 4,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Da agosto a gennaio diventa francese.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "E va avanti così dal 1659.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 6,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Qui Francia e Spagna firmano la pace, dopo anni di guerra.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 7,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Un anno dopo qui il re di Spagna affida la figlia al re di Francia.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 8,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Oggi nessuno può visitarla.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 9,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ci vanno solo i giardinieri delle due città vicine.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 10,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "E due comandanti di marina la controllano a turno.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 11,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ma il fiume se la sta mangiando, piano piano.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 12,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "È un'isola minuscola con due padroni che si danno il cambio.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 13,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   }
+  ],
+  "omini": {
+   "personaggi": {
+    "re_fr": {
+     "tipo": "re",
+     "capelli": "#5A3A1E",
+     "colori": [
+      "#2B4C8C",
+      "#E8C14A"
+     ]
+    },
+    "re_es": {
+     "tipo": "re",
+     "baffi": true,
+     "capelli": "#C9A26B",
+     "colori": [
+      "#1A1A1A",
+      "#C0392B"
+     ]
+    },
+    "principessa": {
+     "tipo": "regina",
+     "capelli": "#E8C98A",
+     "colori": [
+      "#F2D0D9",
+      "#C0392B"
+     ]
+    },
+    "giardiniere": {
+     "tipo": "contadino"
+    },
+    "marinaio_es": {
+     "tipo": "navigatore",
+     "colori": [
+      "#C0392B",
+      "#F1BF00"
+     ]
+    },
+    "marinaio_fr": {
+     "tipo": "navigatore",
+     "colori": [
+      "#2B4C8C",
+      "#FFFFFF"
+     ]
+    },
+    "turista": {
+     "tipo": "ragazzo"
+    }
+   },
+   "tappe": [
+    {
+     "camera": [
+      -1.77,
+      43.0,
+      14
+     ],
+     "paesi": {
+      "Spagna": {
+       "colore": "#E0352B",
+       "faccia": "happy",
+       "dove": [
+        -3.2,
+        42.4
+       ]
+      },
+      "Francia": {
+       "colore": "#8E5BE8",
+       "faccia": "happy",
+       "dove": [
+        -0.3,
+        43.9
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        470
+       ],
+       "testo": "FAGIANI",
+       "scala": 1.3,
+       "colori": [
+        "#E0352B"
+       ]
+      },
+      {
+       "tipo": "bandiera",
+       "schermo": [
+        540,
+        260
+       ],
+       "colori": [
+        "#AA151B",
+        "#F1BF00",
+        "#AA151B"
+       ],
+       "testo": "h",
+       "scala": 0.7
+      },
+      {
+       "tipo": "?",
+       "schermo": [
+        800,
+        420
+       ],
+       "ritardo": 0.3
+      }
+     ],
+     "fumetti": [
+      {
+       "schermo": [
+        280,
+        980
+       ],
+       "testo": "Mia!"
+      },
+      {
+       "schermo": [
+        800,
+        980
+       ],
+       "testo": "No, mia!",
+       "ritardo": 0.5
+      }
+     ]
+    },
+    {
+     "camera": [
+      -1.77,
+      43.0,
+      5
+     ],
+     "paesi": {
+      "Spagna": {
+       "colore": "#E0352B",
+       "dove": [
+        -3.2,
+        42.4
+       ]
+      },
+      "Francia": {
+       "colore": "#8E5BE8",
+       "dove": [
+        -0.3,
+        43.9
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        470
+       ],
+       "testo": "FAGIANI",
+       "scala": 1.3,
+       "colori": [
+        "#7BC67E"
+       ]
+      }
+     ],
+     "omini": [
+      {
+       "chi": "turista",
+       "schermo": [
+        300,
+        1000
+       ],
+       "umore": "happy",
+       "fumetto": "Che nome\nbuffo!"
+      }
+     ],
+     "etichette": [
+      {
+       "dove": [
+        -1.2,
+        43.6
+       ],
+       "testo": "fagiani?"
+      }
+     ]
+    },
+    {
+     "camera": [
+      -1.77,
+      43.0,
+      5
+     ],
+     "paesi": {
+      "Spagna": {
+       "colore": "#E0352B",
+       "faccia": "calm",
+       "dove": [
+        -3.2,
+        42.4
+       ]
+      },
+      "Francia": {
+       "colore": "#8E5BE8",
+       "faccia": "calm",
+       "dove": [
+        -0.3,
+        43.9
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        470
+       ],
+       "testo": "FAGIANI",
+       "scala": 1.3,
+       "colori": [
+        "#7BC67E"
+       ]
+      }
+     ],
+     "linee": [
+      {
+       "tipo": "riga",
+       "punti": [
+        [
+         -2.4,
+         42.7
+        ],
+        [
+         -1.77,
+         43.0
+        ],
+        [
+         -1.1,
+         43.4
+        ]
+       ],
+       "colore": "#5AC8FA"
+      }
+     ],
+     "etichette": [
+      {
+       "dove": [
+        -2.6,
+        42.5
+       ],
+       "testo": "SPAGNA"
+      },
+      {
+       "dove": [
+        -0.9,
+        43.6
+       ],
+       "testo": "FRANCIA"
+      }
+     ]
+    },
+    {
+     "camera": [
+      -1.77,
+      43.0,
+      5
+     ],
+     "paesi": {
+      "Spagna": {
+       "colore": "#E0352B",
+       "dove": [
+        -3.2,
+        42.4
+       ]
+      },
+      "Francia": {
+       "colore": "#8E5BE8",
+       "dove": [
+        -0.3,
+        43.9
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        470
+       ],
+       "testo": "FAGIANI",
+       "scala": 1.3,
+       "colori": [
+        "#7BC67E"
+       ]
+      }
+     ],
+     "numeri": [
+      {
+       "id": "metri",
+       "a": 200,
+       "testo": "METRI",
+       "schermo": [
+        540,
+        1150
+       ]
+      }
+     ],
+     "omini": [
+      {
+       "chi": "turista",
+       "schermo": [
+        300,
+        1000
+       ],
+       "umore": "shock",
+       "fumetto": "Così\npiccola?"
+      }
+     ]
+    },
+    {
+     "camera": [
+      -1.77,
+      43.0,
+      5
+     ],
+     "paesi": {
+      "Spagna": {
+       "colore": "#E0352B",
+       "faccia": "happy",
+       "dove": [
+        -3.2,
+        42.4
+       ]
+      },
+      "Francia": {
+       "colore": "#8E5BE8",
+       "dove": [
+        -0.3,
+        43.9
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        470
+       ],
+       "testo": "FAGIANI",
+       "scala": 1.3,
+       "colori": [
+        "#E0352B"
+       ]
+      },
+      {
+       "tipo": "bandiera",
+       "schermo": [
+        470,
+        260
+       ],
+       "colori": [
+        "#AA151B",
+        "#F1BF00",
+        "#AA151B"
+       ],
+       "testo": "h",
+       "scala": 0.7
+      },
+      {
+       "id": "cal1",
+       "tipo": "calendario",
+       "schermo": [
+        250,
+        780
+       ],
+       "sopra": "FEBBRAIO",
+       "testo": "1",
+       "scala": 0.6
+      },
+      {
+       "id": "cal2",
+       "tipo": "calendario",
+       "schermo": [
+        830,
+        780
+       ],
+       "sopra": "LUGLIO",
+       "testo": "31",
+       "scala": 0.6,
+       "ritardo": 0.6
+      }
+     ],
+     "fumetti": [
+      {
+       "schermo": [
+        540,
+        780
+       ],
+       "testo": "¡Hola!"
+      }
+     ]
+    },
+    {
+     "camera": [
+      -1.77,
+      43.0,
+      5
+     ],
+     "paesi": {
+      "Spagna": {
+       "colore": "#E0352B",
+       "dove": [
+        -3.2,
+        42.4
+       ]
+      },
+      "Francia": {
+       "colore": "#8E5BE8",
+       "faccia": "happy",
+       "dove": [
+        -0.3,
+        43.9
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        470
+       ],
+       "testo": "FAGIANI",
+       "scala": 1.3,
+       "colori": [
+        "#8E5BE8"
+       ]
+      },
+      {
+       "tipo": "bandiera",
+       "schermo": [
+        620,
+        260
+       ],
+       "colori": [
+        "#0055A4",
+        "#FFFFFF",
+        "#EF4135"
+       ],
+       "scala": 0.7
+      },
+      {
+       "id": "cal1",
+       "tipo": "calendario",
+       "schermo": [
+        250,
+        780
+       ],
+       "sopra": "AGOSTO",
+       "testo": "1",
+       "scala": 0.6
+      },
+      {
+       "id": "cal2",
+       "tipo": "calendario",
+       "schermo": [
+        830,
+        780
+       ],
+       "sopra": "GENNAIO",
+       "testo": "31",
+       "scala": 0.6,
+       "ritardo": 0.6
+      }
+     ],
+     "fumetti": [
+      {
+       "schermo": [
+        540,
+        780
+       ],
+       "testo": "Bonjour!"
+      }
+     ]
+    },
+    {
+     "camera": [
+      -1.77,
+      43.0,
+      5
+     ],
+     "anno": 1659,
+     "paesi": {
+      "Spagna": {
+       "colore": "#E0352B",
+       "faccia": "calm",
+       "dove": [
+        -3.2,
+        42.4
+       ]
+      },
+      "Francia": {
+       "colore": "#8E5BE8",
+       "faccia": "calm",
+       "dove": [
+        -0.3,
+        43.9
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        470
+       ],
+       "testo": "FAGIANI",
+       "scala": 1.3,
+       "colori": [
+        "#E0352B"
+       ]
+      },
+      {
+       "tipo": "bandiera",
+       "schermo": [
+        230,
+        600
+       ],
+       "colori": [
+        "#AA151B",
+        "#F1BF00",
+        "#AA151B"
+       ],
+       "testo": "h",
+       "scala": 0.7
+      },
+      {
+       "tipo": "bandiera",
+       "schermo": [
+        880,
+        600
+       ],
+       "colori": [
+        "#0055A4",
+        "#FFFFFF",
+        "#EF4135"
+       ],
+       "scala": 0.7
+      }
+     ],
+     "linee": [
+      {
+       "tipo": "freccia",
+       "punti": [
+        [
+         -2.3,
+         43.4
+        ],
+        [
+         -1.77,
+         43.6
+        ],
+        [
+         -1.2,
+         43.4
+        ]
+       ],
+       "colore": "#FFFFFF"
+      }
+     ]
+    },
+    {
+     "camera": [
+      -1.77,
+      43.0,
+      5
+     ],
+     "anno": 1659,
+     "paesi": {
+      "Spagna": {
+       "colore": "#E0352B",
+       "dove": [
+        -3.2,
+        42.4
+       ]
+      },
+      "Francia": {
+       "colore": "#8E5BE8",
+       "faccia": "happy",
+       "dove": [
+        -0.3,
+        43.9
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        470
+       ],
+       "testo": "FAGIANI",
+       "scala": 1.3,
+       "colori": [
+        "#7BC67E"
+       ]
+      },
+      {
+       "tipo": "cuore",
+       "schermo": [
+        540,
+        400
+       ],
+       "scala": 0.6,
+       "ritardo": 0.6
+      }
+     ],
+     "omini": [
+      {
+       "chi": "re_es",
+       "schermo": [
+        280,
+        1000
+       ],
+       "umore": "happy",
+       "oggetto": "penna",
+       "fumetto": "Pace!"
+      },
+      {
+       "chi": "re_fr",
+       "schermo": [
+        800,
+        1000
+       ],
+       "umore": "happy",
+       "gira": true,
+       "oggetto": "pergamena",
+       "fumetto": "Pace!",
+       "ritardo": 0.4
+      }
+     ],
+     "cartello": {
+      "sopra": "FIRMATO SULL'ISOLA",
+      "testo": "TRATTATO DEI PIRENEI",
+      "schermo": [
+       540,
+       1150
+      ],
+      "colore": "#14110F"
+     }
+    },
+    {
+     "camera": [
+      -1.77,
+      43.0,
+      5
+     ],
+     "anno": 1660,
+     "paesi": {
+      "Spagna": {
+       "colore": "#E0352B",
+       "dove": [
+        -3.2,
+        42.4
+       ]
+      },
+      "Francia": {
+       "colore": "#8E5BE8",
+       "faccia": "happy",
+       "dove": [
+        -0.3,
+        43.9
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        470
+       ],
+       "testo": "FAGIANI",
+       "scala": 1.3,
+       "colori": [
+        "#7BC67E"
+       ]
+      },
+      {
+       "tipo": "cuore",
+       "schermo": [
+        560,
+        380
+       ],
+       "scala": 0.8
+      },
+      {
+       "tipo": "corona",
+       "schermo": [
+        560,
+        250
+       ],
+       "scala": 0.6,
+       "ritardo": 0.4
+      }
+     ],
+     "omini": [
+      {
+       "chi": "re_es",
+       "schermo": [
+        180,
+        1000
+       ],
+       "umore": "sad",
+       "fumetto": "Addio,\nfiglia!"
+      },
+      {
+       "chi": "principessa",
+       "schermo": [
+        470,
+        1000
+       ],
+       "umore": "happy"
+      },
+      {
+       "chi": "re_fr",
+       "schermo": [
+        820,
+        1000
+       ],
+       "umore": "happy",
+       "gira": true
+      }
+     ]
+    },
+    {
+     "camera": [
+      -1.77,
+      43.0,
+      5
+     ],
+     "anno": 2026,
+     "paesi": {
+      "Spagna": {
+       "colore": "#E0352B",
+       "dove": [
+        -3.2,
+        42.4
+       ]
+      },
+      "Francia": {
+       "colore": "#8E5BE8",
+       "dove": [
+        -0.3,
+        43.9
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        470
+       ],
+       "testo": "FAGIANI",
+       "scala": 1.3,
+       "colori": [
+        "#7BC67E"
+       ]
+      },
+      {
+       "tipo": "x",
+       "schermo": [
+        540,
+        560
+       ],
+       "scala": 0.8,
+       "ritardo": 0.3
+      }
+     ],
+     "omini": [
+      {
+       "chi": "turista",
+       "schermo": [
+        300,
+        1000
+       ],
+       "umore": "sad",
+       "fumetto": "Vietato\nentrare?"
+      }
+     ],
+     "cartello": {
+      "sopra": "ACCESSO",
+      "testo": "VIETATO",
+      "schermo": [
+       540,
+       1150
+      ],
+      "colore": "#C0392B"
+     }
+    },
+    {
+     "camera": [
+      -1.77,
+      43.0,
+      5
+     ],
+     "paesi": {
+      "Spagna": {
+       "colore": "#E0352B",
+       "dove": [
+        -3.2,
+        42.4
+       ]
+      },
+      "Francia": {
+       "colore": "#8E5BE8",
+       "dove": [
+        -0.3,
+        43.9
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        470
+       ],
+       "testo": "FAGIANI",
+       "scala": 1.3,
+       "colori": [
+        "#7BC67E"
+       ]
+      }
+     ],
+     "omini": [
+      {
+       "chi": "giardiniere",
+       "schermo": [
+        400,
+        980
+       ],
+       "umore": "happy",
+       "fumetto": "Si taglia\nl'erba!"
+      },
+      {
+       "chi": "turista",
+       "schermo": [
+        850,
+        1000
+       ],
+       "umore": "sly",
+       "gira": true
+      }
+     ]
+    },
+    {
+     "camera": [
+      -1.77,
+      43.0,
+      5
+     ],
+     "paesi": {
+      "Spagna": {
+       "colore": "#E0352B",
+       "dove": [
+        -3.2,
+        42.4
+       ]
+      },
+      "Francia": {
+       "colore": "#8E5BE8",
+       "faccia": "calm",
+       "dove": [
+        -0.3,
+        43.9
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        470
+       ],
+       "testo": "FAGIANI",
+       "scala": 1.3,
+       "colori": [
+        "#7BC67E"
+       ]
+      },
+      {
+       "id": "nave",
+       "tipo": "nave",
+       "schermo": [
+        820,
+        760
+       ],
+       "colori": [
+        "#C0392B"
+       ],
+       "scala": 0.7
+      }
+     ],
+     "omini": [
+      {
+       "chi": "marinaio_es",
+       "schermo": [
+        260,
+        1000
+       ],
+       "umore": "calm",
+       "oggetto": "cannocchiale",
+       "fumetto": "Tocca\na me!"
+      },
+      {
+       "chi": "marinaio_fr",
+       "schermo": [
+        560,
+        1000
+       ],
+       "umore": "sly",
+       "gira": true,
+       "fumetto": "No, a me!",
+       "ritardo": 0.6
+      }
+     ]
+    },
+    {
+     "camera": [
+      -1.77,
+      43.0,
+      5
+     ],
+     "paesi": {
+      "Spagna": {
+       "colore": "#E0352B",
+       "faccia": "shock",
+       "dove": [
+        -3.2,
+        42.4
+       ]
+      },
+      "Francia": {
+       "colore": "#8E5BE8",
+       "faccia": "shock",
+       "dove": [
+        -0.3,
+        43.9
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        470
+       ],
+       "testo": "FAGIANI",
+       "scala": 1.1,
+       "colori": [
+        "#7BC67E"
+       ]
+      },
+      {
+       "tipo": "!",
+       "schermo": [
+        800,
+        440
+       ]
+      }
+     ],
+     "linee": [
+      {
+       "tipo": "freccia",
+       "punti": [
+        [
+         -2.6,
+         43.0
+        ],
+        [
+         -2.2,
+         43.0
+        ],
+        [
+         -1.95,
+         43.0
+        ]
+       ],
+       "colore": "#5AC8FA"
+      }
+     ],
+     "fumetti": [
+      {
+       "schermo": [
+        700,
+        760
+       ],
+       "testo": "Mi sto\nrestringendo!",
+       "ritardo": 0.4
+      }
+     ]
+    },
+    {
+     "camera": [
+      -1.77,
+      43.0,
+      14
+     ],
+     "paesi": {
+      "Spagna": {
+       "colore": "#E0352B",
+       "dove": [
+        -3.2,
+        42.4
+       ]
+      },
+      "Francia": {
+       "colore": "#8E5BE8",
+       "faccia": "happy",
+       "dove": [
+        -0.3,
+        43.9
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        470
+       ],
+       "testo": "FAGIANI",
+       "scala": 1.3,
+       "colori": [
+        "#8E5BE8"
+       ]
+      },
+      {
+       "tipo": "bandiera",
+       "schermo": [
+        540,
+        260
+       ],
+       "colori": [
+        "#0055A4",
+        "#FFFFFF",
+        "#EF4135"
+       ],
+       "scala": 0.7
+      }
+     ],
+     "omini": [
+      {
+       "chi": "marinaio_es",
+       "schermo": [
+        260,
+        1000
+       ],
+       "umore": "happy",
+       "fumetto": "A febbraio\ntocca a me!"
+      },
+      {
+       "chi": "marinaio_fr",
+       "schermo": [
+        820,
+        1000
+       ],
+       "umore": "happy",
+       "gira": true
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
