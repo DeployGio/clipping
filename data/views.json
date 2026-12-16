@@ -1,19 +1,31 @@
 {
- "letto_il": "2026-12-16T04:20+00:00",
+ "letto_il": "2026-12-16T06:59+00:00",
  "fonte": "YouTube Data API videos.list (contatore pubblico, aggiornato)",
- "totale_views": 15571,
+ "totale_views": 15622,
  "video": [
   {
+   "id": "JBIU2mRuScw",
+   "views": 0,
+   "like": 0,
+   "commenti": 0,
+   "durata_s": 44,
+   "titolo": "Il re che fece crollare il prezzo dell'oro",
+   "uscito": "2026-12-16T06:58:04Z",
+   "privacy": "public",
+   "ore_online": 0.1,
+   "views_ora": 0.0
+  },
+  {
    "id": "VqvbnF5hc1Y",
-   "views": 987,
+   "views": 988,
    "like": 17,
    "commenti": 0,
    "durata_s": 59,
    "titolo": "Napoleone non era basso: colpa di un righello",
    "uscito": "2026-12-15T19:57:25Z",
    "privacy": "public",
-   "ore_online": 8.4,
-   "views_ora": 117.7
+   "ore_online": 11.0,
+   "views_ora": 89.5
   },
   {
    "id": "ayt_Ni1gkQQ",
@@ -24,44 +36,44 @@
    "titolo": "Perché la Russia ha venduto l'Alaska?",
    "uscito": "2026-12-15T17:27:47Z",
    "privacy": "public",
-   "ore_online": 10.9,
-   "views_ora": 98.4
+   "ore_online": 13.5,
+   "views_ora": 79.1
   },
   {
    "id": "0ajUp6TMCpg",
-   "views": 1384,
-   "like": 36,
+   "views": 1391,
+   "like": 37,
    "commenti": 0,
    "durata_s": 70,
    "titolo": "Dieci giorni del 1582 non sono mai esistiti",
    "uscito": "2026-12-15T11:39:24Z",
    "privacy": "public",
-   "ore_online": 16.7,
-   "views_ora": 83.0
+   "ore_online": 19.3,
+   "views_ora": 71.9
   },
   {
    "id": "ezdZiepTDag",
-   "views": 999,
-   "like": 15,
+   "views": 1004,
+   "like": 16,
    "commenti": 0,
    "durata_s": 69,
    "titolo": "Perché in Brasile si parla portoghese?",
    "uscito": "2026-12-15T07:27:29Z",
    "privacy": "public",
-   "ore_online": 20.9,
-   "views_ora": 47.8
+   "ore_online": 23.5,
+   "views_ora": 42.7
   },
   {
    "id": "feEXeNr02bU",
-   "views": 1122,
+   "views": 1134,
    "like": 15,
    "commenti": 0,
    "durata_s": 79,
    "titolo": "Perché la Torre di Pisa pende (e non cade)",
    "uscito": "2026-12-14T23:25:29Z",
    "privacy": "public",
-   "ore_online": 28.9,
-   "views_ora": 38.8
+   "ore_online": 31.6,
+   "views_ora": 35.9
   },
   {
    "id": "33b_EAGtzF0",
@@ -72,68 +84,68 @@
    "titolo": "La Statua della Libertà non era verde",
    "uscito": "2026-12-14T22:48:00Z",
    "privacy": "public",
-   "ore_online": 29.5,
-   "views_ora": 33.8
+   "ore_online": 32.2,
+   "views_ora": 31.0
   },
   {
    "id": "a8_btGuKmQc",
-   "views": 921,
+   "views": 924,
    "like": 18,
    "commenti": 0,
    "durata_s": 46,
    "titolo": "Il computer di 2000 anni fa uscito dal mare",
    "uscito": "2026-12-14T22:25:53Z",
    "privacy": "public",
-   "ore_online": 29.9,
-   "views_ora": 30.8
+   "ore_online": 32.6,
+   "views_ora": 28.4
   },
   {
    "id": "aH4WYyYJhaI",
    "views": 261,
-   "like": 4,
+   "like": 5,
    "commenti": 0,
    "durata_s": 63,
    "titolo": "I samurai vincevano col fucile, non con la spada",
    "uscito": "2026-12-14T20:00:20Z",
    "privacy": "public",
-   "ore_online": 32.3,
-   "views_ora": 8.1
+   "ore_online": 35.0,
+   "views_ora": 7.5
   },
   {
    "id": "PKrom0iuLeQ",
-   "views": 932,
+   "views": 943,
    "like": 16,
    "commenti": 0,
    "durata_s": 51,
    "titolo": "Napoleone sconfitto dai conigli",
    "uscito": "2026-12-14T17:30:35Z",
    "privacy": "public",
-   "ore_online": 34.8,
-   "views_ora": 26.8
+   "ore_online": 37.5,
+   "views_ora": 25.2
   },
   {
    "id": "jrOA_J9PxSs",
-   "views": 459,
+   "views": 466,
    "like": 12,
    "commenti": 0,
    "durata_s": 48,
    "titolo": "Il tuo cuore pesato contro una piuma",
    "uscito": "2026-12-14T11:30:13Z",
    "privacy": "public",
-   "ore_online": 40.8,
-   "views_ora": 11.2
+   "ore_online": 43.5,
+   "views_ora": 10.7
   },
   {
    "id": "MAIxj5-EgS8",
-   "views": 312,
+   "views": 316,
    "like": 4,
    "commenti": 0,
    "durata_s": 42,
    "titolo": "Il primo bug informatico era una falena vera",
    "uscito": "2026-12-14T08:00:06Z",
    "privacy": "public",
-   "ore_online": 44.3,
-   "views_ora": 7.0
+   "ore_online": 47.0,
+   "views_ora": 6.7
   },
   {
    "id": "Qbtm-oaLI34",
@@ -144,8 +156,8 @@
    "titolo": "Il primo selfie della storia è del 1839",
    "uscito": "2026-12-13T21:00:29Z",
    "privacy": "public",
-   "ore_online": 55.3,
-   "views_ora": 9.2
+   "ore_online": 58.0,
+   "views_ora": 8.8
   },
   {
    "id": "dO9ZMXMSi90",
@@ -156,8 +168,8 @@
    "titolo": "Le carote erano viola: chi le ha fatte arancioni?",
    "uscito": "2026-12-13T20:00:23Z",
    "privacy": "public",
-   "ore_online": 56.3,
-   "views_ora": 15.5
+   "ore_online": 59.0,
+   "views_ora": 14.8
   },
   {
    "id": "y7diY4xOWsA",
@@ -168,8 +180,8 @@
    "titolo": "La Torre Eiffel aveva una data di scadenza",
    "uscito": "2026-12-13T11:54:05Z",
    "privacy": "public",
-   "ore_online": 64.4,
-   "views_ora": 10.7
+   "ore_online": 67.1,
+   "views_ora": 10.3
   },
   {
    "id": "4Hvl-i8dFVg",
@@ -180,20 +192,20 @@
    "titolo": "Einstein presidente di Israele? Disse no",
    "uscito": "2026-12-13T11:24:35Z",
    "privacy": "public",
-   "ore_online": 64.9,
-   "views_ora": 19.4
+   "ore_online": 67.6,
+   "views_ora": 18.7
   },
   {
    "id": "8KeFodzve2k",
-   "views": 1094,
+   "views": 1095,
    "like": 18,
    "commenti": 0,
    "durata_s": 53,
    "titolo": "La guerra più breve della storia: 38 minuti",
    "uscito": "2026-12-13T11:19:15Z",
    "privacy": "public",
-   "ore_online": 65.0,
-   "views_ora": 16.8
+   "ore_online": 67.7,
+   "views_ora": 16.2
   },
   {
    "id": "-PIVrEC0TQU",
@@ -204,8 +216,8 @@
    "titolo": "Pipì sui denti? I Romani ridevano… ma la tassavano",
    "uscito": "2026-12-13T11:19:04Z",
    "privacy": "public",
-   "ore_online": 65.0,
-   "views_ora": 15.4
+   "ore_online": 67.7,
+   "views_ora": 14.8
   },
   {
    "id": "So3tevIDiSc",
@@ -216,8 +228,8 @@
    "titolo": "Cento unicorni d'oro in tasca a un inglese",
    "uscito": "2026-12-12T20:42:46Z",
    "privacy": "private",
-   "ore_online": 79.6,
-   "views_ora": 2.7
+   "ore_online": 82.3,
+   "views_ora": 2.6
   },
   {
    "id": "yPp9jTOFziU",
@@ -228,8 +240,8 @@
    "titolo": "Oxford faceva lezione prima che nascesse Tenochtitlan",
    "uscito": "2026-12-12T19:50:21Z",
    "privacy": "private",
-   "ore_online": 80.5,
-   "views_ora": 6.0
+   "ore_online": 83.2,
+   "views_ora": 5.8
   }
  ],
  "storico": [
@@ -324,6 +336,31 @@
     "y7diY4xOWsA": 691,
     "4Hvl-i8dFVg": 1261,
     "8KeFodzve2k": 1094,
+    "-PIVrEC0TQU": 1002,
+    "So3tevIDiSc": 215,
+    "yPp9jTOFziU": 482
+   }
+  },
+  {
+   "il": "2026-12-16T06:59+00:00",
+   "views": {
+    "JBIU2mRuScw": 0,
+    "VqvbnF5hc1Y": 988,
+    "ayt_Ni1gkQQ": 1070,
+    "0ajUp6TMCpg": 1391,
+    "ezdZiepTDag": 1004,
+    "feEXeNr02bU": 1134,
+    "33b_EAGtzF0": 999,
+    "a8_btGuKmQc": 924,
+    "aH4WYyYJhaI": 261,
+    "PKrom0iuLeQ": 943,
+    "jrOA_J9PxSs": 466,
+    "MAIxj5-EgS8": 316,
+    "Qbtm-oaLI34": 508,
+    "dO9ZMXMSi90": 872,
+    "y7diY4xOWsA": 691,
+    "4Hvl-i8dFVg": 1261,
+    "8KeFodzve2k": 1095,
     "-PIVrEC0TQU": 1002,
     "So3tevIDiSc": 215,
     "yPp9jTOFziU": 482
