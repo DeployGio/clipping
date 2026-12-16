@@ -42,11 +42,38 @@ Opzioni: `colori` [veste, dettaglio], `pelle`, `capelli`, `barba`, `baffi`.
 | `oggetti: [{tipo, dove/schermo, testo, sopra, colori, scala, id}]` | calendario (sopra=mese, testo=giorno; stesso `id` = i numeri scorrono), soldi, oro, corona, bandiera (colori, testo "h" = righe orizzontali), nave, esplosione, cuore, x, spunta, ghiaccio, fuoco, isola (testo = nome), ?, !, auto (colori = carrozzeria), sirena, sbarre, tribunale, palazzo (testo), giornale (sopra = testata, testo = titolo), valigetta, diamante, manette, pizza, maiale, cane, gatto (colori = pelo), torre (Torre Eiffel; testo = cartellino), moneta (gira; sopra = anno, testo = scritta; colori = metallo) |
 
 `dove` = [lon, lat] sulla mappa; `schermo` = [x, y] in pixel (1080x1920). Le facce stanno sul punto dell'etichetta del
-paese se manca `dove`. I sottotitoli stanno da y 1250 in giù: personaggi a schermo con i piedi entro y ~1150.
+paese se manca `dove`.
+
+### Ogni cosa ha il suo posto (zone dello schermo, Gio 16/12)
+Su YouTube Shorts una parte dello schermo è coperta: barra in alto, colonna di pulsanti a destra (like, commenti,
+condividi), titolo/canale/iscriviti in basso. Il motore ora tiene tutto dentro queste zone:
+
+| zona | y (px) | cosa ci va |
+|---|---|---|
+| barra YouTube | 0-230 | niente di importante (solo mappa) |
+| anno | 235-375 | l'anno grande, centrato sul palco |
+| PALCO | 380-1160, x 40-900 | omini, fumetti, facce, oggetti, etichette |
+| appoggio | ~1160 | `numeri` e `cartello`, appena sopra i sottotitoli |
+| sottotitoli | 1250-1460, x 50-890 | solo le parole della voce |
+| fondo YouTube | > 1480 | niente (solo mappa) |
+
+- Il centro della scena è a x 470, non 540: mappa e coordinate `schermo` sono spostate di 70 px a sinistra in automatico,
+  quindi continua a scrivere `schermo` pensando a 1080 di larghezza (centro 540).
+- Quello che esce dal palco viene riportato dentro: omini con i piedi tra y 860 e 1150 (testa e fumetto sopra devono
+  starci), fumetti mai sopra y 380 né oltre x 900. Meglio sceglierlo già giusto nel copione che farlo spostare.
+- Gerarchia come nel riferimento: in alto l'anno (contesto), al centro chi parla e cosa succede, sotto la pillola
+  del dato, in fondo i sottotitoli. Un elemento per zona: se due cose stanno sulla stessa zona, spostane una.
+- Lo spazio vuoto tra y 900 e 1150 va usato (omini e oggetti in basso nel palco), non lasciare tutto in alto.
+
+### Il fumetto si scrive (Gio 16/12)
+Il fumetto non "salta fuori" più: il pennarello traccia il contorno partendo dalla codina, poi la battuta si scrive
+da sinistra a destra (con suono di pennarello). Dura 0,4-1,15 s secondo la lunghezza (`fumettoDur` in Geo.tsx):
+battute corte (max ~18 caratteri per riga, 2 righe) si leggono prima che la voce vada avanti. Quando sparisce si
+accartoccia verso l'alto. `ritardo` = quando inizia a scriversi.
 Le isole piccole (Sant'Elena, Diomede) non ci sono nella mappa: usare l'oggetto `isola`.
 
-Suoni: automatici da cosa cambia tra le tappe (`sfx._omini`): whoosh se la camera si sposta, pop per omini, facce e
-fumetti, tic per anni e numeri, fruscio+colpo per righe e frecce, onde per le navi, monete per soldi/oro.
+Suoni: automatici da cosa cambia tra le tappe (`sfx._omini`): whoosh se la camera si sposta, pop per omini e facce,
+pennarello per i fumetti, tic per anni e numeri, fruscio+colpo per righe e frecce, onde per le navi, monete per soldi/oro.
 
 ## Prova a fotogrammi (0 crediti)
 `cd video && npm ci` (una volta), poi `python3 scripts/prova_omini.py data/copioni_pronti/COPIONE.json` e guarda
