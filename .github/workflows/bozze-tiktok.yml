@@ -7,6 +7,11 @@ on:
     workflows: ["Pubblica all'orario", "Riprova caricamenti"]
     types: [completed]
   workflow_dispatch:
+    inputs:
+      prova:
+        description: "Per una prova: nome di un video della release anteprime, oppure 'ultimo'. Vuoto = solo la coda"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -23,12 +28,15 @@ jobs:
       - uses: actions/checkout@v4
       - name: C'è qualcosa da mandare?
         id: c
+        env:
+          PROVA: ${{ inputs.prova }}
         run: |
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json, os
+          prova = os.environ.get("PROVA", "").strip()
           ok = os.path.exists("data/tiktok_token.enc") and os.path.exists("data/tiktok_coda.json")
           items = json.load(open("data/tiktok_coda.json")) if ok else []
-          print("go=" + ("true" if any(not i.get("inviato") and i.get("tentativi", 0) < 12 for i in items) else "false"))
+          print("go=" + ("true" if (prova and os.path.exists("data/tiktok_token.enc")) or any(not i.get("inviato") and i.get("tentativi", 0) < 12 for i in items) else "false"))
           PY
       - uses: actions/setup-python@v5
         if: steps.c.outputs.go == 'true'
@@ -42,7 +50,8 @@ jobs:
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           GH_TOKEN: ${{ github.token }}
-        run: python -m clipping.tiktok
+          PROVA: ${{ inputs.prova }}
+        run: python -m clipping.tiktok "$PROVA"
       - name: Salva
         if: always() && steps.c.outputs.go == 'true'
         run: |
