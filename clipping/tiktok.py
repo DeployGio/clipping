@@ -126,7 +126,7 @@ def nome_account(token: str) -> str:
 
 def _pezzi(size: int) -> tuple[int, int]:
     """Regole TikTok: sotto i 64 MB un pezzo solo; altrimenti pezzi da 10 MB, l'ultimo prende il resto."""
-    if size <= 64 * MB:
+    if size < 20 * MB:
         return size, 1
     chunk = 10 * MB
     return chunk, size // chunk
@@ -151,7 +151,9 @@ def invia_bozza(token: str, video: Path) -> str:
             u = requests.put(url, data=data, timeout=600, headers={
                 "Content-Type": "video/mp4", "Content-Length": str(len(data)),
                 "Content-Range": f"bytes {start}-{end}/{size}"})
-            if u.status_code not in (200, 201, 206):
+            atteso = (200, 201) if i == n - 1 else (206,)
+            print(f"TikTok: pezzo {i + 1}/{n} ({len(data)} byte) -> HTTP {u.status_code}")
+            if u.status_code not in atteso:
                 raise RuntimeError(f"TikTok upload pezzo {i + 1}/{n}: HTTP {u.status_code} {u.text[:200]}")
     # controlla che sia arrivato nella casella
     for _ in range(20):
@@ -166,11 +168,33 @@ def invia_bozza(token: str, video: Path) -> str:
     return pid
 
 
+def controlla_stati(token: str) -> None:
+    """Chiede a TikTok a che punto sono gli ultimi video inviati e lo scrive nella coda (stato/motivo)."""
+    items = _load()
+    h = {"Authorization": f"Bearer {token}", "Content-Type": "application/json; charset=UTF-8"}
+    for it in items[-6:]:
+        if not it.get("publish_id"):
+            continue
+        try:
+            s = requests.post(f"{API}/post/publish/status/fetch/", headers=h, json={"publish_id": it["publish_id"]}, timeout=30).json()
+        except Exception as e:  # noqa: BLE001
+            it["stato"] = f"errore controllo: {e}"[:200]
+            continue
+        d = s.get("data") or {}
+        it["stato"] = d.get("status") or str(s.get("error"))[:200]
+        if d.get("fail_reason"):
+            it["motivo"] = d["fail_reason"]
+        print(f"TikTok: {it['file']} -> {it['stato']} {it.get('motivo', '')}")
+    _save(items)
+
+
 def invia_coda() -> int:
     items = _load()
     da_fare = [it for it in items if not it.get("inviato") and it.get("tentativi", 0) < MAX_TENTATIVI]
     if not da_fare:
         print("TikTok: nessun video in coda.")
+        if TOKEN.exists() and any(it.get("publish_id") for it in items):
+            controlla_stati(access_token())
         return 0
     if not TOKEN.exists():
         print("TikTok non collegato: lancia il workflow 'Collega TikTok'.")
@@ -204,6 +228,7 @@ def invia_coda() -> int:
             print(f"TikTok: '{it['titolo']}' è nelle bozze. Didascalia: {it['didascalia']}")
             time.sleep(12)  # limite: 6 richieste al minuto
     _save(items[-60:])
+    controlla_stati(token)
     return fatti
 
 
@@ -223,6 +248,6 @@ def prova(nome: str) -> None:
 
 if __name__ == "__main__":  # python -m clipping.tiktok [video-di-prova] (workflow "Bozze TikTok")
     import sys
-    if len(sys.argv) > 1 and sys.argv[1].strip():
+    if len(sys.argv) > 1 and sys.argv[1].strip() and sys.argv[1].strip() != "controlla":
         prova(sys.argv[1].strip())
     invia_coda()
