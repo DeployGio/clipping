@@ -71,7 +71,7 @@ def hold(video: Path, item: dict, sc: dict, when: datetime) -> bool:
 
 def publish_due(cfg: dict) -> int:
     """Carica come PUBBLICI i video il cui orario è arrivato (o arriva entro ANTICIPO_MIN). Restituisce quanti."""
-    from . import topics, youtube
+    from . import tiktok, topics, youtube
     items = load()
     now = datetime.now(timezone.utc)
     due = [it for it in items if datetime.fromisoformat(it["ora"]) - timedelta(minutes=ANTICIPO_MIN) <= now]
@@ -102,6 +102,7 @@ def publish_due(cfg: dict) -> int:
                 left.append(it)
                 continue
             topics.record(it["item"], it["copione"], vid, it["ora"])
+            tiktok.accoda(path, it["copione"], vid)  # Gio 16/12: anche nelle bozze TikTok (se collegato)
             _gh("release", "delete-asset", TAG, it["file"], "-y")
             _gh("release", "delete-asset", TAG, cov.name, "-y")
             done += 1

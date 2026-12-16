@@ -1,0 +1,40 @@
+name: Collega TikTok
+
+# 1a volta: lancialo SENZA codice -> nel riepilogo trovi il link da aprire.
+# 2a volta: incolla l'indirizzo della pagina su cui sei arrivato (deploygio.github.io/clipping-info/?code=...).
+on:
+  workflow_dispatch:
+    inputs:
+      codice:
+        description: "Vuoto = ricevi il link. Poi incolla qui l'indirizzo copiato dalla barra (...?code=...)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  collega:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests cryptography pyyaml
+      - name: Collega
+        env:
+          AUTH_CODE: ${{ inputs.codice }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+        run: |
+          echo "::add-mask::$AUTH_CODE"
+          python scripts/collega_tiktok.py
+      - name: Salva
+        if: inputs.codice != ''
+        run: |
+          git config user.name "clipping-bot"
+          git config user.email "clipping-bot@users.noreply.github.com"
+          git add data/tiktok_token.enc
+          git commit -m "Collega TikTok (token cifrato)"
+          git pull --rebase -q && git push
