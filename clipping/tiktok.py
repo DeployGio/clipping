@@ -126,7 +126,7 @@ def nome_account(token: str) -> str:
 
 def _pezzi(size: int) -> tuple[int, int]:
     """Regole TikTok: sotto i 64 MB un pezzo solo; altrimenti pezzi da 10 MB, l'ultimo prende il resto."""
-    if size <= 64 * MB:
+    if size < 20 * MB:
         return size, 1
     chunk = 10 * MB
     return chunk, size // chunk
@@ -151,7 +151,9 @@ def invia_bozza(token: str, video: Path) -> str:
             u = requests.put(url, data=data, timeout=600, headers={
                 "Content-Type": "video/mp4", "Content-Length": str(len(data)),
                 "Content-Range": f"bytes {start}-{end}/{size}"})
-            if u.status_code not in (200, 201, 206):
+            atteso = (200, 201) if i == n - 1 else (206,)
+            print(f"TikTok: pezzo {i + 1}/{n} ({len(data)} byte) -> HTTP {u.status_code}")
+            if u.status_code not in atteso:
                 raise RuntimeError(f"TikTok upload pezzo {i + 1}/{n}: HTTP {u.status_code} {u.text[:200]}")
     # controlla che sia arrivato nella casella
     for _ in range(20):
