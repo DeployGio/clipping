@@ -1,0 +1,1460 @@
+{
+ "fascia": "crimine",
+ "argomento": "L'uomo che vendette la Torre Eiffel due volte",
+ "angolo": "il truffatore che si finge funzionario e la vittima che si vergogna di denunciarlo",
+ "formato": "colpo famoso",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-16",
+ "copione": {
+  "filo_narrativo": "Nel 1925 Victor Lustig legge che la Torre Eiffel costa troppo da mantenere. Si finge vicedirettore del Ministero delle Poste e Telegrafi, convoca in un albergo di lusso dei commercianti di rottami e dice che la torre va demolita in segreto. André Poisson paga il prezzo e una mazzetta; Lustig scappa in Austria. Poisson si vergogna e non denuncia, così Lustig torna e ci riprova, ma qualcuno avvisa la polizia e lui fugge negli Stati Uniti. Nel 1935 lo arrestano a New York per banconote false e finisce ad Alcatraz.",
+  "titolo": "Il truffatore che vendette la Torre Eiffel",
+  "musica": "Mountain-King",
+  "voce": {
+   "voce": "it-IT-DiegoNeural",
+   "velocita": "+20%",
+   "tono": "+0Hz"
+  },
+  "copertina": [
+   "TORRE EIFFEL",
+   "VENDUTA!"
+  ],
+  "descrizione": "Nel 1925 Victor Lustig si finge un funzionario e vende la Torre Eiffel a un commerciante di ferro. Poi ci riprova. #truffa #storia #shorts",
+  "tag": [
+   "victor lustig",
+   "torre eiffel",
+   "truffa",
+   "truffatore",
+   "parigi",
+   "1925",
+   "alcatraz",
+   "crimine vero",
+   "storia",
+   "casi veri"
+  ],
+  "pronuncia": {
+   "Victor Lustig": "Viktor Lùstig",
+   "Lustig": "Lùstig",
+   "André Poisson": "Andrè Puassòn",
+   "Poisson": "Puassòn",
+   "Eiffel": "Èiffel",
+   "Alcatraz": "Àlcatraz"
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "Numero dei commercianti incerto (5 o 6 secondo le fonti): detto 'dei commercianti'",
+   "Somma pagata incerta: detto 'paga la torre e anche una mazzetta', senza cifra",
+   "Arresto del 1935 a New York per banconote false, condanna ad Alcatraz: detto 'per soldi falsi'",
+   "Niente spiegazione passo passo della truffa (regola: mai 'come si fa'), solo cosa succede e come finisce",
+   "Nessuna persona viva nominata; tutti morti da decenni"
+  ],
+  "ricerca": {
+   "storia_vera": "Nel 1925 Victor Lustig, truffatore nato in Austria-Ungheria, si presenta come vicedirettore generale del Ministero delle Poste e Telegrafi, riunisce in un albergo di lusso di Parigi un gruppo di commercianti di rottami e annuncia che la Torre Eiffel, costosa da mantenere, sarà demolita in segreto. André Poisson paga e aggiunge una mazzetta; Lustig fugge in Austria. Poisson, umiliato, non denuncia. Lustig torna e ci riprova con altri commercianti, ma questa volta la polizia viene avvisata e lui scappa negli Stati Uniti. Arrestato a New York il 10 maggio 1935 per falsificazione di banconote, condannato a 15 anni ad Alcatraz; muore nel 1947.",
+   "fatti": [
+    "1925: Lustig si finge vicedirettore del Ministero delle Poste e Telegrafi",
+    "Riunisce commercianti di rottami in un albergo di lusso",
+    "André Poisson paga e versa anche una mazzetta",
+    "Poisson si vergogna e non denuncia",
+    "Secondo tentativo: la polizia viene avvisata, Lustig fugge negli USA",
+    "Arrestato a New York il 10 maggio 1935 per banconote false",
+    "Condannato ad Alcatraz (15 anni), muore nel 1947"
+   ],
+   "fonti": [
+    "https://www.smithsonianmag.com/history/the-smoothest-con-man-that-ever-lived-29861908/",
+    "https://www.toureiffel.paris/en/news/history-and-culture/who-sold-eiffel-tower",
+    "https://en.wikipedia.org/wiki/Victor_Lustig",
+    "https://www.slate.fr/story/245357/homme-vendu-tour-eiffel-escroquerie-arnaque-1925-victor-lustig"
+   ],
+   "persone_vive": [
+    "nessuna"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "Un truffatore vende la Torre Eiffel.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Nel 1925 la torre costa troppo da riparare.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 1,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Victor Lustig lo legge sul giornale.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 2,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Allora si finge un alto funzionario dello Stato.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 3,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Invita in un albergo di lusso dei commercianti di ferro.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 4,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Dice che la torre va demolita e venduta, in segreto.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Un commerciante, André Poisson, ci casca.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 6,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Paga la torre e anche una mazzetta.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 7,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Lustig scappa in Austria con i soldi.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 8,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Poisson si vergogna e non lo denuncia.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 9,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Così Lustig torna e ci riprova.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 10,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Stavolta qualcuno avvisa la polizia.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 11,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Lui fugge in America, ma nel 1935 lo prendono.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 12,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Finisce ad Alcatraz per soldi falsi.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 13,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ed è l'uomo che ha venduto la Torre Eiffel.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 14,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   }
+  ],
+  "omini": {
+   "personaggi": {
+    "lustig": {
+     "tipo": "politico",
+     "baffi": true,
+     "capelli": "#2B2B2B",
+     "colori": [
+      "#2B2B30",
+      "#C0392B"
+     ]
+    },
+    "poisson": {
+     "tipo": "mercante",
+     "capelli": "#7A5230",
+     "colori": [
+      "#5B4636",
+      "#E8C14A"
+     ]
+    },
+    "ferro2": {
+     "tipo": "mercante",
+     "barba": true,
+     "colori": [
+      "#3A4A5A",
+      "#B08D57"
+     ]
+    },
+    "poliziotto": {
+     "tipo": "poliziotto"
+    },
+    "carcerato": {
+     "tipo": "carcerato",
+     "baffi": true,
+     "capelli": "#2B2B2B"
+    }
+   },
+   "tappe": [
+    {
+     "camera": [
+      2.35,
+      46.5,
+      12
+     ],
+     "anno": 1925,
+     "paesi": {
+      "Francia": {
+       "colore": "#E0352B",
+       "faccia": "shock",
+       "dove": [
+        6.2,
+        47.6
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "torre",
+       "tipo": "torre",
+       "schermo": [
+        500,
+        560
+       ],
+       "scala": 1.25
+      }
+     ],
+     "cartello": {
+      "sopra": "OFFERTA SEGRETA",
+      "testo": "TORRE IN VENDITA",
+      "schermo": [
+       540,
+       1150
+      ],
+      "colore": "#14110F"
+     },
+     "omini": [
+      {
+       "chi": "lustig",
+       "verso": [
+        0.02,
+        44.19
+       ],
+       "umore": "sly",
+       "oggetto": "valigetta",
+       "fumetto": "Chi offre\ndi più?",
+       "ritardo": 0.2,
+       "dove": [
+        -0.87,
+        44.19
+       ]
+      },
+      {
+       "chi": "poisson",
+       "schermo": [
+        830,
+        1000
+       ],
+       "umore": "shock",
+       "gira": true
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.35,
+      46.5,
+      12
+     ],
+     "anno": 1925,
+     "paesi": {
+      "Francia": {
+       "colore": "#E0352B",
+       "faccia": "sad",
+       "dove": [
+        6.2,
+        47.6
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "torre",
+       "tipo": "torre",
+       "schermo": [
+        500,
+        560
+       ],
+       "scala": 1.25
+      },
+      {
+       "tipo": "soldi",
+       "schermo": [
+        800,
+        760
+       ],
+       "scala": 1.1
+      },
+      {
+       "tipo": "!",
+       "schermo": [
+        250,
+        400
+       ],
+       "ritardo": 0.4
+      }
+     ],
+     "omini": [
+      {
+       "chi": "poliziotto",
+       "schermo": [
+        900,
+        1000
+       ],
+       "umore": "sad",
+       "gira": true,
+       "fumetto": "Quanto\ncosta!"
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.35,
+      46.5,
+      12
+     ],
+     "paesi": {
+      "Francia": {
+       "colore": "#E0352B",
+       "dove": [
+        6.2,
+        47.6
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "torre",
+       "tipo": "torre",
+       "schermo": [
+        500,
+        560
+       ],
+       "scala": 1.25
+      },
+      {
+       "tipo": "giornale",
+       "schermo": [
+        760,
+        900
+       ],
+       "sopra": "PARIGI OGGI",
+       "testo": "TORRE DA RIPARARE",
+       "scala": 0.9
+      }
+     ],
+     "omini": [
+      {
+       "chi": "lustig",
+       "schermo": [
+        300,
+        1000
+       ],
+       "umore": "sly",
+       "oggetto": "giornale",
+       "fumetto": "Ho un'idea..."
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.35,
+      46.5,
+      12
+     ],
+     "paesi": {
+      "Francia": {
+       "colore": "#E0352B",
+       "dove": [
+        6.2,
+        47.6
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "torre",
+       "tipo": "torre",
+       "schermo": [
+        500,
+        560
+       ],
+       "scala": 1.25
+      }
+     ],
+     "cartello": {
+      "sopra": "VICEDIRETTORE",
+      "testo": "POSTE E TELEGRAFI",
+      "schermo": [
+       540,
+       1150
+      ],
+      "colore": "#14110F"
+     },
+     "omini": [
+      {
+       "chi": "lustig",
+       "verso": [
+        0.57,
+        44.35
+       ],
+       "umore": "happy",
+       "oggetto": "valigetta",
+       "fumetto": "Sono\ndel Ministero!",
+       "dove": [
+        -0.32,
+        44.19
+       ]
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.35,
+      46.5,
+      12
+     ],
+     "paesi": {
+      "Francia": {
+       "colore": "#E0352B",
+       "dove": [
+        6.2,
+        47.6
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "tipo": "palazzo",
+       "schermo": [
+        540,
+        600
+       ],
+       "testo": "GRAND HOTEL",
+       "scala": 1.1
+      }
+     ],
+     "omini": [
+      {
+       "chi": "lustig",
+       "schermo": [
+        380,
+        980
+       ],
+       "umore": "happy"
+      },
+      {
+       "chi": "poisson",
+       "verso": [
+        5.02,
+        44.19
+       ],
+       "umore": "calm",
+       "gira": true,
+       "dove": [
+        6.79,
+        44.19
+       ]
+      },
+      {
+       "chi": "ferro2",
+       "verso": [
+        6.35,
+        44.12
+       ],
+       "umore": "calm",
+       "gira": true,
+       "dove": [
+        8.13,
+        44.12
+       ]
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.35,
+      46.5,
+      12
+     ],
+     "paesi": {
+      "Francia": {
+       "colore": "#E0352B",
+       "dove": [
+        6.2,
+        47.6
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "torre",
+       "tipo": "torre",
+       "schermo": [
+        500,
+        560
+       ],
+       "scala": 1.25
+      },
+      {
+       "tipo": "x",
+       "schermo": [
+        540,
+        520
+       ],
+       "scala": 0.9,
+       "ritardo": 0.6
+      }
+     ],
+     "omini": [
+      {
+       "chi": "lustig",
+       "schermo": [
+        250,
+        1000
+       ],
+       "umore": "sly",
+       "fumetto": "È un\nsegreto!"
+      },
+      {
+       "chi": "poisson",
+       "schermo": [
+        780,
+        1000
+       ],
+       "umore": "shock",
+       "gira": true
+      },
+      {
+       "chi": "ferro2",
+       "schermo": [
+        930,
+        1010
+       ],
+       "umore": "shock",
+       "gira": true
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.35,
+      46.5,
+      12
+     ],
+     "paesi": {
+      "Francia": {
+       "colore": "#E0352B",
+       "dove": [
+        6.2,
+        47.6
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "torre",
+       "tipo": "torre",
+       "schermo": [
+        500,
+        560
+       ],
+       "scala": 1.25
+      }
+     ],
+     "omini": [
+      {
+       "chi": "lustig",
+       "schermo": [
+        250,
+        1000
+       ],
+       "umore": "sly"
+      },
+      {
+       "chi": "poisson",
+       "verso": [
+        3.68,
+        44.19
+       ],
+       "umore": "happy",
+       "gira": true,
+       "fumetto": "La compro\nio!",
+       "dove": [
+        5.02,
+        44.19
+       ]
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.35,
+      46.5,
+      12
+     ],
+     "paesi": {
+      "Francia": {
+       "colore": "#E0352B",
+       "dove": [
+        6.2,
+        47.6
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "torre",
+       "tipo": "torre",
+       "schermo": [
+        500,
+        560
+       ],
+       "scala": 1.25
+      },
+      {
+       "tipo": "soldi",
+       "schermo": [
+        450,
+        860
+       ],
+       "scala": 1.0
+      },
+      {
+       "tipo": "soldi",
+       "schermo": [
+        560,
+        820
+       ],
+       "scala": 0.8,
+       "ritardo": 0.6
+      }
+     ],
+     "omini": [
+      {
+       "chi": "lustig",
+       "schermo": [
+        300,
+        1000
+       ],
+       "umore": "happy",
+       "oggetto": "soldi"
+      },
+      {
+       "chi": "poisson",
+       "schermo": [
+        660,
+        1000
+       ],
+       "umore": "happy",
+       "oggetto": "penna",
+       "gira": true
+      }
+     ],
+     "fumetti": [
+      {
+       "schermo": [
+        800,
+        760
+       ],
+       "testo": "E questo\nè per lei...",
+       "ritardo": 0.7
+      }
+     ]
+    },
+    {
+     "camera": [
+      9,
+      47.5,
+      20
+     ],
+     "paesi": {
+      "Francia": {
+       "colore": "#E0352B",
+       "dove": [
+        2.2,
+        46.6
+       ]
+      },
+      "Austria": {
+       "colore": "#F28C28",
+       "faccia": "shock",
+       "dove": [
+        14.5,
+        47.5
+       ]
+      }
+     },
+     "linee": [
+      {
+       "tipo": "freccia",
+       "punti": [
+        [
+         2.35,
+         48.86
+        ],
+        [
+         9,
+         48.5
+        ],
+        [
+         16.37,
+         48.2
+        ]
+       ],
+       "colore": "#14110F"
+      }
+     ],
+     "omini": [
+      {
+       "chi": "lustig",
+       "dove": [
+        3,
+        48.7
+       ],
+       "verso": [
+        14,
+        48.3
+       ],
+       "umore": "happy",
+       "oggetto": "valigetta"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "auto",
+       "dove": [
+        7,
+        46.8
+       ],
+       "scala": 0.6,
+       "colori": [
+        "#2B2B30"
+       ]
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.35,
+      46.5,
+      12
+     ],
+     "paesi": {
+      "Francia": {
+       "colore": "#E0352B",
+       "faccia": "sly",
+       "dove": [
+        6.2,
+        47.6
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "torre",
+       "tipo": "torre",
+       "schermo": [
+        500,
+        560
+       ],
+       "scala": 1.25
+      },
+      {
+       "tipo": "x",
+       "schermo": [
+        860,
+        760
+       ],
+       "scala": 0.6
+      }
+     ],
+     "omini": [
+      {
+       "chi": "poisson",
+       "schermo": [
+        660,
+        1000
+       ],
+       "umore": "sad",
+       "gira": true,
+       "fumetto": "Che figura...\nzitto, zitto."
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.35,
+      46.5,
+      12
+     ],
+     "anno": 1925,
+     "paesi": {
+      "Francia": {
+       "colore": "#E0352B",
+       "dove": [
+        6.2,
+        47.6
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "torre",
+       "tipo": "torre",
+       "schermo": [
+        500,
+        560
+       ],
+       "scala": 1.25
+      }
+     ],
+     "cartello": {
+      "sopra": "SECONDO TENTATIVO",
+      "testo": "DI NUOVO IN VENDITA",
+      "schermo": [
+       540,
+       1150
+      ],
+      "colore": "#14110F"
+     },
+     "omini": [
+      {
+       "chi": "lustig",
+       "verso": [
+        -0.32,
+        44.19
+       ],
+       "umore": "sly",
+       "oggetto": "valigetta",
+       "fumetto": "Ci riprovo!",
+       "dove": [
+        -2.32,
+        44.19
+       ]
+      },
+      {
+       "chi": "ferro2",
+       "schermo": [
+        830,
+        1010
+       ],
+       "umore": "calm",
+       "gira": true
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.35,
+      46.5,
+      12
+     ],
+     "paesi": {
+      "Francia": {
+       "colore": "#E0352B",
+       "faccia": "happy",
+       "dove": [
+        6.2,
+        47.6
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "torre",
+       "tipo": "torre",
+       "schermo": [
+        500,
+        560
+       ],
+       "scala": 1.25
+      },
+      {
+       "tipo": "sirena",
+       "schermo": [
+        800,
+        760
+       ],
+       "scala": 0.9
+      }
+     ],
+     "omini": [
+      {
+       "chi": "ferro2",
+       "schermo": [
+        830,
+        1010
+       ],
+       "umore": "angry",
+       "gira": true,
+       "oggetto": "telefono"
+      },
+      {
+       "chi": "poliziotto",
+       "verso": [
+        7.02,
+        44.19
+       ],
+       "umore": "angry",
+       "gira": true,
+       "dove": [
+        8.13,
+        44.19
+       ]
+      },
+      {
+       "chi": "lustig",
+       "schermo": [
+        300,
+        1000
+       ],
+       "umore": "shock"
+      }
+     ]
+    },
+    {
+     "camera": [
+      -74,
+      41,
+      20
+     ],
+     "anno": 1935,
+     "paesi": {
+      "Stati Uniti d'America": {
+       "colore": "#8E5BE8",
+       "faccia": "angry",
+       "dove": [
+        -78,
+        39
+       ]
+      }
+     },
+     "etichette": [
+      {
+       "dove": [
+        -74,
+        42.3
+       ],
+       "testo": "NEW YORK"
+      }
+     ],
+     "omini": [
+      {
+       "chi": "lustig",
+       "dove": [
+        -75.5,
+        40.5
+       ],
+       "umore": "shock",
+       "oggetto": "valigetta"
+      },
+      {
+       "chi": "poliziotto",
+       "dove": [
+        -72,
+        40.4
+       ],
+       "verso": [
+        -73.6,
+        40.5
+       ],
+       "umore": "angry",
+       "oggetto": "manette",
+       "gira": true
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "sirena",
+       "dove": [
+        -71,
+        43
+       ],
+       "scala": 0.7
+      }
+     ]
+    },
+    {
+     "camera": [
+      -122.4,
+      37.8,
+      3
+     ],
+     "anno": 1935,
+     "paesi": {
+      "Stati Uniti d'America": {
+       "colore": "#8E5BE8",
+       "dove": [
+        -121.5,
+        38.8
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "tipo": "isola",
+       "schermo": [
+        540,
+        620
+       ],
+       "testo": "ALCATRAZ",
+       "colori": [
+        "#6C757D"
+       ]
+      },
+      {
+       "tipo": "sbarre",
+       "schermo": [
+        540,
+        520
+       ],
+       "scala": 0.7,
+       "ritardo": 0.4
+      },
+      {
+       "tipo": "soldi",
+       "schermo": [
+        830,
+        900
+       ],
+       "scala": 0.9
+      }
+     ],
+     "omini": [
+      {
+       "chi": "carcerato",
+       "schermo": [
+        300,
+        1000
+       ],
+       "umore": "sad",
+       "fumetto": "Erano\nfalsi..."
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.35,
+      46.5,
+      12
+     ],
+     "anno": 1925,
+     "paesi": {
+      "Francia": {
+       "colore": "#E0352B",
+       "faccia": "shock",
+       "dove": [
+        6.2,
+        47.6
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "torre",
+       "tipo": "torre",
+       "schermo": [
+        500,
+        560
+       ],
+       "scala": 1.25
+      }
+     ],
+     "cartello": {
+      "sopra": "PARIGI 1925",
+      "testo": "TORRE VENDUTA",
+      "schermo": [
+       540,
+       1150
+      ],
+      "colore": "#C0392B"
+     },
+     "omini": [
+      {
+       "chi": "lustig",
+       "schermo": [
+        300,
+        1000
+       ],
+       "umore": "sly",
+       "oggetto": "valigetta",
+       "fumetto": "Chi offre\ndi più?"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

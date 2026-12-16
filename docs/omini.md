@@ -39,7 +39,7 @@ Opzioni: `colori` [veste, dettaglio], `pelle`, `capelli`, `barba`, `baffi`.
 | `etichette: [{dove, testo}]` | scritte a mano sulla mappa |
 | `numeri: [{id, a, da, testo, dove/schermo}]` | pillola che conta (decimali come in `a`: 7.2, 1.57). Stesso `id` nella tappa dopo = continua a contare |
 | `cartello: {sopra, testo, dove/schermo, colore}` | cartello tipo "LINGUA UFFICIALE / PORTOGHESE" |
-| `oggetti: [{tipo, dove/schermo, testo, sopra, colori, scala, id}]` | calendario (sopra=mese, testo=giorno; stesso `id` = i numeri scorrono), soldi, oro, corona, bandiera (colori, testo "h" = righe orizzontali), nave, esplosione, cuore, x, spunta, ghiaccio, fuoco, isola (testo = nome), ?, !, auto (colori = carrozzeria), sirena, sbarre, tribunale, palazzo (testo), giornale (sopra = testata, testo = titolo), valigetta, diamante, manette, pizza, maiale, cane, gatto (colori = pelo) |
+| `oggetti: [{tipo, dove/schermo, testo, sopra, colori, scala, id}]` | calendario (sopra=mese, testo=giorno; stesso `id` = i numeri scorrono), soldi, oro, corona, bandiera (colori, testo "h" = righe orizzontali), nave, esplosione, cuore, x, spunta, ghiaccio, fuoco, isola (testo = nome), ?, !, auto (colori = carrozzeria), sirena, sbarre, tribunale, palazzo (testo), giornale (sopra = testata, testo = titolo), valigetta, diamante, manette, pizza, maiale, cane, gatto (colori = pelo), torre (Torre Eiffel; testo = cartellino), moneta (gira; sopra = anno, testo = scritta; colori = metallo) |
 
 `dove` = [lon, lat] sulla mappa; `schermo` = [x, y] in pixel (1080x1920). Le facce stanno sul punto dell'etichetta del
 paese se manca `dove`. I sottotitoli stanno da y 1250 in giù: personaggi a schermo con i piedi entro y ~1150.

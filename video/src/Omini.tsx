@@ -403,6 +403,33 @@ const Oggetto: React.FC<{o: OggettoSpec; frame: number; num?: string}> = ({o, fr
         {[16, 34, 52, 70, 88].map((y) => <path key={y} d={`M0,${y} H130`} stroke="#AAA" strokeWidth={6} />)}
       </g>
     );
+    // 16/12: torre (Torre Eiffel: testo = cartellino) e moneta (gettone/moneta: testo = scritta, sopra = anno).
+    case 'torre': {
+      const c = col[0] || '#9C6B3C';
+      return (
+        <g>
+          <path d="M-110,110 Q-70,10 -34,-90 L-14,-240 H14 L34,-90 Q70,10 110,110 H70 Q40,40 0,36 Q-40,40 -70,110 Z" fill={c} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+          <path d="M-60,30 H60 M-38,-90 H38 M-22,-170 H22" stroke={INK} strokeWidth={6} />
+          {[-80, -40, 0, 40, 80].map((x, i) => <path key={i} d={`M${x * 0.9},100 L${x * 0.35},36`} stroke="#5A3A1E" strokeWidth={3} />)}
+          {[-1, 1].map((s) => <path key={s} d={`M${s * 46},26 L${s * 24},-86 M${s * 26},-96 L${s * 10},-166`} stroke="#5A3A1E" strokeWidth={3} />)}
+          <path d="M0,-240 V-280" stroke={INK} strokeWidth={6} />
+          <circle cx={0} cy={-284} r={7} fill="#FFD166" opacity={0.6 + 0.4 * Math.sin(frame / 5)} />
+          {o.testo ? <text x={0} y={150} textAnchor="middle" fontFamily="Caveat" fontWeight={700} fontSize={54} fill="white" stroke={INK} strokeWidth={8} paintOrder="stroke">{o.testo}</text> : null}
+        </g>
+      );
+    }
+    case 'moneta': {
+      const c = col[0] || '#C77B3B';
+      const sx = Math.abs(Math.cos(frame / 14)) * 0.75 + 0.25;
+      return (
+        <g transform={`scale(${sx} 1)`}>
+          <circle r={110} fill={c} stroke={INK} strokeWidth={7} />
+          <circle r={88} fill="none" stroke="#7A4A22" strokeWidth={4} strokeDasharray="6 8" />
+          {o.sopra ? <text x={0} y={-40} textAnchor="middle" dominantBaseline="central" fontFamily="Anton" fontSize={34} fill={INK}>{o.sopra}</text> : null}
+          <text x={0} y={18} textAnchor="middle" dominantBaseline="central" fontFamily="Montserrat" fontWeight={800} fontSize={(o.testo || '').length > 10 ? 22 : 30} fill={INK}>{(o.testo || '').toUpperCase()}</text>
+        </g>
+      );
+    }
     case 'valigetta': return (
       <g>
         <rect x={-90} y={-50} width={180} height={110} rx={12} fill="#5B3A1E" stroke={INK} strokeWidth={6} />

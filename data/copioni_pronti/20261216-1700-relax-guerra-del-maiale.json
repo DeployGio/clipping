@@ -1,0 +1,1675 @@
+{
+ "fascia": "relax",
+ "argomento": "La Guerra del Maiale: nel 1859 un maiale ucciso quasi fa scoppiare una guerra tra Stati Uniti e Impero britannico",
+ "angolo": "una lite per un maiale porta soldati e navi da guerra, ma nessuno spara",
+ "formato": "assurdo ma vero",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-16",
+ "copione": {
+  "filo_narrativo": "Isola di San Juan, 1859: contesa tra Stati Uniti e Impero britannico. Il colono americano Lyman Cutlar spara a un maiale della Compagnia della Baia di Hudson che mangia le sue patate. Offre 10 dollari, ne chiedono 100; gli inglesi minacciano di arrestarlo. Arrivano 64 soldati americani del capitano Pickett, poi navi da guerra inglesi; alla fine 461 americani con 14 cannoni contro navi con decine di cannoni. L'ammiraglio Baynes rifiuta di combattere 'per un maiale'. Occupazione congiunta per 12 anni; nel 1872 l'arbitrato del Kaiser Guglielmo I dà l'isola agli USA. Unica vittima: il maiale.",
+  "titolo": "Il maiale che quasi scatenò una guerra",
+  "musica": "Patrikios - Feels",
+  "voce": {
+   "voce": "it-IT-DiegoNeural",
+   "velocita": "+20%",
+   "tono": "+0Hz"
+  },
+  "copertina": [
+   "UN MAIALE",
+   "QUASI GUERRA"
+  ],
+  "descrizione": "Nel 1859 un maiale mangia le patate sbagliate e Stati Uniti e Impero britannico arrivano a un passo dalla guerra. #storia #guerradelmaiale #shorts",
+  "tag": [
+   "guerra del maiale",
+   "pig war",
+   "san juan",
+   "1859",
+   "stati uniti",
+   "inghilterra",
+   "canada",
+   "storie buffe",
+   "storia",
+   "curiosità storiche"
+  ],
+  "pronuncia": {
+   "Kaiser": "Kàizer"
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "Il maiale apparteneva alla Compagnia della Baia di Hudson (inglese): detto 'un maiale inglese' e 'il padrone'",
+   "Numeri finali: 461 americani e 14 cannoni contro navi con decine di cannoni: detto 'centinaia' e 'decine' per non leggere cifre",
+   "Morte del maiale detta con leggerezza ('ci rimette'), niente spari mostrati: fascia relax",
+   "Citazione di Baynes resa in italiano parlato, non letterale",
+   "Kaiser Guglielmo I: arbitrato deciso il 21 ottobre 1872"
+  ],
+  "ricerca": {
+   "storia_vera": "Il 15 giugno 1859 sull'isola di San Juan, rivendicata da USA e Gran Bretagna, l'americano Lyman Cutlar uccide un maiale della Compagnia della Baia di Hudson che mangiava le sue patate. Offre 10 dollari, il proprietario ne chiede 100; le autorità britanniche minacciano di arrestarlo. Il 27 luglio sbarcano 64 soldati americani guidati da George Pickett; arrivano navi britanniche (Tribune, Satellite, Plumper). A fine agosto ci sono 461 americani con 14 cannoni da campo. Il contrammiraglio Baynes rifiuta di 'coinvolgere due grandi nazioni in una guerra per una lite su un maiale'. Occupazione militare congiunta per 12 anni; il 21 ottobre 1872 il Kaiser Guglielmo I, arbitro, assegna l'isola agli Stati Uniti. Nessun morto oltre al maiale.",
+   "fatti": [
+    "15 giugno 1859: Lyman Cutlar uccide il maiale che mangiava le sue patate",
+    "Offre 10 dollari, gliene chiedono 100",
+    "27 luglio 1859: sbarcano 64 soldati americani (Pickett)",
+    "A fine agosto 461 americani e 14 cannoni da campo",
+    "Baynes: niente guerra per una lite su un maiale",
+    "Occupazione congiunta per 12 anni",
+    "1872: arbitrato del Kaiser Guglielmo I a favore degli USA",
+    "Unica vittima: il maiale"
+   ],
+   "fonti": [
+    "https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm",
+    "https://www.historylink.org/File/5037",
+    "https://www.thecanadianencyclopedia.ca/en/article/pig-war",
+    "https://www.nps.gov/places/lyman-cutlar-homestead.htm"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "Un maiale quasi scatena una guerra.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Nel 1859 un'isola è contesa tra americani e inglesi.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 1,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Un giorno un maiale inglese mangia le patate di un americano.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 2,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "L'americano perde la pazienza. E il maiale ci rimette.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 3,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Lui offre dieci dollari, ma il padrone ne vuole cento.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 4,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Gli inglesi minacciano di arrestarlo.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Gli americani mandano sessantaquattro soldati.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 6,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Gli inglesi rispondono con le navi da guerra.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 7,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Alla fine ci sono centinaia di soldati e decine di cannoni.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 8,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ma l'ammiraglio inglese dice di no.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 9,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "«Non faccio una guerra per un maiale.»",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 10,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Così l'isola resta divisa per dodici anni.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 11,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Nel 1872 il Kaiser tedesco la dà agli americani.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 12,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "E l'unica vittima della guerra è il maiale.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 13,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   }
+  ],
+  "omini": {
+   "personaggi": {
+    "americano": {
+     "tipo": "contadino",
+     "barba": true,
+     "colori": [
+      "#6B8E23",
+      "#8B5A2B"
+     ]
+    },
+    "inglese": {
+     "tipo": "mercante",
+     "baffi": true,
+     "colori": [
+      "#2B2B2B",
+      "#C0392B"
+     ]
+    },
+    "soldato_usa": {
+     "tipo": "soldato",
+     "colori": [
+      "#1F3A68",
+      "#E8C14A"
+     ]
+    },
+    "soldato_uk": {
+     "tipo": "soldato",
+     "colori": [
+      "#C8102E",
+      "#F5F5F5"
+     ]
+    },
+    "ammiraglio": {
+     "tipo": "navigatore",
+     "barba": true,
+     "capelli": "#DDDDDD",
+     "colori": [
+      "#14213D",
+      "#E8C14A"
+     ]
+    },
+    "kaiser": {
+     "tipo": "re",
+     "baffi": true,
+     "barba": true,
+     "capelli": "#EEEEEE",
+     "colori": [
+      "#3A3A3A",
+      "#E8C14A"
+     ]
+    }
+   },
+   "tappe": [
+    {
+     "camera": [
+      -123,
+      48.6,
+      30
+     ],
+     "anno": 1859,
+     "paesi": {
+      "Canada": {
+       "colore": "#E0352B",
+       "faccia": "angry",
+       "dove": [
+        -122.35,
+        49.3
+       ]
+      },
+      "Stati Uniti d'America": {
+       "colore": "#8E5BE8",
+       "faccia": "angry",
+       "dove": [
+        -122.0,
+        48.05
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "maiale",
+       "tipo": "maiale",
+       "schermo": [
+        560,
+        860
+       ],
+       "scala": 0.9
+      },
+      {
+       "tipo": "esplosione",
+       "schermo": [
+        820,
+        560
+       ],
+       "scala": 0.5
+      },
+      {
+       "tipo": "!",
+       "schermo": [
+        300,
+        540
+       ]
+      }
+     ],
+     "omini": [
+      {
+       "chi": "soldato_usa",
+       "schermo": [
+        250,
+        1000
+       ],
+       "umore": "angry",
+       "fumetto": "Guerra!",
+       "ritardo": 0.2
+      },
+      {
+       "chi": "soldato_uk",
+       "schermo": [
+        850,
+        1000
+       ],
+       "umore": "angry",
+       "gira": true,
+       "fumetto": "Guerra!",
+       "ritardo": 0.5
+      }
+     ],
+     "fumetti": [
+      {
+       "schermo": [
+        560,
+        720
+       ],
+       "testo": "Oink?",
+       "ritardo": 0.8
+      }
+     ]
+    },
+    {
+     "camera": [
+      -123.05,
+      48.6,
+      7
+     ],
+     "anno": 1859,
+     "paesi": {
+      "Canada": {
+       "colore": "#E0352B",
+       "faccia": "sly",
+       "dove": [
+        -122.35,
+        49.3
+       ]
+      },
+      "Stati Uniti d'America": {
+       "colore": "#8E5BE8",
+       "faccia": "sly",
+       "dove": [
+        -122.0,
+        48.05
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        500
+       ],
+       "testo": "SAN JUAN",
+       "scala": 1.4,
+       "colori": [
+        "#7BC67E"
+       ]
+      },
+      {
+       "tipo": "bandiera",
+       "schermo": [
+        400,
+        360
+       ],
+       "colori": [
+        "#B22234",
+        "#FFFFFF",
+        "#3C3B6E"
+       ],
+       "testo": "h",
+       "scala": 0.6
+      },
+      {
+       "tipo": "bandiera",
+       "schermo": [
+        700,
+        360
+       ],
+       "colori": [
+        "#C8102E",
+        "#FFFFFF",
+        "#012169"
+       ],
+       "testo": "h",
+       "scala": 0.6,
+       "ritardo": 0.4
+      }
+     ],
+     "linee": [
+      {
+       "tipo": "confine",
+       "punti": [
+        [
+         -123.3,
+         49
+        ],
+        [
+         -123.2,
+         48.75
+        ],
+        [
+         -123.0,
+         48.3
+        ]
+       ],
+       "colore": "#FFFFFF"
+      }
+     ],
+     "fumetti": [
+      {
+       "schermo": [
+        260,
+        900
+       ],
+       "testo": "È nostra!"
+      },
+      {
+       "schermo": [
+        820,
+        900
+       ],
+       "testo": "No, nostra!",
+       "ritardo": 0.6
+      }
+     ]
+    },
+    {
+     "camera": [
+      -123.05,
+      48.6,
+      7
+     ],
+     "paesi": {
+      "Canada": {
+       "colore": "#E0352B",
+       "dove": [
+        -122.35,
+        49.3
+       ]
+      },
+      "Stati Uniti d'America": {
+       "colore": "#8E5BE8",
+       "dove": [
+        -122.0,
+        48.05
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        500
+       ],
+       "testo": "SAN JUAN",
+       "scala": 1.4,
+       "colori": [
+        "#7BC67E"
+       ]
+      },
+      {
+       "id": "maiale",
+       "tipo": "maiale",
+       "schermo": [
+        640,
+        880
+       ],
+       "scala": 0.9
+      }
+     ],
+     "omini": [
+      {
+       "chi": "americano",
+       "dove": [
+        -124.93,
+        47.312
+       ],
+       "verso": [
+        -124.087,
+        47.312
+       ],
+       "umore": "shock",
+       "fumetto": "Le mie\npatate!"
+      }
+     ],
+     "fumetti": [
+      {
+       "schermo": [
+        800,
+        760
+       ],
+       "testo": "Gnam!",
+       "ritardo": 0.5
+      }
+     ]
+    },
+    {
+     "camera": [
+      -123.05,
+      48.6,
+      7
+     ],
+     "paesi": {
+      "Canada": {
+       "colore": "#E0352B",
+       "dove": [
+        -122.35,
+        49.3
+       ]
+      },
+      "Stati Uniti d'America": {
+       "colore": "#8E5BE8",
+       "dove": [
+        -122.0,
+        48.05
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        500
+       ],
+       "testo": "SAN JUAN",
+       "scala": 1.4,
+       "colori": [
+        "#7BC67E"
+       ]
+      },
+      {
+       "id": "maiale",
+       "tipo": "maiale",
+       "schermo": [
+        640,
+        880
+       ],
+       "scala": 0.9
+      },
+      {
+       "tipo": "x",
+       "schermo": [
+        640,
+        860
+       ],
+       "scala": 0.6,
+       "ritardo": 0.9
+      }
+     ],
+     "omini": [
+      {
+       "chi": "americano",
+       "dove": [
+        -124.087,
+        47.312
+       ],
+       "umore": "angry",
+       "fumetto": "Adesso\nbasta!"
+      }
+     ]
+    },
+    {
+     "camera": [
+      -123.05,
+      48.6,
+      7
+     ],
+     "paesi": {
+      "Canada": {
+       "colore": "#E0352B",
+       "dove": [
+        -122.35,
+        49.3
+       ]
+      },
+      "Stati Uniti d'America": {
+       "colore": "#8E5BE8",
+       "dove": [
+        -122.0,
+        48.05
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        500
+       ],
+       "testo": "SAN JUAN",
+       "scala": 1.4,
+       "colori": [
+        "#7BC67E"
+       ]
+      }
+     ],
+     "omini": [
+      {
+       "chi": "americano",
+       "schermo": [
+        300,
+        1000
+       ],
+       "umore": "calm",
+       "oggetto": "soldi",
+       "fumetto": "Dieci\ndollari?"
+      },
+      {
+       "chi": "inglese",
+       "schermo": [
+        800,
+        1000
+       ],
+       "umore": "angry",
+       "gira": true,
+       "fumetto": "Cento!",
+       "ritardo": 0.9
+      }
+     ],
+     "numeri": [
+      {
+       "id": "dollari",
+       "a": 100,
+       "da": 10,
+       "testo": "DOLLARI",
+       "schermo": [
+        540,
+        1150
+       ],
+       "ritardo": 0.9
+      }
+     ]
+    },
+    {
+     "camera": [
+      -123.05,
+      48.6,
+      7
+     ],
+     "paesi": {
+      "Canada": {
+       "colore": "#E0352B",
+       "faccia": "angry",
+       "dove": [
+        -122.35,
+        49.3
+       ]
+      },
+      "Stati Uniti d'America": {
+       "colore": "#8E5BE8",
+       "dove": [
+        -122.0,
+        48.05
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        500
+       ],
+       "testo": "SAN JUAN",
+       "scala": 1.4,
+       "colori": [
+        "#7BC67E"
+       ]
+      },
+      {
+       "tipo": "manette",
+       "schermo": [
+        560,
+        860
+       ],
+       "scala": 0.8
+      }
+     ],
+     "omini": [
+      {
+       "chi": "americano",
+       "schermo": [
+        300,
+        1000
+       ],
+       "umore": "shock"
+      },
+      {
+       "chi": "inglese",
+       "schermo": [
+        800,
+        1000
+       ],
+       "umore": "angry",
+       "gira": true,
+       "oggetto": "pergamena",
+       "fumetto": "In prigione!"
+      }
+     ]
+    },
+    {
+     "camera": [
+      -123.05,
+      48.6,
+      7
+     ],
+     "paesi": {
+      "Canada": {
+       "colore": "#E0352B",
+       "dove": [
+        -122.35,
+        49.3
+       ]
+      },
+      "Stati Uniti d'America": {
+       "colore": "#8E5BE8",
+       "faccia": "angry",
+       "dove": [
+        -122.0,
+        48.05
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        500
+       ],
+       "testo": "SAN JUAN",
+       "scala": 1.4,
+       "colori": [
+        "#7BC67E"
+       ]
+      }
+     ],
+     "omini": [
+      {
+       "chi": "americano",
+       "schermo": [
+        180,
+        1000
+       ],
+       "umore": "happy"
+      },
+      {
+       "chi": "soldato_usa",
+       "dove": [
+        -125.578,
+        47.742
+       ],
+       "verso": [
+        -124.087,
+        47.398
+       ],
+       "umore": "angry",
+       "oggetto": "bandiera"
+      }
+     ],
+     "numeri": [
+      {
+       "id": "soldati",
+       "a": 64,
+       "testo": "SOLDATI",
+       "schermo": [
+        540,
+        1150
+       ]
+      }
+     ],
+     "linee": [
+      {
+       "tipo": "freccia",
+       "punti": [
+        [
+         -122.6,
+         48.0
+        ],
+        [
+         -122.8,
+         48.3
+        ],
+        [
+         -123.0,
+         48.5
+        ]
+       ],
+       "colore": "#8E5BE8"
+      }
+     ]
+    },
+    {
+     "camera": [
+      -123.05,
+      48.6,
+      7
+     ],
+     "paesi": {
+      "Canada": {
+       "colore": "#E0352B",
+       "faccia": "angry",
+       "dove": [
+        -122.35,
+        49.3
+       ]
+      },
+      "Stati Uniti d'America": {
+       "colore": "#8E5BE8",
+       "faccia": "shock",
+       "dove": [
+        -122.0,
+        48.05
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        500
+       ],
+       "testo": "SAN JUAN",
+       "scala": 1.4,
+       "colori": [
+        "#7BC67E"
+       ]
+      },
+      {
+       "id": "n1",
+       "tipo": "nave",
+       "schermo": [
+        880,
+        520
+       ],
+       "colori": [
+        "#C8102E"
+       ],
+       "scala": 0.8
+      },
+      {
+       "id": "n2",
+       "tipo": "nave",
+       "schermo": [
+        930,
+        760
+       ],
+       "colori": [
+        "#C8102E"
+       ],
+       "scala": 0.8,
+       "ritardo": 0.5
+      }
+     ],
+     "omini": [
+      {
+       "chi": "soldato_usa",
+       "dove": [
+        -124.087,
+        47.398
+       ],
+       "umore": "shock",
+       "oggetto": "bandiera"
+      }
+     ],
+     "linee": [
+      {
+       "tipo": "rotta",
+       "punti": [
+        [
+         -122.0,
+         49.3
+        ],
+        [
+         -122.3,
+         48.9
+        ],
+        [
+         -122.6,
+         48.7
+        ]
+       ],
+       "nave": "#C8102E"
+      }
+     ]
+    },
+    {
+     "camera": [
+      -123.05,
+      48.6,
+      7
+     ],
+     "paesi": {
+      "Canada": {
+       "colore": "#E0352B",
+       "faccia": "angry",
+       "dove": [
+        -122.35,
+        49.3
+       ]
+      },
+      "Stati Uniti d'America": {
+       "colore": "#8E5BE8",
+       "faccia": "angry",
+       "dove": [
+        -122.0,
+        48.05
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        500
+       ],
+       "testo": "SAN JUAN",
+       "scala": 1.4,
+       "colori": [
+        "#7BC67E"
+       ]
+      },
+      {
+       "id": "n1",
+       "tipo": "nave",
+       "schermo": [
+        880,
+        520
+       ],
+       "colori": [
+        "#C8102E"
+       ],
+       "scala": 0.8
+      },
+      {
+       "id": "n2",
+       "tipo": "nave",
+       "schermo": [
+        930,
+        760
+       ],
+       "colori": [
+        "#C8102E"
+       ],
+       "scala": 0.8
+      }
+     ],
+     "omini": [
+      {
+       "chi": "soldato_usa",
+       "schermo": [
+        300,
+        1000
+       ],
+       "umore": "angry",
+       "oggetto": "fucile"
+      },
+      {
+       "chi": "soldato_uk",
+       "schermo": [
+        760,
+        1000
+       ],
+       "umore": "angry",
+       "gira": true,
+       "oggetto": "fucile"
+      }
+     ],
+     "cartello": {
+      "sopra": "SAN JUAN, 1859",
+      "testo": "TUTTI PRONTI",
+      "schermo": [
+       540,
+       1150
+      ],
+      "colore": "#14110F"
+     }
+    },
+    {
+     "camera": [
+      -123.05,
+      48.6,
+      7
+     ],
+     "paesi": {
+      "Canada": {
+       "colore": "#E0352B",
+       "dove": [
+        -122.35,
+        49.3
+       ]
+      },
+      "Stati Uniti d'America": {
+       "colore": "#8E5BE8",
+       "dove": [
+        -122.0,
+        48.05
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        500
+       ],
+       "testo": "SAN JUAN",
+       "scala": 1.4,
+       "colori": [
+        "#7BC67E"
+       ]
+      },
+      {
+       "id": "n1",
+       "tipo": "nave",
+       "schermo": [
+        880,
+        520
+       ],
+       "colori": [
+        "#C8102E"
+       ],
+       "scala": 0.8
+      }
+     ],
+     "omini": [
+      {
+       "chi": "ammiraglio",
+       "schermo": [
+        760,
+        1000
+       ],
+       "umore": "calm",
+       "gira": true,
+       "oggetto": "cannocchiale"
+      },
+      {
+       "chi": "soldato_uk",
+       "schermo": [
+        950,
+        1010
+       ],
+       "umore": "shock",
+       "gira": true
+      }
+     ]
+    },
+    {
+     "camera": [
+      -123.05,
+      48.6,
+      7
+     ],
+     "paesi": {
+      "Canada": {
+       "colore": "#E0352B",
+       "faccia": "happy",
+       "dove": [
+        -122.35,
+        49.3
+       ]
+      },
+      "Stati Uniti d'America": {
+       "colore": "#8E5BE8",
+       "faccia": "happy",
+       "dove": [
+        -122.0,
+        48.05
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        500
+       ],
+       "testo": "SAN JUAN",
+       "scala": 1.4,
+       "colori": [
+        "#7BC67E"
+       ]
+      },
+      {
+       "tipo": "maiale",
+       "schermo": [
+        400,
+        880
+       ],
+       "scala": 0.9
+      }
+     ],
+     "omini": [
+      {
+       "chi": "ammiraglio",
+       "schermo": [
+        760,
+        1000
+       ],
+       "umore": "angry",
+       "gira": true,
+       "fumetto": "Per un\nmaiale? No!"
+      }
+     ]
+    },
+    {
+     "camera": [
+      -123.05,
+      48.6,
+      7
+     ],
+     "anno": 1860,
+     "paesi": {
+      "Canada": {
+       "colore": "#E0352B",
+       "faccia": "calm",
+       "dove": [
+        -122.35,
+        49.3
+       ]
+      },
+      "Stati Uniti d'America": {
+       "colore": "#8E5BE8",
+       "faccia": "calm",
+       "dove": [
+        -122.0,
+        48.05
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        500
+       ],
+       "testo": "SAN JUAN",
+       "scala": 1.4,
+       "colori": [
+        "#7BC67E"
+       ]
+      },
+      {
+       "tipo": "bandiera",
+       "schermo": [
+        400,
+        360
+       ],
+       "colori": [
+        "#B22234",
+        "#FFFFFF",
+        "#3C3B6E"
+       ],
+       "testo": "h",
+       "scala": 0.6
+      },
+      {
+       "tipo": "bandiera",
+       "schermo": [
+        700,
+        360
+       ],
+       "colori": [
+        "#C8102E",
+        "#FFFFFF",
+        "#012169"
+       ],
+       "testo": "h",
+       "scala": 0.6
+      }
+     ],
+     "omini": [
+      {
+       "chi": "soldato_usa",
+       "schermo": [
+        300,
+        1000
+       ],
+       "umore": "happy",
+       "fumetto": "Buongiorno!"
+      },
+      {
+       "chi": "soldato_uk",
+       "schermo": [
+        780,
+        1000
+       ],
+       "umore": "happy",
+       "gira": true,
+       "fumetto": "Tè?",
+       "ritardo": 0.7
+      }
+     ],
+     "numeri": [
+      {
+       "id": "anni",
+       "a": 12,
+       "testo": "ANNI",
+       "schermo": [
+        540,
+        1150
+       ]
+      }
+     ]
+    },
+    {
+     "camera": [
+      -123.05,
+      48.6,
+      7
+     ],
+     "anno": 1872,
+     "paesi": {
+      "Canada": {
+       "colore": "#E0352B",
+       "faccia": "sad",
+       "dove": [
+        -122.35,
+        49.3
+       ]
+      },
+      "Stati Uniti d'America": {
+       "colore": "#8E5BE8",
+       "faccia": "happy",
+       "dove": [
+        -122.0,
+        48.05
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "isola",
+       "tipo": "isola",
+       "schermo": [
+        540,
+        500
+       ],
+       "testo": "SAN JUAN",
+       "scala": 1.4,
+       "colori": [
+        "#8E5BE8"
+       ]
+      },
+      {
+       "tipo": "spunta",
+       "schermo": [
+        540,
+        420
+       ],
+       "scala": 0.7,
+       "ritardo": 0.6
+      }
+     ],
+     "omini": [
+      {
+       "chi": "kaiser",
+       "schermo": [
+        280,
+        1000
+       ],
+       "umore": "calm",
+       "oggetto": "pergamena",
+       "fumetto": "Agli\namericani!"
+      },
+      {
+       "chi": "soldato_usa",
+       "schermo": [
+        780,
+        1000
+       ],
+       "umore": "happy",
+       "gira": true
+      }
+     ]
+    },
+    {
+     "camera": [
+      -123,
+      48.6,
+      30
+     ],
+     "anno": 1859,
+     "paesi": {
+      "Canada": {
+       "colore": "#E0352B",
+       "faccia": "happy",
+       "dove": [
+        -122.35,
+        49.3
+       ]
+      },
+      "Stati Uniti d'America": {
+       "colore": "#8E5BE8",
+       "faccia": "happy",
+       "dove": [
+        -122.0,
+        48.05
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "id": "maiale",
+       "tipo": "maiale",
+       "schermo": [
+        560,
+        860
+       ],
+       "scala": 0.9
+      },
+      {
+       "tipo": "cuore",
+       "schermo": [
+        700,
+        700
+       ],
+       "scala": 0.6
+      }
+     ],
+     "omini": [
+      {
+       "chi": "soldato_usa",
+       "schermo": [
+        250,
+        1000
+       ],
+       "umore": "happy"
+      },
+      {
+       "chi": "soldato_uk",
+       "schermo": [
+        850,
+        1000
+       ],
+       "umore": "happy",
+       "gira": true
+      }
+     ],
+     "cartello": {
+      "sopra": "UNICA VITTIMA",
+      "testo": "IL MAIALE",
+      "schermo": [
+       540,
+       1150
+      ],
+      "colore": "#C0392B"
+     }
+    }
+   ]
+  }
+ }
+}

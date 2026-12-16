@@ -1,0 +1,1486 @@
+{
+ "fascia": "storia",
+ "argomento": "Mansa Musa, il re del Mali che fece crollare il prezzo dell'oro",
+ "angolo": "regala così tanto oro al Cairo che il suo valore crolla per anni",
+ "formato": "assurdo ma vero",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-16",
+ "copione": {
+  "filo_narrativo": "Nel 1324 Mansa Musa, re del Mali, va in pellegrinaggio alla Mecca con una carovana enorme carica d'oro. Al Cairo regala e spende così tanto oro che il suo valore scende e resta basso per almeno 12 anni (al-Umari). Al ritorno resta senza soldi e chiede prestiti ai mercanti del Cairo. L'Atlante catalano del 1375 lo disegna con una pepita d'oro in mano.",
+  "titolo": "Il re che fece crollare il prezzo dell'oro",
+  "musica": "Morning-Mood",
+  "voce": {
+   "voce": "it-IT-DiegoNeural",
+   "velocita": "+20%",
+   "tono": "+0Hz"
+  },
+  "copertina": [
+   "MANSA MUSA",
+   "TROPPO ORO"
+  ],
+  "descrizione": "Nel 1324 il re del Mali Mansa Musa passa dal Cairo diretto alla Mecca e regala così tanto oro che il suo prezzo crolla per anni. #storia #mali #shorts",
+  "tag": [
+   "mansa musa",
+   "mali",
+   "impero del mali",
+   "oro",
+   "cairo",
+   "la mecca",
+   "1324",
+   "storia",
+   "curiosità storiche",
+   "africa"
+  ],
+  "pronuncia": {
+   "Mansa Musa": "Mànsa Mùsa"
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "Numeri della carovana incerti (le fonti arabe esagerano): detto solo 'migliaia di persone' senza cifra",
+   "Il prezzo scende da 25 a meno di 22 dirham per mithqal, per almeno 12 anni (al-Umari): detto 'per almeno dodici anni' senza esagerare",
+   "'L'uomo più ricco della storia' è una stima moderna discussa: detto 'forse'",
+   "Atlante catalano 1375: lo mostra con una moneta/pepita d'oro in mano"
+  ],
+  "ricerca": {
+   "storia_vera": "Hajj di Mansa Musa del 1324: accampato ai piedi delle piramidi, entra al Cairo il 19 luglio 1324 e ci resta circa tre mesi. Secondo al-Umari, prima del suo arrivo un mithqal d'oro valeva 25 dirham, dopo meno di 22, e restò sotto per almeno 12 anni. Al ritorno resta a corto di denaro e prende prestiti ad alto interesse dai mercanti egiziani (Ibn Khaldun: 50.000 dinari dai Banu l-Kuwayk). L'Atlante catalano del 1375 lo raffigura con una pepita d'oro.",
+   "fatti": [
+    "Pellegrinaggio alla Mecca nel 1324",
+    "Al Cairo dal luglio 1324 per circa tre mesi",
+    "Mithqal d'oro da 25 a meno di 22 dirham, per almeno 12 anni (al-Umari)",
+    "Al ritorno prestiti ad alto interesse dai mercanti del Cairo",
+    "Atlante catalano 1375 lo disegna con l'oro in mano",
+    "Le cifre della carovana nelle fonti arabe sono esagerate (storici moderni)"
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Mansa_Musa",
+    "https://www.bu.edu/africa/outreach/k_o_mali",
+    "https://www.worldhistory.org/Mansa_Musa_I/",
+    "https://www.digitalhistory.uh.edu/active_learning/explorations/1492/mansa_musa_visit.cfm"
+   ]
+  },
+  "scene": [
+   {
+    "testo": "Un re africano fa crollare l'oro.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Siamo nel 1324, nell'impero del Mali.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 1,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Il re si chiama Mansa Musa.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 2,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "È forse l'uomo più ricco della storia.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 3,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Un giorno parte per la Mecca con una carovana enorme.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 4,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ci sono migliaia di persone e cammelli carichi d'oro.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Attraversa il deserto e arriva al Cairo.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 6,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Lì regala oro a chiunque incontra.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 7,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ma se tutti hanno l'oro, l'oro vale meno.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 8,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Così il suo prezzo al Cairo crolla.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 9,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "E resta basso per almeno dodici anni.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 10,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Al ritorno Musa resta senza soldi e chiede prestiti.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 11,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "In Europa lo disegnano sulle mappe con l'oro in mano.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 12,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "È il re che ha fatto crollare l'oro.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 13,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   }
+  ],
+  "omini": {
+   "personaggi": {
+    "musa": {
+     "tipo": "re",
+     "pelle": "#6B4226",
+     "barba": true,
+     "colori": [
+      "#F2B134",
+      "#7A3E12"
+     ]
+    },
+    "servo": {
+     "tipo": "generico",
+     "pelle": "#7A4E2D",
+     "colori": [
+      "#FFFFFF",
+      "#F2B134"
+     ]
+    },
+    "servo2": {
+     "tipo": "generico",
+     "pelle": "#5E3B22",
+     "colori": [
+      "#E8E1CF",
+      "#C0392B"
+     ]
+    },
+    "cairota": {
+     "tipo": "mercante",
+     "colori": [
+      "#3A5A40",
+      "#E8C14A"
+     ],
+     "barba": true
+    },
+    "povero": {
+     "tipo": "contadino",
+     "pelle": "#B07A4F"
+    },
+    "cartografo": {
+     "tipo": "monaco"
+    }
+   },
+   "tappe": [
+    {
+     "camera": [
+      10,
+      20,
+      80
+     ],
+     "anno": 1324,
+     "paesi": {
+      "Mali": {
+       "colore": "#F2B134",
+       "faccia": "shock",
+       "dove": [
+        -3,
+        18
+       ]
+      }
+     },
+     "omini": [
+      {
+       "chi": "musa",
+       "dove": [
+        -8,
+        14
+       ],
+       "verso": [
+        -5,
+        15
+       ],
+       "umore": "happy",
+       "oggetto": "soldi",
+       "fumetto": "Oro per\ntutti!",
+       "ritardo": 0.2
+      }
+     ],
+     "oggetti": [
+      {
+       "id": "oro1",
+       "tipo": "oro",
+       "dove": [
+        4,
+        20
+       ],
+       "scala": 1.3
+      },
+      {
+       "tipo": "!",
+       "dove": [
+        -2,
+        24
+       ],
+       "ritardo": 0.4
+      }
+     ],
+     "linee": [
+      {
+       "tipo": "freccia",
+       "punti": [
+        [
+         6,
+         26
+        ],
+        [
+         14,
+         20
+        ],
+        [
+         22,
+         12
+        ]
+       ],
+       "colore": "#E63946"
+      }
+     ]
+    },
+    {
+     "camera": [
+      -4,
+      16,
+      26
+     ],
+     "anno": 1324,
+     "paesi": {
+      "Mali": {
+       "colore": "#F2B134",
+       "faccia": "happy",
+       "dove": [
+        -3,
+        18
+       ]
+      }
+     },
+     "etichette": [
+      {
+       "dove": [
+        -4,
+        23
+       ],
+       "testo": "IMPERO DEL MALI"
+      }
+     ],
+     "omini": [
+      {
+       "chi": "musa",
+       "dove": [
+        -6,
+        14
+       ],
+       "umore": "calm"
+      }
+     ],
+     "oggetti": [
+      {
+       "id": "oro1",
+       "tipo": "oro",
+       "dove": [
+        2,
+        14
+       ],
+       "scala": 1.0
+      }
+     ]
+    },
+    {
+     "camera": [
+      -4,
+      16,
+      26
+     ],
+     "paesi": {
+      "Mali": {
+       "colore": "#F2B134",
+       "faccia": "happy",
+       "dove": [
+        -3,
+        18
+       ]
+      }
+     },
+     "omini": [
+      {
+       "chi": "musa",
+       "dove": [
+        -5,
+        15
+       ],
+       "umore": "happy",
+       "fumetto": "Piacere,\nMansa Musa!"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "corona",
+       "dove": [
+        -5,
+        22
+       ],
+       "scala": 0.8
+      },
+      {
+       "id": "oro1",
+       "tipo": "oro",
+       "dove": [
+        2,
+        14
+       ],
+       "scala": 1.0
+      }
+     ]
+    },
+    {
+     "camera": [
+      -4,
+      16,
+      26
+     ],
+     "paesi": {
+      "Mali": {
+       "colore": "#F2B134",
+       "faccia": "sly",
+       "dove": [
+        -3,
+        18
+       ]
+      }
+     },
+     "omini": [
+      {
+       "chi": "musa",
+       "dove": [
+        -5,
+        15
+       ],
+       "umore": "sly",
+       "oggetto": "soldi"
+      }
+     ],
+     "oggetti": [
+      {
+       "id": "oro1",
+       "tipo": "oro",
+       "dove": [
+        2,
+        14
+       ],
+       "scala": 1.2
+      },
+      {
+       "tipo": "oro",
+       "dove": [
+        -11,
+        19
+       ],
+       "scala": 1.0
+      },
+      {
+       "tipo": "oro",
+       "dove": [
+        1,
+        21
+       ],
+       "scala": 0.9,
+       "ritardo": 0.4
+      }
+     ],
+     "cartello": {
+      "sopra": "L'UOMO PIÙ RICCO",
+      "testo": "DELLA STORIA?",
+      "schermo": [
+       540,
+       1120
+      ],
+      "colore": "#7A3E12"
+     }
+    },
+    {
+     "camera": [
+      16,
+      22,
+      64
+     ],
+     "paesi": {
+      "Mali": {
+       "colore": "#F2B134",
+       "dove": [
+        -3,
+        18
+       ]
+      },
+      "Arabia Saudita": {
+       "colore": "#8E5BE8",
+       "faccia": "calm",
+       "dove": [
+        44,
+        24
+       ]
+      }
+     },
+     "etichette": [
+      {
+       "dove": [
+        39.8,
+        19
+       ],
+       "testo": "LA MECCA"
+      }
+     ],
+     "omini": [
+      {
+       "chi": "musa",
+       "dove": [
+        -3,
+        16
+       ],
+       "verso": [
+        6,
+        18
+       ],
+       "umore": "happy"
+      },
+      {
+       "chi": "servo",
+       "dove": [
+        -9,
+        15
+       ],
+       "verso": [
+        0,
+        17
+       ],
+       "oggetto": "soldi"
+      }
+     ],
+     "linee": [
+      {
+       "tipo": "rotta",
+       "punti": [
+        [
+         -4,
+         16
+        ],
+        [
+         8,
+         22
+        ],
+        [
+         20,
+         27
+        ],
+        [
+         31,
+         30
+        ],
+        [
+         34,
+         27
+        ],
+        [
+         39.8,
+         21.4
+        ]
+       ],
+       "id": "via"
+      }
+     ]
+    },
+    {
+     "camera": [
+      16,
+      22,
+      64
+     ],
+     "paesi": {
+      "Mali": {
+       "colore": "#F2B134",
+       "dove": [
+        -3,
+        18
+       ]
+      },
+      "Arabia Saudita": {
+       "colore": "#8E5BE8",
+       "dove": [
+        44,
+        24
+       ]
+      }
+     },
+     "omini": [
+      {
+       "chi": "musa",
+       "dove": [
+        6,
+        19
+       ],
+       "verso": [
+        12,
+        22
+       ],
+       "umore": "happy"
+      },
+      {
+       "chi": "servo",
+       "dove": [
+        1,
+        18
+       ],
+       "verso": [
+        7,
+        20
+       ],
+       "oggetto": "soldi"
+      },
+      {
+       "chi": "servo2",
+       "dove": [
+        -4,
+        16
+       ],
+       "verso": [
+        2,
+        18
+       ],
+       "oggetto": "soldi"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "oro",
+       "dove": [
+        10,
+        27
+       ],
+       "scala": 0.8
+      },
+      {
+       "tipo": "oro",
+       "dove": [
+        0,
+        25
+       ],
+       "scala": 0.8,
+       "ritardo": 0.4
+      }
+     ],
+     "fumetti": [
+      {
+       "schermo": [
+        800,
+        520
+       ],
+       "testo": "Quanto oro!",
+       "ritardo": 0.6
+      }
+     ],
+     "linee": [
+      {
+       "tipo": "rotta",
+       "punti": [
+        [
+         -4,
+         16
+        ],
+        [
+         8,
+         22
+        ],
+        [
+         20,
+         27
+        ],
+        [
+         31,
+         30
+        ],
+        [
+         34,
+         27
+        ],
+        [
+         39.8,
+         21.4
+        ]
+       ],
+       "id": "via"
+      }
+     ]
+    },
+    {
+     "camera": [
+      30,
+      27.5,
+      16
+     ],
+     "paesi": {
+      "Egitto": {
+       "colore": "#2DC653",
+       "faccia": "shock",
+       "dove": [
+        29,
+        26
+       ]
+      }
+     },
+     "etichette": [
+      {
+       "dove": [
+        31.2,
+        31.6
+       ],
+       "testo": "IL CAIRO"
+      }
+     ],
+     "omini": [
+      {
+       "chi": "musa",
+       "dove": [
+        25,
+        29
+       ],
+       "verso": [
+        30,
+        29.6
+       ],
+       "umore": "happy"
+      },
+      {
+       "chi": "servo",
+       "dove": [
+        22.5,
+        28.5
+       ],
+       "verso": [
+        27.5,
+        29
+       ],
+       "oggetto": "soldi"
+      },
+      {
+       "chi": "cairota",
+       "dove": [
+        34,
+        29.5
+       ],
+       "umore": "shock",
+       "gira": true
+      }
+     ]
+    },
+    {
+     "camera": [
+      30,
+      27.5,
+      16
+     ],
+     "paesi": {
+      "Egitto": {
+       "colore": "#2DC653",
+       "faccia": "happy",
+       "dove": [
+        29,
+        26
+       ]
+      }
+     },
+     "omini": [
+      {
+       "chi": "musa",
+       "dove": [
+        30,
+        29.6
+       ],
+       "umore": "happy",
+       "oggetto": "soldi",
+       "fumetto": "Prendete!"
+      },
+      {
+       "chi": "cairota",
+       "dove": [
+        33,
+        29.5
+       ],
+       "umore": "happy",
+       "oggetto": "soldi",
+       "gira": true
+      },
+      {
+       "chi": "povero",
+       "dove": [
+        26.8,
+        26.6
+       ],
+       "umore": "shock",
+       "fumetto": "Per me?!",
+       "ritardo": 0.6
+      }
+     ],
+     "oggetti": [
+      {
+       "id": "oro2",
+       "tipo": "oro",
+       "dove": [
+        31.5,
+        27
+       ],
+       "scala": 1.0
+      },
+      {
+       "tipo": "oro",
+       "dove": [
+        28.5,
+        31.2
+       ],
+       "scala": 0.8,
+       "ritardo": 0.5
+      }
+     ]
+    },
+    {
+     "camera": [
+      30,
+      27.5,
+      16
+     ],
+     "paesi": {
+      "Egitto": {
+       "colore": "#2DC653",
+       "faccia": "sly",
+       "dove": [
+        29,
+        26
+       ]
+      }
+     },
+     "omini": [
+      {
+       "chi": "cairota",
+       "dove": [
+        33,
+        29.5
+       ],
+       "umore": "calm",
+       "oggetto": "soldi",
+       "gira": true,
+       "fumetto": "Oro? Ne ho\ngià tanto..."
+      },
+      {
+       "chi": "povero",
+       "dove": [
+        27,
+        28.2
+       ],
+       "umore": "happy",
+       "oggetto": "soldi"
+      }
+     ],
+     "oggetti": [
+      {
+       "id": "oro2",
+       "tipo": "oro",
+       "dove": [
+        31.5,
+        27
+       ],
+       "scala": 1.3
+      },
+      {
+       "tipo": "?",
+       "dove": [
+        30,
+        32.5
+       ],
+       "ritardo": 0.3
+      }
+     ]
+    },
+    {
+     "camera": [
+      30,
+      27.5,
+      16
+     ],
+     "paesi": {
+      "Egitto": {
+       "colore": "#2DC653",
+       "faccia": "shock",
+       "dove": [
+        29,
+        26
+       ]
+      }
+     },
+     "omini": [
+      {
+       "chi": "cairota",
+       "dove": [
+        33,
+        29.5
+       ],
+       "umore": "shock",
+       "gira": true
+      }
+     ],
+     "oggetti": [
+      {
+       "id": "oro2",
+       "tipo": "oro",
+       "dove": [
+        31.5,
+        27
+       ],
+       "scala": 1.0
+      }
+     ],
+     "linee": [
+      {
+       "tipo": "freccia",
+       "punti": [
+        [
+         27,
+         33
+        ],
+        [
+         29,
+         31
+        ],
+        [
+         30.5,
+         27.5
+        ]
+       ],
+       "colore": "#E63946"
+      }
+     ],
+     "cartello": {
+      "sopra": "PREZZO DELL'ORO",
+      "testo": "CROLLA!",
+      "schermo": [
+       540,
+       1120
+      ],
+      "colore": "#C0392B"
+     }
+    },
+    {
+     "camera": [
+      30,
+      27.5,
+      16
+     ],
+     "anno": 1336,
+     "paesi": {
+      "Egitto": {
+       "colore": "#2DC653",
+       "faccia": "sad",
+       "dove": [
+        29,
+        26
+       ]
+      }
+     },
+     "omini": [
+      {
+       "chi": "cairota",
+       "dove": [
+        33,
+        29.5
+       ],
+       "umore": "sad",
+       "gira": true,
+       "fumetto": "Ancora\ngiù..."
+      }
+     ],
+     "numeri": [
+      {
+       "id": "anni",
+       "a": 12,
+       "testo": "ANNI",
+       "schermo": [
+        540,
+        1100
+       ]
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "oro",
+       "dove": [
+        31.5,
+        27
+       ],
+       "scala": 0.7
+      }
+     ],
+     "linee": [
+      {
+       "tipo": "freccia",
+       "punti": [
+        [
+         27,
+         32
+        ],
+        [
+         29.5,
+         30
+        ],
+        [
+         30.5,
+         28
+        ]
+       ],
+       "colore": "#E63946"
+      }
+     ]
+    },
+    {
+     "camera": [
+      30,
+      27.5,
+      16
+     ],
+     "anno": 1325,
+     "paesi": {
+      "Egitto": {
+       "colore": "#2DC653",
+       "faccia": "sly",
+       "dove": [
+        29,
+        26
+       ]
+      }
+     },
+     "omini": [
+      {
+       "chi": "musa",
+       "dove": [
+        29.5,
+        29.4
+       ],
+       "umore": "sad",
+       "fumetto": "Mi prestate\nqualcosa?"
+      },
+      {
+       "chi": "cairota",
+       "dove": [
+        33.5,
+        27.5
+       ],
+       "umore": "sly",
+       "oggetto": "soldi",
+       "gira": true
+      }
+     ],
+     "fumetti": [
+      {
+       "schermo": [
+        800,
+        1000
+       ],
+       "testo": "Con gli\ninteressi!",
+       "ritardo": 0.9
+      }
+     ]
+    },
+    {
+     "camera": [
+      4,
+      32,
+      46
+     ],
+     "anno": 1375,
+     "paesi": {
+      "Spagna": {
+       "colore": "#E0352B",
+       "faccia": "shock",
+       "dove": [
+        -3.5,
+        40
+       ]
+      },
+      "Mali": {
+       "colore": "#F2B134",
+       "dove": [
+        -3,
+        18
+       ]
+      }
+     },
+     "omini": [
+      {
+       "chi": "cartografo",
+       "dove": [
+        2.8,
+        39.6
+       ],
+       "umore": "happy",
+       "oggetto": "pergamena",
+       "fumetto": "Il re\ndell'oro!"
+      },
+      {
+       "chi": "musa",
+       "dove": [
+        -3,
+        18
+       ],
+       "umore": "happy",
+       "scala": 1.2
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "oro",
+       "dove": [
+        3,
+        19
+       ],
+       "scala": 1.0
+      }
+     ],
+     "etichette": [
+      {
+       "dove": [
+        12,
+        37
+       ],
+       "testo": "MAPPA DEL 1375"
+      }
+     ]
+    },
+    {
+     "camera": [
+      10,
+      20,
+      80
+     ],
+     "anno": 1324,
+     "paesi": {
+      "Mali": {
+       "colore": "#F2B134",
+       "faccia": "shock",
+       "dove": [
+        -3,
+        18
+       ]
+      }
+     },
+     "omini": [
+      {
+       "chi": "musa",
+       "dove": [
+        -5,
+        15
+       ],
+       "umore": "happy",
+       "oggetto": "soldi",
+       "fumetto": "Oro per\ntutti!"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "oro",
+       "dove": [
+        4,
+        20
+       ],
+       "scala": 1.3
+      },
+      {
+       "tipo": "esplosione",
+       "dove": [
+        8,
+        26
+       ],
+       "scala": 0.5
+      }
+     ],
+     "linee": [
+      {
+       "tipo": "freccia",
+       "punti": [
+        [
+         6,
+         26
+        ],
+        [
+         14,
+         20
+        ],
+        [
+         22,
+         12
+        ]
+       ],
+       "colore": "#E63946"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
