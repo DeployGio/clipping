@@ -60,7 +60,9 @@ jobs:
 
       - name: Dipendenze di sistema
         if: steps.switch.outputs.on == 'true' && steps.switch.outputs.monta == 'true'
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
+          sudo apt-get update && sudo apt-get install -y ffmpeg
 
       - name: Dipendenze Python
         if: steps.switch.outputs.on == 'true'
