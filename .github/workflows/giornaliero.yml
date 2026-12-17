@@ -48,9 +48,9 @@ jobs:
         id: switch
         run: |
           if grep -Eq '^attivo:\s*true' config.yaml; then echo "on=true" >> "$GITHUB_OUTPUT"; else echo "Interruttore spento"; echo "on=false" >> "$GITHUB_OUTPUT"; fi
-          # Motore unico (Gio 17/12): con  montaggio: "motore"  nel config i video li monta DeployGio/motore;
+          # Motore unico (Gio 17/12): con  dove_montare: "motore"  nel config i video li monta DeployGio/motore;
           # qui restano solo statistiche e dashboard. Per tornare a montare qui basta togliere quella riga.
-          if grep -Eq '^montaggio:\s*"?motore' config.yaml; then echo "monta=false" >> "$GITHUB_OUTPUT"; echo "Montaggio nel motore"; else echo "monta=true" >> "$GITHUB_OUTPUT"; fi
+          if grep -Eq '^dove_montare:\s*"?motore' config.yaml; then echo "monta=false" >> "$GITHUB_OUTPUT"; echo "Montaggio nel motore"; else echo "monta=true" >> "$GITHUB_OUTPUT"; fi
 
       - uses: actions/setup-python@v5
         if: steps.switch.outputs.on == 'true'
