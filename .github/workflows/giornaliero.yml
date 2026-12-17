@@ -48,6 +48,9 @@ jobs:
         id: switch
         run: |
           if grep -Eq '^attivo:\s*true' config.yaml; then echo "on=true" >> "$GITHUB_OUTPUT"; else echo "Interruttore spento"; echo "on=false" >> "$GITHUB_OUTPUT"; fi
+          # Motore unico (Gio 17/12): con  dove_montare: "motore"  nel config i video li monta DeployGio/motore;
+          # qui restano solo statistiche e dashboard. Per tornare a montare qui basta togliere quella riga.
+          if grep -Eq '^dove_montare:\s*"?motore' config.yaml; then echo "monta=false" >> "$GITHUB_OUTPUT"; echo "Montaggio nel motore"; else echo "monta=true" >> "$GITHUB_OUTPUT"; fi
 
       - uses: actions/setup-python@v5
         if: steps.switch.outputs.on == 'true'
@@ -56,35 +59,37 @@ jobs:
           cache: pip
 
       - name: Dipendenze di sistema
-        if: steps.switch.outputs.on == 'true'
+        if: steps.switch.outputs.on == 'true' && steps.switch.outputs.monta == 'true'
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
 
       - name: Dipendenze Python
         if: steps.switch.outputs.on == 'true'
-        run: pip install -r requirements.txt
+        run: |
+          if [ "${{ steps.switch.outputs.monta }}" = "true" ]; then pip install -r requirements.txt
+          else pip install pyyaml requests google-api-python-client google-auth google-auth-oauthlib cryptography anthropic pillow; fi
 
       - uses: actions/setup-node@v4
-        if: steps.switch.outputs.on == 'true'
+        if: steps.switch.outputs.on == 'true' && steps.switch.outputs.monta == 'true'
         with:
           node-version: "22"
           cache: npm
           cache-dependency-path: video/package-lock.json
 
       - name: Remotion (montaggio animato)
-        if: steps.switch.outputs.on == 'true'
+        if: steps.switch.outputs.on == 'true' && steps.switch.outputs.monta == 'true'
         continue-on-error: true   # se fallisce, la pipeline usa il montaggio Python
         working-directory: video
         run: npm ci --no-audit --no-fund && npx remotion browser ensure
 
       - name: Cache modelli (Whisper, CLIP)
-        if: steps.switch.outputs.on == 'true'
+        if: steps.switch.outputs.on == 'true' && steps.switch.outputs.monta == 'true'
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
           key: hf-models-v1
 
       - name: Genera e pubblica
-        if: steps.switch.outputs.on == 'true'
+        if: steps.switch.outputs.on == 'true' && steps.switch.outputs.monta == 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
@@ -133,7 +138,7 @@ jobs:
           exit 1
 
       - name: Allega i video (7 giorni)
-        if: always() && steps.switch.outputs.on == 'true'
+        if: always() && steps.switch.outputs.on == 'true' && steps.switch.outputs.monta == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: video-${{ github.run_number }}
@@ -144,7 +149,7 @@ jobs:
           if-no-files-found: ignore
 
       - name: Anteprime guardabili (release "anteprime")
-        if: always() && steps.switch.outputs.on == 'true'
+        if: always() && steps.switch.outputs.on == 'true' && steps.switch.outputs.monta == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
