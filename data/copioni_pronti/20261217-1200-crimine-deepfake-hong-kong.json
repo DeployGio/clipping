@@ -1,0 +1,1417 @@
+{
+ "fascia": "crimine",
+ "argomento": "La truffa deepfake di Hong Kong (2024): un impiegato paga 25 milioni di dollari in una videochiamata dove tutti i colleghi sono falsi",
+ "angolo": "videochiamata con capo e colleghi tutti falsi creati con l'IA",
+ "formato": "truffa svelata",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-17",
+ "copione": {
+  "filo_narrativo": "Gennaio 2024: un impiegato dell'ufficio di Hong Kong di Arup riceve un messaggio dal direttore finanziario (Regno Unito) per una transazione segreta. Sospetta un phishing, ma in una videochiamata con più persone vede volti e voci dei colleghi: sono tutti deepfake. Fa 15 bonifici su 5 conti per 200 milioni di dollari HK (25,6 milioni USD). Scopre la truffa chiamando la sede centrale. La polizia di Hong Kong indaga; Arup conferma a maggio 2024.",
+  "titolo": "La videochiamata falsa da 25 milioni di dollari",
+  "musica": "Mountain-King",
+  "voce": {
+   "voce": "it-IT-DiegoNeural",
+   "velocita": "+20%",
+   "tono": "+0Hz"
+  },
+  "copertina": [
+   "CAPO FALSO",
+   "25 MILIONI"
+  ],
+  "descrizione": "Hong Kong, 2024: un impiegato paga 25 milioni di dollari dopo una videochiamata con il suo capo e i colleghi. Erano tutti falsi, creati con l'intelligenza artificiale. #deepfake #truffa #crimine #shorts",
+  "tag": [
+   "deepfake",
+   "truffa",
+   "hong kong",
+   "arup",
+   "intelligenza artificiale",
+   "videochiamata",
+   "truffa online",
+   "crimine vero",
+   "2024",
+   "cybercrime"
+  ],
+  "pronuncia": {
+   "Arup": "Àrap",
+   "Hong Kong": "Ong Kong"
+  },
+  "scene": [
+   {
+    "testo": "Una videochiamata da venticinque milioni di dollari.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Siamo a Hong Kong, nel gennaio del 2024.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 1,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Un impiegato dell'azienda Arup riceve un messaggio da Londra.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 2,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "È il direttore finanziario: serve un pagamento segreto.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 3,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "L'impiegato però sospetta una truffa.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 4,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Allora il capo lo invita in videochiamata.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Sullo schermo ci sono lui e altri colleghi.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 6,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Facce e voci sono proprio quelle giuste.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 7,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Così l'impiegato fa quindici bonifici su cinque conti.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 8,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Poi chiama la sede di Londra per conferma.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 9,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ma a Londra nessuno sa niente.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 10,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Nella riunione tutti sono falsi, creati con l'intelligenza artificiale.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 11,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "La polizia di Hong Kong apre un'indagine.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 12,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ora sai perché una videochiamata può costare venticinque milioni.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 13,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   }
+  ],
+  "omini": {
+   "personaggi": {
+    "impiegato": {
+     "tipo": "generico",
+     "capelli": "#1E1E1E",
+     "colori": [
+      "#3E6FB0",
+      "#F2F2F2"
+     ]
+    },
+    "capo": {
+     "tipo": "politico",
+     "capelli": "#9A9A9A",
+     "colori": [
+      "#2E2E38",
+      "#C8102E"
+     ]
+    },
+    "collega1": {
+     "tipo": "donna",
+     "capelli": "#6B3E1E",
+     "colori": [
+      "#7A4FB5",
+      "#FFFFFF"
+     ]
+    },
+    "collega2": {
+     "tipo": "politico",
+     "capelli": "#3B2A1A",
+     "colori": [
+      "#4A5A3A",
+      "#E8C14A"
+     ]
+    },
+    "capovero": {
+     "tipo": "politico",
+     "capelli": "#9A9A9A",
+     "colori": [
+      "#2E2E38",
+      "#C8102E"
+     ]
+    },
+    "truffatore1": {
+     "tipo": "hacker",
+     "colori": [
+      "#222222",
+      "#3DDC84"
+     ]
+    },
+    "truffatore2": {
+     "tipo": "hacker",
+     "colori": [
+      "#3A1F4A",
+      "#3DDC84"
+     ]
+    },
+    "poliziotto": {
+     "tipo": "poliziotto"
+    }
+   },
+   "tappe": [
+    {
+     "camera": [
+      55,
+      38,
+      150
+     ],
+     "anno": 2024,
+     "paesi": {
+      "Cina": {
+       "colore": "#E8553B"
+      },
+      "Regno Unito": {
+       "colore": "#2FB57A"
+      },
+      "Hong Kong": "#F2B705"
+     },
+     "omini": [
+      {
+       "chi": "impiegato",
+       "schermo": [
+        300,
+        1020
+       ],
+       "umore": "shock",
+       "oggetto": "telefono",
+       "fumetto": "Venticinque\nmilioni?!",
+       "ritardo": 0.1
+      },
+      {
+       "chi": "truffatore1",
+       "schermo": [
+        790,
+        1020
+       ],
+       "umore": "sly",
+       "gira": true
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "computer",
+       "schermo": [
+        540,
+        420
+       ],
+       "testo": "FALSO",
+       "scala": 1.3
+      },
+      {
+       "tipo": "!",
+       "schermo": [
+        820,
+        330
+       ],
+       "ritardo": 0.3
+      }
+     ],
+     "numeri": [
+      {
+       "id": "usd",
+       "da": 0,
+       "a": 25,
+       "testo": "milioni di $",
+       "schermo": [
+        540,
+        1150
+       ]
+      }
+     ]
+    },
+    {
+     "camera": [
+      113.2,
+      23.4,
+      15
+     ],
+     "anno": 2024,
+     "paesi": {
+      "Cina": {
+       "colore": "#E8553B",
+       "faccia": "calm",
+       "dove": [
+        111.5,
+        27.5
+       ]
+      },
+      "Hong Kong": "#F2B705"
+     },
+     "etichette": [
+      {
+       "dove": [
+        116.8,
+        21.3
+       ],
+       "testo": "HONG KONG"
+      }
+     ],
+     "omini": [
+      {
+       "chi": "impiegato",
+       "dove": [
+        111.2,
+        21.6
+       ],
+       "verso": [
+        113.0,
+        21.6
+       ],
+       "umore": "happy",
+       "oggetto": "valigetta"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "palazzo",
+       "schermo": [
+        740,
+        640
+       ],
+       "testo": "ARUP",
+       "scala": 1.0
+      }
+     ]
+    },
+    {
+     "camera": [
+      55,
+      36,
+      140
+     ],
+     "paesi": {
+      "Cina": {
+       "colore": "#E8553B"
+      },
+      "Hong Kong": "#F2B705",
+      "Regno Unito": {
+       "colore": "#2FB57A",
+       "faccia": "sly",
+       "dove": [
+        -2,
+        54
+       ]
+      }
+     },
+     "etichette": [
+      {
+       "dove": [
+        -2,
+        47
+       ],
+       "testo": "LONDRA"
+      },
+      {
+       "dove": [
+        104,
+        16
+       ],
+       "testo": "HONG KONG"
+      }
+     ],
+     "linee": [
+      {
+       "tipo": "rotta",
+       "punti": [
+        [
+         -0.1,
+         51.5
+        ],
+        [
+         60,
+         48
+        ],
+        [
+         114.17,
+         22.3
+        ]
+       ],
+       "colore": "#F2B705",
+       "etichetta": "MESSAGGIO",
+       "id": "msg"
+      }
+     ],
+     "omini": [
+      {
+       "chi": "impiegato",
+       "schermo": [
+        600,
+        1020
+       ],
+       "umore": "calm",
+       "oggetto": "telefono",
+       "gira": true,
+       "fumetto": "Un messaggio\ndal capo?",
+       "ritardo": 0.4
+      }
+     ]
+    },
+    {
+     "camera": [
+      55,
+      36,
+      140
+     ],
+     "paesi": {
+      "Cina": {
+       "colore": "#E8553B"
+      },
+      "Hong Kong": "#F2B705",
+      "Regno Unito": {
+       "colore": "#2FB57A",
+       "faccia": "sly",
+       "dove": [
+        -2,
+        54
+       ]
+      }
+     },
+     "omini": [
+      {
+       "chi": "capo",
+       "schermo": [
+        300,
+        1020
+       ],
+       "umore": "sly",
+       "oggetto": "valigetta",
+       "fumetto": "Pagamento\nsegreto!",
+       "ritardo": 0.1
+      },
+      {
+       "chi": "impiegato",
+       "schermo": [
+        760,
+        1020
+       ],
+       "umore": "shock",
+       "oggetto": "telefono",
+       "gira": true
+      }
+     ],
+     "cartello": {
+      "sopra": "DIRETTORE FINANZIARIO",
+      "testo": "PAGAMENTO SEGRETO",
+      "schermo": [
+       540,
+       1150
+      ],
+      "colore": "#14110F"
+     }
+    },
+    {
+     "camera": [
+      113.2,
+      23.4,
+      15
+     ],
+     "paesi": {
+      "Cina": {
+       "colore": "#E8553B",
+       "faccia": "sly",
+       "dove": [
+        111.5,
+        27.5
+       ]
+      },
+      "Hong Kong": "#F2B705"
+     },
+     "omini": [
+      {
+       "chi": "impiegato",
+       "dove": [
+        113.0,
+        21.6
+       ],
+       "verso": [
+        112.0,
+        21.6
+       ],
+       "umore": "sly",
+       "oggetto": "lente",
+       "fumetto": "Mmm...\nuna truffa?",
+       "ritardo": 0.1
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "?",
+       "schermo": [
+        700,
+        560
+       ]
+      },
+      {
+       "tipo": "?",
+       "schermo": [
+        820,
+        470
+       ],
+       "ritardo": 0.4
+      },
+      {
+       "tipo": "palazzo",
+       "schermo": [
+        780,
+        760
+       ],
+       "testo": "ARUP",
+       "scala": 0.8
+      }
+     ]
+    },
+    {
+     "camera": [
+      113.2,
+      23.4,
+      15
+     ],
+     "paesi": {
+      "Cina": {
+       "colore": "#E8553B"
+      },
+      "Hong Kong": "#F2B705"
+     },
+     "omini": [
+      {
+       "chi": "impiegato",
+       "dove": [
+        112.0,
+        21.6
+       ],
+       "umore": "shock",
+       "oggetto": "telefono",
+       "fumetto": "Una\nvideochiamata?",
+       "ritardo": 0.4
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "computer",
+       "schermo": [
+        700,
+        560
+       ],
+       "testo": "CHIAMATA",
+       "scala": 1.2,
+       "colori": [
+        "#3DDC84"
+       ],
+       "id": "pc"
+      }
+     ]
+    },
+    {
+     "camera": [
+      113.2,
+      23.4,
+      15
+     ],
+     "paesi": {
+      "Cina": {
+       "colore": "#E8553B"
+      },
+      "Hong Kong": "#F2B705"
+     },
+     "oggetti": [
+      {
+       "tipo": "computer",
+       "schermo": [
+        540,
+        400
+       ],
+       "testo": "RIUNIONE",
+       "scala": 1.1,
+       "colori": [
+        "#3DDC84"
+       ],
+       "id": "pc"
+      }
+     ],
+     "omini": [
+      {
+       "chi": "collega1",
+       "schermo": [
+        230,
+        960
+       ],
+       "umore": "happy",
+       "scala": 0.85
+      },
+      {
+       "chi": "capo",
+       "schermo": [
+        540,
+        960
+       ],
+       "umore": "calm",
+       "scala": 0.85,
+       "fumetto": "Ci siamo\ntutti!",
+       "ritardo": 0.2
+      },
+      {
+       "chi": "collega2",
+       "schermo": [
+        850,
+        960
+       ],
+       "umore": "happy",
+       "scala": 0.85,
+       "gira": true
+      }
+     ]
+    },
+    {
+     "camera": [
+      113.2,
+      23.4,
+      15
+     ],
+     "paesi": {
+      "Cina": {
+       "colore": "#E8553B"
+      },
+      "Hong Kong": "#F2B705"
+     },
+     "oggetti": [
+      {
+       "tipo": "computer",
+       "schermo": [
+        540,
+        400
+       ],
+       "testo": "RIUNIONE",
+       "scala": 1.1,
+       "colori": [
+        "#3DDC84"
+       ],
+       "id": "pc"
+      },
+      {
+       "tipo": "spunta",
+       "schermo": [
+        860,
+        560
+       ],
+       "ritardo": 0.3
+      }
+     ],
+     "omini": [
+      {
+       "chi": "collega1",
+       "schermo": [
+        230,
+        960
+       ],
+       "umore": "happy",
+       "scala": 0.85,
+       "fumetto": "Ciao!",
+       "ritardo": 0.1
+      },
+      {
+       "chi": "capo",
+       "schermo": [
+        540,
+        960
+       ],
+       "umore": "happy",
+       "scala": 0.85
+      },
+      {
+       "chi": "collega2",
+       "schermo": [
+        850,
+        960
+       ],
+       "umore": "happy",
+       "scala": 0.85,
+       "gira": true,
+       "fumetto": "Tutto\nregolare!",
+       "ritardo": 0.5
+      }
+     ]
+    },
+    {
+     "camera": [
+      113.2,
+      23.4,
+      15
+     ],
+     "paesi": {
+      "Cina": {
+       "colore": "#E8553B",
+       "faccia": "shock",
+       "dove": [
+        111.5,
+        27.5
+       ]
+      },
+      "Hong Kong": "#F2B705"
+     },
+     "omini": [
+      {
+       "chi": "impiegato",
+       "dove": [
+        111.5,
+        21.6
+       ],
+       "umore": "happy",
+       "oggetto": "soldi",
+       "fumetto": "Pago\nsubito!",
+       "ritardo": 0.1
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "soldi",
+       "schermo": [
+        640,
+        520
+       ],
+       "ritardo": 0.2
+      },
+      {
+       "tipo": "soldi",
+       "schermo": [
+        800,
+        470
+       ],
+       "ritardo": 0.5,
+       "scala": 1.2
+      },
+      {
+       "tipo": "soldi",
+       "schermo": [
+        720,
+        700
+       ],
+       "ritardo": 0.8
+      }
+     ],
+     "numeri": [
+      {
+       "id": "bon",
+       "da": 0,
+       "a": 15,
+       "testo": "bonifici",
+       "schermo": [
+        540,
+        1150
+       ]
+      }
+     ]
+    },
+    {
+     "camera": [
+      55,
+      36,
+      140
+     ],
+     "paesi": {
+      "Cina": {
+       "colore": "#E8553B"
+      },
+      "Hong Kong": "#F2B705",
+      "Regno Unito": {
+       "colore": "#2FB57A"
+      }
+     },
+     "etichette": [
+      {
+       "dove": [
+        -2,
+        47
+       ],
+       "testo": "LONDRA"
+      },
+      {
+       "dove": [
+        104,
+        16
+       ],
+       "testo": "HONG KONG"
+      }
+     ],
+     "linee": [
+      {
+       "tipo": "rotta",
+       "punti": [
+        [
+         114.17,
+         22.3
+        ],
+        [
+         60,
+         48
+        ],
+        [
+         -0.1,
+         51.5
+        ]
+       ],
+       "colore": "#FFFFFF",
+       "etichetta": "CONFERMA?",
+       "id": "conf"
+      }
+     ],
+     "omini": [
+      {
+       "chi": "impiegato",
+       "schermo": [
+        600,
+        1020
+       ],
+       "umore": "calm",
+       "oggetto": "telefono",
+       "gira": true,
+       "fumetto": "Tutto ok\ncol pagamento?",
+       "ritardo": 0.3
+      }
+     ]
+    },
+    {
+     "camera": [
+      55,
+      36,
+      140
+     ],
+     "paesi": {
+      "Cina": {
+       "colore": "#E8553B"
+      },
+      "Hong Kong": "#F2B705",
+      "Regno Unito": {
+       "colore": "#2FB57A",
+       "faccia": "shock",
+       "dove": [
+        -2,
+        54
+       ]
+      }
+     },
+     "omini": [
+      {
+       "chi": "capovero",
+       "schermo": [
+        300,
+        1020
+       ],
+       "umore": "shock",
+       "oggetto": "telefono",
+       "fumetto": "Quale\npagamento?!",
+       "ritardo": 0.1
+      },
+      {
+       "chi": "impiegato",
+       "schermo": [
+        760,
+        1020
+       ],
+       "umore": "shock",
+       "gira": true
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "x",
+       "schermo": [
+        540,
+        560
+       ],
+       "scala": 0.8,
+       "ritardo": 0.3
+      }
+     ]
+    },
+    {
+     "camera": [
+      113.2,
+      23.4,
+      15
+     ],
+     "paesi": {
+      "Cina": {
+       "colore": "#E8553B"
+      },
+      "Hong Kong": "#F2B705"
+     },
+     "oggetti": [
+      {
+       "tipo": "computer",
+       "schermo": [
+        540,
+        420
+       ],
+       "testo": "FALSI",
+       "scala": 1.2,
+       "colori": [
+        "#E8553B"
+       ],
+       "id": "pc"
+      },
+      {
+       "tipo": "x",
+       "schermo": [
+        300,
+        700
+       ],
+       "scala": 0.6,
+       "ritardo": 0.3
+      },
+      {
+       "tipo": "x",
+       "schermo": [
+        780,
+        700
+       ],
+       "scala": 0.6,
+       "ritardo": 0.6
+      }
+     ],
+     "omini": [
+      {
+       "chi": "truffatore1",
+       "schermo": [
+        280,
+        1000
+       ],
+       "umore": "sly",
+       "fumetto": "Tutto\ninventato!",
+       "ritardo": 0.2
+      },
+      {
+       "chi": "truffatore2",
+       "schermo": [
+        800,
+        1000
+       ],
+       "umore": "sly",
+       "gira": true
+      }
+     ]
+    },
+    {
+     "camera": [
+      113.2,
+      23.4,
+      15
+     ],
+     "paesi": {
+      "Cina": {
+       "colore": "#E8553B"
+      },
+      "Hong Kong": "#F2B705"
+     },
+     "etichette": [
+      {
+       "dove": [
+        116.8,
+        21.3
+       ],
+       "testo": "HONG KONG"
+      }
+     ],
+     "omini": [
+      {
+       "chi": "poliziotto",
+       "dove": [
+        111.0,
+        21.6
+       ],
+       "verso": [
+        112.6,
+        21.6
+       ],
+       "umore": "angry",
+       "oggetto": "lente",
+       "fumetto": "Indaghiamo!",
+       "ritardo": 0.2
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "sirena",
+       "schermo": [
+        300,
+        560
+       ],
+       "scala": 0.8
+      },
+      {
+       "tipo": "giornale",
+       "schermo": [
+        760,
+        560
+       ],
+       "sopra": "HONG KONG",
+       "testo": "VIDEOCHIAMATA FALSA",
+       "scala": 0.9,
+       "ritardo": 0.4
+      }
+     ]
+    },
+    {
+     "camera": [
+      55,
+      38,
+      150
+     ],
+     "paesi": {
+      "Cina": {
+       "colore": "#E8553B"
+      },
+      "Regno Unito": {
+       "colore": "#2FB57A"
+      },
+      "Hong Kong": "#F2B705"
+     },
+     "omini": [
+      {
+       "chi": "impiegato",
+       "schermo": [
+        300,
+        1020
+       ],
+       "umore": "sad",
+       "oggetto": "telefono",
+       "fumetto": "Mai più\nsenza\nrichiamare!",
+       "ritardo": 0.2
+      },
+      {
+       "chi": "truffatore1",
+       "schermo": [
+        790,
+        1020
+       ],
+       "umore": "sly",
+       "gira": true
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "computer",
+       "schermo": [
+        540,
+        420
+       ],
+       "testo": "FALSO",
+       "scala": 1.3
+      }
+     ],
+     "numeri": [
+      {
+       "id": "usd",
+       "da": 0,
+       "a": 25,
+       "testo": "milioni di $",
+       "schermo": [
+        540,
+        1150
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "Persone non nominate: né l'impiegato né il direttore finanziario sono stati resi pubblici; Arup è un'azienda e ha confermato (maggio 2024)",
+   "Somma: 200 milioni di dollari HK = 25,6 milioni USD (CNN, Fortune): detto 'venticinque milioni di dollari'",
+   "15 bonifici (Fortune) su 5 conti di Hong Kong (CFO Dive)",
+   "Nessun arresto collegato a questo caso nelle fonti: detto solo che la polizia indaga",
+   "Nessun 'come si fa' della truffa: si racconta l'inganno e la lezione (richiamare per conferma)",
+   "Struttura diversa da Al Capone (caccia al boss): qui il racconto è dalla parte della vittima, con colpo di scena finale"
+  ],
+  "ricerca": {
+   "storia_vera": "Nel gennaio 2024 un dipendente dell'ufficio di Hong Kong della società di ingegneria britannica Arup riceve un messaggio che sembra del direttore finanziario con sede nel Regno Unito, per una transazione segreta. Prima sospetta un phishing; poi partecipa a una videochiamata con più persone che sembrano colleghi noti, ma sono tutti deepfake. Fa 15 trasferimenti su 5 conti di Hong Kong per 200 milioni di HK$ (circa 25,6 milioni di USD). Scopre la truffa verificando con la sede centrale. La polizia ne parla a febbraio 2024 senza fare nomi; a maggio 2024 Arup conferma: 'sono state usate voci e immagini false'.",
+   "fatti": [
+    "Gennaio 2024, ufficio di Hong Kong di Arup",
+    "Messaggio dal finto direttore finanziario (sede nel Regno Unito) per una transazione segreta",
+    "L'impiegato sospetta un phishing",
+    "Videochiamata con più persone: tutte deepfake (polizia di Hong Kong)",
+    "15 transazioni, 5 conti bancari di Hong Kong",
+    "200 milioni di HK$ = circa 25,6 milioni di dollari USA",
+    "Scoperta chiedendo conferma alla sede centrale",
+    "Arup conferma nel maggio 2024: voci e immagini false"
+   ],
+   "fonti": [
+    "https://keyt.com/news/national-world/cnn-world/2024/02/03/finance-worker-pays-out-25-million-after-video-call-with-deepfake-chief-financial-officer",
+    "https://fortune.com/europe/2024/05/17/arup-deepfake-fraud-scam-victim-hong-kong-25-million-cfo/",
+    "https://www.cfodive.com/news/deepfake-scam-engineering-firm-arup-25-million-fraud-hong-kong-cfo/716501/",
+    "https://www.theregister.com/2024/02/05/hong_kong_deepfaked_cfo"
+   ],
+   "persone_vive": [
+    "nessuna"
+   ]
+  }
+ }
+}
