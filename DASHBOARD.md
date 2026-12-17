@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 17/12/2026 12:20_
+_Aggiornata: 17/12/2026 12:39_
 
 ## Stato
 
@@ -14,32 +14,33 @@ _Aggiornata: 17/12/2026 12:20_
 
 ## 📈 Views vere
 
-_Contatore pubblico di YouTube, letto il 17/12 12:20. (Le statistiche di Analytics arrivano con 2-3 giorni di ritardo: non usate qui.)_
+_Contatore pubblico di YouTube, letto il 17/12 12:39. (Le statistiche di Analytics arrivano con 2-3 giorni di ritardo: non usate qui.)_
 
-**18.695 views** su 23 video · media 812 a video · migliori: Dieci giorni del 1582 non sono mai  (1.698), Perché la Torre di Pisa pende (e no (1.291), Einstein presidente di Israele? Dis (1.261)
+**18.684 views** su 24 video · media 778 a video · migliori: Dieci giorni del 1582 non sono mai  (1.691), Perché la Torre di Pisa pende (e no (1.291), Einstein presidente di Israele? Dis (1.261)
 
 | Uscito | Titolo | Durata | Views | Views/ora | Like | Link |
 |---|---|---|---|---|---|---|
-| 17/12 07:58 | Lo zar che faceva pagare la barba | 47 s | **86** | 19.7 | 1 | [▶️](https://youtube.com/shorts/U6Tx7t0cUBo) |
-| 16/12 16:58 | Il maiale che quasi scatenò una guerra | 51 s | **838** | 43.3 | 18 | [▶️](https://youtube.com/shorts/4YiS0JMm-bU) |
-| 16/12 11:57 | Il truffatore che vendette la Torre Eiffel | 51 s | **420** | 17.2 | 9 | [▶️](https://youtube.com/shorts/U4hNn0EnaZ8) |
-| 16/12 07:58 | Il re che fece crollare il prezzo dell'oro | 44 s | **947** | 33.4 | 15 | [▶️](https://youtube.com/shorts/JBIU2mRuScw) |
-| 15/12 20:57 | Napoleone non era basso: colpa di un righello | 59 s | **1.085** | 27.6 | 21 | [▶️](https://youtube.com/shorts/VqvbnF5hc1Y) |
-| 15/12 18:27 | Perché la Russia ha venduto l'Alaska? | 67 s | **1.138** | 27.2 | 14 | [▶️](https://youtube.com/shorts/ayt_Ni1gkQQ) |
-| 15/12 12:39 | Dieci giorni del 1582 non sono mai esistiti | 70 s | **1.698** | 35.6 | 38 | [▶️](https://youtube.com/shorts/0ajUp6TMCpg) |
-| 15/12 08:27 | Perché in Brasile si parla portoghese? | 69 s | **1.058** | 20.4 | 16 | [▶️](https://youtube.com/shorts/ezdZiepTDag) |
-| 15/12 00:25 | Perché la Torre di Pisa pende (e non cade) | 79 s | **1.291** | 21.5 | 16 | [▶️](https://youtube.com/shorts/feEXeNr02bU) |
-| 14/12 23:48 | La Statua della Libertà non era verde | 61 s | **998** | 16.5 | 18 | [▶️](https://youtube.com/shorts/33b_EAGtzF0) |
-| 14/12 23:25 | Il computer di 2000 anni fa uscito dal mare | 46 s | **935** | 15.4 | 18 | [▶️](https://youtube.com/shorts/a8_btGuKmQc) |
+| 17/12 11:57 | La videochiamata falsa da 25 milioni di dollari | 50 s | **2** | 2.8 | 0 | [▶️](https://youtube.com/shorts/YMQhiuIJWWc) |
+| 17/12 07:58 | Lo zar che faceva pagare la barba | 47 s | **89** | 19.0 | 1 | [▶️](https://youtube.com/shorts/U6Tx7t0cUBo) |
+| 16/12 16:58 | Il maiale che quasi scatenò una guerra | 51 s | **830** | 42.1 | 18 | [▶️](https://youtube.com/shorts/4YiS0JMm-bU) |
+| 16/12 11:57 | Il truffatore che vendette la Torre Eiffel | 51 s | **419** | 17.0 | 9 | [▶️](https://youtube.com/shorts/U4hNn0EnaZ8) |
+| 16/12 07:58 | Il re che fece crollare il prezzo dell'oro | 44 s | **947** | 33.0 | 15 | [▶️](https://youtube.com/shorts/JBIU2mRuScw) |
+| 15/12 20:57 | Napoleone non era basso: colpa di un righello | 59 s | **1.085** | 27.3 | 21 | [▶️](https://youtube.com/shorts/VqvbnF5hc1Y) |
+| 15/12 18:27 | Perché la Russia ha venduto l'Alaska? | 67 s | **1.138** | 27.0 | 14 | [▶️](https://youtube.com/shorts/ayt_Ni1gkQQ) |
+| 15/12 12:39 | Dieci giorni del 1582 non sono mai esistiti | 70 s | **1.691** | 35.2 | 38 | [▶️](https://youtube.com/shorts/0ajUp6TMCpg) |
+| 15/12 08:27 | Perché in Brasile si parla portoghese? | 69 s | **1.058** | 20.3 | 16 | [▶️](https://youtube.com/shorts/ezdZiepTDag) |
+| 15/12 00:25 | Perché la Torre di Pisa pende (e non cade) | 79 s | **1.291** | 21.4 | 16 | [▶️](https://youtube.com/shorts/feEXeNr02bU) |
+| 14/12 23:48 | La Statua della Libertà non era verde | 61 s | **998** | 16.4 | 18 | [▶️](https://youtube.com/shorts/33b_EAGtzF0) |
+| 14/12 23:25 | Il computer di 2000 anni fa uscito dal mare | 46 s | **935** | 15.3 | 18 | [▶️](https://youtube.com/shorts/a8_btGuKmQc) |
 | 14/12 21:00 | I samurai vincevano col fucile, non con la spada | 63 s | **288** | 4.5 | 5 | [▶️](https://youtube.com/shorts/aH4WYyYJhaI) |
-| 14/12 18:30 | Napoleone sconfitto dai conigli | 51 s | **982** | 14.9 | 17 | [▶️](https://youtube.com/shorts/PKrom0iuLeQ) |
+| 14/12 18:30 | Napoleone sconfitto dai conigli | 51 s | **982** | 14.8 | 17 | [▶️](https://youtube.com/shorts/PKrom0iuLeQ) |
 | 14/12 12:30 | Il tuo cuore pesato contro una piuma | 48 s | **480** | 6.7 | 13 | [▶️](https://youtube.com/shorts/jrOA_J9PxSs) |
 | 14/12 09:00 | Il primo bug informatico era una falena vera | 42 s | **318** | 4.2 | 4 | [▶️](https://youtube.com/shorts/MAIxj5-EgS8) |
 | 13/12 22:00 | Il primo selfie della storia è del 1839 | 53 s | **509** | 5.9 | 10 | [▶️](https://youtube.com/shorts/Qbtm-oaLI34) |
 | 13/12 21:00 | Le carote erano viola: chi le ha fatte arancioni? | 48 s | **873** | 10.0 | 15 | [▶️](https://youtube.com/shorts/dO9ZMXMSi90) |
 | 13/12 12:54 | La Torre Eiffel aveva una data di scadenza | 54 s | **691** | 7.2 | 13 | [▶️](https://youtube.com/shorts/y7diY4xOWsA) |
 | 13/12 12:24 | Einstein presidente di Israele? Disse no | 50 s | **1.261** | 13.1 | 19 | [▶️](https://youtube.com/shorts/4Hvl-i8dFVg) |
-| 13/12 12:19 | La guerra più breve della storia: 38 minuti | 53 s | **1.100** | 11.5 | 18 | [▶️](https://youtube.com/shorts/8KeFodzve2k) |
+| 13/12 12:19 | La guerra più breve della storia: 38 minuti | 53 s | **1.100** | 11.4 | 18 | [▶️](https://youtube.com/shorts/8KeFodzve2k) |
 | 13/12 12:19 | Pipì sui denti? I Romani ridevano… ma la tassavano | 52 s | **1.002** | 10.4 | 13 | [▶️](https://youtube.com/shorts/-PIVrEC0TQU) |
 | 12/12 21:42 | Cento unicorni d'oro in tasca a un inglese | 53 s | **215** | 1.9 | 7 | [▶️](https://youtube.com/shorts/So3tevIDiSc) |
 | 12/12 20:50 | Oxford faceva lezione prima che nascesse Tenochtitlan | 65 s | **482** | 4.3 | 7 | [▶️](https://youtube.com/shorts/yPp9jTOFziU) |
