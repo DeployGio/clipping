@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 17/12/2026 16:59_
+_Aggiornata: 17/12/2026 19:02_
 
 ## Stato
 
@@ -50,8 +50,8 @@ _Contatore pubblico di YouTube, letto il 17/12 16:59. (Le statistiche di Analyti
 
 | Servizio | A cosa serve | Stato |
 |---|---|---|
-| Claude (Anthropic) | copioni, controllo fatti, analisi | ❌ |
-| Pixabay | clip video gratuite | ❌ |
+| Claude (Anthropic) | copioni, controllo fatti, analisi | ✅ |
+| Pixabay | clip video gratuite | ✅ |
 | Voce Edge | narrazione (gratis) | ✅ |
 | YouTube | upload + statistiche | ✅ |
 | GitHub Actions | esecuzione giornaliera e settimanale | ✅ |
