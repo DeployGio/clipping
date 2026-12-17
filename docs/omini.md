@@ -61,4 +61,7 @@ fumetti, tic per anni e numeri, fruscio+colpo per righe e frecce, onde per le na
 - Pillole `numeri` e `cartello` in basso (`schermo` [540, 1150]): a metà schermo coprono i fumetti degli omini.
 - La faccia di un paese sta su `dove`: mettila lontana dagli omini (y ~1000) e dagli oggetti grandi, se no si sovrappone.
 - Le scritte di `isola`/`torre` stanno sotto l'oggetto: tienilo sopra y ~500 se in basso ci sono omini.
-- Zoom stretto su un solo paese (camera 5-12) = schermo tutto di un colore: preferisci un'inquadratura con un po' di mare o un vicino.
+- Zoom stretto su un solo paese (camera 5-12) = schermo tutto di un colore: preferisci un'inquadratura con un po' di mare o un vicino,
+  oppure accendi la regione di cui parla la voce con un `taglio` di un altro colore (17/12: `"Stati Uniti d'America#nd": {"colore": "#F2B705", "taglio": [-104.05, 45.94, -96.55, 49.0]}` per il Nord Dakota).
+- (17/12) Il centro della camera finisce nel terzo alto dello schermo: per vedere un paese a metà schermo metti la latitudine della camera un po' più a nord del paese.
+- (17/12) Due omini con `dove` vicini (meno di ~0,8 gradi con camera 5) si sovrappongono: allontanali o usa `schermo`.
