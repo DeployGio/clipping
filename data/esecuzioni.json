@@ -4402,5 +4402,101 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-17T22:50:05.087319+00:00",
+  "argomento": "Llívia: un pezzo di Spagna dentro la Francia per colpa di una parola",
+  "formato": "storia di una scoperta",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 9.8,
+   "sottotitoli": 12.9,
+   "remotion": 212.5,
+   "controllo qualità": 2.8
+  },
+  "esito": "in uscita 18/12 17:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il pezzo di Spagna rimasto in Francia per una parola",
+  "descrizione": "Nel 1659 la Spagna cede alla Francia i villaggi di una valle dei Pirenei. Ma Llívia era una città... e così è ancora spagnola, in mezzo alla Francia. #llivia #storia #curiosità #shorts",
+  "tag": [
+   "llivia",
+   "spagna",
+   "francia",
+   "pirenei",
+   "enclave",
+   "trattato dei pirenei",
+   "1659",
+   "confini strani",
+   "curiosità",
+   "storia buffa"
+  ],
+  "testo": "Questo paese spagnolo è dentro la Francia. Nel 1659 Spagna e Francia firmano la pace. La Spagna deve cedere i villaggi di una valle dei Pirenei. I francesi arrivano contenti a prenderseli. Ma Llívia non è un villaggio come gli altri. Ha il titolo di città. E il trattato parla solo di villaggi. Così Llívia resta spagnola, circondata dalla Francia. Dalla Spagna ci si arriva con una strada di pochi chilometri. Per anni è una strada neutrale, senza dogana. Oggi Llívia ha circa millecinquecento abitanti. Ed è successo tutto per una parola sola: città.",
+  "ricerche_clip": [
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map"
+  ],
+  "correzioni_fatti": [
+   "'33 villaggi' non trovato in Wikipedia: tolto il numero",
+   "Il titolo di città: non detto chi lo diede (fonte incerta su Carlo V)",
+   "Strada neutrale e senza dogana prima di Schengen (1995): detto 'per anni'",
+   "Abitanti 1.562 (2025): detto 'circa millecinquecento'",
+   "Relax: nessun morto, 5 fumetti buffi, finale col sorriso"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 40.8,
+  "tema": "pergamena",
+  "motore": "remotion",
+  "numero_clip": 12,
+  "tipi_visual": [
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini"
+  ],
+  "stile_adesivi": "bolla",
+  "anteprima": "data/anteprime/20261217-2250-ll-via-un-pezzo-di-spagna-dentro-la-francia-per-co.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -16.0,
+   "durata_s": 40.8,
+   "parole_al_secondo": 2.31,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "crediti": [],
+  "pubblicazione": "2026-12-18T17:00:00+01:00",
+  "durata_totale_s": 246.9,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
