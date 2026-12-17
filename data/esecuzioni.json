@@ -4204,5 +4204,203 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-17T11:00:29.791056+00:00",
+  "argomento": "Al Capone, il boss più temuto d'America, finisce in prigione per le tasse",
+  "formato": "caccia al boss",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 7.6,
+   "sottotitoli": 20.5,
+   "remotion": 515.9,
+   "controllo qualità": 5.4
+  },
+  "esito": "in uscita 18/12 08:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il boss più temuto d'America, preso per le tasse",
+  "descrizione": "Nessuno riusciva a incastrare Al Capone. Poi arrivò un agente delle tasse con una lente e due milioni di documenti. #alcapone #crimine #shorts",
+  "tag": [
+   "al capone",
+   "chicago",
+   "proibizionismo",
+   "frank wilson",
+   "evasione fiscale",
+   "alcatraz",
+   "1931",
+   "mafia",
+   "crimine vero",
+   "storia"
+  ],
+  "testo": "Al Capone cade per le tasse. Negli anni Venti in America l'alcol è vietato. Al Capone lo vende di nascosto e diventa ricchissimo. La polizia non riesce a fermarlo. E nessuno ha il coraggio di testimoniare. Allora entra in scena un agente delle tasse. Si chiama Frank Wilson. Capone non ha conti in banca a suo nome. Wilson controlla montagne di carte per anni. Alla fine trova dei registri con pagamenti a Capone. Sono soldi mai dichiarati al fisco. Nel 1931 il giudice lo condanna a undici anni. E Capone finisce perfino ad Alcatraz. Il boss più temuto d'America cade per le tasse.",
+  "ricerche_clip": [
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map"
+  ],
+  "correzioni_fatti": [
+   "Cifra dei guadagni di Capone incerta (stime fino a 100 milioni l'anno): tolto il contatore con la cifra",
+   "'Due milioni di documenti' (History.com): detto 'montagne di carte' e numero 2 milioni a schermo",
+   "Condanna: 11 anni e 80.000 dollari tra multe e spese (National Archives)",
+   "Alcatraz dal 1934 (prima Atlanta): detto 'finisce perfino ad Alcatraz'",
+   "Niente sparatorie né armi: la storia segue la caccia e la condanna; Capone non è glorificato",
+   "Nessuna persona viva nominata"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 43.6,
+  "tema": "inchiostro",
+  "motore": "remotion",
+  "numero_clip": 14,
+  "tipi_visual": [
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini"
+  ],
+  "anteprima": "data/anteprime/20261217-1100-al-capone-il-boss-pi-temuto-d-america-finisce-in-p.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.9,
+   "durata_s": 43.6,
+   "parole_al_secondo": 2.36,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "pubblicazione": "2026-12-18T08:00:00+01:00",
+  "durata_totale_s": 560.8,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
+ },
+ {
+  "inizio": "2026-12-17T11:09:50.634999+00:00",
+  "argomento": "Il furto dei gioielli della corona al Louvre (ottobre 2025): 7 minuti con un montacarichi da trasloco",
+  "formato": "fatto singolo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 11.2,
+   "sottotitoli": 19.5,
+   "remotion": 561.3,
+   "controllo qualità": 6.2
+  },
+  "esito": "in uscita 18/12 12:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il furto al Louvre durato sette minuti",
+  "descrizione": "Parigi, ottobre 2025: in sette minuti spariscono otto gioielli di Napoleone dal Louvre. Una corona cade per strada, il DNA tradisce un sospettato, ma il tesoro non si trova più. #louvre #furto #crimine #shorts",
+  "tag": [
+   "louvre",
+   "furto al louvre",
+   "gioielli della corona",
+   "parigi",
+   "2025",
+   "napoleone",
+   "eugenia",
+   "crimine vero",
+   "colpo",
+   "true crime"
+  ],
+  "testo": "Sette minuti per rubare i gioielli di Napoleone. Parigi, ottobre 2025: il Louvre ha appena aperto. Sotto una finestra arriva un camion con la scala. Due uomini vestiti da operai salgono. Con un flessibile tagliano il vetro della Galleria di Apollo. Aprono due vetrine e prendono otto gioielli. Poi scappano su due scooter. Ma nella fuga cade la corona dell'imperatrice Eugenia. La corona resta per strada, ammaccata. Sullo scooter però resta il DNA di un sospettato. Lo fermano all'aeroporto, mentre sta per partire. Poi vengono accusate altre tre persone. Ma gli altri sette gioielli non si trovano più. Sono bastati sette minuti per far sparire un tesoro.",
+  "ricerche_clip": [
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map"
+  ],
+  "correzioni_fatti": [
+   "Sospettati solo accusati, non condannati: nessun nome, 'sospettato', 'accusate'",
+   "Durata: sette minuti in tutto, meno di quattro dentro (ABC, Al Jazeera): detto 'sette minuti'",
+   "Primo piano europeo = 'second floor' americano: detto solo 'salgono'",
+   "Valore incerto (88 milioni di euro / 102 milioni di dollari): non detto",
+   "Gioielli ancora spariti a ottobre 2026 (Tribune): 'non si trovano più'",
+   "Niente 'come si fa': nessun dettaglio tecnico oltre a ciò che hanno riportato tutti i giornali"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 48.1,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 14,
+  "tipi_visual": [
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini"
+  ],
+  "anteprima": "data/anteprime/20261217-1109-il-furto-dei-gioielli-della-corona-al-louvre-ottob.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -16.0,
+   "durata_s": 48.1,
+   "parole_al_secondo": 2.23,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "pubblicazione": "2026-12-18T12:00:00+01:00",
+  "durata_totale_s": 609.8,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
