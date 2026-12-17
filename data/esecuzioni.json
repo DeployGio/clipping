@@ -4498,5 +4498,99 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-17T23:24:26.885428+00:00",
+  "argomento": "La tregua di Watts del 1992: Crips e Bloods firmano una pace modellata sull'armistizio del 1949 tra Egitto e Israele",
+  "formato": "storia vera",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 12.8,
+   "sottotitoli": 18.2,
+   "remotion": 503.6,
+   "controllo qualità": 5.7
+  },
+  "esito": "generato (non caricato)",
+  "fonte_copione": "claude_qui",
+  "titolo": "Le gang di Los Angeles copiarono un trattato tra nazioni",
+  "descrizione": "Nel 1992 a Watts, Los Angeles, le gang dei Crips e dei Bloods firmarono una tregua copiando l'armistizio del 1949 tra Egitto e Israele. Il giorno dopo la città esplose nella rivolta, ma la pace resse. #crips #bloods #losangeles #storievere #shorts",
+  "tag": [
+   "crips",
+   "bloods",
+   "gang",
+   "los angeles",
+   "watts",
+   "tregua di watts",
+   "1992",
+   "rivolta di los angeles",
+   "storia vera",
+   "true crime"
+  ],
+  "testo": "Due gang copiarono la pace tra nazioni. A Los Angeles i Crips vestono di blu. I Bloods vestono di rosso, e sono nemici da vent'anni. A Watts, quattro gang vivono a pochi isolati di distanza. Nel 1992 alcuni capi vogliono una pace scritta. E come modello scelgono l'armistizio del 1949 tra Egitto e Israele. Il 28 aprile, in una moschea di Watts, firmano. Quella notte Crips e Bloods fanno festa insieme. Il giorno dopo Los Angeles esplode nella rivolta. Ma la tregua di Watts regge. Secondo chi la organizzò, in due anni la violenza calò del 44 per cento. Una pace tra nazioni salvò un quartiere.",
+  "ricerche_clip": [
+   "city night",
+   "city night",
+   "city night",
+   "city night",
+   "city night",
+   "city night",
+   "city night",
+   "city night",
+   "city night",
+   "city night",
+   "city night",
+   "city night"
+  ],
+  "correzioni_fatti": [
+   "Il modello del 1949: Wikipedia e Spectrum News dicono che la tregua fu modellata sull'armistizio Egitto-Israele; LAist lo lega all'accordo scritto: detto 'come modello scelgono', senza dettagli in più",
+   "Data: tregua firmata il 28 aprile 1992 (Wikipedia, LAist), rivolta dal 29 aprile",
+   "Calo del 44%: è una stima di Aqeela Sherrills, tra gli organizzatori (Atlanta Black Star): detto 'secondo chi la organizzò'",
+   "Nessun nome di persone vive non condannate; nessuna violenza mostrata (rivolta = città col fumo lontano)"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 45.3,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 12,
+  "tipi_visual": [
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini"
+  ],
+  "anteprima": "data/anteprime/20261217-2324-la-tregua-di-watts-del-1992-crips-e-bloods-firmano.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.7,
+   "durata_s": 45.3,
+   "parole_al_secondo": 2.34,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "video_id": null,
+  "pubblicazione": null,
+  "durata_totale_s": 548.4,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
