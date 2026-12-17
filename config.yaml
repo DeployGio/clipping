@@ -10,7 +10,12 @@ attivo: true
 # Se true genera il video ma NON lo carica su YouTube (utile per i test).
 solo_test: false
 
+# Motore unico (Gio 17/12): i video li monta DeployGio/motore (repo pubblico, minuti gratis) e li mette nella release
+# "in-uscita" di questo repo; la pubblicazione su YouTube e TikTok resta qui. Per tornare a montare qui: togli la riga.
+montaggio: "motore"
+
 canale:
+  motore: "omini"             # format del motore: omini (storie con gli omini) / atlante (globo, Mappamondo)
   nicchia: "storie vere raccontate con gli omini: curiosità di storia (08:00), crimini e scontri veri (12:00), storie buffe e rilassanti (17:00)"
   lingua: "it"                 # lingua dei copioni e della voce (it / en)
   pubblico: "adulti curiosi, 18-45 anni"
