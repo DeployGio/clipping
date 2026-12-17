@@ -4105,5 +4105,104 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-17T01:50:45.403430+00:00",
+  "argomento": "La truffa deepfake di Hong Kong (2024): un impiegato paga 25 milioni di dollari in una videochiamata dove tutti i colleghi sono falsi",
+  "formato": "fatto singolo",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 13.5,
+   "sottotitoli": 8.8,
+   "remotion": 390.5,
+   "controllo qualità": 4.7
+  },
+  "esito": "in uscita 17/12 12:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "La videochiamata falsa da 25 milioni di dollari",
+  "descrizione": "Hong Kong, 2024: un impiegato paga 25 milioni di dollari dopo una videochiamata con il suo capo e i colleghi. Erano tutti falsi, creati con l'intelligenza artificiale. #deepfake #truffa #crimine #shorts",
+  "tag": [
+   "deepfake",
+   "truffa",
+   "hong kong",
+   "arup",
+   "intelligenza artificiale",
+   "videochiamata",
+   "truffa online",
+   "crimine vero",
+   "2024",
+   "cybercrime"
+  ],
+  "testo": "Una videochiamata da venticinque milioni di dollari. Siamo a Hong Kong, nel gennaio del 2024. Un impiegato dell'azienda Arup riceve un messaggio da Londra. È il direttore finanziario: serve un pagamento segreto. L'impiegato però sospetta una truffa. Allora il capo lo invita in videochiamata. Sullo schermo ci sono lui e altri colleghi. Facce e voci sono proprio quelle giuste. Così l'impiegato fa quindici bonifici su cinque conti. Poi chiama la sede di Londra per conferma. Ma a Londra nessuno sa niente. Nella riunione tutti sono falsi, creati con l'intelligenza artificiale. La polizia di Hong Kong apre un'indagine. Ora sai perché una videochiamata può costare venticinque milioni.",
+  "ricerche_clip": [
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map",
+   "old map"
+  ],
+  "correzioni_fatti": [
+   "Persone non nominate: né l'impiegato né il direttore finanziario sono stati resi pubblici; Arup è un'azienda e ha confermato (maggio 2024)",
+   "Somma: 200 milioni di dollari HK = 25,6 milioni USD (CNN, Fortune): detto 'venticinque milioni di dollari'",
+   "15 bonifici (Fortune) su 5 conti di Hong Kong (CFO Dive)",
+   "Nessun arresto collegato a questo caso nelle fonti: detto solo che la polizia indaga",
+   "Nessun 'come si fa' della truffa: si racconta l'inganno e la lezione (richiamare per conferma)",
+   "Struttura diversa da Al Capone (caccia al boss): qui il racconto è dalla parte della vittima, con colpo di scena finale"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 49.0,
+  "tema": "imperiale",
+  "motore": "remotion",
+  "numero_clip": 14,
+  "tipi_visual": [
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini"
+  ],
+  "anteprima": "data/anteprime/20261217-0150-la-truffa-deepfake-di-hong-kong-2024-un-impiegato-.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.7,
+   "durata_s": 49.0,
+   "parole_al_secondo": 2.16,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "pubblicazione": "2026-12-17T12:00:00+01:00",
+  "durata_totale_s": 428.2,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
