@@ -65,3 +65,17 @@ fumetti, tic per anni e numeri, fruscio+colpo per righe e frecce, onde per le na
   oppure accendi la regione di cui parla la voce con un `taglio` di un altro colore (17/12: `"Stati Uniti d'America#nd": {"colore": "#F2B705", "taglio": [-104.05, 45.94, -96.55, 49.0]}` per il Nord Dakota).
 - (17/12) Il centro della camera finisce nel terzo alto dello schermo: per vedere un paese a metà schermo metti la latitudine della camera un po' più a nord del paese.
 - (17/12) Due omini con `dove` vicini (meno di ~0,8 gradi con camera 5) si sovrappongono: allontanali o usa `schermo`.
+
+## Scene disegnate al posto della mappa (Gio 18/12, video/src/Scenari.tsx)
+Nella tappa: `"sfondo": "strada"` oppure `{"tipo": "citta", "fuoco": true}`. Copre la mappa con una scena viva (dissolvenza
+0,5 s, zoom lento). Tipi: `strada` (notte a Los Angeles: palme, villette, lampioni, rete), `case` (case popolari al tramonto,
+`colori` = tinta dei 3 palazzi, es. blu/blu/rosso per i territori), `sala` (archi, tappeto, tavolo: firme e riunioni),
+`festa` (lucine, fari blu e rossi, coriandoli, barbecue), `citta` (skyline; `fuoco: true` = rivolta lontana, fumo, elicottero).
+Tutto si posiziona con `schermo`: piedi degli omini a y 1120, cartelli a y ~500 (sotto l'anno), oggetti in alto 380-760.
+Senza `sfondo` la tappa torna sulla mappa (si possono alternare).
+- Omino con `"bandana": "#1D5FD1"` nei personaggi = bandana al collo del colore della gang.
+- Oggetti nuovi: `trattato` (le righe si scrivono, poi due firme; `colori` = [firma 1, firma 2], `testo` = titolo),
+  `stretta` (stretta di mano; `colori` = [manica sx, manica dx]), `bandana` (`colori` = [colore]), `note` (nota musicale).
+- `verso_schermo: [x, y]` fa camminare un omino posizionato con `schermo`.
+- `"omini": {"riavvolgi": true}` = finale che si riavvolge fino al primo fotogramma; `"copertina_tappa": N` = tappa per la copertina.
+Esempio completo: data/copioni_pronti/20261218-1200-crimine-gang-watts.json (poi in storico).

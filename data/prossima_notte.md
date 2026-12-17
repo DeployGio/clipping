@@ -1,4 +1,8 @@
 # Lavoro per la prossima notte
+- **Gio 18/12: CANALE NUOVO, leggi il riquadro in cima a docs/claude-qui.md.** Stanotte UN solo copione `crimine` per le 12:00
+  del 19/12, in stile "tregua di Watts" (scene disegnate, racconto con un filo, voce +5%, riavvolgi, copertina_tappa).
+  La vecchia scorta (dinosauri, bitcoin nei popcorn, whisky) è in data/copioni_vecchio_stile/: non usarla.
+  Idee: clan di Marsiglia (French Connection), yakuza, cartello di Medellín, faida di Scampia, triadi di Hong Kong, gang di Chicago.
 - **17/12 notte: scorta piena fino al 19/12 (6 copioni, 2 per fascia). Stanotte scrivi i 3 copioni per il 20/12 (uno per fascia).** Prossimi dalla coda: storia = epoca diversa da dinosauri (19/12) e anni '30 (18/12), es. Grande Incendio di Londra o antichità; crimine = Banca del Bangladesh 2016, Colonial Pipeline, Bitfinex; relax = epidemia di ballo 1518 (attenzione: ci furono forse morti, verificare), guerra del secchio, imperatore Norton.
 - Difetto da correggere nel codice (autocontrollo 17/12): secondi vuoti ai cambi tappa quando gli omini della tappa nuova entrano camminando da fuori o con ritardo (sec 26 e 41 del deepfake); e tappe di 4 s con una sola azione (dare 2 azioni alle tappe con frasi lunghe).
 - Oggetti nuovi 17/12: bottiglia, pesce, popcorn; bandiera con testo "croce"/"acero". Trucco per gli zoom stretti: un `taglio` di un altro colore sulla regione di cui si parla (Nord Dakota nel copione dinosauri).

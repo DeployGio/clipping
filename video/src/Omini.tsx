@@ -11,6 +11,8 @@ import type {Segment} from './Short';
 import {useStageClock} from './Continuo';
 import type {ContinuousProps} from './Continuo';
 import {Bubble, Face, Hatch, INK, SKIN} from './Geo';
+import {Sfondo} from './Scenari';
+import type {SfondoSpec} from './Scenari';
 import type {Mood} from './Geo';
 
 const W = 1080, H = 1920;
@@ -39,8 +41,9 @@ type Tappa = {
   numeri?: (Where & {id?: string; a: number; da?: number; testo?: string; colore?: string; ritardo?: number})[];
   cartello?: (Where & {sopra?: string; testo: string; colore?: string}) | null;
   oggetti?: OggettoSpec[];
+  sfondo?: SfondoSpec | null; // scena disegnata al posto della mappa (Scenari.tsx)
 };
-type CastSpec = Record<string, {tipo?: string; colori?: string[]; pelle?: string; barba?: boolean; baffi?: boolean; capelli?: string; nome?: string}>;
+type CastSpec = Record<string, {tipo?: string; colori?: string[]; pelle?: string; barba?: boolean; baffi?: boolean; capelli?: string; nome?: string; bandana?: string}>;
 
 // ------------------------------------------------------------------ paesi (caricati una volta, filtrati sulla zona del video)
 type Feature = {type: 'Feature'; properties: {n: string; lx: number; ly: number}; geometry: any};
@@ -82,8 +85,8 @@ const DEFAULT_COLORS: Record<string, [string, string]> = {
 const SUIT = new Set(['mafioso', 'politico', 'detective', 'giornalista']);
 const PANTS: Record<string, string> = {hacker: '#22252B', mafioso: '#1E1E22', politico: '#283247', poliziotto: '#16223F', detective: '#4A3A28', ragazzo: '#2F3E5C', giornalista: '#3A3A3A'};
 
-const Omino: React.FC<{tipo?: string; colori?: string[]; pelle?: string; barba?: boolean; baffi?: boolean; capelli?: string; mood?: Mood; bob?: number; flip?: boolean; prop?: string; propColors?: string[]; walk?: boolean}> = (
-  {tipo = 'generico', colori, pelle = SKIN, barba, baffi, capelli = '#3B2412', mood = 'calm', bob = 0, flip, prop, walk}) => {
+const Omino: React.FC<{bandana?: string; tipo?: string; colori?: string[]; pelle?: string; barba?: boolean; baffi?: boolean; capelli?: string; mood?: Mood; bob?: number; flip?: boolean; prop?: string; propColors?: string[]; walk?: boolean}> = (
+  {tipo = 'generico', colori, pelle = SKIN, barba, baffi, capelli = '#3B2412', mood = 'calm', bob = 0, flip, prop, walk, bandana}) => {
   const [robe, det] = [colori?.[0] || (DEFAULT_COLORS[tipo] || DEFAULT_COLORS.generico)[0], colori?.[1] || (DEFAULT_COLORS[tipo] || DEFAULT_COLORS.generico)[1]];
   const royal = tipo === 're' || tipo === 'regina' || tipo === 'zar' || tipo === 'imperatore';
   const longHair = tipo === 'regina' || tipo === 'donna';
@@ -140,6 +143,13 @@ const Omino: React.FC<{tipo?: string; colori?: string[]; pelle?: string; barba?:
       {tipo === 'romano' ? <path d="M-40,-116 Q10,-70 50,-6" fill="none" stroke={det} strokeWidth={16} /> : null}
       {tipo === 'monaco' ? <path d="M-6,-118 V0" stroke={det} strokeWidth={8} /> : null}
       {tipo === 'faraone' ? <path d="M-40,-118 Q0,-80 40,-118 L44,-96 Q0,-60 -44,-96 Z" fill={det} stroke={INK} strokeWidth={4} /> : null}
+      {bandana ? ( // bandana al collo (gang: Crips blu, Bloods rossi)
+        <g>
+          <path d="M-46,-120 Q0,-104 46,-120 L0,-58 Z" fill={bandana} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+          {[[-18, -108], [14, -106], [0, -86], [-6, -100], [24, -114]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={3.5} fill="white" opacity={0.85} />)}
+          <path d="M-46,-120 Q0,-104 46,-120" fill="none" stroke="white" strokeOpacity={0.3} strokeWidth={4} />
+        </g>
+      ) : null}
       {/* braccia e mani */}
       <ellipse cx={-58} cy={-62} rx={16} ry={30} fill={robe} stroke={INK} strokeWidth={5} transform="rotate(18 -58 -62)" />
       <ellipse cx={58} cy={-62} rx={16} ry={30} fill={robe} stroke={INK} strokeWidth={5} transform="rotate(-18 58 -62)" />
@@ -303,9 +313,45 @@ const Bag: React.FC = () => (
   </g>
 );
 
-const Oggetto: React.FC<{o: OggettoSpec; frame: number; num?: string}> = ({o, frame, num}) => {
+const Oggetto: React.FC<{o: OggettoSpec; frame: number; num?: string; loc?: number}> = ({o, frame, num, loc = 9}) => {
   const col = o.colori || [];
   switch (o.tipo) {
+    case 'trattato': { // foglio del trattato: le righe si scrivono, poi due firme (colori = [firma 1, firma 2])
+      const lines = [-70, -40, -10, 20, 50];
+      const wr = (i: number) => Math.max(0, Math.min(1, (loc - 0.3 - i * 0.18) / 0.25));
+      const sig = (i: number) => Math.max(0, Math.min(1, (loc - 1.4 - i * 0.6) / 0.5));
+      return (
+        <g transform={`rotate(${-4 + Math.sin(frame / 40) * 1.5})`}>
+          <rect x={-150} y={-190} width={300} height={380} rx={8} fill="#F6EEDB" stroke={INK} strokeWidth={6} />
+          <rect x={-150} y={-190} width={300} height={380} rx={8} fill="none" stroke="#C9A44C" strokeWidth={3} transform="scale(0.92)" />
+          <text x={0} y={-140} textAnchor="middle" fontFamily="Anton" fontSize={34} fill={INK}>{o.testo || 'TRATTATO DI PACE'}</text>
+          {lines.map((y, i) => <path key={y} d={`M-110,${y} H${-110 + 220 * wr(i)}`} stroke="#8A7A5A" strokeWidth={6} strokeLinecap="round" />)}
+          {[0, 1].map((i) => <path key={i} d={`M${i ? 20 : -120},140 q15,-30 25,0 t25,0 t25,-10 t25,5`} fill="none" stroke={col[i] || (i ? '#D62828' : '#1D5FD1')} strokeWidth={6} strokeLinecap="round"
+            pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - sig(i)} />)}
+          <path d="M-120,160 H-20 M20,160 H120" stroke={INK} strokeWidth={3} />
+        </g>
+      );
+    }
+    case 'stretta': { // stretta di mano (colori = [manica sinistra, manica destra])
+      const sh = Math.sin(frame / 4) * 6;
+      return (
+        <g transform={`translate(0 ${sh})`}>
+          <path d="M-260,40 L-70,-10 L-60,40 L-250,90 Z" fill={col[0] || '#1D5FD1'} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+          <path d="M260,40 L70,-10 L60,40 L250,90 Z" fill={col[1] || '#D62828'} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+          <path d="M-80,-14 Q-20,-50 40,-20 Q70,0 50,30 Q0,60 -70,44 Z" fill="#8D5A3B" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+          <path d="M80,-14 Q30,-40 -20,-26 Q-50,-10 -30,20 Q10,50 70,44 Z" fill="#A86E48" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+          {[-10, 6, 22].map((y) => <path key={y} d={`M-30,${y} Q-10,${y - 6} 10,${y}`} fill="none" stroke={INK} strokeWidth={4} />)}
+        </g>
+      );
+    }
+    case 'bandana': return ( // bandana piegata (colori = [colore])
+      <g transform={`rotate(${Math.sin(frame / 12) * 6})`}>
+        <path d="M-110,-40 Q0,-70 110,-40 L0,90 Z" fill={col[0] || '#1D5FD1'} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        {Array.from({length: 9}).map((_, i) => <circle key={i} cx={-60 + (i % 5) * 30 + (i > 4 ? 15 : 0)} cy={-30 + (i > 4 ? 40 : 0) + (i % 2) * 8} r={6} fill="white" opacity={0.85} />)}
+        <path d="M-110,-40 Q-140,-60 -150,-30 M110,-40 Q140,-60 150,-30" fill="none" stroke={col[0] || '#1D5FD1'} strokeWidth={14} strokeLinecap="round" />
+      </g>
+    );
+    case 'note': return <text x={0} y={0} textAnchor="middle" dominantBaseline="central" fontSize={120} fill={col[0] || 'white'} stroke={INK} strokeWidth={4} paintOrder="stroke" transform={`rotate(${Math.sin(frame / 8) * 12}) translate(0 ${Math.sin(frame / 6) * 10})`}>♫</text>;
     case 'soldi': return <g transform="scale(1.4)"><Bag /></g>;
     case 'oro': return (
       <g>{[[-34, 10], [30, 14], [0, -18]].map(([x, y], i) => (
@@ -718,11 +764,25 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
   const zoneX = pt([zoneLon, 0])[0];
   const zsrc = zone || prevT?.zone || null;
 
+  // ---------- sfondo disegnato (Scenari.tsx) al posto della mappa: dissolvenza di 0,5 s tra tappe
+  const bgC = cur.sfondo || null, bgP = prevT?.sfondo || null;
+  const bgSame = !!bgC && !!bgP && JSON.stringify(bgC) === JSON.stringify(bgP);
+  const bgQ = interpolate(local, [0, 0.5], [0, 1], {...clamp, easing: Easing.inOut(Easing.quad)});
+  const mapVis = 1 - (bgC && bgP ? 1 : bgC ? bgQ : bgP ? 1 - bgQ : 0);
+  // la scena si avvicina piano per tutta la tappa (mai ferma), un piccolo stacco quando cambia scena
+  let bgRun = 0;
+  for (let i = k; i >= 0 && JSON.stringify(T(keys[i]).sfondo || null) === JSON.stringify(bgC); i--) bgRun = i;
+  const bgT = c.t - keys[bgRun].start;
+  const bgZoom = 1.04 + Math.min(0.12, bgT * 0.012);
+
   return (
     <AbsoluteFill style={{backgroundColor: '#1F5F8F', overflow: 'hidden'}}>
       <Img src={staticFile('relief.jpg')} style={{position: 'absolute', left: 0, top: 0, width: RW, height: RH, maxWidth: 'none',
         transformOrigin: '0 0', transform: `translate(${rx}px, ${ry}px) scale(${s})`, filter: 'saturate(1.15) brightness(1.02)'}} />
       <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 36%, rgba(0,0,0,0) 40%, rgba(0,0,0,0.5) 100%)'}} />
+      {bgP && !bgSame && mapVis < 0.999 ? <AbsoluteFill style={{opacity: bgC ? 1 : 1 - bgQ}}><Sfondo spec={bgP} frame={frame} zoom={1.04 + Math.min(0.12, (c.t - c.cur.start + 3) * 0.012)} /></AbsoluteFill> : null}
+      {bgC ? <AbsoluteFill style={{opacity: bgSame ? 1 : bgQ}}><Sfondo spec={bgC} frame={frame} zoom={bgZoom} /></AbsoluteFill> : null}
+      {bgC || bgP ? <AbsoluteFill style={{opacity: 1 - mapVis, background: 'radial-gradient(ellipse at 50% 40%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.45) 100%)'}} /> : null}
       <svg width={W} height={H} style={{position: 'absolute'}}>
         <defs>
           <filter id="omShadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="10" floodColor="#000" floodOpacity="0.55" /></filter>
@@ -730,6 +790,7 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
           {zsrc ? <><Hatch id="omW" color={zsrc.ovest || '#E0352B'} /><Hatch id="omE" color={zsrc.est || '#1FB24A'} /></> : null}
         </defs>
 
+        <g opacity={mapVis}>
         {feats.map((f, i) => <path key={`b${i}`} d={path(f) || ''} fill="none" stroke="white" strokeOpacity={0.45} strokeWidth={1.8} strokeLinejoin="round" />)}
 
         {zsrc && zoneP > 0.01 ? (
@@ -810,6 +871,8 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
           );
         })}
 
+        </g>
+
         {/* etichette scritte a mano */}
         {[...(cur.etichette || []).map((e) => ({e, here: true})), ...(prevT?.etichette || []).filter((e) => !(cur.etichette || []).find((x) => x.testo === e.testo)).map((e) => ({e, here: false}))].map(({e, here}, i) => {
           const before = !!(prevT?.etichette || []).find((x) => x.testo === e.testo);
@@ -832,11 +895,11 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
           let num: string | undefined;
           const a = Number(o.testo), b = Number(prevO?.testo);
           if (here && prevO && o.testo && prevO.testo && !isNaN(a) && !isNaN(b) && a !== b) num = String(Math.round(interpolate(local, [0.2, 1.2], [b, a], clamp)));
-          return <g key={key} transform={`translate(${x} ${y}) scale(${Math.max(0, p) * (o.scala ?? 1) * zs})`}><Oggetto o={o} frame={frame} num={num} /></g>;
+          return <g key={key} transform={`translate(${x} ${y}) scale(${Math.max(0, p) * (o.scala ?? 1) * zs})`}><Oggetto o={o} frame={frame} num={num} loc={here ? local : 9} /></g>;
         })}
 
         {/* facce dei paesi */}
-        {entries.map((n) => {
+        {mapVis > 0.01 && entries.map((n) => {
           const P = cur.paesi?.[n] ? paeseObj(cur.paesi[n]) : null;
           const Q = prevT?.paesi?.[n] ? paeseObj(prevT.paesi[n]) : null;
           const here = !!P?.faccia, before = !!Q?.faccia;
@@ -900,7 +963,7 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
           return (
             <g key={chi}>
               <g transform={`translate(${x} ${y}) scale(${scl})`}>
-                <Omino tipo={look.tipo} colori={look.colori} pelle={look.pelle} barba={look.barba} baffi={look.baffi} capelli={look.capelli}
+                <Omino bandana={look.bandana} tipo={look.tipo} colori={look.colori} pelle={look.pelle} barba={look.barba} baffi={look.baffi} capelli={look.capelli}
                   mood={me.umore || 'calm'} bob={walking ? bob * 1.6 + ci : bob * 0.6 + ci} flip={me.gira} prop={me.oggetto} walk={walking} />
               </g>
               {text ? <Bubble x={x} y={Math.max(290 + (lines * 64 * 1.08 + 40) / 2, y - 330 * 1.2 * (me.scala ?? 1) - (lines * 64 * 1.08 + 40) / 2 - 44)} text={text} p={bubP} size={64} /> : null}

@@ -391,7 +391,22 @@ TICK_TYPES = {"contatore", "orologio", "linea_tempo"}
 CHIME_TYPES = {"dettaglio", "vetrina"}
 
 
-def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
+def _rewind(rng: np.random.Generator, dur: float = 1.7) -> np.ndarray:
+    """Nastro che si riavvolge: cinguettio acuto che accelera + fruscio, con lo scatto finale."""
+    n = int(SR * dur)
+    t = np.arange(n) / SR
+    f = 500 + 2600 * (t / dur) ** 1.6 + 300 * np.sin(2 * np.pi * (6 + 20 * t / dur) * t)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    tone = 0.35 * np.sign(np.sin(ph)) * 0.5 + 0.25 * np.sin(ph * 0.5)
+    hiss = 0.25 * rng.standard_normal(n)
+    env = np.minimum(1, t / 0.08) * np.minimum(1, (dur - t) / 0.05)
+    snd = (tone + hiss) * env
+    clk = int(SR * 0.04)
+    snd[-clk:] += 0.9 * rng.standard_normal(clk) * np.exp(-np.arange(clk) / (SR * 0.006))
+    return snd / np.abs(snd).max()
+
+
+def build(segs: list[dict], total: float, out: Path, seed: int = 0, riavvolgi: float | None = None) -> Path:
     """Un suono pensato per ogni tipo di visual, così l'audio segue ciò che si vede."""
     rng = np.random.default_rng(seed)
     track = np.zeros(int(SR * (total + 1)))
@@ -525,5 +540,7 @@ def build(segs: list[dict], total: float, out: Path, seed: int = 0) -> Path:
             delay = 0.45 * dur if tipo.startswith("mappa") else 0.25
             add(pop, t0 + delay, 0.5)
     path = out / "sfx.wav"
+    if riavvolgi is not None:  # Gio 18/12: finale riavvolto
+        add(_rewind(rng), riavvolgi, 0.45)
     sf.write(str(path), np.clip(track, -1, 1).astype(np.float32), SR)
     return path
