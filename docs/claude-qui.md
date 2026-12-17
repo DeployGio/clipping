@@ -1,5 +1,8 @@
 # Lavoro quotidiano di "Claude qui" (0 crediti API)
 
+> **TRASLOCO IN CORSO (Gio 17/12, vale sopra tutto il resto del file):** il codice si sta spostando in un motore unico (DeployGio/motore). Fino a nuovo avviso NON modificare codice né workflow (cartelle `clipping/`, `video/`, `scripts/`, `.github/`). Fai solo copioni, regole e dati in `data/`. Le correzioni al codice che vorresti fare scrivile come idee in `data/prossima_notte.md`, sotto "Per il motore".
+
+
 Questa sessione gira ogni giorno con l'abbonamento di Gio, **non con l'API**. Fa tutto il lavoro
 "intelligente" della pipeline, così GitHub Actions deve solo montare e caricare.
 L'API (`ANTHROPIC_API_KEY`) resta solo come riserva automatica se qui qualcosa non viene fatto.
