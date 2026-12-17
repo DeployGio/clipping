@@ -12,7 +12,6 @@ solo_test: false
 
 # Motore unico (Gio 17/12): i video li monta DeployGio/motore (repo pubblico, minuti gratis) e li mette nella release
 # "in-uscita" di questo repo; la pubblicazione su YouTube e TikTok resta qui. Per tornare a montare qui: togli la riga dove_montare.
-dove_montare: "motore"
 
 canale:
   motore: "omini"             # format del motore: omini (storie con gli omini) / atlante (globo, Mappamondo)
@@ -88,5 +87,5 @@ montaggio:
   zoom_lento: true
 
 coda_argomenti:
-  minimo_in_coda: 10           # sotto questa soglia Claude ne genera altri
+  minimo_in_coda: 0            # sotto questa soglia Claude ne genera altri
   nuovi_per_volta: 20
