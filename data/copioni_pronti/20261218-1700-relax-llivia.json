@@ -1,0 +1,1212 @@
+{
+ "fascia": "relax",
+ "argomento": "Llívia: un pezzo di Spagna dentro la Francia per colpa di una parola",
+ "angolo": "il trattato dei Pirenei cede i 'villaggi', Llívia è una 'città' e resta spagnola",
+ "formato": "fatto singolo",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-17",
+ "copione": {
+  "filo_narrativo": "Con il Trattato dei Pirenei (1659) la Spagna cede alla Francia il nord della Cerdagna, ma il testo parla di 'villaggi'. Llívia aveva il titolo di 'vila' (città), quindi resta spagnola: il Trattato di Llívia (1660) lo conferma. Oggi è un'enclave di 12,9 km² dentro la Francia, unita alla Spagna da una strada che prima di Schengen era neutrale e senza dogana. Ha circa 1.560 abitanti.",
+  "titolo": "Il pezzo di Spagna rimasto in Francia per una parola",
+  "musica": "Patrikios - Feels",
+  "voce": {
+   "voce": "it-IT-DiegoNeural",
+   "velocita": "+20%",
+   "tono": "+0Hz"
+  },
+  "copertina": [
+   "UNA PAROLA",
+   "SBAGLIATA"
+  ],
+  "descrizione": "Nel 1659 la Spagna cede alla Francia i villaggi di una valle dei Pirenei. Ma Llívia era una città... e così è ancora spagnola, in mezzo alla Francia. #llivia #storia #curiosità #shorts",
+  "tag": [
+   "llivia",
+   "spagna",
+   "francia",
+   "pirenei",
+   "enclave",
+   "trattato dei pirenei",
+   "1659",
+   "confini strani",
+   "curiosità",
+   "storia buffa"
+  ],
+  "pronuncia": {
+   "Llívia": "Lìvia"
+  },
+  "scene": [
+   {
+    "testo": "Questo paese spagnolo è dentro la Francia.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Nel 1659 Spagna e Francia firmano la pace.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 1,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "La Spagna deve cedere i villaggi di una valle dei Pirenei.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 2,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "I francesi arrivano contenti a prenderseli.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 3,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ma Llívia non è un villaggio come gli altri.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 4,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ha il titolo di città.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "E il trattato parla solo di villaggi.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 6,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Così Llívia resta spagnola, circondata dalla Francia.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 7,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Dalla Spagna ci si arriva con una strada di pochi chilometri.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 8,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Per anni è una strada neutrale, senza dogana.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 9,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Oggi Llívia ha circa millecinquecento abitanti.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 10,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ed è successo tutto per una parola sola: città.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 11,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   }
+  ],
+  "omini": {
+   "personaggi": {
+    "respagna": {
+     "tipo": "re",
+     "baffi": true,
+     "colori": [
+      "#C8102E",
+      "#F2B705"
+     ]
+    },
+    "refrancia": {
+     "tipo": "re",
+     "capelli": "#5A3A1E",
+     "colori": [
+      "#1F3A68",
+      "#E8C14A"
+     ]
+    },
+    "funzionario": {
+     "tipo": "mercante",
+     "colori": [
+      "#1F3A68",
+      "#FFFFFF"
+     ]
+    },
+    "sindaco": {
+     "tipo": "contadino",
+     "baffi": true,
+     "colori": [
+      "#C8102E",
+      "#F2B705"
+     ]
+    },
+    "viaggiatore": {
+     "tipo": "donna",
+     "capelli": "#2B2B2B",
+     "colori": [
+      "#E0457B",
+      "#FFFFFF"
+     ]
+    }
+   },
+   "tappe": [
+    {
+     "camera": [
+      1.9,
+      43.0,
+      4.5
+     ],
+     "anno": 1659,
+     "paesi": {
+      "Spagna": "#F2B705",
+      "Francia": {
+       "colore": "#8E5BE8",
+       "faccia": "shock",
+       "dove": [
+        2.4,
+        46.6
+       ]
+      },
+      "Andorra": "#2FB57A",
+      "Portogallo": "#E8553B"
+     },
+     "etichette": [
+      {
+       "dove": [
+        2.0,
+        41.75
+       ],
+       "testo": "SPAGNA"
+      },
+      {
+       "dove": [
+        2.2,
+        43.5
+       ],
+       "testo": "FRANCIA"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "palazzo",
+       "dove": [
+        1.98,
+        42.46
+       ],
+       "testo": "LLÍVIA",
+       "scala": 0.7
+      },
+      {
+       "tipo": "bandiera",
+       "schermo": [
+        760,
+        420
+       ],
+       "colori": [
+        "#C8102E",
+        "#F2B705",
+        "#C8102E"
+       ],
+       "testo": "h",
+       "ritardo": 0.3
+      }
+     ],
+     "omini": [
+      {
+       "chi": "funzionario",
+       "schermo": [
+        300,
+        1010
+       ],
+       "umore": "shock",
+       "fumetto": "È ancora\nSpagna?!",
+       "ritardo": 0.1
+      },
+      {
+       "chi": "sindaco",
+       "schermo": [
+        790,
+        1010
+       ],
+       "umore": "happy",
+       "gira": true
+      }
+     ]
+    },
+    {
+     "camera": [
+      0.5,
+      43.8,
+      16
+     ],
+     "anno": 1659,
+     "paesi": {
+      "Spagna": {
+       "colore": "#F2B705",
+       "faccia": "happy",
+       "dove": [
+        -3.5,
+        40.2
+       ]
+      },
+      "Francia": {
+       "colore": "#8E5BE8",
+       "faccia": "happy",
+       "dove": [
+        2.4,
+        46.6
+       ]
+      },
+      "Andorra": "#2FB57A",
+      "Portogallo": "#E8553B"
+     },
+     "omini": [
+      {
+       "chi": "respagna",
+       "schermo": [
+        300,
+        1010
+       ],
+       "umore": "calm",
+       "oggetto": "penna"
+      },
+      {
+       "chi": "refrancia",
+       "schermo": [
+        790,
+        1010
+       ],
+       "umore": "happy",
+       "gira": true,
+       "oggetto": "pergamena",
+       "fumetto": "Pace!",
+       "ritardo": 0.3
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "cuore",
+       "schermo": [
+        545,
+        640
+       ],
+       "ritardo": 0.5
+      }
+     ],
+     "cartello": {
+      "sopra": "TRATTATO",
+      "testo": "DEI PIRENEI",
+      "schermo": [
+       540,
+       1150
+      ],
+      "colore": "#14110F"
+     }
+    },
+    {
+     "camera": [
+      0.5,
+      43.8,
+      16
+     ],
+     "paesi": {
+      "Spagna": {
+       "colore": "#F2B705",
+       "faccia": "sad",
+       "dove": [
+        -3.5,
+        40.2
+       ]
+      },
+      "Francia": "#8E5BE8",
+      "Andorra": "#2FB57A",
+      "Portogallo": "#E8553B"
+     },
+     "linee": [
+      {
+       "tipo": "riga",
+       "punti": [
+        [
+         -1.8,
+         43.3
+        ],
+        [
+         0,
+         42.8
+        ],
+        [
+         1.5,
+         42.5
+        ],
+        [
+         3.2,
+         42.4
+        ]
+       ],
+       "colore": "#FFFFFF",
+       "id": "conf"
+      }
+     ],
+     "etichette": [
+      {
+       "dove": [
+        2.3,
+        42.75
+       ],
+       "testo": "VILLAGGI"
+      }
+     ],
+     "omini": [
+      {
+       "chi": "respagna",
+       "schermo": [
+        300,
+        1010
+       ],
+       "umore": "sad",
+       "fumetto": "I miei\nvillaggi...",
+       "ritardo": 0.2
+      }
+     ]
+    },
+    {
+     "camera": [
+      1.9,
+      43.0,
+      4.5
+     ],
+     "paesi": {
+      "Spagna": "#F2B705",
+      "Francia": {
+       "colore": "#8E5BE8",
+       "faccia": "happy",
+       "dove": [
+        2.4,
+        46.6
+       ]
+      },
+      "Andorra": "#2FB57A",
+      "Portogallo": "#E8553B"
+     },
+     "omini": [
+      {
+       "chi": "funzionario",
+       "dove": [
+        2.9,
+        43.0
+       ],
+       "verso": [
+        2.75,
+        42.15
+       ],
+       "umore": "happy",
+       "oggetto": "pergamena",
+       "fumetto": "Questi\nsono nostri!",
+       "ritardo": 0.2
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "palazzo",
+       "dove": [
+        1.98,
+        42.46
+       ],
+       "testo": "LLÍVIA",
+       "scala": 0.7
+      }
+     ]
+    },
+    {
+     "camera": [
+      1.9,
+      43.0,
+      4.5
+     ],
+     "paesi": {
+      "Spagna": "#F2B705",
+      "Francia": "#8E5BE8",
+      "Andorra": "#2FB57A",
+      "Portogallo": "#E8553B"
+     },
+     "omini": [
+      {
+       "chi": "funzionario",
+       "dove": [
+        2.75,
+        42.15
+       ],
+       "umore": "calm",
+       "gira": true
+      },
+      {
+       "chi": "sindaco",
+       "dove": [
+        1.25,
+        42.05
+       ],
+       "umore": "angry",
+       "fumetto": "Io non sono\nun villaggio!",
+       "ritardo": 0.1
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "palazzo",
+       "dove": [
+        1.98,
+        42.46
+       ],
+       "testo": "LLÍVIA",
+       "scala": 0.7
+      }
+     ]
+    },
+    {
+     "camera": [
+      1.9,
+      43.0,
+      4.5
+     ],
+     "paesi": {
+      "Spagna": "#F2B705",
+      "Francia": "#8E5BE8",
+      "Andorra": "#2FB57A",
+      "Portogallo": "#E8553B"
+     },
+     "omini": [
+      {
+       "chi": "sindaco",
+       "dove": [
+        1.25,
+        42.05
+       ],
+       "umore": "sly",
+       "oggetto": "pergamena",
+       "fumetto": "Sono una\ncittà!",
+       "ritardo": 0.2
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "palazzo",
+       "dove": [
+        1.98,
+        42.46
+       ],
+       "testo": "LLÍVIA",
+       "scala": 0.7
+      }
+     ],
+     "cartello": {
+      "sopra": "TITOLO",
+      "testo": "CITTÀ",
+      "schermo": [
+       540,
+       1150
+      ],
+      "colore": "#8B1A1A"
+     }
+    },
+    {
+     "camera": [
+      1.9,
+      43.0,
+      4.5
+     ],
+     "paesi": {
+      "Spagna": "#F2B705",
+      "Francia": "#8E5BE8",
+      "Andorra": "#2FB57A",
+      "Portogallo": "#E8553B"
+     },
+     "omini": [
+      {
+       "chi": "funzionario",
+       "dove": [
+        2.75,
+        42.15
+       ],
+       "umore": "shock",
+       "oggetto": "pergamena",
+       "fumetto": "Qui c'è scritto\nsolo villaggi...",
+       "ritardo": 0.2
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "palazzo",
+       "dove": [
+        1.98,
+        42.46
+       ],
+       "testo": "LLÍVIA",
+       "scala": 0.7
+      },
+      {
+       "tipo": "?",
+       "schermo": [
+        820,
+        480
+       ],
+       "ritardo": 0.5
+      }
+     ]
+    },
+    {
+     "camera": [
+      1.9,
+      43.0,
+      4.5
+     ],
+     "paesi": {
+      "Spagna": "#F2B705",
+      "Francia": {
+       "colore": "#8E5BE8",
+       "faccia": "shock",
+       "dove": [
+        2.4,
+        46.6
+       ]
+      },
+      "Andorra": "#2FB57A",
+      "Portogallo": "#E8553B"
+     },
+     "oggetti": [
+      {
+       "tipo": "palazzo",
+       "dove": [
+        1.98,
+        42.46
+       ],
+       "testo": "LLÍVIA",
+       "scala": 0.7
+      },
+      {
+       "tipo": "bandiera",
+       "schermo": [
+        540,
+        420
+       ],
+       "colori": [
+        "#C8102E",
+        "#F2B705",
+        "#C8102E"
+       ],
+       "testo": "h"
+      },
+      {
+       "tipo": "spunta",
+       "schermo": [
+        760,
+        560
+       ],
+       "ritardo": 0.4
+      }
+     ],
+     "omini": [
+      {
+       "chi": "sindaco",
+       "dove": [
+        1.25,
+        42.05
+       ],
+       "umore": "happy",
+       "fumetto": "Resto\nspagnola!",
+       "ritardo": 0.1
+      }
+     ]
+    },
+    {
+     "camera": [
+      1.9,
+      43.0,
+      4.5
+     ],
+     "anno": null,
+     "paesi": {
+      "Spagna": "#F2B705",
+      "Francia": "#8E5BE8",
+      "Andorra": "#2FB57A",
+      "Portogallo": "#E8553B"
+     },
+     "linee": [
+      {
+       "tipo": "rotta",
+       "punti": [
+        [
+         1.93,
+         42.43
+        ],
+        [
+         1.98,
+         42.46
+        ]
+       ],
+       "colore": "#FFFFFF",
+       "etichetta": "STRADA",
+       "id": "strada"
+      }
+     ],
+     "omini": [
+      {
+       "chi": "viaggiatore",
+       "dove": [
+        0.7,
+        41.95
+       ],
+       "verso": [
+        1.3,
+        42.05
+       ],
+       "umore": "happy",
+       "fumetto": "Pochi\nchilometri!",
+       "ritardo": 0.3
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "palazzo",
+       "dove": [
+        1.98,
+        42.46
+       ],
+       "testo": "LLÍVIA",
+       "scala": 0.7
+      },
+      {
+       "tipo": "auto",
+       "schermo": [
+        780,
+        880
+       ],
+       "scala": 0.7,
+       "colori": [
+        "#E0457B"
+       ]
+      }
+     ]
+    },
+    {
+     "camera": [
+      1.9,
+      43.0,
+      4.5
+     ],
+     "paesi": {
+      "Spagna": "#F2B705",
+      "Francia": "#8E5BE8",
+      "Andorra": "#2FB57A",
+      "Portogallo": "#E8553B"
+     },
+     "linee": [
+      {
+       "tipo": "rotta",
+       "punti": [
+        [
+         1.93,
+         42.43
+        ],
+        [
+         1.98,
+         42.46
+        ]
+       ],
+       "colore": "#FFFFFF",
+       "etichetta": "STRADA",
+       "id": "strada"
+      }
+     ],
+     "omini": [
+      {
+       "chi": "viaggiatore",
+       "dove": [
+        1.3,
+        42.05
+       ],
+       "umore": "happy",
+       "fumetto": "Niente\ndogana!",
+       "ritardo": 0.2
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "palazzo",
+       "dove": [
+        1.98,
+        42.46
+       ],
+       "testo": "LLÍVIA",
+       "scala": 0.7
+      },
+      {
+       "tipo": "x",
+       "schermo": [
+        780,
+        560
+       ],
+       "scala": 0.6,
+       "ritardo": 0.4
+      }
+     ],
+     "cartello": {
+      "sopra": "STRADA NEUTRALE",
+      "testo": "SENZA DOGANA",
+      "schermo": [
+       540,
+       1150
+      ],
+      "colore": "#14110F"
+     }
+    },
+    {
+     "camera": [
+      1.9,
+      43.0,
+      4.5
+     ],
+     "anno": 2025,
+     "paesi": {
+      "Spagna": "#F2B705",
+      "Francia": "#8E5BE8",
+      "Andorra": "#2FB57A",
+      "Portogallo": "#E8553B"
+     },
+     "omini": [
+      {
+       "chi": "sindaco",
+       "dove": [
+        1.25,
+        42.05
+       ],
+       "umore": "happy",
+       "fumetto": "Benvenuti!",
+       "ritardo": 0.2
+      },
+      {
+       "chi": "viaggiatore",
+       "dove": [
+        2.75,
+        42.15
+       ],
+       "umore": "happy",
+       "gira": true
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "palazzo",
+       "dove": [
+        1.98,
+        42.46
+       ],
+       "testo": "LLÍVIA",
+       "scala": 0.7
+      }
+     ],
+     "numeri": [
+      {
+       "id": "ab",
+       "da": 0,
+       "a": 1500,
+       "testo": "abitanti",
+       "schermo": [
+        540,
+        1150
+       ]
+      }
+     ]
+    },
+    {
+     "camera": [
+      1.9,
+      43.0,
+      4.5
+     ],
+     "anno": 1659,
+     "paesi": {
+      "Spagna": "#F2B705",
+      "Francia": {
+       "colore": "#8E5BE8",
+       "faccia": "shock",
+       "dove": [
+        2.4,
+        46.6
+       ]
+      },
+      "Andorra": "#2FB57A",
+      "Portogallo": "#E8553B"
+     },
+     "oggetti": [
+      {
+       "tipo": "palazzo",
+       "dove": [
+        1.98,
+        42.46
+       ],
+       "testo": "LLÍVIA",
+       "scala": 0.7
+      },
+      {
+       "tipo": "bandiera",
+       "schermo": [
+        760,
+        420
+       ],
+       "colori": [
+        "#C8102E",
+        "#F2B705",
+        "#C8102E"
+       ],
+       "testo": "h"
+      }
+     ],
+     "omini": [
+      {
+       "chi": "funzionario",
+       "schermo": [
+        300,
+        1010
+       ],
+       "umore": "shock"
+      },
+      {
+       "chi": "sindaco",
+       "schermo": [
+        790,
+        1010
+       ],
+       "umore": "happy",
+       "gira": true,
+       "fumetto": "Una parola\nsola!",
+       "ritardo": 0.2
+      }
+     ],
+     "cartello": {
+      "sopra": "LA PAROLA",
+      "testo": "CITTÀ",
+      "schermo": [
+       540,
+       1150
+      ],
+      "colore": "#8B1A1A"
+     }
+    }
+   ]
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "'33 villaggi' non trovato in Wikipedia: tolto il numero",
+   "Il titolo di città: non detto chi lo diede (fonte incerta su Carlo V)",
+   "Strada neutrale e senza dogana prima di Schengen (1995): detto 'per anni'",
+   "Abitanti 1.562 (2025): detto 'circa millecinquecento'",
+   "Relax: nessun morto, 5 fumetti buffi, finale col sorriso"
+  ],
+  "ricerca": {
+   "storia_vera": "Il Trattato dei Pirenei (1659) cede alla Francia Rossiglione, Conflent, Capcir, Vallespir e il nord della Cerdagna, ma solo i 'villaggi'. Llívia era una 'vila' (città) e rimane spagnola; il Trattato di Llívia (1660) conferma lo status di enclave, confini ratificati poi a Bayonne (1866). Una strada neutrale la collegava alla Spagna senza dogana fino a Schengen (1995). Superficie 12,9 km², 1.562 abitanti (2025).",
+   "fatti": [
+    "1659 Trattato dei Pirenei tra Spagna e Francia",
+    "Ceduti i villaggi del nord della Cerdagna",
+    "Llívia era una città, non un villaggio",
+    "Trattato di Llívia (1660) conferma l'enclave",
+    "Strada neutrale senza dogana prima di Schengen",
+    "Circa 1.560 abitanti, 12,9 km²"
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Ll%C3%ADvia",
+    "https://amp.cnn.com/cnn/travel/article/llivia-spain-france",
+    "https://www.worldatlas.com/articles/is-llivia-in-spain-or-france.html",
+    "https://www.amusingplanet.com/2020/06/llivia-curious-spanish-enclave-in-france.html"
+   ]
+  }
+ }
+}

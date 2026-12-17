@@ -1,0 +1,1240 @@
+{
+ "fascia": "storia",
+ "argomento": "Il giorno in cui morirono i dinosauri: l'asteroide cadde in primavera",
+ "angolo": "i pesci fossili di Tanis, morti meno di un'ora dopo l'impatto, hanno l'ultimo anello di crescita primaverile",
+ "formato": "fatto singolo",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-17",
+ "copione": {
+  "filo_narrativo": "66 milioni di anni fa l'asteroide di Chicxulub (circa 10 km) colpisce lo Yucatán. A Tanis, in Nord Dakota, a circa 3.000 km, meno di un'ora dopo un'ondata di acqua e sedimenti seppellisce vivi pesci di fiume (storioni e pesci spatola) mentre piovono sferule di roccia fusa, che restano nelle branchie. Nel 2022 Melanie During (Uppsala) studia le ossa: gli anelli di crescita, le cellule ossee e gli isotopi del carbonio dicono che erano in primavera.",
+  "titolo": "I dinosauri sono morti in primavera",
+  "musica": "Morning-Mood",
+  "voce": {
+   "voce": "it-IT-DiegoNeural",
+   "velocita": "+20%",
+   "tono": "+0Hz"
+  },
+  "copertina": [
+   "DINOSAURI",
+   "IN PRIMAVERA"
+  ],
+  "descrizione": "L'asteroide che ha cancellato i dinosauri è caduto in primavera. Lo raccontano dei pesci fossili del Nord Dakota, morti meno di un'ora dopo l'impatto. #dinosauri #storia #scienza #shorts",
+  "tag": [
+   "dinosauri",
+   "asteroide",
+   "chicxulub",
+   "tanis",
+   "estinzione",
+   "primavera",
+   "fossili",
+   "nord dakota",
+   "storia della terra",
+   "paleontologia"
+  ],
+  "pronuncia": {
+   "Chicxulub": "Cicsulùb"
+  },
+  "scene": [
+   {
+    "testo": "I dinosauri sono morti in primavera.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Sessantasei milioni di anni fa un asteroide colpisce il Messico.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 1,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "È largo una decina di chilometri.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 2,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Tremila chilometri più a nord, in Nord Dakota, scorre un fiume.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 3,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Meno di un'ora dopo arriva un'ondata di acqua e fango.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 4,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Dal cielo cadono anche palline di roccia fusa.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "I pesci del fiume restano sepolti vivi.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 6,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Le palline sono ancora incastrate nelle loro branchie.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 7,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Nel 2022 una giovane scienziata studia le loro ossa.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 8,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Le ossa crescono ad anelli, come i tronchi degli alberi.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 9,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "E l'ultimo anello è quello della primavera.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 10,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Anche la chimica delle ossa dice la stessa cosa.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 11,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Così sappiamo che i dinosauri sono morti in primavera.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 12,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   }
+  ],
+  "omini": {
+   "personaggi": {
+    "scienziata": {
+     "tipo": "scienziato",
+     "capelli": "#6B3E1E",
+     "colori": [
+      "#F2F2F2",
+      "#3E6FB0"
+     ]
+    }
+   },
+   "tappe": [
+    {
+     "camera": [
+      -96,
+      43,
+      44
+     ],
+     "anno": "66 milioni di anni fa",
+     "paesi": {
+      "Stati Uniti d'America": {
+       "colore": "#8E5BE8",
+       "faccia": "shock",
+       "dove": [
+        -112,
+        41
+       ]
+      },
+      "Messico": "#2FB57A",
+      "Canada": "#E8553B",
+      "Stati Uniti d'America#nd": {
+       "colore": "#F2B705",
+       "taglio": [
+        -104.05,
+        45.94,
+        -96.55,
+        49.0
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "tipo": "meteorite",
+       "schermo": [
+        760,
+        380
+       ],
+       "scala": 1.2
+      },
+      {
+       "tipo": "dinosauro",
+       "schermo": [
+        360,
+        900
+       ],
+       "scala": 1.1
+      },
+      {
+       "tipo": "fuoco",
+       "schermo": [
+        760,
+        760
+       ],
+       "ritardo": 0.4,
+       "scala": 0.7
+      }
+     ],
+     "fumetti": [
+      {
+       "schermo": [
+        360,
+        620
+       ],
+       "testo": "Proprio in\nprimavera?!",
+       "ritardo": 0.1
+      }
+     ]
+    },
+    {
+     "camera": [
+      -92,
+      30,
+      40
+     ],
+     "anno": "66 milioni di anni fa",
+     "paesi": {
+      "Stati Uniti d'America": "#8E5BE8",
+      "Messico": {
+       "colore": "#2FB57A",
+       "faccia": "shock",
+       "dove": [
+        -103,
+        24
+       ]
+      },
+      "Canada": "#E8553B",
+      "Stati Uniti d'America#nd": {
+       "colore": "#F2B705",
+       "taglio": [
+        -104.05,
+        45.94,
+        -96.55,
+        49.0
+       ]
+      }
+     },
+     "etichette": [
+      {
+       "dove": [
+        -86,
+        27.5
+       ],
+       "testo": "CHICXULUB"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "meteorite",
+       "dove": [
+        -89.5,
+        21.3
+       ],
+       "scala": 1.1
+      },
+      {
+       "tipo": "esplosione",
+       "dove": [
+        -89.5,
+        21.3
+       ],
+       "ritardo": 0.6
+      }
+     ]
+    },
+    {
+     "camera": [
+      -92,
+      30,
+      40
+     ],
+     "paesi": {
+      "Stati Uniti d'America": "#8E5BE8",
+      "Messico": {
+       "colore": "#2FB57A",
+       "faccia": "shock",
+       "dove": [
+        -103,
+        24
+       ]
+      },
+      "Canada": "#E8553B",
+      "Stati Uniti d'America#nd": {
+       "colore": "#F2B705",
+       "taglio": [
+        -104.05,
+        45.94,
+        -96.55,
+        49.0
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "tipo": "esplosione",
+       "dove": [
+        -89.5,
+        21.3
+       ],
+       "scala": 1.2
+      }
+     ],
+     "numeri": [
+      {
+       "id": "km",
+       "da": 0,
+       "a": 10,
+       "testo": "km di larghezza",
+       "schermo": [
+        540,
+        1150
+       ]
+      }
+     ]
+    },
+    {
+     "camera": [
+      -96,
+      43,
+      44
+     ],
+     "paesi": {
+      "Stati Uniti d'America": "#8E5BE8",
+      "Messico": "#2FB57A",
+      "Canada": "#E8553B",
+      "Stati Uniti d'America#nd": {
+       "colore": "#F2B705",
+       "taglio": [
+        -104.05,
+        45.94,
+        -96.55,
+        49.0
+       ]
+      }
+     },
+     "etichette": [
+      {
+       "dove": [
+        -100.3,
+        50.3
+       ],
+       "testo": "NORD DAKOTA"
+      }
+     ],
+     "linee": [
+      {
+       "tipo": "freccia",
+       "punti": [
+        [
+         -89.5,
+         21.3
+        ],
+        [
+         -96,
+         34
+        ],
+        [
+         -103.4,
+         46.2
+        ]
+       ],
+       "colore": "#F2B705",
+       "etichetta": "3.000 km",
+       "id": "onda"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "pesce",
+       "dove": [
+        -96,
+        43.5
+       ],
+       "scala": 0.7
+      },
+      {
+       "tipo": "esplosione",
+       "dove": [
+        -89.5,
+        21.3
+       ],
+       "scala": 0.6
+      }
+     ]
+    },
+    {
+     "camera": [
+      -100.3,
+      47.0,
+      16
+     ],
+     "paesi": {
+      "Stati Uniti d'America": "#8E5BE8",
+      "Messico": "#2FB57A",
+      "Canada": "#E8553B",
+      "Stati Uniti d'America#nd": {
+       "colore": "#F2B705",
+       "taglio": [
+        -104.05,
+        45.94,
+        -96.55,
+        49.0
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "tipo": "pesce",
+       "schermo": [
+        360,
+        820
+       ],
+       "scala": 0.9
+      },
+      {
+       "tipo": "pesce",
+       "schermo": [
+        720,
+        900
+       ],
+       "scala": 0.8,
+       "ritardo": 0.3
+      },
+      {
+       "tipo": "!",
+       "schermo": [
+        540,
+        440
+       ],
+       "ritardo": 0.5
+      }
+     ],
+     "fumetti": [
+      {
+       "schermo": [
+        700,
+        600
+       ],
+       "testo": "Arriva\nl'onda!",
+       "ritardo": 0.2
+      }
+     ],
+     "cartello": {
+      "sopra": "DOPO L'IMPATTO",
+      "testo": "MENO DI UN'ORA",
+      "schermo": [
+       540,
+       1150
+      ],
+      "colore": "#14110F"
+     }
+    },
+    {
+     "camera": [
+      -100.3,
+      47.0,
+      16
+     ],
+     "paesi": {
+      "Stati Uniti d'America": "#8E5BE8",
+      "Messico": "#2FB57A",
+      "Canada": "#E8553B",
+      "Stati Uniti d'America#nd": {
+       "colore": "#F2B705",
+       "taglio": [
+        -104.05,
+        45.94,
+        -96.55,
+        49.0
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "tipo": "meteorite",
+       "schermo": [
+        300,
+        380
+       ],
+       "scala": 0.5
+      },
+      {
+       "tipo": "meteorite",
+       "schermo": [
+        560,
+        330
+       ],
+       "scala": 0.4,
+       "ritardo": 0.2
+      },
+      {
+       "tipo": "meteorite",
+       "schermo": [
+        820,
+        420
+       ],
+       "scala": 0.5,
+       "ritardo": 0.4
+      },
+      {
+       "tipo": "pesce",
+       "schermo": [
+        540,
+        880
+       ],
+       "scala": 0.9
+      }
+     ],
+     "cartello": {
+      "sopra": "DAL CIELO",
+      "testo": "PALLINE DI ROCCIA FUSA",
+      "schermo": [
+       540,
+       1150
+      ],
+      "colore": "#14110F"
+     }
+    },
+    {
+     "camera": [
+      -100.3,
+      47.0,
+      16
+     ],
+     "paesi": {
+      "Stati Uniti d'America": "#8E5BE8",
+      "Messico": "#2FB57A",
+      "Canada": "#E8553B",
+      "Stati Uniti d'America#nd": {
+       "colore": "#F2B705",
+       "taglio": [
+        -104.05,
+        45.94,
+        -96.55,
+        49.0
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "tipo": "pesce",
+       "schermo": [
+        360,
+        860
+       ],
+       "scala": 0.9
+      },
+      {
+       "tipo": "pesce",
+       "schermo": [
+        720,
+        920
+       ],
+       "scala": 0.8
+      },
+      {
+       "tipo": "x",
+       "schermo": [
+        540,
+        600
+       ],
+       "scala": 0.7,
+       "ritardo": 0.3
+      }
+     ],
+     "fumetti": [
+      {
+       "schermo": [
+        360,
+        580
+       ],
+       "testo": "Sepolti\nnel fango",
+       "ritardo": 0.2
+      }
+     ]
+    },
+    {
+     "camera": [
+      -100.3,
+      47.0,
+      16
+     ],
+     "paesi": {
+      "Stati Uniti d'America": "#8E5BE8",
+      "Messico": "#2FB57A",
+      "Canada": "#E8553B",
+      "Stati Uniti d'America#nd": {
+       "colore": "#F2B705",
+       "taglio": [
+        -104.05,
+        45.94,
+        -96.55,
+        49.0
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "tipo": "pesce",
+       "schermo": [
+        540,
+        700
+       ],
+       "scala": 1.6
+      },
+      {
+       "tipo": "?",
+       "schermo": [
+        820,
+        460
+       ],
+       "ritardo": 0.3
+      }
+     ],
+     "etichette": [
+      {
+       "dove": [
+        -99.5,
+        45.4
+       ],
+       "testo": "BRANCHIE"
+      }
+     ]
+    },
+    {
+     "camera": [
+      -100.3,
+      47.0,
+      16
+     ],
+     "anno": 2022,
+     "paesi": {
+      "Stati Uniti d'America": "#8E5BE8",
+      "Messico": "#2FB57A",
+      "Canada": "#E8553B",
+      "Stati Uniti d'America#nd": {
+       "colore": "#F2B705",
+       "taglio": [
+        -104.05,
+        45.94,
+        -96.55,
+        49.0
+       ]
+      }
+     },
+     "omini": [
+      {
+       "chi": "scienziata",
+       "dove": [
+        -106,
+        45.6
+       ],
+       "verso": [
+        -103.5,
+        45.6
+       ],
+       "umore": "calm",
+       "oggetto": "lente",
+       "fumetto": "Vediamo\nle ossa",
+       "ritardo": 0.3
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "osso",
+       "schermo": [
+        780,
+        620
+       ],
+       "scala": 0.9
+      }
+     ]
+    },
+    {
+     "camera": [
+      -100.3,
+      47.0,
+      16
+     ],
+     "paesi": {
+      "Stati Uniti d'America": "#8E5BE8",
+      "Messico": "#2FB57A",
+      "Canada": "#E8553B",
+      "Stati Uniti d'America#nd": {
+       "colore": "#F2B705",
+       "taglio": [
+        -104.05,
+        45.94,
+        -96.55,
+        49.0
+       ]
+      }
+     },
+     "omini": [
+      {
+       "chi": "scienziata",
+       "dove": [
+        -103.5,
+        45.6
+       ],
+       "umore": "happy",
+       "oggetto": "lente",
+       "fumetto": "Anelli, come\nun albero!",
+       "ritardo": 0.2
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "osso",
+       "schermo": [
+        780,
+        620
+       ],
+       "scala": 1.1
+      }
+     ],
+     "cartello": {
+      "sopra": "LE OSSA",
+      "testo": "CRESCONO AD ANELLI",
+      "schermo": [
+       540,
+       1150
+      ],
+      "colore": "#14110F"
+     }
+    },
+    {
+     "camera": [
+      -100.3,
+      47.0,
+      16
+     ],
+     "paesi": {
+      "Stati Uniti d'America": "#8E5BE8",
+      "Messico": "#2FB57A",
+      "Canada": "#E8553B",
+      "Stati Uniti d'America#nd": {
+       "colore": "#F2B705",
+       "taglio": [
+        -104.05,
+        45.94,
+        -96.55,
+        49.0
+       ]
+      }
+     },
+     "omini": [
+      {
+       "chi": "scienziata",
+       "dove": [
+        -103.5,
+        45.6
+       ],
+       "umore": "shock",
+       "oggetto": "lente",
+       "fumetto": "Primavera!",
+       "ritardo": 0.1
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "osso",
+       "schermo": [
+        780,
+        620
+       ],
+       "scala": 1.1
+      },
+      {
+       "tipo": "spunta",
+       "schermo": [
+        860,
+        420
+       ],
+       "ritardo": 0.4
+      }
+     ],
+     "cartello": {
+      "sopra": "ULTIMO ANELLO",
+      "testo": "PRIMAVERA",
+      "schermo": [
+       540,
+       1150
+      ],
+      "colore": "#2E7D32"
+     }
+    },
+    {
+     "camera": [
+      -100.3,
+      47.0,
+      16
+     ],
+     "paesi": {
+      "Stati Uniti d'America": "#8E5BE8",
+      "Messico": "#2FB57A",
+      "Canada": "#E8553B",
+      "Stati Uniti d'America#nd": {
+       "colore": "#F2B705",
+       "taglio": [
+        -104.05,
+        45.94,
+        -96.55,
+        49.0
+       ]
+      }
+     },
+     "omini": [
+      {
+       "chi": "scienziata",
+       "dove": [
+        -103.5,
+        45.6
+       ],
+       "umore": "happy",
+       "oggetto": "libro",
+       "fumetto": "Confermato!",
+       "ritardo": 0.3
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "osso",
+       "schermo": [
+        780,
+        620
+       ],
+       "scala": 0.9
+      },
+      {
+       "tipo": "spunta",
+       "schermo": [
+        860,
+        420
+       ]
+      },
+      {
+       "tipo": "spunta",
+       "schermo": [
+        700,
+        400
+       ],
+       "ritardo": 0.4
+      }
+     ]
+    },
+    {
+     "camera": [
+      -96,
+      43,
+      44
+     ],
+     "anno": "66 milioni di anni fa",
+     "paesi": {
+      "Stati Uniti d'America": {
+       "colore": "#8E5BE8",
+       "faccia": "shock",
+       "dove": [
+        -112,
+        41
+       ]
+      },
+      "Messico": "#2FB57A",
+      "Canada": "#E8553B",
+      "Stati Uniti d'America#nd": {
+       "colore": "#F2B705",
+       "taglio": [
+        -104.05,
+        45.94,
+        -96.55,
+        49.0
+       ]
+      }
+     },
+     "oggetti": [
+      {
+       "tipo": "meteorite",
+       "schermo": [
+        760,
+        380
+       ],
+       "scala": 1.2
+      },
+      {
+       "tipo": "dinosauro",
+       "schermo": [
+        360,
+        900
+       ],
+       "scala": 1.1
+      },
+      {
+       "tipo": "fuoco",
+       "schermo": [
+        760,
+        760
+       ],
+       "ritardo": 0.4,
+       "scala": 0.7
+      }
+     ],
+     "fumetti": [
+      {
+       "schermo": [
+        360,
+        620
+       ],
+       "testo": "Proprio in\nprimavera!",
+       "ritardo": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "Distanza Chicxulub-Tanis circa 3.000 km (National Geographic): detto 'tremila chilometri'",
+   "Morte 'meno di un'ora dopo' l'impatto (Uppsala): non 'pochi minuti'",
+   "Le ossa non sono di dinosauri ma di pesci: detto chiaro 'i pesci del fiume' e 'le loro ossa'",
+   "Nessun essere umano mostrato nel passato: l'unico omino è la scienziata del 2022",
+   "Nome della ricercatrice (Melanie During) tolto dalla voce: nome straniero difficile; resta nella ricerca",
+   "Epoca diversa da ieri (Al Capone, Novecento) e da due giorni fa (Pietro il Grande, 1698)"
+  ],
+  "ricerca": {
+   "storia_vera": "Lo studio di Melanie During e colleghi (Nature, 2022) analizza pesci fossili (storioni e pesci spatola) del sito di Tanis, in Nord Dakota, uccisi meno di un'ora dopo l'impatto di Chicxulub da onde che rimescolano acqua e sedimenti, mentre cadono sferule d'impatto rimaste nelle branchie. Gli anelli di crescita, la struttura delle cellule ossee e gli isotopi del carbonio indicano che morirono in primavera, prima del picco della stagione di crescita.",
+   "fatti": [
+    "66 milioni di anni fa, impatto di Chicxulub (Messico), asteroide di circa 10 km",
+    "Tanis, Nord Dakota, circa 3.000 km a nord",
+    "Pesci morti meno di un'ora dopo l'impatto, sepolti da acqua e sedimenti",
+    "Sferule d'impatto nelle branchie",
+    "Ossa con anelli di crescita: ultimo anello primaverile",
+    "Isotopi del carbonio confermano la primavera",
+    "Studio pubblicato su Nature nel 2022"
+   ],
+   "fonti": [
+    "https://www.nature.com/articles/s41586-022-04446-1",
+    "https://www.uu.se/en/news/2022/2022-02-25-the-reign-of-the-dinosaurs-ended-in-spring",
+    "https://www.nationalgeographic.com/science/article/dinosaur-killing-asteroid-most-likely-struck-in-spring",
+    "https://www.scientificamerican.com/article/frozen-in-place-fossils-reveal-dinosaur-killing-asteroid-struck-in-spring/"
+   ]
+  }
+ }
+}

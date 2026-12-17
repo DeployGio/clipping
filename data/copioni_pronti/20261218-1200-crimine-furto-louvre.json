@@ -1,0 +1,1352 @@
+{
+ "fascia": "crimine",
+ "argomento": "Il furto dei gioielli della corona al Louvre (ottobre 2025): 7 minuti con un montacarichi da trasloco",
+ "angolo": "camion con scala, vetro tagliato, corona caduta, DNA sullo scooter; solo sospettati senza nomi",
+ "formato": "colpo famoso",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-17",
+ "copione": {
+  "filo_narrativo": "Domenica 19 ottobre 2025, verso le 9:30, mezz'ora dopo l'apertura, un camion con scala elevatrice si ferma sotto la Galleria di Apollo. Due uomini vestiti da operai salgono, tagliano una finestra con un flessibile, aprono due vetrine e prendono otto gioielli di Napoleone e dell'imperatrice Eugenia. Fuggono su due scooter in circa sette minuti in tutto. La corona di Eugenia cade e viene ritrovata ammaccata. Il DNA porta a un sospettato fermato all'aeroporto Charles de Gaulle; altre tre persone vengono accusate. A un anno di distanza gli altri gioielli non sono stati ritrovati.",
+  "titolo": "Il furto al Louvre durato sette minuti",
+  "musica": "Mountain-King",
+  "voce": {
+   "voce": "it-IT-DiegoNeural",
+   "velocita": "+20%",
+   "tono": "+0Hz"
+  },
+  "copertina": [
+   "LOUVRE",
+   "IN 7 MINUTI"
+  ],
+  "descrizione": "Parigi, ottobre 2025: in sette minuti spariscono otto gioielli di Napoleone dal Louvre. Una corona cade per strada, il DNA tradisce un sospettato, ma il tesoro non si trova più. #louvre #furto #crimine #shorts",
+  "tag": [
+   "louvre",
+   "furto al louvre",
+   "gioielli della corona",
+   "parigi",
+   "2025",
+   "napoleone",
+   "eugenia",
+   "crimine vero",
+   "colpo",
+   "true crime"
+  ],
+  "pronuncia": {
+   "Louvre": "Lùvr",
+   "DNA": "di enne a",
+   "scooter": "scùter",
+   "Eugenia": "Eugènia"
+  },
+  "scene": [
+   {
+    "testo": "Sette minuti per rubare i gioielli di Napoleone.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Parigi, ottobre 2025: il Louvre ha appena aperto.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 1,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Sotto una finestra arriva un camion con la scala.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 2,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Due uomini vestiti da operai salgono.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 3,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Con un flessibile tagliano il vetro della Galleria di Apollo.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 4,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Aprono due vetrine e prendono otto gioielli.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Poi scappano su due scooter.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 6,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ma nella fuga cade la corona dell'imperatrice Eugenia.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 7,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "La corona resta per strada, ammaccata.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 8,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Sullo scooter però resta il DNA di un sospettato.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 9,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Lo fermano all'aeroporto, mentre sta per partire.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 10,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Poi vengono accusate altre tre persone.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 11,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ma gli altri sette gioielli non si trovano più.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 12,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Sono bastati sette minuti per far sparire un tesoro.",
+    "cosa_si_vede": "mappa animata con omini e fumetti",
+    "ricerca_video": "old map",
+    "ricerche_alternative": [
+     "ocean waves"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 13,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   }
+  ],
+  "omini": {
+   "personaggi": {
+    "ladro1": {
+     "tipo": "generico",
+     "capelli": "#2B2B2B",
+     "colori": [
+      "#F2C200",
+      "#333333"
+     ]
+    },
+    "ladro2": {
+     "tipo": "generico",
+     "capelli": "#5A3A1E",
+     "colori": [
+      "#F2C200",
+      "#333333"
+     ]
+    },
+    "turista": {
+     "tipo": "donna",
+     "capelli": "#C9A15A",
+     "colori": [
+      "#E0457B",
+      "#FFFFFF"
+     ]
+    },
+    "poliziotto": {
+     "tipo": "poliziotto"
+    },
+    "detective": {
+     "tipo": "detective",
+     "baffi": true
+    },
+    "sospettato": {
+     "tipo": "generico",
+     "capelli": "#1E1E1E",
+     "colori": [
+      "#555B66",
+      "#222222"
+     ]
+    },
+    "giudice": {
+     "tipo": "giudice",
+     "capelli": "#DDDDDD"
+    }
+   },
+   "tappe": [
+    {
+     "camera": [
+      2.35,
+      48.0,
+      14
+     ],
+     "anno": 2025,
+     "paesi": {
+      "Francia": {
+       "colore": "#F28C28",
+       "faccia": "shock",
+       "dove": [
+        0.3,
+        45.6
+       ]
+      },
+      "Belgio": "#8E5BE8",
+      "Regno Unito": "#2FB57A"
+     },
+     "omini": [
+      {
+       "chi": "ladro1",
+       "schermo": [
+        300,
+        1010
+       ],
+       "umore": "sly",
+       "oggetto": "valigetta",
+       "fumetto": "Sette\nminuti!",
+       "ritardo": 0.1
+      },
+      {
+       "chi": "ladro2",
+       "schermo": [
+        790,
+        1010
+       ],
+       "umore": "sly",
+       "gira": true
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "corona",
+       "schermo": [
+        540,
+        470
+       ],
+       "scala": 1.1
+      },
+      {
+       "tipo": "diamante",
+       "schermo": [
+        300,
+        640
+       ],
+       "ritardo": 0.3
+      },
+      {
+       "tipo": "diamante",
+       "schermo": [
+        790,
+        640
+       ],
+       "ritardo": 0.5
+      }
+     ],
+     "numeri": [
+      {
+       "id": "min",
+       "da": 0,
+       "a": 7,
+       "testo": "minuti",
+       "schermo": [
+        540,
+        1150
+       ]
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.35,
+      48.4,
+      8
+     ],
+     "anno": 2025,
+     "paesi": {
+      "Francia": {
+       "colore": "#F28C28",
+       "faccia": "happy",
+       "dove": [
+        0.6,
+        47.0
+       ]
+      },
+      "Belgio": "#8E5BE8",
+      "Regno Unito": "#2FB57A"
+     },
+     "etichette": [
+      {
+       "dove": [
+        2.35,
+        49.3
+       ],
+       "testo": "PARIGI"
+      }
+     ],
+     "omini": [
+      {
+       "chi": "turista",
+       "dove": [
+        0.6,
+        48.2
+       ],
+       "verso": [
+        1.6,
+        48.2
+       ],
+       "umore": "happy",
+       "oggetto": "telefono",
+       "fumetto": "Si apre!",
+       "ritardo": 0.3
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "palazzo",
+       "schermo": [
+        540,
+        560
+       ],
+       "testo": "LOUVRE",
+       "scala": 1.1
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.35,
+      48.4,
+      8
+     ],
+     "paesi": {
+      "Francia": "#F28C28",
+      "Belgio": "#8E5BE8",
+      "Regno Unito": "#2FB57A"
+     },
+     "oggetti": [
+      {
+       "tipo": "palazzo",
+       "schermo": [
+        540,
+        560
+       ],
+       "testo": "LOUVRE",
+       "scala": 1.1
+      },
+      {
+       "tipo": "auto",
+       "schermo": [
+        760,
+        860
+       ],
+       "scala": 0.9,
+       "colori": [
+        "#E8E8E8"
+       ]
+      },
+      {
+       "tipo": "!",
+       "schermo": [
+        880,
+        700
+       ],
+       "ritardo": 0.5
+      }
+     ],
+     "omini": [
+      {
+       "chi": "turista",
+       "dove": [
+        1.6,
+        48.2
+       ],
+       "umore": "shock",
+       "fumetto": "Un camion\nqui?",
+       "ritardo": 0.4
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.35,
+      48.4,
+      8
+     ],
+     "paesi": {
+      "Francia": "#F28C28",
+      "Belgio": "#8E5BE8",
+      "Regno Unito": "#2FB57A"
+     },
+     "oggetti": [
+      {
+       "tipo": "palazzo",
+       "schermo": [
+        540,
+        560
+       ],
+       "testo": "LOUVRE",
+       "scala": 1.1
+      }
+     ],
+     "omini": [
+      {
+       "chi": "ladro1",
+       "schermo": [
+        330,
+        1010
+       ],
+       "umore": "sly",
+       "fumetto": "Lavori\nin corso!",
+       "ritardo": 0.1
+      },
+      {
+       "chi": "ladro2",
+       "schermo": [
+        750,
+        1010
+       ],
+       "umore": "sly",
+       "gira": true
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.35,
+      48.4,
+      8
+     ],
+     "paesi": {
+      "Francia": "#F28C28",
+      "Belgio": "#8E5BE8",
+      "Regno Unito": "#2FB57A"
+     },
+     "oggetti": [
+      {
+       "tipo": "palazzo",
+       "schermo": [
+        540,
+        560
+       ],
+       "testo": "LOUVRE",
+       "scala": 1.1
+      },
+      {
+       "tipo": "esplosione",
+       "schermo": [
+        640,
+        500
+       ],
+       "scala": 0.5,
+       "ritardo": 0.2
+      }
+     ],
+     "omini": [
+      {
+       "chi": "ladro1",
+       "schermo": [
+        330,
+        1010
+       ],
+       "umore": "angry"
+      },
+      {
+       "chi": "ladro2",
+       "schermo": [
+        750,
+        1010
+       ],
+       "umore": "angry",
+       "gira": true
+      }
+     ],
+     "cartello": {
+      "sopra": "GALLERIA DI APOLLO",
+      "testo": "VETRO TAGLIATO",
+      "schermo": [
+       540,
+       1150
+      ],
+      "colore": "#14110F"
+     }
+    },
+    {
+     "camera": [
+      2.35,
+      48.4,
+      8
+     ],
+     "paesi": {
+      "Francia": "#F28C28",
+      "Belgio": "#8E5BE8",
+      "Regno Unito": "#2FB57A"
+     },
+     "oggetti": [
+      {
+       "tipo": "diamante",
+       "schermo": [
+        300,
+        520
+       ]
+      },
+      {
+       "tipo": "corona",
+       "schermo": [
+        540,
+        470
+       ],
+       "ritardo": 0.3
+      },
+      {
+       "tipo": "diamante",
+       "schermo": [
+        780,
+        520
+       ],
+       "ritardo": 0.6
+      }
+     ],
+     "omini": [
+      {
+       "chi": "ladro1",
+       "schermo": [
+        330,
+        1010
+       ],
+       "umore": "happy",
+       "oggetto": "valigetta"
+      },
+      {
+       "chi": "ladro2",
+       "schermo": [
+        750,
+        1010
+       ],
+       "umore": "sly",
+       "gira": true,
+       "fumetto": "Presi!",
+       "ritardo": 0.3
+      }
+     ],
+     "numeri": [
+      {
+       "id": "gio",
+       "da": 0,
+       "a": 8,
+       "testo": "gioielli",
+       "schermo": [
+        540,
+        1150
+       ]
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.6,
+      48.3,
+      9
+     ],
+     "paesi": {
+      "Francia": "#F28C28",
+      "Belgio": "#8E5BE8",
+      "Regno Unito": "#2FB57A"
+     },
+     "oggetti": [
+      {
+       "tipo": "sirena",
+       "schermo": [
+        300,
+        520
+       ],
+       "scala": 0.9
+      },
+      {
+       "tipo": "!",
+       "schermo": [
+        760,
+        460
+       ]
+      }
+     ],
+     "omini": [
+      {
+       "chi": "ladro1",
+       "dove": [
+        1.6,
+        48.0
+       ],
+       "verso": [
+        3.4,
+        48.0
+       ],
+       "umore": "shock",
+       "oggetto": "valigetta",
+       "fumetto": "Via!",
+       "ritardo": 0.1
+      },
+      {
+       "chi": "ladro2",
+       "dove": [
+        0.4,
+        47.1
+       ],
+       "verso": [
+        2.0,
+        47.1
+       ],
+       "umore": "shock"
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.6,
+      48.3,
+      9
+     ],
+     "paesi": {
+      "Francia": "#F28C28",
+      "Belgio": "#8E5BE8",
+      "Regno Unito": "#2FB57A"
+     },
+     "oggetti": [
+      {
+       "tipo": "corona",
+       "schermo": [
+        300,
+        880
+       ],
+       "scala": 1.0
+      },
+      {
+       "tipo": "!",
+       "schermo": [
+        700,
+        560
+       ],
+       "ritardo": 0.2
+      }
+     ],
+     "omini": [
+      {
+       "chi": "ladro1",
+       "dove": [
+        3.4,
+        48.0
+       ],
+       "umore": "shock",
+       "gira": true,
+       "fumetto": "La\ncorona!",
+       "ritardo": 0.2
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.6,
+      48.3,
+      9
+     ],
+     "paesi": {
+      "Francia": {
+       "colore": "#F28C28",
+       "faccia": "sad",
+       "dove": [
+        0.4,
+        46.8
+       ]
+      },
+      "Belgio": "#8E5BE8",
+      "Regno Unito": "#2FB57A"
+     },
+     "oggetti": [
+      {
+       "tipo": "corona",
+       "schermo": [
+        600,
+        800
+       ],
+       "scala": 1.0
+      },
+      {
+       "tipo": "sirena",
+       "schermo": [
+        820,
+        520
+       ],
+       "scala": 0.8
+      }
+     ],
+     "omini": [
+      {
+       "chi": "poliziotto",
+       "dove": [
+        1.2,
+        47.9
+       ],
+       "verso": [
+        2.0,
+        47.9
+       ],
+       "umore": "sad",
+       "oggetto": "lente",
+       "fumetto": "È tutta\nammaccata!",
+       "ritardo": 0.3
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.6,
+      48.3,
+      9
+     ],
+     "paesi": {
+      "Francia": "#F28C28",
+      "Belgio": "#8E5BE8",
+      "Regno Unito": "#2FB57A"
+     },
+     "oggetti": [
+      {
+       "tipo": "?",
+       "schermo": [
+        780,
+        520
+       ]
+      }
+     ],
+     "omini": [
+      {
+       "chi": "detective",
+       "dove": [
+        1.6,
+        47.9
+       ],
+       "verso": [
+        2.4,
+        47.9
+       ],
+       "umore": "sly",
+       "oggetto": "lente",
+       "fumetto": "Qui c'è\ndel DNA!",
+       "ritardo": 0.2
+      }
+     ],
+     "cartello": {
+      "sopra": "PROVA",
+      "testo": "DNA SULLO SCOOTER",
+      "schermo": [
+       540,
+       1150
+      ],
+      "colore": "#1F3A68"
+     }
+    },
+    {
+     "camera": [
+      2.55,
+      49.0,
+      7
+     ],
+     "paesi": {
+      "Francia": "#F28C28",
+      "Belgio": "#8E5BE8",
+      "Regno Unito": "#2FB57A"
+     },
+     "etichette": [
+      {
+       "dove": [
+        2.55,
+        49.6
+       ],
+       "testo": "AEROPORTO"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "sirena",
+       "schermo": [
+        820,
+        560
+       ],
+       "scala": 0.8
+      }
+     ],
+     "omini": [
+      {
+       "chi": "poliziotto",
+       "schermo": [
+        320,
+        1010
+       ],
+       "umore": "angry",
+       "oggetto": "manette",
+       "fumetto": "Fermo!",
+       "ritardo": 0.2
+      },
+      {
+       "chi": "sospettato",
+       "schermo": [
+        760,
+        1010
+       ],
+       "umore": "shock",
+       "gira": true,
+       "oggetto": "valigetta"
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.35,
+      48.4,
+      8
+     ],
+     "paesi": {
+      "Francia": "#F28C28",
+      "Belgio": "#8E5BE8",
+      "Regno Unito": "#2FB57A"
+     },
+     "oggetti": [
+      {
+       "tipo": "tribunale",
+       "schermo": [
+        540,
+        520
+       ],
+       "scala": 0.9
+      },
+      {
+       "tipo": "giornale",
+       "schermo": [
+        780,
+        780
+       ],
+       "sopra": "PARIGI",
+       "testo": "ALTRI TRE ACCUSATI",
+       "scala": 0.8,
+       "ritardo": 0.4
+      }
+     ],
+     "omini": [
+      {
+       "chi": "giudice",
+       "schermo": [
+        300,
+        1010
+       ],
+       "umore": "calm",
+       "oggetto": "martelletto",
+       "fumetto": "Si\nindaga!",
+       "ritardo": 0.2
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.35,
+      48.4,
+      8
+     ],
+     "paesi": {
+      "Francia": "#F28C28",
+      "Belgio": "#8E5BE8",
+      "Regno Unito": "#2FB57A"
+     },
+     "oggetti": [
+      {
+       "tipo": "diamante",
+       "schermo": [
+        680,
+        760
+       ]
+      },
+      {
+       "tipo": "?",
+       "schermo": [
+        680,
+        500
+       ],
+       "ritardo": 0.3
+      },
+      {
+       "tipo": "?",
+       "schermo": [
+        820,
+        620
+       ],
+       "ritardo": 0.6
+      }
+     ],
+     "omini": [
+      {
+       "chi": "detective",
+       "schermo": [
+        320,
+        1010
+       ],
+       "umore": "sad",
+       "oggetto": "lente",
+       "fumetto": "Dove\nsono?",
+       "ritardo": 0.3
+      }
+     ],
+     "numeri": [
+      {
+       "id": "spariti",
+       "da": 0,
+       "a": 7,
+       "testo": "gioielli spariti",
+       "schermo": [
+        540,
+        1150
+       ]
+      }
+     ]
+    },
+    {
+     "camera": [
+      2.35,
+      48.0,
+      14
+     ],
+     "paesi": {
+      "Francia": {
+       "colore": "#F28C28",
+       "faccia": "shock",
+       "dove": [
+        0.3,
+        45.6
+       ]
+      },
+      "Belgio": "#8E5BE8",
+      "Regno Unito": "#2FB57A"
+     },
+     "omini": [
+      {
+       "chi": "ladro1",
+       "schermo": [
+        300,
+        1010
+       ],
+       "umore": "sly",
+       "oggetto": "valigetta"
+      },
+      {
+       "chi": "ladro2",
+       "schermo": [
+        790,
+        1010
+       ],
+       "umore": "sly",
+       "gira": true
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "corona",
+       "schermo": [
+        540,
+        470
+       ],
+       "scala": 1.1
+      },
+      {
+       "tipo": "?",
+       "schermo": [
+        300,
+        640
+       ],
+       "ritardo": 0.3
+      },
+      {
+       "tipo": "?",
+       "schermo": [
+        790,
+        640
+       ],
+       "ritardo": 0.5
+      }
+     ],
+     "numeri": [
+      {
+       "id": "min",
+       "da": 0,
+       "a": 7,
+       "testo": "minuti",
+       "schermo": [
+        540,
+        1150
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "Sospettati solo accusati, non condannati: nessun nome, 'sospettato', 'accusate'",
+   "Durata: sette minuti in tutto, meno di quattro dentro (ABC, Al Jazeera): detto 'sette minuti'",
+   "Primo piano europeo = 'second floor' americano: detto solo 'salgono'",
+   "Valore incerto (88 milioni di euro / 102 milioni di dollari): non detto",
+   "Gioielli ancora spariti a ottobre 2026 (Tribune): 'non si trovano più'",
+   "Niente 'come si fa': nessun dettaglio tecnico oltre a ciò che hanno riportato tutti i giornali"
+  ],
+  "ricerca": {
+   "storia_vera": "19 ottobre 2025, Louvre, Parigi: verso le 9:30, mezz'ora dopo l'apertura, ladri vestiti da operai usano un camion con scala estensibile per raggiungere un balcone della Galleria di Apollo, tagliano una finestra con un flessibile, rompono due vetrine e prendono otto gioielli appartenuti a Napoleone e all'imperatrice Eugenia. In circa sette minuti scappano su scooter. La corona di Eugenia cade durante la fuga ed è ritrovata danneggiata. Un sospettato, il cui DNA era su uno scooter, viene fermato all'aeroporto Charles de Gaulle; in tutto quattro persone ricevono accuse preliminari. A ottobre 2026 i gioielli non sono stati ritrovati.",
+   "fatti": [
+    "19 ottobre 2025, circa 9:30, museo aperto da mezz'ora",
+    "Camion con scala sotto la Galleria di Apollo",
+    "Finestra tagliata con un flessibile",
+    "Otto gioielli di Napoleone e dell'imperatrice Eugenia",
+    "Fuga su scooter, circa sette minuti in tutto",
+    "Corona di Eugenia caduta e ritrovata danneggiata",
+    "Sospettato fermato all'aeroporto, DNA sullo scooter",
+    "Quattro persone accusate in via preliminare",
+    "Gioielli ancora mancanti un anno dopo"
+   ],
+   "fonti": [
+    "https://abc7.com/post/louvre-heist-timeline-how-happened/18052799/",
+    "https://abc7.com/post/louvre-heist-suspects-what-know-4-museum-crown-jewels/18105087/",
+    "https://www.aljazeera.com/news/2025/10/19/four-minute-heist-at-the-louvre-how-priceless-jewels-were-stolen-in-france",
+    "https://www.aljazeera.com/news/2025/11/1/two-more-suspects-charged-over-louvre-heist",
+    "https://tribune.com.pk/story/2635899/louvres-100m-crown-jewels-still-missing-one-year-after-daring-heist"
+   ],
+   "persone_vive": [
+    "nessuna nominata (i sospettati non sono condannati)"
+   ]
+  }
+ }
+}

@@ -331,9 +331,12 @@ const Oggetto: React.FC<{o: OggettoSpec; frame: number; num?: string}> = ({o, fr
         <g>
           <path d="M-80,90 V-110" stroke="#5B3A1E" strokeWidth={10} strokeLinecap="round" />
           <g transform={`translate(-80 -110) skewY(${Math.sin(frame / 9) * 4})`}>
-            {c.map((cc, i) => vert
+            {o.testo === 'croce'
+              ? <g><rect x={0} y={0} width={150} height={100} fill={c[0]} /><rect x={40} y={0} width={20} height={100} fill={c[1] || 'white'} /><rect x={0} y={40} width={150} height={20} fill={c[1] || 'white'} /></g>
+              : c.map((cc, i) => vert
               ? <rect key={i} x={(150 / c.length) * i} y={0} width={150 / c.length + 0.5} height={100} fill={cc} />
               : <rect key={i} x={0} y={(100 / c.length) * i} width={150} height={100 / c.length + 0.5} fill={cc} />)}
+            {o.testo === 'acero' ? <path d="M75,22 L80,38 L92,32 L88,52 L100,48 L94,62 L80,64 L78,80 H72 L70,64 L56,62 L50,48 L62,52 L58,32 L70,38 Z" fill={c[0]} /> : null}
             <rect x={0} y={0} width={150} height={100} fill="none" stroke={INK} strokeWidth={5} />
           </g>
         </g>
@@ -550,6 +553,43 @@ const Oggetto: React.FC<{o: OggettoSpec; frame: number; num?: string}> = ({o, fr
         </g>
       );
     }
+    case 'bottiglia': {
+      const g = col[0] || '#3F7D3A';
+      return (
+        <g transform={`rotate(${Math.sin(frame / 7) * 7})`}>
+          <ellipse cx={0} cy={112} rx={52} ry={10} fill="black" opacity={0.25} />
+          <path d="M-18,-120 H18 V-70 Q46,-50 46,-10 V96 Q46,110 32,110 H-32 Q-46,110 -46,96 V-10 Q-46,-50 -18,-70 Z" fill={g} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+          <rect x={-22} y={-136} width={44} height={20} rx={4} fill={col[1] || '#C8102E'} stroke={INK} strokeWidth={5} />
+          <rect x={-40} y={6} width={80} height={60} rx={6} fill="#FFF6DC" stroke={INK} strokeWidth={4} />
+          <text x={0} y={38} textAnchor="middle" dominantBaseline="central" fontFamily="Anton" fontSize={o.testo && o.testo.length > 6 ? 15 : 22} fill={INK}>{o.testo || ''}</text>
+          <path d="M-30,-30 V70" stroke="white" strokeWidth={8} opacity={0.35} strokeLinecap="round" />
+        </g>
+      );
+    }
+    case 'pesce': {
+      const c = col[0] || '#7FA7B8';
+      const sw = Math.sin(frame / 4);
+      return (
+        <g transform={`translate(${Math.sin(frame / 20) * 30} ${Math.sin(frame / 9) * 8})`}>
+          <path d={`M60,0 L130,${-40 + sw * 10} L130,${40 + sw * 10} Z`} fill={c} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+          <path d="M-110,0 Q-40,-64 70,0 Q-40,64 -110,0 Z" fill={c} stroke={INK} strokeWidth={6} />
+          <path d="M-20,-30 Q0,-70 30,-34" fill={c} stroke={INK} strokeWidth={5} />
+          <path d="M-60,-24 Q-50,0 -60,24" fill="none" stroke={INK} strokeWidth={4} />
+          <circle cx={-80} cy={-8} r={9} fill="white" stroke={INK} strokeWidth={3} /><circle cx={-82} cy={-8} r={4} fill={INK} />
+          {[0, 1, 2].map((i) => <circle key={i} cx={-130 - ((frame * 2 + i * 30) % 90)} cy={-20 - i * 14} r={6 + i * 2} fill="none" stroke="white" strokeWidth={3} opacity={0.7} />)}
+        </g>
+      );
+    }
+    case 'popcorn': return (
+      <g>
+        <ellipse cx={0} cy={118} rx={90} ry={12} fill="black" opacity={0.25} />
+        {[[-50, -96], [-10, -112], [30, -100], [60, -84], [-70, -78], [10, -88]].map(([x, y], i) => <circle key={i} cx={x} cy={y + Math.sin(frame / 6 + i) * 4} r={22} fill="#FFF3C4" stroke={INK} strokeWidth={4} />)}
+        <path d="M-80,-80 H80 L66,110 H-66 Z" fill={col[0] || '#D9442B'} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        {[-48, -16, 16, 48].map((x, i) => <path key={i} d={`M${x},-80 L${x * 0.82},110`} stroke="white" strokeWidth={12} opacity={0.9} />)}
+        <rect x={-58} y={-6} width={116} height={44} rx={8} fill="#FFE27A" stroke={INK} strokeWidth={4} />
+        <text x={0} y={16} textAnchor="middle" dominantBaseline="central" fontFamily="Anton" fontSize={26} fill={INK}>{o.testo || 'POPCORN'}</text>
+      </g>
+    );
     case 'osso': return (
       <g transform={`rotate(${-20 + Math.sin(frame / 10) * 6})`}>
         <path d="M-90,-14 H90 M-90,14 H90" stroke={INK} strokeWidth={6} />
