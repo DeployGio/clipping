@@ -882,7 +882,10 @@
    },
    "tappe": [
     {
-     "sfondo": "citta",
+     "sfondo": {
+      "tipo": "hotel",
+      "testo": "GTA 6"
+     },
      "omini": [
       {
        "chi": "arion",
@@ -895,28 +898,7 @@
        "oggetto": "telefono"
       }
      ],
-     "oggetti": [
-      {
-       "tipo": "palazzo",
-       "id": "hotel",
-       "schermo": [
-        800,
-        600
-       ],
-       "scala": 1.6,
-       "testo": "HOTEL"
-      },
-      {
-       "tipo": "smartphone",
-       "id": "tel",
-       "schermo": [
-        560,
-        470
-       ],
-       "scala": 0.9,
-       "sopra": "GTA 6"
-      }
-     ]
+     "oggetti": []
     },
     {
      "camera": [
@@ -995,7 +977,7 @@
         540,
         680
        ],
-       "scala": 1.0,
+       "scala": 1.5,
        "testo": "",
        "colori": [
         "#3DDC84"
@@ -1038,7 +1020,7 @@
         540,
         700
        ],
-       "scala": 0.9,
+       "scala": 1.5,
        "sopra": "PASSWORD?"
       }
      ]
@@ -1075,7 +1057,7 @@
         600,
         640
        ],
-       "scala": 1.12,
+       "scala": 1.5,
        "testo": "HACKED",
        "colori": [
         "#E0352B"
@@ -1126,7 +1108,7 @@
         540,
         560
        ],
-       "scala": 1.0,
+       "scala": 1.5,
        "testo": "",
        "colori": [
         "#3DDC84"
@@ -1239,7 +1221,9 @@
      ]
     },
     {
-     "sfondo": "citta",
+     "sfondo": {
+      "tipo": "hotel"
+     },
      "omini": [
       {
        "chi": "arion",
@@ -1251,21 +1235,7 @@
        "azione": "nasconde"
       }
      ],
-     "oggetti": [
-      {
-       "tipo": "computer",
-       "id": "tv",
-       "schermo": [
-        640,
-        600
-       ],
-       "scala": 1.5,
-       "testo": "FIRE STICK",
-       "colori": [
-        "#3DDC84"
-       ]
-      }
-     ]
+     "oggetti": []
     },
     {
      "sfondo": "ufficio",
@@ -1300,7 +1270,7 @@
         540,
         560
        ],
-       "scala": 1.25,
+       "scala": 1.5,
        "testo": "ROCKSTAR",
        "colori": [
         "#E8C14A"
@@ -1363,7 +1333,7 @@
         700,
         640
        ],
-       "scala": 1.25,
+       "scala": 1.5,
        "testo": "GTA 6",
        "colori": [
         "#3DDC84"
@@ -1406,7 +1376,7 @@
         760,
         640
        ],
-       "scala": 1.12,
+       "scala": 1.5,
        "testo": "24 ORE",
        "colori": [
         "#E0352B"
@@ -1447,7 +1417,7 @@
         720,
         480
        ],
-       "scala": 1.12,
+       "scala": 1.5,
        "sopra": "FORUM",
        "ritardo": 0.5
       }
@@ -1504,7 +1474,9 @@
      ]
     },
     {
-     "sfondo": "citta",
+     "sfondo": {
+      "tipo": "hotel"
+     },
      "omini": [
       {
        "chi": "poliziotto",
@@ -1539,19 +1511,6 @@
        ],
        "ritardo": 0.1,
        "scala": 2.0
-      },
-      {
-       "tipo": "computer",
-       "id": "tv",
-       "schermo": [
-        420,
-        520
-       ],
-       "scala": 1.0,
-       "testo": "FIRE STICK",
-       "colori": [
-        "#3DDC84"
-       ]
       }
      ]
     },
@@ -1725,7 +1684,7 @@
         540,
         520
        ],
-       "scala": 1.0,
+       "scala": 1.5,
        "testo": "",
        "colori": [
         "#3DDC84"
@@ -1814,7 +1773,7 @@
         780,
         560
        ],
-       "scala": 1.33
+       "scala": 1.5
       },
       {
        "tipo": "x",
@@ -1864,7 +1823,10 @@
      ]
     },
     {
-     "sfondo": "citta",
+     "sfondo": {
+      "tipo": "hotel",
+      "testo": "GTA 6"
+     },
      "omini": [
       {
        "chi": "arion",
@@ -1877,28 +1839,7 @@
        "oggetto": "telefono"
       }
      ],
-     "oggetti": [
-      {
-       "tipo": "palazzo",
-       "id": "hotel",
-       "schermo": [
-        800,
-        600
-       ],
-       "scala": 1.6,
-       "testo": "HOTEL"
-      },
-      {
-       "tipo": "smartphone",
-       "id": "tel",
-       "schermo": [
-        560,
-        470
-       ],
-       "scala": 0.9,
-       "sopra": "GTA 6"
-      }
-     ]
+     "oggetti": []
     }
    ],
    "riavvolgi": true,
