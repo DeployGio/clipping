@@ -3,6 +3,17 @@
 > **CANALE NUOVO (Gio 18/12, vale sopra TUTTO il resto del file, anche sopra "Motore unico" e "Tre fasce"):**
 > - **Solo crimine vero**: mafie, gang, clan, cartelli, colpi famosi, in tutto il mondo e in ogni epoca (es. gang americane,
 >   clan di Marsiglia e della Francia, yakuza, cartelli, mafia italiana, triadi). Niente più storia/relax.
+> - **LOOP PERFETTO (Gio 18/12 18:09, ogni video):** l'ultimo fotogramma deve coincidere con il primo, così chi guarda non
+>   si accorge che il video ricomincia. Il loop si pensa INSIEME all'idea, non si attacca in fondo: prima di scrivere le tappe
+>   decidi come finisce l'animazione perché torni da sola all'inquadratura d'apertura (stessa scena/`sfondo`, stessi
+>   personaggi nella stessa posizione e azione, stessa camera, stessi oggetti). L'ultima frase si aggancia alla prima
+>   (letta di seguito, "...ultima frase" + "prima frase" deve suonare come un discorso unico). Niente frase finale del canale
+>   se rompe l'aggancio. `"riavvolgi": true` (torna al primo fotogramma in ~2 s) SOLO come aiuto quando l'animazione non può
+>   tornare da sola. Se serve un modo nuovo di chiudere il loop, aggiungilo nel motore come attrezzo con interruttore
+>   (docs/regole-motore.md del motore), senza cambiare quello che c'è.
+>   **Controllo di ogni video:** scarica l'mp4 dalla release anteprime e confronta primo e ultimo fotogramma:
+>   `ffmpeg -i v.mp4 -vf "select=eq(n\,0)" -frames:v 1 a.png; ffmpeg -sseof -0.05 -i v.mp4 -frames:v 1 b.png;
+>   ffmpeg -i a.png -i b.png -lavfi ssim -f null -` -> SSIM All >= 0.95 (quasi identici). Se no, correggi le tappe e rimonta.
 > - **NIENTE INTRO DEL GLOBO (Gio 18/12 17:07):** in ogni copione `"omini": {..., "entrata": false}`: il video parte subito
 >   dalla prima scena d'azione (si vede direttamente cosa succede). La tappa 0 deve già mostrare l'azione.
 > - **ANIMAZIONE = QUELLO CHE DICE LA VOCE, PAROLA PER PAROLA (Gio 18/12 09:23, vale per OGNI video):** ogni frase si vede fare.
