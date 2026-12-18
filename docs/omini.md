@@ -105,3 +105,8 @@ piegano, faccia con sopracciglia, occhi e bocca per `umore`. **Da usare SEMPRE n
 - Scala 1 = persona normale; due persone che si affrontano a ~250 px; chi cade all'indietro va messo con spazio alle spalle.
 - Storie drammatiche (Gio 18/12: es. gang che accoltella la persona sbagliata, che corre fino all'ospedale e muore davanti):
   si raccontano TUTTE, ma il momento violento non si mostra: stacco, `barcolla`, sirena, ospedale, faccia triste. Mai armi o sangue a schermo.
+
+## Azioni che mostrano la frase (Gio 18/12)
+Personaggi da cartone: `programma` (scrivania con portatile e codice che scorre), `costruisce` (banco con telefono aperto e
+scintille), `messaggia` (telefono in mano, fumetti di chat che salgono), `fotografa` (flash). Più tappe nella stessa scena:
+`"visuals": [{"tipo":"omini","valore":3}, {"tipo":"omini","valore":4}]` = la scena si divide in parti uguali tra le tappe 3 e 4.
