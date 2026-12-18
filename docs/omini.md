@@ -71,6 +71,11 @@ Nella tappa: `"sfondo": "strada"` oppure `{"tipo": "citta", "fuoco": true}`. Cop
 0,5 s, zoom lento). Tipi: `strada` (notte a Los Angeles: palme, villette, lampioni, rete), `case` (case popolari al tramonto,
 `colori` = tinta dei 3 palazzi, es. blu/blu/rosso per i territori), `sala` (archi, tappeto, tavolo: firme e riunioni),
 `festa` (lucine, fari blu e rossi, coriandoli, barbecue), `citta` (skyline; `fuoco: true` = rivolta lontana, fumo, elicottero).
+`ufficio` (sala operativa: schermi con chat che scorrono e mappa del mondo, scrivania con monitor), `porto` (gru, nave con
+container, mare, banchina), `hotel` (camera d'albergo: finestra sulla città, letto, comodino, TV accesa con chiavetta;
+`{"tipo": "hotel", "testo": "GTA 6"}` = scritta sulla TV, senza testo righe di codice). Oggetti nuovi: `smartphone`
+(`testo: "calcolatrice"` = calcolatrice, altrimenti chat che scorre; `sopra` = etichetta) e `cocaina` (panetti).
+**Oggetti nelle scene disegnate: `scala` 1.5-2** (a 1 vengono troppo piccoli rispetto ai personaggi da cartone).
 Tutto si posiziona con `schermo`: piedi degli omini a y 1120, cartelli a y ~500 (sotto l'anno), oggetti in alto 380-760.
 Senza `sfondo` la tappa torna sulla mappa (si possono alternare).
 - Omino con `"bandana": "#1D5FD1"` nei personaggi = bandana al collo del colore della gang.
