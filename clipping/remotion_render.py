@@ -139,7 +139,8 @@ def _visual(raw: dict, scene: dict, run: Path, name: str, dur: float, seed: int,
     if t == "omini":  # motore generico "omini" (15/12): la tappa viene dal blocco "omini" del copione
         tappe = (OMINI[0] or {}).get("tappe") or []
         k = max(0, min(len(tappe) - 1, int(raw.get("valore") or 0))) if tappe else 0
-        return {"type": "omini", "stage": k, "spec": tappe[k] if tappe else {}, "cast": (OMINI[0] or {}).get("personaggi") or {}}, ""
+        return {"type": "omini", "stage": k, "spec": tappe[k] if tappe else {}, "cast": (OMINI[0] or {}).get("personaggi") or {},
+                "stile": (OMINI[0] or {}).get("stile") or ""}, ""
     if t in TAPPE:  # animazioni a tappe (14/12): "valore" = tappa
         r = [x for x in raw.get("righe", []) if x]
         did = (raw.get("didascalia") or "")

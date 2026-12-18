@@ -91,3 +91,17 @@ corpo che si piega, effetti e suoni sincronizzati (clipping/sfx.py `_azioni`, st
 - Niente armi da fuoco puntate né sangue (monetizzazione): risse cartoon sì, sparatorie mostrate solo con oggetti
   (`esplosione`, `sirena`) o fuori scena.
 - Ogni scena disegnata ha anche il suo suono di fondo (festa = cassa ritmata, città in fiamme = sirena e crepitio, strada = sirena lontana).
+
+## Personaggi da cartone animato (Gio 18/12 notte: "non sticker, personaggi da cartone dove sono le persone")
+`"omini": {"stile": "cartone", ...}` = al posto degli omini-sticker, persone intere da cartone animato (video/src/Persone.tsx):
+proporzioni normali (~520 px a scala 1, piedi a y 1120 con `schermo`), vista di 3/4, braccia e gambe a due segmenti che si
+piegano, faccia con sopracciglia, occhi e bocca per `umore`. **Da usare SEMPRE nei video nuovi.**
+- Vestiti dal `tipo`: ragazzo (felpa + cappellino), generico, donna, poliziotto (divisa + berretto), mafioso / politico /
+  giornalista (giacca e cravatta; mafioso col borsalino), detective (impermeabile), hacker (cappuccio), giudice (toga),
+  carcerato (tuta arancione), medico (camice). `colori` = [maglia, accessorio/cappellino, pantaloni]; `pelle`, `capelli`,
+  `barba`, `baffi`, `bandana` (al collo), `cappello` = "berretto" / "bandana" / "borsalino".
+- Azioni (stesse di sopra, più): `cammina`, `minaccia`, `telefono`, `nasconde` (si accuccia), `barcolla` (ferito, senza sangue).
+  `oggetto`: telefono, soldi, valigetta, manette, giornale, computer.
+- Scala 1 = persona normale; due persone che si affrontano a ~250 px; chi cade all'indietro va messo con spazio alle spalle.
+- Storie drammatiche (Gio 18/12: es. gang che accoltella la persona sbagliata, che corre fino all'ospedale e muore davanti):
+  si raccontano TUTTE, ma il momento violento non si mostra: stacco, `barcolla`, sirena, ospedale, faccia triste. Mai armi o sangue a schermo.

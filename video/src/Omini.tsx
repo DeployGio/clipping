@@ -12,6 +12,7 @@ import {useStageClock} from './Continuo';
 import type {ContinuousProps} from './Continuo';
 import {Bubble, Face, Hatch, INK, SKIN} from './Geo';
 import {Sfondo} from './Scenari';
+import {Persona, posaC, manoDavanti} from './Persone';
 import type {SfondoSpec} from './Scenari';
 import type {Mood} from './Geo';
 
@@ -43,7 +44,7 @@ type Tappa = {
   oggetti?: OggettoSpec[];
   sfondo?: SfondoSpec | null; // scena disegnata al posto della mappa (Scenari.tsx)
 };
-type CastSpec = Record<string, {tipo?: string; colori?: string[]; pelle?: string; barba?: boolean; baffi?: boolean; capelli?: string; nome?: string; bandana?: string}>;
+type CastSpec = Record<string, {cappello?: string; tipo?: string; colori?: string[]; pelle?: string; barba?: boolean; baffi?: boolean; capelli?: string; nome?: string; bandana?: string}>;
 
 // ------------------------------------------------------------------ paesi (caricati una volta, filtrati sulla zona del video)
 type Feature = {type: 'Feature'; properties: {n: string; lx: number; ly: number}; geometry: any};
@@ -776,6 +777,7 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
   const c = useStageClock(keys, t0);
   const {frame, k, local, len, sp} = c;
   const cast: CastSpec = keys[0]?.cast || {};
+  const cartone = keys[0]?.stile === 'cartone'; // Gio 18/12: personaggi da cartone animato (Persone.tsx)
   const cur = T(c.cur);
   const prevT = k > 0 ? T(keys[k - 1]) : null;
 
@@ -1055,11 +1057,24 @@ export const OminiStory: React.FC<ContinuousProps> = ({keys, t0}) => {
           const lines = text.split('\n').length;
           return (
             <g key={chi}>
-              <g transform={`translate(${x} ${y}) scale(${scl})`}>
+              {cartone ? (() => {
+                const pc = posaC(o ? o.azione : undefined, local, o?.azione_da ?? 0.3, len, walking);
+                const sc2 = (me.scala ?? 1) * Math.max(0, p);
+                const hd = manoDavanti(pc);
+                return (
+                  <g transform={`translate(${x} ${y}) scale(${sc2})`}>
+                    {pc.fx === 'velocita' || pc.fx === 'polvere' ? <g transform={`scale(${me.gira ? -1 : 1} 1)`}><Effetto fx={pc.fx} p={pc.fxP || 0} frame={frame} hand={[0, 0]} /></g> : null}
+                    <Persona tipo={look.tipo} colori={look.colori} pelle={look.pelle} capelli={look.capelli} barba={look.barba} baffi={look.baffi}
+                      bandana={look.bandana} cappello={look.cappello} mood={me.umore || 'calm'} flip={me.gira} posa={pc} frame={frame} prop={me.oggetto} />
+                    {pc.fx === 'stelle' ? <g transform="translate(0 -230)"><Effetto fx="stelle" p={pc.fxP || 0} frame={frame} hand={[0, 0]} /></g> : null}
+                    {pc.fx === 'pow' ? <g transform={`translate(${(me.gira ? -1 : 1) * hd[0]} ${hd[1]})`}><Effetto fx="pow" p={pc.fxP || 0} frame={frame} hand={[me.gira ? -80 : 0, 0]} /></g> : null}
+                  </g>
+                );
+              })() : <g transform={`translate(${x} ${y}) scale(${scl})`}>
                 <Omino azione={o ? o.azione : undefined} azT={local} azR={o?.azione_da ?? 0.3} azLen={len} frame={frame} bandana={look.bandana} tipo={look.tipo} colori={look.colori} pelle={look.pelle} barba={look.barba} baffi={look.baffi} capelli={look.capelli}
                   mood={me.umore || 'calm'} bob={walking ? bob * 1.6 + ci : bob * 0.6 + ci} flip={me.gira} prop={me.oggetto} walk={walking} />
-              </g>
-              {text ? <Bubble x={x} y={Math.max(290 + (lines * 64 * 1.08 + 40) / 2, y - 330 * 1.2 * (me.scala ?? 1) - (lines * 64 * 1.08 + 40) / 2 - 44)} text={text} p={bubP} size={64} /> : null}
+              </g>}
+              {text ? <Bubble x={x} y={Math.max(290 + (lines * 64 * 1.08 + 40) / 2, y - (cartone ? 530 : 396) * (me.scala ?? 1) - (lines * 64 * 1.08 + 40) / 2 - 44)} text={text} p={bubP} size={64} /> : null}
             </g>
           );
         })}
