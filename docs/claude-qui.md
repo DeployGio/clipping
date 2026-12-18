@@ -1,5 +1,7 @@
 # Lavoro quotidiano di "Claude qui" (0 crediti API)
 
+> **GIRO DI MIGLIORAMENTO (Gio 18/12, vale sopra le parti statistiche, ricerca, autocontrollo, miglioramenti e rapporto di questo file):** il lavoro di miglioramento si fa solo **ogni 3 giorni**, nella "notte di giro", seguendo `docs/giro-miglioramento.md` del motore (DeployGio/motore). È notte di giro se in `giro.json` del motore `ultimo_giro` è null o sono passati almeno `ogni_giorni` giorni. Nella notte di giro, **prima dei copioni**, lancia una volta lo studio dei canali simili (`gh api -X POST repos/DeployGio/motore/actions/workflows/studia.yml/dispatches -f ref=main`; se stanotte è già stato lanciato per un altro canale, non rilanciarlo). Nelle notti senza giro: dopo i copioni solo una riga in `data/prossima_notte.md`, nient'altro. Le regole su copioni, qualità e validazione restano come sotto.
+
 > **CANALE NUOVO (Gio 18/12, vale sopra TUTTO il resto del file, anche sopra "Motore unico" e "Tre fasce"):**
 > - **Solo crimine vero**: mafie, gang, clan, cartelli, colpi famosi, in tutto il mondo e in ogni epoca (es. gang americane,
 >   clan di Marsiglia e della Francia, yakuza, cartelli, mafia italiana, triadi). Niente più storia/relax.
