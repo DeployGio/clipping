@@ -1,7 +1,9 @@
 name: Bozze TikTok
 
-# Dopo ogni pubblicazione su YouTube manda i video in coda (data/tiktok_coda.json) nelle bozze di TikTok.
+# Dopo ogni pubblicazione su YouTube manda i video in coda (data/tiktok_coda.json) su TikTok passando da Buffer.
 # Nessun orario proprio: parte quando finisce un workflow che pubblica, oppure a mano.
+# Campo "prova": "controlla" = scrive i canali Buffer in data/buffer_canali.json; "ultimo" o nome di un video
+# della release anteprime = lo pubblica subito su TikTok.
 on:
   workflow_run:
     workflows: ["Pubblica all'orario", "Riprova caricamenti"]
@@ -9,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       prova:
-        description: "Per una prova: nome di un video della release anteprime, oppure 'ultimo'. Vuoto = solo la coda"
+        description: "controlla = elenca i canali Buffer; ultimo / nome video anteprime = pubblica quello. Vuoto = solo la coda"
         required: false
         default: ""
 
@@ -33,23 +35,20 @@ jobs:
         run: |
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json, os
-          prova = os.environ.get("PROVA", "").strip()
-          ok = os.path.exists("data/tiktok_token.enc") and os.path.exists("data/tiktok_coda.json")
-          items = json.load(open("data/tiktok_coda.json")) if ok else []
-          controlla = prova == "controlla"
-          print("go=" + ("true" if controlla or (prova and os.path.exists("data/tiktok_token.enc")) or any(not i.get("inviato") and i.get("tentativi", 0) < 12 for i in items) else "false"))
+          items = json.load(open("data/tiktok_coda.json")) if os.path.exists("data/tiktok_coda.json") else []
+          pending = any(not i.get("inviato") and i.get("tentativi", 0) < 12 for i in items)
+          print("go=" + ("true" if os.environ.get("PROVA", "").strip() or pending else "false"))
           PY
       - uses: actions/setup-python@v5
         if: steps.c.outputs.go == 'true'
         with:
           python-version: "3.11"
       - if: steps.c.outputs.go == 'true'
-        run: pip install requests cryptography pyyaml
-      - name: Manda a TikTok
+        run: pip install requests pyyaml
+      - name: Manda a TikTok (Buffer)
         if: steps.c.outputs.go == 'true'
         env:
-          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
-          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           GH_TOKEN: ${{ github.token }}
           PROVA: ${{ inputs.prova }}
         run: python -m clipping.tiktok "$PROVA"
@@ -59,7 +58,7 @@ jobs:
           git config user.name "clipping-bot"
           git config user.email "clipping-bot@users.noreply.github.com"
           git add data/
-          git diff --cached --quiet || git commit -m "Bozze TikTok"
+          git diff --cached --quiet || git commit -m "TikTok via Buffer"
           for i in 1 2 3 4; do
             git pull --rebase -X theirs -q && git push && exit 0
             git rebase --abort 2>/dev/null; sleep $((i*5))

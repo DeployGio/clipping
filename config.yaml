@@ -92,3 +92,6 @@ montaggio:
 coda_argomenti:
   minimo_in_coda: 10           # sotto questa soglia Claude ne genera altri
   nuovi_per_volta: 20
+
+# TikTok via Buffer (Gio 18/12): nome del canale TikTok come appare su Buffer. Vuoto = TikTok spento.
+tiktok_buffer_canale: ""
