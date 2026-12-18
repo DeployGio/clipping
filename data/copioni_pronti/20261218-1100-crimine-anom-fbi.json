@@ -865,28 +865,24 @@
      "sfondo": "ufficio",
      "omini": [
       {
-       "chi": "narco",
-       "schermo": [
-        250,
-        1120
-       ],
-       "umore": "happy",
-       "oggetto": "telefono",
-       "azione": "telefono"
-      },
-      {
        "chi": "agente",
        "schermo": [
-        1150,
+        200,
         1120
        ],
-       "verso_schermo": [
-        820,
+       "umore": "sly",
+       "azione": "costruisce"
+      },
+      {
+       "chi": "narco",
+       "schermo": [
+        860,
         1120
        ],
        "gira": true,
-       "umore": "sly",
-       "azione": "cammina"
+       "umore": "happy",
+       "azione": "messaggia",
+       "ritardo": 1.0
       }
      ],
      "oggetti": [
@@ -895,9 +891,9 @@
        "id": "tel",
        "schermo": [
         560,
-        520
+        400
        ],
-       "scala": 1.4,
+       "scala": 1.0,
        "sopra": "ANOM"
       }
      ]
@@ -921,8 +917,7 @@
         1120
        ],
        "umore": "happy",
-       "oggetto": "telefono",
-       "azione": "telefono"
+       "azione": "messaggia"
       },
       {
        "chi": "boss",
@@ -931,8 +926,7 @@
         1120
        ],
        "umore": "sly",
-       "oggetto": "telefono",
-       "azione": "telefono",
+       "azione": "messaggia",
        "ritardo": 0.5
       },
       {
@@ -943,8 +937,7 @@
        ],
        "gira": true,
        "umore": "calm",
-       "oggetto": "telefono",
-       "azione": "telefono",
+       "azione": "messaggia",
        "ritardo": 1.0
       }
      ]
@@ -1031,21 +1024,21 @@
       {
        "chi": "agente",
        "schermo": [
-        780,
+        160,
         1120
        ],
-       "gira": true,
        "umore": "angry",
-       "azione": "indica"
+       "azione": "programma"
       },
       {
        "chi": "agente2",
        "schermo": [
-        250,
+        880,
         1120
        ],
+       "gira": true,
        "umore": "angry",
-       "azione": "braccia_su",
+       "azione": "esulta",
        "azione_da": 1.6
       }
      ],
@@ -1053,7 +1046,7 @@
       {
        "tipo": "computer",
        "schermo": [
-        540,
+        560,
         520
        ],
        "scala": 1.4,
@@ -1062,7 +1055,7 @@
       {
        "tipo": "x",
        "schermo": [
-        540,
+        560,
         520
        ],
        "scala": 1.5,
@@ -1124,35 +1117,26 @@
       {
        "chi": "informatore",
        "schermo": [
-        300,
+        200,
         1120
        ],
        "umore": "sly",
-       "oggetto": "computer",
-       "azione": "parla"
+       "azione": "costruisce"
       }
      ],
      "oggetti": [
       {
        "tipo": "computer",
        "schermo": [
-        700,
-        520
+        780,
+        480
        ],
-       "scala": 1.4,
+       "scala": 1.3,
        "testo": "ANOM",
        "colori": [
         "#3DDC84"
-       ]
-      },
-      {
-       "tipo": "smartphone",
-       "id": "tel",
-       "schermo": [
-        860,
-        860
        ],
-       "scala": 0.9
+       "ritardo": 0.8
       }
      ]
     },
@@ -1203,8 +1187,7 @@
         1120
        ],
        "umore": "happy",
-       "oggetto": "telefono",
-       "azione": "telefono"
+       "azione": "messaggia"
       }
      ],
      "oggetti": [
@@ -1226,13 +1209,11 @@
       {
        "chi": "agente",
        "schermo": [
-        820,
+        160,
         1120
        ],
-       "gira": true,
        "umore": "happy",
-       "azione": "esulta",
-       "azione_da": 1.0
+       "azione": "programma"
       }
      ],
      "oggetti": [
@@ -1240,7 +1221,7 @@
        "tipo": "smartphone",
        "id": "tel",
        "schermo": [
-        250,
+        860,
         560
        ],
        "scala": 0.9,
@@ -1249,10 +1230,10 @@
       {
        "tipo": "computer",
        "schermo": [
-        600,
+        620,
         480
        ],
-       "scala": 1.4,
+       "scala": 1.3,
        "testo": "COPIA",
        "colori": [
         "#3DDC84"
@@ -1271,8 +1252,7 @@
         1120
        ],
        "umore": "shock",
-       "azione": "telefono",
-       "oggetto": "telefono"
+       "azione": "messaggia"
       }
      ],
      "oggetti": [
@@ -1525,8 +1505,7 @@
         1120
        ],
        "umore": "sly",
-       "oggetto": "telefono",
-       "azione": "telefono"
+       "azione": "messaggia"
       }
      ],
      "numeri": [
@@ -1592,8 +1571,7 @@
         1120
        ],
        "umore": "happy",
-       "oggetto": "telefono",
-       "azione": "telefono",
+       "azione": "messaggia",
        "fumetto": "Martedì, porto.\n2 milioni.",
        "ritardo": 0.5
       }
@@ -1621,8 +1599,7 @@
         1120
        ],
        "umore": "happy",
-       "azione": "telefono",
-       "oggetto": "telefono",
+       "azione": "fotografa",
        "fumetto": "Carico arrivato.\nEcco la foto.",
        "ritardo": 0.6
       }
@@ -1655,16 +1632,16 @@
       {
        "chi": "agente",
        "schermo": [
-        300,
+        160,
         1120
        ],
        "umore": "happy",
-       "azione": "indica"
+       "azione": "programma"
       },
       {
        "chi": "agente2",
        "schermo": [
-        820,
+        860,
         1120
        ],
        "gira": true,
@@ -1679,10 +1656,10 @@
        "tipo": "smartphone",
        "id": "tel",
        "schermo": [
-        540,
-        520
+        600,
+        470
        ],
-       "scala": 1.1,
+       "scala": 1.0,
        "sopra": "LETTO"
       }
      ]
@@ -1998,24 +1975,23 @@
      "sfondo": "ufficio",
      "omini": [
       {
-       "chi": "narco",
-       "schermo": [
-        250,
-        1120
-       ],
-       "umore": "happy",
-       "oggetto": "telefono",
-       "azione": "telefono"
-      },
-      {
        "chi": "agente",
        "schermo": [
-        820,
+        200,
+        1120
+       ],
+       "umore": "sly",
+       "azione": "costruisce"
+      },
+      {
+       "chi": "narco",
+       "schermo": [
+        860,
         1120
        ],
        "gira": true,
-       "umore": "sly",
-       "azione": "parla"
+       "umore": "happy",
+       "azione": "messaggia"
       }
      ],
      "oggetti": [
@@ -2024,9 +2000,9 @@
        "id": "tel",
        "schermo": [
         560,
-        520
+        400
        ],
-       "scala": 1.4,
+       "scala": 1.0,
        "sopra": "ANOM"
       }
      ]

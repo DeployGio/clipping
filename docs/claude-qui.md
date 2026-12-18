@@ -3,6 +3,13 @@
 > **CANALE NUOVO (Gio 18/12, vale sopra TUTTO il resto del file, anche sopra "Motore unico" e "Tre fasce"):**
 > - **Solo crimine vero**: mafie, gang, clan, cartelli, colpi famosi, in tutto il mondo e in ogni epoca (es. gang americane,
 >   clan di Marsiglia e della Francia, yakuza, cartelli, mafia italiana, triadi). Niente più storia/relax.
+> - **ANIMAZIONE = QUELLO CHE DICE LA VOCE, PAROLA PER PAROLA (Gio 18/12 09:23, vale per OGNI video):** ogni frase si vede fare.
+>   "L'FBI crea un telefono" = agenti FBI che montano un telefono; "l'hacker entra nei server" = hacker al PC che programma.
+>   Nessuna azione in loop per più di ~3 s: ogni scena ha 2-3 tappe (`visuals` con più voci `omini`, il tempo si divide
+>   in parti uguali, quindi spezza la frase a metà) con azioni diverse. Se l'azione o l'oggetto che serve NON esiste nel
+>   motore, **crealo** (stanotte c'è tempo: si fa un solo video al giorno apposta per farlo bene) e annotalo in docs/omini.md.
+>   Azioni da cartone aggiunte il 18/12: `programma` (scrivania con portatile e codice), `costruisce` (banco con telefono
+>   aperto e scintille), `messaggia` (telefono in mano, fumetti di chat che salgono), `fotografa` (flash).
 > - **SOLO STORIE MODERNE (Gio 18/12 01:41, vale sopra la riga qui sopra):** fatti dagli anni 2000 a oggi (al massimo fine anni '90).
 >   NIENTE colpi del '900 (Nizza 1976, French Connection, Bonnot, Al Capone...). Storie "fighe" tipo "lo sapevi?": droga e spaccio,
 >   gang che si scontrano, hacker, narcos, latitanti. Esempi di Gio: come un hacker ha bucato GTA, un hacker entrato nell'FBI,
