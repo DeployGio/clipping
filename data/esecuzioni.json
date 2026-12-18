@@ -4498,5 +4498,107 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-18T01:10:16.289518+00:00",
+  "argomento": "Operazione Trojan Shield: l'FBI crea ANOM, il telefono criptato dei narcotrafficanti, e legge 27 milioni di messaggi",
+  "formato": "storia vera",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 9.3,
+   "sottotitoli": 18.4,
+   "remotion": 439.1,
+   "controllo qualità": 5.3
+  },
+  "esito": "in uscita 18/12 10:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Il telefono segreto dei narcos era dell'FBI",
+  "descrizione": "Per tre anni mafie, cartelli e gang hanno usato ANOM, il telefono criptato più sicuro del mondo. Lo aveva creato l'FBI. 27 milioni di messaggi letti e oltre 800 arresti in un giorno. #anom #fbi #narcos #truecrime #shorts",
+  "tag": [
+   "anom",
+   "fbi",
+   "trojan shield",
+   "narcotraffico",
+   "telefono criptato",
+   "mafia",
+   "cartelli",
+   "true crime",
+   "crimine vero",
+   "2021"
+  ],
+  "testo": "Il telefono dei narcos era dell'FBI. Per tre anni i trafficanti più pericolosi del mondo lo hanno usato, senza saperlo. I grandi narcotrafficanti non usano telefoni normali. Comprano telefoni criptati: niente chiamate, niente GPS, solo messaggi. Nel 2018 l'FBI chiude Phantom Secure, uno dei servizi più usati dai criminali. Migliaia di trafficanti restano senza telefono. Intanto un uomo sta creando un nuovo telefono criptato, ANOM. Ma è nei guai con la giustizia, e fa un patto con l'FBI. L'accordo è semplice: ogni messaggio inviato da un ANOM arriva, in copia segreta, anche alla polizia. E l'app è nascosta dentro una calcolatrice: per aprirla bisogna digitare un calcolo preciso. Nell'ottobre 2018 i primi cinquanta telefoni arrivano ai trafficanti in Australia. Poi il passaparola fa il resto. Anche un grosso narcotrafficante, senza saperlo, lo consiglia ai suoi soci. In tre anni i telefoni diventano quasi dodicimila, in più di cento paesi. Li usano più di trecento organizzazioni criminali: mafie, cartelli, gang di motociclisti. E siccome si sentono al sicuro, scrivono tutto: prezzi, carichi, nascondigli. Si mandano perfino le foto della droga. La polizia legge tutto. In tre anni raccoglie ventisette milioni di messaggi. Poi, l'8 giugno 2021, la polizia fa scattare il blitz in contemporanea in tutto il mondo. Più di ottocento persone vengono arrestate. La polizia sequestra otto tonnellate di cocaina, ventidue di cannabis, duecentocinquanta armi e cinquantacinque auto di lusso. Il telefono più sicuro del mondo era quello della polizia. Segui il canale per la prossima storia vera.",
+  "ricerche_clip": [
+   "city night",
+   "city night",
+   "city night",
+   "city night",
+   "city night",
+   "city night",
+   "city night",
+   "city night",
+   "city night",
+   "city night",
+   "city night",
+   "city night",
+   "city night",
+   "city night",
+   "city night",
+   "city night"
+  ],
+  "correzioni_fatti": [
+   "Hakan Ayik non nominato: detto 'un grosso narcotrafficante'",
+   "Numeri da Wikipedia/Europol/NPR: 11.800 dispositivi (maggio 2021), 27 milioni di messaggi, 800+ arresti, 8 t cocaina, 22 t cannabis, 250 armi, 55 auto",
+   "Lo sviluppatore (informatore) non nominato"
+  ],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 125.3,
+  "tema": "imperiale",
+  "motore": "remotion",
+  "numero_clip": 16,
+  "tipi_visual": [
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini",
+   "omini"
+  ],
+  "stile_adesivi": "cartolina",
+  "anteprima": "data/anteprime/20261218-0110-operazione-trojan-shield-l-fbi-crea-anom-il-telefo.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.7,
+   "durata_s": 125.3,
+   "parole_al_secondo": 1.98,
+   "voto_copione": 8,
+   "voto_qualita": 93
+  },
+  "crediti": [],
+  "pubblicazione": "2026-12-18T10:00:00+01:00",
+  "durata_totale_s": 479.9,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
