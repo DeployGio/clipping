@@ -78,4 +78,16 @@ Senza `sfondo` la tappa torna sulla mappa (si possono alternare).
   `stretta` (stretta di mano; `colori` = [manica sx, manica dx]), `bandana` (`colori` = [colore]), `note` (nota musicale).
 - `verso_schermo: [x, y]` fa camminare un omino posizionato con `schermo`.
 - `"omini": {"riavvolgi": true}` = finale che si riavvolge fino al primo fotogramma; `"copertina_tappa": N` = tappa per la copertina.
-Esempio completo: data/copioni_pronti/20261218-1200-crimine-gang-watts.json (poi in storico).
+Esempio completo: docs/esempio_crimine_watts.json.
+
+## Azioni degli omini (Gio 18/12: "una vera animazione 2D", si deve VEDERE cosa succede)
+Nell'omino della tappa: `"azione": "pugno"` (+ `"azione_da": 0.3` = secondi dall'inizio della tappa). Braccia snodate,
+corpo che si piega, effetti e suoni sincronizzati (clipping/sfx.py `_azioni`, stessi tempi di `COLPI` in Omini.tsx).
+- `pugno`: colpi ripetuti col braccio verso dove guarda (senza `gira` = verso destra), "POW!" giallo; chi colpisce si
+  disegna sopra. Mettere il bersaglio a ~260 px, girato verso di lui, con `"azione": "colpito"` (rinculo + stelline).
+- `cade` (cade all'indietro con polvere e tonfo), `a_terra` (sdraiato con le stelline), `corre` / `scappa` (corsa con righe
+  di velocità e passi veloci; con `verso_schermo` si sposta), `braccia_su` (mani in alto: arresto), `esulta` (salta,
+  folla che urla), `indica`, `spinge`, `parla` (gesticola), `lancia`, `ammanettato` (suono di manette), `conta_soldi`.
+- Niente armi da fuoco puntate né sangue (monetizzazione): risse cartoon sì, sparatorie mostrate solo con oggetti
+  (`esplosione`, `sirena`) o fuori scena.
+- Ogni scena disegnata ha anche il suo suono di fondo (festa = cassa ritmata, città in fiamme = sirena e crepitio, strada = sirena lontana).

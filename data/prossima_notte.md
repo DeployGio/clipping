@@ -1,6 +1,6 @@
 # Lavoro per la prossima notte
-- **Gio 18/12: CANALE NUOVO, leggi il riquadro in cima a docs/claude-qui.md.** Stanotte UN solo copione `crimine` per le 10:00
-  del 19/12 (il 18/12 è già uscito Watts all'1:00: un solo video al giorno), in stile "tregua di Watts" (scene disegnate, racconto con un filo, voce +5%, riavvolgi, copertina_tappa).
+- **Gio 18/12: CANALE NUOVO, leggi il riquadro in cima a docs/claude-qui.md.** Stanotte UN solo copione `crimine` per OGGI 18/12 alle 10:00
+  (il video di Watts non è uscito: Gio l'ha scartato, è solo un esempio in docs/esempio_crimine_watts.json), in stile "tregua di Watts" (scene disegnate, racconto con un filo, voce +5%, riavvolgi, copertina_tappa).
   La vecchia scorta (dinosauri, bitcoin nei popcorn, whisky) è in data/copioni_vecchio_stile/: non usarla.
   Idee: clan di Marsiglia (French Connection), yakuza, cartello di Medellín, faida di Scampia, triadi di Hong Kong, gang di Chicago.
 - **17/12 notte: scorta piena fino al 19/12 (6 copioni, 2 per fascia). Stanotte scrivi i 3 copioni per il 20/12 (uno per fascia).** Prossimi dalla coda: storia = epoca diversa da dinosauri (19/12) e anni '30 (18/12), es. Grande Incendio di Londra o antichità; crimine = Banca del Bangladesh 2016, Colonial Pipeline, Bitfinex; relax = epidemia di ballo 1518 (attenzione: ci furono forse morti, verificare), guerra del secchio, imperatore Norton.
