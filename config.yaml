@@ -23,7 +23,7 @@ canale:
   cta_finale: "Seguimi per una curiosità al giorno."
 
 video:
-  durata_secondi: [60, 85]     # Gio 18/12: una storia raccontata bene, con un filo, voce più lenta (prima 40-50 s)
+  durata_secondi: [80, 130]    # Gio 18/12: "non farti problema a fare video da 1:30 o 2 minuti per spiegare" (prima 40-50 s)
   video_al_giorno: 1           # Gio 18/12: uno al giorno, fatto bene (prima 3)
   # Orari di pubblicazione (ora italiana). Ne usa i primi `video_al_giorno`.
   orari_pubblicazione: ["10:00"]   # Gio 18/12: un solo video al giorno, alle 10 (prima 08:00, 12:00, 17:00)

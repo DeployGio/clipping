@@ -2,7 +2,8 @@
 - **Gio 18/12: CANALE NUOVO, leggi il riquadro in cima a docs/claude-qui.md.** Stanotte UN solo copione `crimine` per OGGI 18/12 alle 10:00
   (il video di Watts non è uscito: Gio l'ha scartato, è solo un esempio in docs/esempio_crimine_watts.json), in stile "tregua di Watts" (scene disegnate, racconto con un filo, voce +5%, riavvolgi, copertina_tappa).
   La vecchia scorta (dinosauri, bitcoin nei popcorn, whisky) è in data/copioni_vecchio_stile/: non usarla.
-  Coda proposta a Gio il 18/12 (in quest'ordine se Gio non sceglie altro, verificare tutto con 3+ fonti): 1) banda delle fogne di
+  Gio 18/12 01:09: video anche da 1:30-2:00; storie tipo hacker di oggi, gang di Marsiglia, colpo alla persona sbagliata,
+  ascesa di un grande boss (vedi riquadro in claude-qui.md). Altre idee:  coda proposta a Gio il 18/12 (in quest'ordine se Gio non sceglie altro, verificare tutto con 3+ fonti): 1) banda delle fogne di
   Nizza 1976 (Société Générale, "senza armi, senza violenza e senza odio", fuga dalla finestra del giudice); 2) French Connection;
   3) banda Bonnot 1911; 4) colpo di Anversa 2003 (panino); 5) La Catedral di Escobar; 6) tunnel di El Chapo 2015; 7) Pink Panthers
   da Harry Winston 2008; 8) Banco Central di Fortaleza 2005; 9) Maxiprocesso di Palermo 1986; 10) La Brise de Mer.

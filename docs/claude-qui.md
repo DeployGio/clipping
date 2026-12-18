@@ -9,7 +9,12 @@
 >   mappa solo quando serve davvero (un paese, un viaggio). Personaggi con `bandana`/colori che identificano i gruppi.
 > - **Racconto con un filo, dall'inizio alla fine** (Gio: "il testo deve spiegare la storia, avere un filo, e alla fine deve
 >   sembrare che la storia finisce"): aggancio -> chi sono -> il conflitto -> la svolta -> il colpo di scena -> come va a finire ->
->   una frase che chiude il cerchio tornando all'aggancio. 150-190 parole, 60-85 s. Niente frasi telegrafiche senza verbo.
+>   una frase che chiude il cerchio tornando all'aggancio. Niente frasi telegrafiche senza verbo.
+> - **Durata (Gio 18/12): 1:30-2:00 va benissimo** ("per spiegare ci stanno"): 220-300 parole, 18-30 tappe. Spiega TUTTA la storia.
+> - **Tipi di storia che Gio vuole** (18/12): un hacker di oggi che fa un colpo e poi si spiega tutta la storia; le gang di
+>   Marsiglia (chi sono, come è iniziata la guerra, cosa succede oggi); un regolamento di conti finito male (es. una gang che
+>   colpisce la persona sbagliata: raccontare chi, perché, l'errore e le conseguenze, senza mostrare la violenza esplicita);
+>   come è nato uno dei più grandi boss (gang americane, cartelli, mafie): da ragazzo a capo, fino alla caduta.
 > - **Voce più lenta**: nel copione `"voce": {"voce": "it-IT-DiegoNeural", "velocita": "+5%", "tono": "+0Hz"}` (ignora l'avviso
 >   del validatore che chiede +20%).
 > - **Finale riavvolto**: `"omini": {..., "riavvolgi": true}` = dopo l'ultima frase il video torna indietro fino al primo
