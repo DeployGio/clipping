@@ -1843,7 +1843,8 @@
     }
    ],
    "riavvolgi": true,
-   "copertina_tappa": 15
+   "copertina_tappa": 15,
+   "entrata": false
   },
   "voto_revisione": 8,
   "problemi_corretti": [
