@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 18/12/2026 02:50_
+_Aggiornata: 18/12/2026 12:44_
 
 ## Stato
 
@@ -8,50 +8,51 @@ _Aggiornata: 18/12/2026 02:50_
 | Interruttore | 🟢 ACCESO |
 | Modalità | 🚀 pubblicazione automatica |
 | Nicchia | storie vere di crimine raccontate con gli omini: mafie, gang, clan, cartelli, colpi famosi, in tutto il mondo (Gio 18/12) |
-| Video al giorno | 1 — orari: 10:00 |
+| Video al giorno | 1 — orari: 11:00 |
 | Voce | Edge, a rotazione: Diego, Elsa, Isabella |
 | Argomenti in coda | 54 |
 
 ## 📈 Views vere
 
-_Contatore pubblico di YouTube, letto il 18/12 02:50. (Le statistiche di Analytics arrivano con 2-3 giorni di ritardo: non usate qui.)_
+_Contatore pubblico di YouTube, letto il 18/12 12:44. (Le statistiche di Analytics arrivano con 2-3 giorni di ritardo: non usate qui.)_
 
-**21.097 views** su 25 video · media 843 a video · migliori: Dieci giorni del 1582 non sono mai  (1.753), Perché la Torre di Pisa pende (e no (1.291), Einstein presidente di Israele? Dis (1.261)
+**21.632 views** su 26 video · media 832 a video · migliori: Dieci giorni del 1582 non sono mai  (1.775), Perché la Torre di Pisa pende (e no (1.291), Einstein presidente di Israele? Dis (1.261)
 
 | Uscito | Titolo | Durata | Views | Views/ora | Like | Link |
 |---|---|---|---|---|---|---|
-| 17/12 16:57 | L'isola che cambia paese ogni sei mesi | 46 s | **907** | 91.8 | 11 | [▶️](https://youtube.com/shorts/1t_idGifotQ) |
-| 17/12 11:57 | La videochiamata falsa da 25 milioni di dollari | 50 s | **460** | 30.9 | 23 | [▶️](https://youtube.com/shorts/YMQhiuIJWWc) |
-| 17/12 07:58 | Lo zar che faceva pagare la barba | 47 s | **758** | 40.2 | 22 | [▶️](https://youtube.com/shorts/U6Tx7t0cUBo) |
-| 16/12 16:58 | Il maiale che quasi scatenò una guerra | 51 s | **972** | 28.7 | 21 | [▶️](https://youtube.com/shorts/4YiS0JMm-bU) |
-| 16/12 11:57 | Il truffatore che vendette la Torre Eiffel | 51 s | **547** | 14.1 | 13 | [▶️](https://youtube.com/shorts/U4hNn0EnaZ8) |
-| 16/12 07:58 | Il re che fece crollare il prezzo dell'oro | 44 s | **980** | 22.9 | 15 | [▶️](https://youtube.com/shorts/JBIU2mRuScw) |
-| 15/12 20:57 | Napoleone non era basso: colpa di un righello | 59 s | **1.097** | 20.4 | 21 | [▶️](https://youtube.com/shorts/VqvbnF5hc1Y) |
-| 15/12 18:27 | Perché la Russia ha venduto l'Alaska? | 67 s | **1.140** | 20.2 | 15 | [▶️](https://youtube.com/shorts/ayt_Ni1gkQQ) |
-| 15/12 12:39 | Dieci giorni del 1582 non sono mai esistiti | 70 s | **1.753** | 28.2 | 38 | [▶️](https://youtube.com/shorts/0ajUp6TMCpg) |
-| 15/12 08:27 | Perché in Brasile si parla portoghese? | 69 s | **1.060** | 16.0 | 16 | [▶️](https://youtube.com/shorts/ezdZiepTDag) |
-| 15/12 00:25 | Perché la Torre di Pisa pende (e non cade) | 79 s | **1.291** | 17.3 | 16 | [▶️](https://youtube.com/shorts/feEXeNr02bU) |
-| 14/12 23:48 | La Statua della Libertà non era verde | 61 s | **998** | 13.3 | 18 | [▶️](https://youtube.com/shorts/33b_EAGtzF0) |
-| 14/12 23:25 | Il computer di 2000 anni fa uscito dal mare | 46 s | **935** | 12.4 | 18 | [▶️](https://youtube.com/shorts/a8_btGuKmQc) |
-| 14/12 21:00 | I samurai vincevano col fucile, non con la spada | 63 s | **287** | 3.7 | 5 | [▶️](https://youtube.com/shorts/aH4WYyYJhaI) |
-| 14/12 18:30 | Napoleone sconfitto dai conigli | 51 s | **982** | 12.2 | 17 | [▶️](https://youtube.com/shorts/PKrom0iuLeQ) |
-| 14/12 12:30 | Il tuo cuore pesato contro una piuma | 48 s | **480** | 5.6 | 13 | [▶️](https://youtube.com/shorts/jrOA_J9PxSs) |
-| 14/12 09:00 | Il primo bug informatico era una falena vera | 42 s | **317** | 3.5 | 4 | [▶️](https://youtube.com/shorts/MAIxj5-EgS8) |
-| 13/12 22:00 | Il primo selfie della storia è del 1839 | 53 s | **509** | 5.0 | 10 | [▶️](https://youtube.com/shorts/Qbtm-oaLI34) |
-| 13/12 21:00 | Le carote erano viola: chi le ha fatte arancioni? | 48 s | **873** | 8.6 | 15 | [▶️](https://youtube.com/shorts/dO9ZMXMSi90) |
-| 13/12 12:54 | La Torre Eiffel aveva una data di scadenza | 54 s | **691** | 6.3 | 13 | [▶️](https://youtube.com/shorts/y7diY4xOWsA) |
-| 13/12 12:24 | Einstein presidente di Israele? Disse no | 50 s | **1.261** | 11.4 | 19 | [▶️](https://youtube.com/shorts/4Hvl-i8dFVg) |
-| 13/12 12:19 | La guerra più breve della storia: 38 minuti | 53 s | **1.100** | 10.0 | 18 | [▶️](https://youtube.com/shorts/8KeFodzve2k) |
-| 13/12 12:19 | Pipì sui denti? I Romani ridevano… ma la tassavano | 52 s | **1.002** | 9.1 | 13 | [▶️](https://youtube.com/shorts/-PIVrEC0TQU) |
-| 12/12 21:42 | Cento unicorni d'oro in tasca a un inglese | 53 s | **215** | 1.7 | 7 | [▶️](https://youtube.com/shorts/So3tevIDiSc) |
-| 12/12 20:50 | Oxford faceva lezione prima che nascesse Tenochtitlan | 65 s | **482** | 3.8 | 7 | [▶️](https://youtube.com/shorts/yPp9jTOFziU) |
+| 18/12 12:43 | Il telefono segreto dei narcos era dell'FBI | 128 s | **0** | — | 0 | [▶️](https://youtube.com/shorts/m0KBkHfPYtA) |
+| 17/12 16:57 | L'isola che cambia paese ogni sei mesi | 46 s | **951** | 48.1 | 11 | [▶️](https://youtube.com/shorts/1t_idGifotQ) |
+| 17/12 11:57 | La videochiamata falsa da 25 milioni di dollari | 50 s | **626** | 25.3 | 30 | [▶️](https://youtube.com/shorts/YMQhiuIJWWc) |
+| 17/12 07:58 | Lo zar che faceva pagare la barba | 47 s | **943** | 32.8 | 28 | [▶️](https://youtube.com/shorts/U6Tx7t0cUBo) |
+| 16/12 16:58 | Il maiale che quasi scatenò una guerra | 51 s | **1.006** | 23.0 | 23 | [▶️](https://youtube.com/shorts/4YiS0JMm-bU) |
+| 16/12 11:57 | Il truffatore che vendette la Torre Eiffel | 51 s | **592** | 12.1 | 14 | [▶️](https://youtube.com/shorts/U4hNn0EnaZ8) |
+| 16/12 07:58 | Il re che fece crollare il prezzo dell'oro | 44 s | **1.015** | 19.2 | 15 | [▶️](https://youtube.com/shorts/JBIU2mRuScw) |
+| 15/12 20:57 | Napoleone non era basso: colpa di un righello | 59 s | **1.097** | 17.2 | 21 | [▶️](https://youtube.com/shorts/VqvbnF5hc1Y) |
+| 15/12 18:27 | Perché la Russia ha venduto l'Alaska? | 67 s | **1.142** | 17.2 | 15 | [▶️](https://youtube.com/shorts/ayt_Ni1gkQQ) |
+| 15/12 12:39 | Dieci giorni del 1582 non sono mai esistiti | 70 s | **1.775** | 24.6 | 38 | [▶️](https://youtube.com/shorts/0ajUp6TMCpg) |
+| 15/12 08:27 | Perché in Brasile si parla portoghese? | 69 s | **1.062** | 13.9 | 16 | [▶️](https://youtube.com/shorts/ezdZiepTDag) |
+| 15/12 00:25 | Perché la Torre di Pisa pende (e non cade) | 79 s | **1.291** | 15.3 | 16 | [▶️](https://youtube.com/shorts/feEXeNr02bU) |
+| 14/12 23:48 | La Statua della Libertà non era verde | 61 s | **998** | 11.7 | 18 | [▶️](https://youtube.com/shorts/33b_EAGtzF0) |
+| 14/12 23:25 | Il computer di 2000 anni fa uscito dal mare | 46 s | **935** | 11.0 | 18 | [▶️](https://youtube.com/shorts/a8_btGuKmQc) |
+| 14/12 21:00 | I samurai vincevano col fucile, non con la spada | 63 s | **287** | 3.3 | 5 | [▶️](https://youtube.com/shorts/aH4WYyYJhaI) |
+| 14/12 18:30 | Napoleone sconfitto dai conigli | 51 s | **982** | 10.9 | 17 | [▶️](https://youtube.com/shorts/PKrom0iuLeQ) |
+| 14/12 12:30 | Il tuo cuore pesato contro una piuma | 48 s | **480** | 5.0 | 13 | [▶️](https://youtube.com/shorts/jrOA_J9PxSs) |
+| 14/12 09:00 | Il primo bug informatico era una falena vera | 42 s | **317** | 3.2 | 4 | [▶️](https://youtube.com/shorts/MAIxj5-EgS8) |
+| 13/12 22:00 | Il primo selfie della storia è del 1839 | 53 s | **509** | 4.6 | 10 | [▶️](https://youtube.com/shorts/Qbtm-oaLI34) |
+| 13/12 21:00 | Le carote erano viola: chi le ha fatte arancioni? | 48 s | **873** | 7.8 | 15 | [▶️](https://youtube.com/shorts/dO9ZMXMSi90) |
+| 13/12 12:54 | La Torre Eiffel aveva una data di scadenza | 54 s | **691** | 5.8 | 13 | [▶️](https://youtube.com/shorts/y7diY4xOWsA) |
+| 13/12 12:24 | Einstein presidente di Israele? Disse no | 50 s | **1.261** | 10.5 | 19 | [▶️](https://youtube.com/shorts/4Hvl-i8dFVg) |
+| 13/12 12:19 | La guerra più breve della storia: 38 minuti | 53 s | **1.100** | 9.1 | 18 | [▶️](https://youtube.com/shorts/8KeFodzve2k) |
+| 13/12 12:19 | Pipì sui denti? I Romani ridevano… ma la tassavano | 52 s | **1.002** | 8.3 | 13 | [▶️](https://youtube.com/shorts/-PIVrEC0TQU) |
+| 12/12 21:42 | Cento unicorni d'oro in tasca a un inglese | 53 s | **215** | 1.6 | 7 | [▶️](https://youtube.com/shorts/So3tevIDiSc) |
+| 12/12 20:50 | Oxford faceva lezione prima che nascesse Tenochtitlan | 65 s | **482** | 3.5 | 7 | [▶️](https://youtube.com/shorts/yPp9jTOFziU) |
 
 ## Connessioni
 
 | Servizio | A cosa serve | Stato |
 |---|---|---|
-| Claude (Anthropic) | copioni, controllo fatti, analisi | ✅ |
-| Pixabay | clip video gratuite | ✅ |
+| Claude (Anthropic) | copioni, controllo fatti, analisi | ❌ |
+| Pixabay | clip video gratuite | ❌ |
 | Voce Edge | narrazione (gratis) | ✅ |
 | YouTube | upload + statistiche | ✅ |
 | GitHub Actions | esecuzione giornaliera e settimanale | ✅ |
@@ -65,8 +66,8 @@ _Contatore pubblico di YouTube, letto il 18/12 02:50. (Le statistiche di Analyti
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
 | Costo medio per video | 0.18 $ |
-| Previsione a fine mese | 12.36 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~493 |
+| Previsione a fine mese | 12.32 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~503 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -75,7 +76,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 14 |
-| Esecuzioni totali | 49 (errori: 5, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 50 (errori: 5, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 8.7 min |
 | Costo Claude stimato | 9.04 $ totali — 0.18 $ a video |
 
@@ -89,6 +90,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 18/12 09:30 | Il telefono segreto dei narcos era dell'FBI | storia vera | 125.3 s | in uscita 18/12 11:00 | 18/12 11:00 | — |
 | 18/12 02:10 | Il telefono segreto dei narcos era dell'FBI | storia vera | 125.3 s | in uscita 18/12 10:00 | 18/12 10:00 | — |
 | 17/12 23:50 | Il pezzo di Spagna rimasto in Francia per una parola | storia di una scoperta | 40.8 s | in uscita 18/12 17:00 | 18/12 17:00 | — |
 | 17/12 12:09 | Il furto al Louvre durato sette minuti | fatto singolo | 48.1 s | in uscita 18/12 12:00 | 18/12 12:00 | — |
@@ -108,15 +110,14 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 15/12 00:05 | Il primo programma è del 1843, scritto da una donna | storia di una scoperta | 48.7 s | in uscita 15/12 21:00 | 15/12 21:00 | — |
 | 14/12 23:59 | I vichinghi non avevano le corna: colpa di un'opera | mito da sfatare | 52.2 s | in uscita 15/12 18:30 | 15/12 18:30 | — |
 | 14/12 23:53 | La Statua della Libertà era color rame | fatto singolo | 46.5 s | in uscita 15/12 12:30 | 15/12 12:30 | — |
-| 14/12 23:17 | Il computer di 2000 anni fa uscito dal mare | storia di una scoperta | 45.6 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/a8_btGuKmQc) |
 
 ## Dettaglio dell'ultimo video
 
 **Il telefono segreto dei narcos era dell'FBI**
 
 - Argomento: Operazione Trojan Shield: l'FBI crea ANOM, il telefono criptato dei narcotrafficanti, e legge 27 milioni di messaggi
-- Voce: edge · Clip: pixabay (16 clip)
-- Tempi: copione 0.0s, voce 9.3s, sottotitoli 18.4s, remotion 439.1s, controllo qualità 5.3s
+- Voce: edge · Clip: pixabay (30 clip)
+- Tempi: copione 0.0s, voce 7.5s, sottotitoli 48.1s, remotion 1526.0s, controllo qualità 15.2s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
@@ -126,7 +127,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261218-0110-operazione-trojan-shield-l-fbi-crea-anom-il-telefo.jpg)
+![Anteprima scene](data/anteprime/20261218-0830-operazione-trojan-shield-l-fbi-crea-anom-il-telefo.jpg)
 
 <details><summary>📝 Copione</summary>
 
