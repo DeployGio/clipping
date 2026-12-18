@@ -77,6 +77,26 @@
       },
       "ora_da": "",
       "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 1,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
      }
     ]
    },
@@ -94,7 +114,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 1,
+      "valore": 2,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 3,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -124,7 +164,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 2,
+      "valore": 4,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -154,7 +214,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 3,
+      "valore": 6,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 7,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -184,7 +264,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 4,
+      "valore": 8,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 9,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -214,7 +314,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 5,
+      "valore": 10,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 11,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -244,7 +364,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 6,
+      "valore": 12,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 13,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -274,7 +414,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 7,
+      "valore": 14,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 15,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -304,7 +464,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 8,
+      "valore": 16,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 17,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -334,7 +514,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 9,
+      "valore": 18,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 19,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -364,7 +564,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 10,
+      "valore": 20,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 21,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -394,7 +614,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 11,
+      "valore": 22,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 23,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -424,7 +664,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 12,
+      "valore": 24,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 25,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -454,7 +714,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 13,
+      "valore": 26,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 27,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -484,7 +764,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 14,
+      "valore": 28,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 29,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -514,7 +814,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 15,
+      "valore": 30,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 31,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -544,7 +864,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 16,
+      "valore": 32,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 33,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -574,7 +914,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 17,
+      "valore": 34,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 35,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -604,7 +964,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 18,
+      "valore": 36,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 37,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -634,7 +1014,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 19,
+      "valore": 38,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 39,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -664,7 +1064,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 20,
+      "valore": 40,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 41,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -694,7 +1114,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 21,
+      "valore": 42,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 43,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -724,7 +1164,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 22,
+      "valore": 44,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 45,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -754,7 +1214,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 23,
+      "valore": 46,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 47,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -784,7 +1264,27 @@
       "sotto": "",
       "cerca": "",
       "didascalia": "",
-      "valore": 24,
+      "valore": 48,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     },
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 49,
       "luogo1": {
        "nome": "",
        "lon": 0,
@@ -893,12 +1393,41 @@
         300,
         1120
        ],
-       "umore": "sly",
-       "azione": "telefono",
-       "oggetto": "telefono"
+       "azione": "programma",
+       "umore": "sly"
+      }
+     ]
+    },
+    {
+     "sfondo": {
+      "tipo": "hotel",
+      "testo": "GTA 6"
+     },
+     "omini": [
+      {
+       "chi": "arion",
+       "schermo": [
+        300,
+        1120
+       ],
+       "azione": "esulta",
+       "umore": "happy"
       }
      ],
-     "oggetti": []
+     "oggetti": [
+      {
+       "tipo": "computer",
+       "schermo": [
+        560,
+        420
+       ],
+       "scala": 1.6,
+       "testo": "GTA 6",
+       "colori": [
+        "#3DDC84"
+       ]
+      }
+     ]
     },
     {
      "camera": [
@@ -928,12 +1457,42 @@
      "omini": [
       {
        "chi": "arion",
-       "schermo": [
-        540,
-        1120
+       "dove": [
+        -1.26,
+        51.9
        ],
        "umore": "calm",
        "azione": "parla"
+      }
+     ]
+    },
+    {
+     "sfondo": "case",
+     "omini": [
+      {
+       "chi": "arion",
+       "schermo": [
+        420,
+        1120
+       ],
+       "azione": "cammina",
+       "verso_schermo": [
+        600,
+        1120
+       ],
+       "umore": "calm"
+      }
+     ],
+     "numeri": [
+      {
+       "id": "eta",
+       "a": 17,
+       "da": 0,
+       "testo": "anni",
+       "schermo": [
+        540,
+        430
+       ]
       }
      ]
     },
@@ -945,7 +1504,7 @@
       "colore": "#B3261E",
       "schermo": [
        540,
-       420
+       430
       ]
      },
      "omini": [
@@ -955,73 +1514,52 @@
         300,
         1120
        ],
-       "umore": "happy",
-       "azione": "esulta"
-      },
-      {
-       "chi": "socio",
-       "schermo": [
-        790,
-        1120
-       ],
-       "gira": true,
-       "umore": "happy",
-       "azione": "esulta",
-       "scala": 0.95
-      }
-     ],
-     "oggetti": [
-      {
-       "tipo": "computer",
-       "schermo": [
-        540,
-        680
-       ],
-       "scala": 1.5,
-       "testo": "",
-       "colori": [
-        "#3DDC84"
-       ]
+       "azione": "programma",
+       "umore": "sly"
       }
      ]
     },
     {
-     "sfondo": "ufficio",
+     "sfondo": "case",
+     "cartello": {
+      "sopra": "BANDA DI HACKER",
+      "testo": "LAPSUS",
+      "colore": "#B3261E",
+      "schermo": [
+       540,
+       430
+      ]
+     },
      "omini": [
       {
        "chi": "arion",
        "schermo": [
-        250,
+        260,
         1120
        ],
-       "umore": "sly",
-       "azione": "telefono",
-       "oggetto": "telefono",
-       "fumetto": "Supporto tecnico,\nmi serve la password.",
-       "ritardo": 0.8
+       "azione": "esulta",
+       "umore": "happy"
       },
       {
-       "chi": "impiegata",
+       "chi": "socio",
+       "schermo": [
+        540,
+        1120
+       ],
+       "azione": "esulta",
+       "umore": "happy",
+       "scala": 0.95
+      },
+      {
+       "chi": "rivale2",
        "schermo": [
         820,
         1120
        ],
+       "azione": "esulta",
        "gira": true,
-       "umore": "calm",
-       "azione": "telefono",
-       "oggetto": "telefono"
-      }
-     ],
-     "oggetti": [
-      {
-       "tipo": "smartphone",
-       "id": "tel",
-       "schermo": [
-        540,
-        700
-       ],
-       "scala": 1.5,
-       "sopra": "PASSWORD?"
+       "umore": "happy",
+       "scala": 0.9
       }
      ]
     },
@@ -1034,9 +1572,92 @@
         260,
         1120
        ],
+       "azione": "telefono",
        "umore": "sly",
+       "oggetto": "telefono",
+       "fumetto": "Supporto tecnico,\nmi serve la password.",
+       "ritardo": 0.4
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "x",
+       "schermo": [
+        760,
+        520
+       ],
+       "scala": 1.6
+      },
+      {
+       "tipo": "computer",
+       "schermo": [
+        760,
+        520
+       ],
+       "scala": 1.3,
+       "testo": "VIRUS",
+       "colori": [
+        "#E0352B"
+       ]
+      }
+     ]
+    },
+    {
+     "sfondo": "ufficio",
+     "omini": [
+      {
+       "chi": "impiegata",
+       "schermo": [
+        800,
+        1120
+       ],
+       "azione": "messaggia",
+       "gira": true,
+       "umore": "calm"
+      },
+      {
+       "chi": "arion",
+       "schermo": [
+        260,
+        1120
+       ],
        "azione": "conta_soldi",
-       "oggetto": "soldi"
+       "umore": "sly"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "smartphone",
+       "schermo": [
+        540,
+        520
+       ],
+       "scala": 1.6,
+       "sopra": "PASSWORD",
+       "ritardo": 0.3
+      },
+      {
+       "tipo": "spunta",
+       "schermo": [
+        540,
+        380
+       ],
+       "ritardo": 1.0,
+       "scala": 1.4
+      }
+     ]
+    },
+    {
+     "sfondo": "ufficio",
+     "omini": [
+      {
+       "chi": "arion",
+       "schermo": [
+        260,
+        1120
+       ],
+       "azione": "programma",
+       "umore": "sly"
       },
       {
        "chi": "impiegato",
@@ -1044,9 +1665,9 @@
         840,
         1120
        ],
+       "azione": "barcolla",
        "gira": true,
        "umore": "shock",
-       "azione": "barcolla",
        "scala": 0.95
       }
      ],
@@ -1054,14 +1675,54 @@
       {
        "tipo": "computer",
        "schermo": [
-        600,
-        640
+        620,
+        560
+       ],
+       "scala": 1.5,
+       "testo": "NVIDIA",
+       "colori": [
+        "#76B900"
+       ]
+      },
+      {
+       "tipo": "computer",
+       "schermo": [
+        620,
+        560
        ],
        "scala": 1.5,
        "testo": "HACKED",
        "colori": [
         "#E0352B"
-       ]
+       ],
+       "ritardo": 1.0
+      }
+     ]
+    },
+    {
+     "sfondo": "ufficio",
+     "omini": [
+      {
+       "chi": "arion",
+       "schermo": [
+        300,
+        1120
+       ],
+       "azione": "minaccia",
+       "umore": "angry",
+       "fumetto": "Pagate.",
+       "ritardo": 0.3
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "soldi",
+       "schermo": [
+        760,
+        640
+       ],
+       "scala": 2.0,
+       "ritardo": 0.4
       }
      ],
      "numeri": [
@@ -1072,7 +1733,7 @@
        "testo": "milioni di $ chiesti a EE",
        "schermo": [
         540,
-        380
+        330
        ]
       }
      ]
@@ -1082,23 +1743,66 @@
      "anno": 2022,
      "omini": [
       {
-       "chi": "arion",
+       "chi": "poliziotto",
        "schermo": [
-        330,
+        120,
         1120
        ],
-       "umore": "shock",
-       "azione": "braccia_su"
+       "azione": "corre",
+       "verso_schermo": [
+        600,
+        1120
+       ],
+       "umore": "angry"
       },
+      {
+       "chi": "arion",
+       "schermo": [
+        820,
+        1120
+       ],
+       "azione": "braccia_su",
+       "gira": true,
+       "umore": "shock"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "sirena",
+       "schermo": [
+        880,
+        470
+       ],
+       "scala": 2.0
+      }
+     ]
+    },
+    {
+     "sfondo": "case",
+     "omini": [
       {
        "chi": "poliziotto",
        "schermo": [
-        760,
+        640,
         1120
        ],
-       "gira": true,
-       "umore": "angry",
-       "azione": "indica"
+       "azione": "cammina",
+       "verso_schermo": [
+        900,
+        1120
+       ],
+       "gira": false,
+       "umore": "calm",
+       "oggetto": "computer"
+      },
+      {
+       "chi": "arion",
+       "schermo": [
+        300,
+        1120
+       ],
+       "azione": "ammanettato",
+       "umore": "sad"
       }
      ],
      "oggetti": [
@@ -1109,7 +1813,6 @@
         560
        ],
        "scala": 1.5,
-       "testo": "",
        "colori": [
         "#3DDC84"
        ]
@@ -1120,8 +1823,44 @@
         540,
         560
        ],
-       "ritardo": 1.2,
+       "ritardo": 1.0,
        "scala": 1.6
+      }
+     ]
+    },
+    {
+     "sfondo": "strada",
+     "omini": [
+      {
+       "chi": "rivale",
+       "schermo": [
+        420,
+        1120
+       ],
+       "azione": "minaccia",
+       "umore": "angry",
+       "fumetto": "Dove sono\ni bitcoin?",
+       "ritardo": 0.3
+      },
+      {
+       "chi": "rivale2",
+       "schermo": [
+        760,
+        1120
+       ],
+       "azione": "programma",
+       "gira": true,
+       "umore": "sly"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "bitcoin",
+       "schermo": [
+        420,
+        460
+       ],
+       "scala": 1.5
       }
      ]
     },
@@ -1131,92 +1870,106 @@
       {
        "chi": "arion",
        "schermo": [
-        240,
+        280,
         1120
        ],
-       "umore": "shock",
-       "azione": "nasconde"
-      },
-      {
-       "chi": "rivale",
-       "schermo": [
-        660,
-        1120
-       ],
-       "gira": true,
-       "umore": "angry",
-       "azione": "minaccia",
-       "fumetto": "Dove sono\ni bitcoin?",
-       "ritardo": 1.0
-      },
-      {
-       "chi": "rivale2",
-       "schermo": [
-        900,
-        1120
-       ],
-       "gira": true,
-       "umore": "sly",
-       "scala": 0.92
+       "azione": "nasconde",
+       "umore": "shock"
       }
      ],
      "oggetti": [
       {
-       "tipo": "bitcoin",
+       "tipo": "smartphone",
        "schermo": [
-        360,
-        460
+        700,
+        560
        ],
-       "scala": 1.5
+       "scala": 1.7,
+       "sopra": "INDIRIZZO DI ARION"
+      },
+      {
+       "tipo": "!",
+       "schermo": [
+        700,
+        330
+       ],
+       "ritardo": 0.6,
+       "scala": 1.4
       }
      ]
     },
     {
      "sfondo": "citta",
-     "cartello": {
-      "sopra": "CAUZIONE",
-      "testo": "NIENTE INTERNET",
-      "colore": "#B3261E",
-      "schermo": [
-       400,
-       420
-      ]
-     },
      "omini": [
-      {
-       "chi": "arion",
-       "schermo": [
-        160,
-        1120
-       ],
-       "verso_schermo": [
-        380,
-        1120
-       ],
-       "umore": "sad",
-       "azione": "cammina"
-      },
       {
        "chi": "poliziotto",
        "schermo": [
         720,
         1120
        ],
+       "azione": "indica",
        "gira": true,
-       "umore": "calm",
-       "azione": "indica"
+       "umore": "calm"
+      },
+      {
+       "chi": "arion",
+       "schermo": [
+        160,
+        1120
+       ],
+       "azione": "cammina",
+       "verso_schermo": [
+        420,
+        1120
+       ],
+       "umore": "sad"
       }
      ],
      "oggetti": [
       {
        "tipo": "palazzo",
-       "id": "hotel",
        "schermo": [
-        800,
-        600
+        620,
+        520
        ],
-       "scala": 1.6,
-       "testo": "HOTEL"
+       "testo": "HOTEL",
+       "scala": 1.6
+      }
+     ]
+    },
+    {
+     "sfondo": {
+      "tipo": "hotel"
+     },
+     "cartello": {
+      "sopra": "CAUZIONE",
+      "testo": "NIENTE INTERNET",
+      "colore": "#B3261E",
+      "schermo": [
+       540,
+       430
+      ]
+     },
+     "omini": [
+      {
+       "chi": "arion",
+       "schermo": [
+        360,
+        1120
+       ],
+       "azione": "barcolla",
+       "umore": "sad"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "x",
+       "schermo": [
+        860,
+        660
+       ],
+       "scala": 1.4,
+       "ritardo": 0.8
       }
      ]
     },
@@ -1228,54 +1981,143 @@
       {
        "chi": "arion",
        "schermo": [
-        280,
+        560,
         1120
        ],
-       "umore": "sly",
-       "azione": "nasconde"
+       "azione": "costruisce",
+       "umore": "sly"
       }
      ],
-     "oggetti": []
+     "fumetti": [
+      {
+       "schermo": [
+        860,
+        460
+       ],
+       "testo": "Fire Stick",
+       "ritardo": 0.5
+      }
+     ]
     },
     {
-     "sfondo": "ufficio",
+     "sfondo": {
+      "tipo": "hotel"
+     },
+     "omini": [
+      {
+       "chi": "arion",
+       "schermo": [
+        420,
+        1120
+       ],
+       "azione": "programma",
+       "umore": "sly"
+      }
+     ],
+     "cartello": {
+      "sopra": "TV + CHIAVETTA",
+      "testo": "TASTIERA E MOUSE",
+      "colore": "#2F3E5C",
+      "schermo": [
+       540,
+       430
+      ]
+     }
+    },
+    {
+     "sfondo": {
+      "tipo": "hotel"
+     },
      "anno": 2022,
      "omini": [
       {
-       "chi": "impiegato",
+       "chi": "arion",
        "schermo": [
-        780,
+        380,
         1120
        ],
-       "gira": true,
-       "umore": "calm",
-       "azione": "parla"
-      },
+       "azione": "programma",
+       "umore": "sly"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "computer",
+       "schermo": [
+        760,
+        460
+       ],
+       "scala": 1.4,
+       "testo": "ACCESSO...",
+       "colori": [
+        "#3DDC84"
+       ]
+      }
+     ]
+    },
+    {
+     "sfondo": "ufficio",
+     "omini": [
       {
        "chi": "impiegata",
        "schermo": [
         280,
         1120
        ],
-       "umore": "happy",
        "azione": "telefono",
+       "umore": "happy",
        "oggetto": "telefono"
+      },
+      {
+       "chi": "impiegato",
+       "schermo": [
+        780,
+        1120
+       ],
+       "azione": "parla",
+       "gira": true,
+       "umore": "calm"
       }
      ],
      "oggetti": [
       {
        "tipo": "computer",
-       "id": "rock",
        "schermo": [
         540,
         560
        ],
+       "id": "rock",
        "scala": 1.5,
        "testo": "ROCKSTAR",
        "colori": [
         "#E8C14A"
        ]
       }
+     ],
+     "cartello": {
+      "sopra": "CHI CREA GTA 6",
+      "testo": "ROCKSTAR",
+      "colore": "#E8B04A",
+      "schermo": [
+       540,
+       420
+      ]
+     }
+    },
+    {
+     "sfondo": {
+      "tipo": "hotel"
+     },
+     "omini": [
+      {
+       "chi": "arion",
+       "schermo": [
+        380,
+        1120
+       ],
+       "azione": "messaggia",
+       "umore": "sly"
+      }
      ]
     },
     {
@@ -1287,9 +2129,9 @@
         780,
         1120
        ],
+       "azione": "barcolla",
        "gira": true,
-       "umore": "shock",
-       "azione": "barcolla"
+       "umore": "shock"
       },
       {
        "chi": "impiegata",
@@ -1297,47 +2139,46 @@
         280,
         1120
        ],
-       "umore": "shock",
-       "azione": "braccia_su"
+       "azione": "braccia_su",
+       "umore": "shock"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "smartphone",
+       "schermo": [
+        540,
+        520
+       ],
+       "scala": 1.6,
+       "sopra": "SLACK"
       }
      ],
      "fumetti": [
       {
        "schermo": [
         540,
-        470
+        330
        ],
        "testo": "Non sono un dipendente\ndi Rockstar.\nSono un attaccante.",
-       "ritardo": 0.3
+       "ritardo": 0.2
       }
      ]
     },
     {
-     "sfondo": "citta",
+     "sfondo": {
+      "tipo": "hotel",
+      "testo": "GTA 6"
+     },
      "omini": [
       {
        "chi": "arion",
        "schermo": [
-        280,
+        300,
         1120
        ],
-       "umore": "happy",
-       "azione": "esulta"
-      }
-     ],
-     "oggetti": [
-      {
-       "tipo": "computer",
-       "id": "tv",
-       "schermo": [
-        700,
-        640
-       ],
-       "scala": 1.5,
-       "testo": "GTA 6",
-       "colori": [
-        "#3DDC84"
-       ]
+       "azione": "programma",
+       "umore": "happy"
       }
      ],
      "numeri": [
@@ -1348,13 +2189,54 @@
        "testo": "video di GTA 6",
        "schermo": [
         540,
-        380
+        420
        ]
       }
      ]
     },
     {
-     "sfondo": "citta",
+     "sfondo": {
+      "tipo": "hotel",
+      "testo": "GTA 6"
+     },
+     "omini": [
+      {
+       "chi": "arion",
+       "schermo": [
+        300,
+        1120
+       ],
+       "azione": "esulta",
+       "umore": "happy"
+      }
+     ],
+     "numeri": [
+      {
+       "id": "vid",
+       "a": 90,
+       "da": 90,
+       "testo": "video di GTA 6",
+       "schermo": [
+        540,
+        420
+       ]
+      },
+      {
+       "id": "min",
+       "a": 60,
+       "da": 0,
+       "testo": "minuti di gioco",
+       "schermo": [
+        540,
+        520
+       ]
+      }
+     ]
+    },
+    {
+     "sfondo": {
+      "tipo": "hotel"
+     },
      "omini": [
       {
        "chi": "arion",
@@ -1362,25 +2244,10 @@
         330,
         1120
        ],
-       "umore": "angry",
        "azione": "minaccia",
+       "umore": "angry",
        "fumetto": "Avete 24 ore.",
-       "ritardo": 0.6
-      }
-     ],
-     "oggetti": [
-      {
-       "tipo": "computer",
-       "id": "tv",
-       "schermo": [
-        760,
-        640
-       ],
-       "scala": 1.5,
-       "testo": "24 ORE",
-       "colori": [
-        "#E0352B"
-       ]
+       "ritardo": 0.3
       }
      ],
      "numeri": [
@@ -1391,13 +2258,95 @@
        "testo": "ore",
        "schermo": [
         540,
-        380
+        420
        ]
       }
      ]
     },
     {
-     "sfondo": "citta",
+     "sfondo": "ufficio",
+     "omini": [
+      {
+       "chi": "impiegato",
+       "schermo": [
+        780,
+        1120
+       ],
+       "azione": "nasconde",
+       "gira": true,
+       "umore": "shock"
+      },
+      {
+       "chi": "impiegata",
+       "schermo": [
+        280,
+        1120
+       ],
+       "azione": "nasconde",
+       "umore": "shock"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "smartphone",
+       "schermo": [
+        540,
+        560
+       ],
+       "scala": 1.5
+      },
+      {
+       "tipo": "?",
+       "schermo": [
+        540,
+        560
+       ],
+       "ritardo": 0.5,
+       "scala": 1.3
+      }
+     ],
+     "cartello": {
+      "sopra": "ROCKSTAR",
+      "testo": "NESSUNA RISPOSTA",
+      "colore": "#2F3E5C",
+      "schermo": [
+       540,
+       360
+      ]
+     }
+    },
+    {
+     "sfondo": {
+      "tipo": "hotel"
+     },
+     "omini": [
+      {
+       "chi": "arion",
+       "schermo": [
+        380,
+        1120
+       ],
+       "azione": "programma",
+       "umore": "sly"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "calendario",
+       "schermo": [
+        760,
+        460
+       ],
+       "sopra": "SETTEMBRE",
+       "testo": "18",
+       "scala": 1.4
+      }
+     ]
+    },
+    {
+     "sfondo": {
+      "tipo": "hotel"
+     },
      "omini": [
       {
        "chi": "arion",
@@ -1405,21 +2354,21 @@
         300,
         1120
        ],
-       "umore": "sly",
-       "azione": "lancia"
+       "azione": "lancia",
+       "umore": "sly"
       }
      ],
      "oggetti": [
       {
        "tipo": "smartphone",
-       "id": "tel",
        "schermo": [
         720,
         480
        ],
+       "id": "tel",
        "scala": 1.5,
        "sopra": "FORUM",
-       "ritardo": 0.5
+       "ritardo": 0.3
       }
      ]
     },
@@ -1438,13 +2387,7 @@
        "colore": "#2FB57A",
        "faccia": "shock"
       },
-      "Italia": "#2FB57A",
-      "Francia": "#3D7BE0",
-      "Giappone": "#E8B04A",
-      "Australia": "#8E5BE8",
-      "Regno Unito": "#3D7BE0",
-      "Germania": "#F28C28",
-      "India": "#E8B04A"
+      "Regno Unito": "#3D7BE0"
      },
      "fumetti": [
       {
@@ -1454,22 +2397,57 @@
        ],
        "testo": "GTA 6?!",
        "ritardo": 0.3
+      }
+     ]
+    },
+    {
+     "camera": [
+      10,
+      25,
+      170
+     ],
+     "paesi": {
+      "Stati Uniti d'America": {
+       "colore": "#E0352B",
+       "faccia": "shock"
       },
+      "Brasile": {
+       "colore": "#2FB57A",
+       "faccia": "shock"
+      },
+      "Italia": {
+       "colore": "#2FB57A",
+       "faccia": "shock"
+      },
+      "Francia": "#3D7BE0",
+      "Giappone": {
+       "colore": "#E8B04A",
+       "faccia": "shock"
+      },
+      "Australia": "#8E5BE8",
+      "Regno Unito": "#3D7BE0",
+      "Germania": "#F28C28",
+      "India": {
+       "colore": "#E8B04A",
+       "faccia": "happy"
+      }
+     },
+     "fumetti": [
       {
        "dove": [
         12,
         46
        ],
        "testo": "È vero?!",
-       "ritardo": 0.9
+       "ritardo": 0.2
       },
       {
        "dove": [
         138,
-        37
+        38
        ],
        "testo": "Wow!",
-       "ritardo": 1.5
+       "ritardo": 0.6
       }
      ]
     },
@@ -1484,12 +2462,12 @@
         100,
         1120
        ],
+       "azione": "corre",
        "verso_schermo": [
         460,
         1120
        ],
-       "umore": "angry",
-       "azione": "corre"
+       "umore": "angry"
       },
       {
        "chi": "arion",
@@ -1497,9 +2475,9 @@
         820,
         1120
        ],
+       "azione": "braccia_su",
        "gira": true,
-       "umore": "shock",
-       "azione": "braccia_su"
+       "umore": "shock"
       }
      ],
      "oggetti": [
@@ -1515,7 +2493,55 @@
      ]
     },
     {
-     "sfondo": "strada",
+     "sfondo": {
+      "tipo": "hotel"
+     },
+     "omini": [
+      {
+       "chi": "poliziotto",
+       "schermo": [
+        620,
+        1120
+       ],
+       "azione": "indica",
+       "umore": "angry"
+      },
+      {
+       "chi": "arion",
+       "schermo": [
+        240,
+        1120
+       ],
+       "azione": "nasconde",
+       "umore": "shock"
+      }
+     ],
+     "fumetti": [
+      {
+       "schermo": [
+        900,
+        560
+       ],
+       "testo": "La chiavetta!",
+       "ritardo": 0.3
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "!",
+       "schermo": [
+        1000,
+        700
+       ],
+       "ritardo": 0.6,
+       "scala": 1.2
+      }
+     ]
+    },
+    {
+     "sfondo": {
+      "tipo": "hotel"
+     },
      "omini": [
       {
        "chi": "poliziotto",
@@ -1523,17 +2549,32 @@
         360,
         1120
        ],
+       "azione": "spinge",
        "umore": "angry"
       },
       {
        "chi": "arion",
        "schermo": [
-        680,
+        620,
         1120
        ],
+       "azione": "ammanettato",
        "gira": true,
-       "umore": "sad",
-       "azione": "ammanettato"
+       "umore": "sad"
+      }
+     ]
+    },
+    {
+     "sfondo": "cella",
+     "omini": [
+      {
+       "chi": "arion",
+       "schermo": [
+        540,
+        1120
+       ],
+       "azione": "barcolla",
+       "umore": "sad"
       }
      ],
      "oggetti": [
@@ -1541,10 +2582,10 @@
        "tipo": "sbarre",
        "schermo": [
         540,
-        500
+        640
        ],
-       "scala": 1.71,
-       "ritardo": 1.0
+       "scala": 2.4,
+       "ritardo": 0.5
       }
      ]
     },
@@ -1557,8 +2598,8 @@
         300,
         1120
        ],
-       "umore": "sad",
-       "azione": "parla"
+       "azione": "conta_soldi",
+       "umore": "sad"
       },
       {
        "chi": "impiegata",
@@ -1566,19 +2607,9 @@
         800,
         1120
        ],
+       "azione": "barcolla",
        "gira": true,
-       "umore": "sad"
-      }
-     ],
-     "oggetti": [
-      {
-       "tipo": "soldi",
-       "schermo": [
-        540,
-        620
-       ],
-       "ritardo": 0.6,
-       "scala": 2.0
+       "umore": "shock"
       }
      ],
      "numeri": [
@@ -1589,13 +2620,58 @@
        "testo": "milioni di dollari",
        "schermo": [
         540,
-        380
+        420
        ]
       }
      ]
     },
     {
-     "sfondo": "sala",
+     "sfondo": "ufficio",
+     "omini": [
+      {
+       "chi": "impiegato",
+       "schermo": [
+        300,
+        1120
+       ],
+       "azione": "cade",
+       "umore": "shock"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "soldi",
+       "schermo": [
+        640,
+        620
+       ],
+       "scala": 2.0
+      },
+      {
+       "tipo": "x",
+       "schermo": [
+        640,
+        620
+       ],
+       "ritardo": 0.6,
+       "scala": 1.6
+      }
+     ],
+     "numeri": [
+      {
+       "id": "costo",
+       "a": 5,
+       "da": 5,
+       "testo": "milioni di dollari",
+       "schermo": [
+        540,
+        420
+       ]
+      }
+     ]
+    },
+    {
+     "sfondo": "ospedale",
      "anno": 2023,
      "omini": [
       {
@@ -1604,9 +2680,9 @@
         760,
         1120
        ],
+       "azione": "parla",
        "gira": true,
-       "umore": "calm",
-       "azione": "parla"
+       "umore": "calm"
       },
       {
        "chi": "arion",
@@ -1619,82 +2695,170 @@
      ]
     },
     {
-     "sfondo": "sala",
-     "omini": [
-      {
-       "chi": "giudice",
-       "schermo": [
-        760,
-        1120
-       ],
-       "gira": true,
-       "umore": "angry",
-       "azione": "indica"
-      },
-      {
-       "chi": "arion",
-       "schermo": [
-        320,
-        1120
-       ],
-       "umore": "sad",
-       "azione": "ammanettato"
-      }
-     ],
-     "cartello": {
-      "sopra": "OSPEDALE",
-      "testo": "SENZA DATA DI USCITA",
-      "colore": "#B3261E",
-      "schermo": [
-       540,
-       420
-      ]
-     }
-    },
-    {
-     "sfondo": "sala",
+     "sfondo": "tribunale",
      "omini": [
       {
        "chi": "medico",
        "schermo": [
-        780,
+        760,
         1120
        ],
+       "azione": "indica",
        "gira": true,
-       "umore": "shock",
-       "azione": "indica"
+       "umore": "calm",
+       "fumetto": "Non può fare\nil processo.",
+       "ritardo": 0.2
       },
+      {
+       "chi": "giudice",
+       "schermo": [
+        320,
+        1120
+       ],
+       "umore": "shock"
+      }
+     ]
+    },
+    {
+     "sfondo": "ospedale",
+     "omini": [
+      {
+       "chi": "poliziotto",
+       "schermo": [
+        160,
+        1120
+       ],
+       "azione": "cammina",
+       "verso_schermo": [
+        300,
+        1120
+       ],
+       "umore": "calm"
+      },
+      {
+       "chi": "arion",
+       "schermo": [
+        500,
+        1120
+       ],
+       "azione": "ammanettato",
+       "umore": "sad"
+      }
+     ]
+    },
+    {
+     "sfondo": "ospedale",
+     "cartello": {
+      "sopra": "OSPEDALE SORVEGLIATO",
+      "testo": "SENZA DATA DI USCITA",
+      "colore": "#B3261E",
+      "schermo": [
+       540,
+       430
+      ]
+     },
+     "omini": [
+      {
+       "chi": "arion",
+       "schermo": [
+        380,
+        1120
+       ],
+       "azione": "barcolla",
+       "umore": "sad"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "calendario",
+       "schermo": [
+        820,
+        640
+       ],
+       "sopra": "USCITA",
+       "testo": "?",
+       "scala": 1.3
+      }
+     ]
+    },
+    {
+     "sfondo": "ospedale",
+     "omini": [
       {
        "chi": "arion",
        "schermo": [
         300,
         1120
        ],
-       "umore": "sly",
        "azione": "parla",
+       "umore": "sly",
        "fumetto": "Appena esco,\nricomincio.",
-       "ritardo": 1.0
-      }
-     ],
-     "oggetti": [
-      {
-       "tipo": "computer",
-       "id": "tv",
-       "schermo": [
-        540,
-        520
-       ],
-       "scala": 1.5,
-       "testo": "",
-       "colori": [
-        "#3DDC84"
-       ]
+       "ritardo": 0.3
       }
      ]
     },
     {
-     "sfondo": "sala",
+     "sfondo": "ospedale",
+     "omini": [
+      {
+       "chi": "arion",
+       "schermo": [
+        300,
+        1120
+       ],
+       "azione": "programma",
+       "umore": "sly"
+      },
+      {
+       "chi": "medico",
+       "schermo": [
+        820,
+        1120
+       ],
+       "azione": "braccia_su",
+       "gira": true,
+       "umore": "shock"
+      }
+     ]
+    },
+    {
+     "sfondo": "tribunale",
      "anno": 2026,
+     "omini": [
+      {
+       "chi": "giudice",
+       "schermo": [
+        780,
+        1120
+       ],
+       "azione": "parla",
+       "gira": true,
+       "umore": "calm"
+      },
+      {
+       "chi": "arion",
+       "schermo": [
+        320,
+        1120
+       ],
+       "umore": "sad"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "calendario",
+       "schermo": [
+        540,
+        700
+       ],
+       "sopra": "NOVEMBRE",
+       "testo": "2026",
+       "scala": 1.2
+      }
+     ]
+    },
+    {
+     "sfondo": "tribunale",
      "omini": [
       {
        "chi": "arion",
@@ -1702,10 +2866,10 @@
         320,
         1120
        ],
-       "umore": "sad",
        "azione": "parla",
+       "umore": "sad",
        "fumetto": "Colpevole.",
-       "ritardo": 1.4
+       "ritardo": 0.2
       },
       {
        "chi": "giudice",
@@ -1713,18 +2877,45 @@
         780,
         1120
        ],
+       "azione": "indica",
        "gira": true,
-       "umore": "calm"
+       "umore": "angry"
+      }
+     ]
+    },
+    {
+     "sfondo": "tribunale",
+     "omini": [
+      {
+       "chi": "giudice",
+       "schermo": [
+        780,
+        1120
+       ],
+       "azione": "indica",
+       "gira": true,
+       "umore": "angry"
+      },
+      {
+       "chi": "arion",
+       "schermo": [
+        320,
+        1120
+       ],
+       "azione": "ammanettato",
+       "umore": "sad"
       }
      ],
-     "oggetti": [
+     "numeri": [
       {
-       "tipo": "tribunale",
+       "id": "anni",
+       "a": 7,
+       "da": 0,
+       "testo": "anni di condanna",
        "schermo": [
         540,
-        520
-       ],
-       "scala": 1.6
+        420
+       ]
       }
      ]
     },
@@ -1737,12 +2928,12 @@
         180,
         1120
        ],
+       "azione": "cammina",
        "verso_schermo": [
-        560,
+        600,
         1120
        ],
-       "umore": "happy",
-       "azione": "cammina"
+       "umore": "happy"
       },
       {
        "chi": "poliziotto",
@@ -1750,20 +2941,9 @@
         880,
         1120
        ],
+       "azione": "barcolla",
        "gira": true,
        "umore": "shock"
-      }
-     ],
-     "numeri": [
-      {
-       "id": "anni",
-       "a": 7,
-       "da": 0,
-       "testo": "anni di condanna",
-       "schermo": [
-        540,
-        380
-       ]
       }
      ],
      "oggetti": [
@@ -1771,7 +2951,7 @@
        "tipo": "sbarre",
        "schermo": [
         780,
-        560
+        600
        ],
        "scala": 1.5
       },
@@ -1779,10 +2959,45 @@
        "tipo": "x",
        "schermo": [
         780,
+        600
+       ],
+       "ritardo": 0.6,
+       "scala": 1.6
+      }
+     ],
+     "cartello": {
+      "sopra": "ESCE",
+      "testo": "LO STESSO GIORNO",
+      "colore": "#2FB57A",
+      "schermo": [
+       540,
+       430
+      ]
+     }
+    },
+    {
+     "sfondo": "citta",
+     "omini": [
+      {
+       "chi": "arion",
+       "schermo": [
+        300,
+        1120
+       ],
+       "azione": "messaggia",
+       "umore": "happy"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "smartphone",
+       "schermo": [
+        700,
         560
        ],
-       "ritardo": 1.6,
-       "scala": 1.6
+       "id": "tel",
+       "scala": 1.65,
+       "sopra": "TELEGRAM / DISCORD"
       }
      ]
     },
@@ -1795,29 +3010,69 @@
         300,
         1120
        ],
-       "umore": "sad",
-       "azione": "telefono",
-       "oggetto": "telefono"
+       "azione": "barcolla",
+       "umore": "sad"
       }
      ],
      "oggetti": [
       {
        "tipo": "smartphone",
-       "id": "tel",
        "schermo": [
-        680,
+        700,
         560
        ],
+       "id": "tel",
        "scala": 1.65,
        "sopra": "TELEGRAM / DISCORD"
       },
       {
        "tipo": "x",
        "schermo": [
-        680,
+        700,
         560
        ],
-       "ritardo": 0.8,
+       "ritardo": 0.2,
+       "scala": 1.6
+      }
+     ],
+     "numeri": [
+      {
+       "id": "ban",
+       "a": 5,
+       "da": 0,
+       "testo": "anni",
+       "schermo": [
+        540,
+        1060
+       ]
+      }
+     ]
+    },
+    {
+     "sfondo": "citta",
+     "omini": [
+      {
+       "chi": "arion",
+       "schermo": [
+        200,
+        1120
+       ],
+       "azione": "cammina",
+       "verso_schermo": [
+        500,
+        1120
+       ],
+       "umore": "happy"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "palazzo",
+       "schermo": [
+        780,
+        520
+       ],
+       "testo": "HOTEL",
        "scala": 1.6
       }
      ]
@@ -1834,16 +3089,13 @@
         300,
         1120
        ],
-       "umore": "sly",
-       "azione": "telefono",
-       "oggetto": "telefono"
+       "azione": "programma",
+       "umore": "sly"
       }
-     ],
-     "oggetti": []
+     ]
     }
    ],
-   "riavvolgi": true,
-   "copertina_tappa": 15,
+   "copertina_tappa": 29,
    "entrata": false
   },
   "voto_revisione": 8,
