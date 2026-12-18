@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 18/12/2026 01:02_
+_Aggiornata: 18/12/2026 02:09_
 
 ## Stato
 
@@ -8,43 +8,43 @@ _Aggiornata: 18/12/2026 01:02_
 | Interruttore | 🟢 ACCESO |
 | Modalità | 🚀 pubblicazione automatica |
 | Nicchia | storie vere di crimine raccontate con gli omini: mafie, gang, clan, cartelli, colpi famosi, in tutto il mondo (Gio 18/12) |
-| Video al giorno | 1 — orari: 12:00 |
+| Video al giorno | 1 — orari: 10:00 |
 | Voce | Edge, a rotazione: Diego, Elsa, Isabella |
-| Argomenti in coda | 54 |
+| Argomenti in coda | 55 |
 
 ## 📈 Views vere
 
-_Contatore pubblico di YouTube, letto il 17/12 16:59. (Le statistiche di Analytics arrivano con 2-3 giorni di ritardo: non usate qui.)_
+_Contatore pubblico di YouTube, letto il 18/12 02:09. (Le statistiche di Analytics arrivano con 2-3 giorni di ritardo: non usate qui.)_
 
-**19.081 views** su 25 video · media 763 a video · migliori: Dieci giorni del 1582 non sono mai  (1.702), Perché la Torre di Pisa pende (e no (1.291), Einstein presidente di Israele? Dis (1.261)
+**21.015 views** su 25 video · media 840 a video · migliori: Dieci giorni del 1582 non sono mai  (1.753), Perché la Torre di Pisa pende (e no (1.291), Einstein presidente di Israele? Dis (1.261)
 
 | Uscito | Titolo | Durata | Views | Views/ora | Like | Link |
 |---|---|---|---|---|---|---|
-| 17/12 16:57 | L'isola che cambia paese ogni sei mesi | 46 s | **0** | — | 0 | [▶️](https://youtube.com/shorts/1t_idGifotQ) |
-| 17/12 11:57 | La videochiamata falsa da 25 milioni di dollari | 50 s | **162** | 32.2 | 14 | [▶️](https://youtube.com/shorts/YMQhiuIJWWc) |
-| 17/12 07:58 | Lo zar che faceva pagare la barba | 47 s | **200** | 22.2 | 7 | [▶️](https://youtube.com/shorts/U6Tx7t0cUBo) |
-| 16/12 16:58 | Il maiale che quasi scatenò una guerra | 51 s | **915** | 38.1 | 21 | [▶️](https://youtube.com/shorts/4YiS0JMm-bU) |
-| 16/12 11:57 | Il truffatore che vendette la Torre Eiffel | 51 s | **442** | 15.2 | 10 | [▶️](https://youtube.com/shorts/U4hNn0EnaZ8) |
-| 16/12 07:58 | Il re che fece crollare il prezzo dell'oro | 44 s | **954** | 28.9 | 15 | [▶️](https://youtube.com/shorts/JBIU2mRuScw) |
-| 15/12 20:57 | Napoleone non era basso: colpa di un righello | 59 s | **1.085** | 24.6 | 21 | [▶️](https://youtube.com/shorts/VqvbnF5hc1Y) |
-| 15/12 18:27 | Perché la Russia ha venduto l'Alaska? | 67 s | **1.139** | 24.5 | 14 | [▶️](https://youtube.com/shorts/ayt_Ni1gkQQ) |
-| 15/12 12:39 | Dieci giorni del 1582 non sono mai esistiti | 70 s | **1.702** | 32.5 | 38 | [▶️](https://youtube.com/shorts/0ajUp6TMCpg) |
-| 15/12 08:27 | Perché in Brasile si parla portoghese? | 69 s | **1.058** | 18.7 | 16 | [▶️](https://youtube.com/shorts/ezdZiepTDag) |
-| 15/12 00:25 | Perché la Torre di Pisa pende (e non cade) | 79 s | **1.291** | 20.0 | 16 | [▶️](https://youtube.com/shorts/feEXeNr02bU) |
-| 14/12 23:48 | La Statua della Libertà non era verde | 61 s | **998** | 15.3 | 18 | [▶️](https://youtube.com/shorts/33b_EAGtzF0) |
-| 14/12 23:25 | Il computer di 2000 anni fa uscito dal mare | 46 s | **935** | 14.3 | 18 | [▶️](https://youtube.com/shorts/a8_btGuKmQc) |
-| 14/12 21:00 | I samurai vincevano col fucile, non con la spada | 63 s | **288** | 4.2 | 5 | [▶️](https://youtube.com/shorts/aH4WYyYJhaI) |
-| 14/12 18:30 | Napoleone sconfitto dai conigli | 51 s | **982** | 13.9 | 17 | [▶️](https://youtube.com/shorts/PKrom0iuLeQ) |
-| 14/12 12:30 | Il tuo cuore pesato contro una piuma | 48 s | **480** | 6.3 | 13 | [▶️](https://youtube.com/shorts/jrOA_J9PxSs) |
-| 14/12 09:00 | Il primo bug informatico era una falena vera | 42 s | **317** | 4.0 | 4 | [▶️](https://youtube.com/shorts/MAIxj5-EgS8) |
-| 13/12 22:00 | Il primo selfie della storia è del 1839 | 53 s | **509** | 5.6 | 10 | [▶️](https://youtube.com/shorts/Qbtm-oaLI34) |
-| 13/12 21:00 | Le carote erano viola: chi le ha fatte arancioni? | 48 s | **873** | 9.5 | 15 | [▶️](https://youtube.com/shorts/dO9ZMXMSi90) |
-| 13/12 12:54 | La Torre Eiffel aveva una data di scadenza | 54 s | **691** | 6.9 | 13 | [▶️](https://youtube.com/shorts/y7diY4xOWsA) |
-| 13/12 12:24 | Einstein presidente di Israele? Disse no | 50 s | **1.261** | 12.5 | 19 | [▶️](https://youtube.com/shorts/4Hvl-i8dFVg) |
-| 13/12 12:19 | La guerra più breve della storia: 38 minuti | 53 s | **1.100** | 10.9 | 18 | [▶️](https://youtube.com/shorts/8KeFodzve2k) |
-| 13/12 12:19 | Pipì sui denti? I Romani ridevano… ma la tassavano | 52 s | **1.002** | 10.0 | 13 | [▶️](https://youtube.com/shorts/-PIVrEC0TQU) |
-| 12/12 21:42 | Cento unicorni d'oro in tasca a un inglese | 53 s | **215** | 1.9 | 7 | [▶️](https://youtube.com/shorts/So3tevIDiSc) |
-| 12/12 20:50 | Oxford faceva lezione prima che nascesse Tenochtitlan | 65 s | **482** | 4.1 | 7 | [▶️](https://youtube.com/shorts/yPp9jTOFziU) |
+| 17/12 16:57 | L'isola che cambia paese ogni sei mesi | 46 s | **887** | 96.4 | 11 | [▶️](https://youtube.com/shorts/1t_idGifotQ) |
+| 17/12 11:57 | La videochiamata falsa da 25 milioni di dollari | 50 s | **442** | 31.1 | 21 | [▶️](https://youtube.com/shorts/YMQhiuIJWWc) |
+| 17/12 07:58 | Lo zar che faceva pagare la barba | 47 s | **723** | 39.7 | 22 | [▶️](https://youtube.com/shorts/U6Tx7t0cUBo) |
+| 16/12 16:58 | Il maiale che quasi scatenò una guerra | 51 s | **972** | 29.3 | 21 | [▶️](https://youtube.com/shorts/4YiS0JMm-bU) |
+| 16/12 11:57 | Il truffatore che vendette la Torre Eiffel | 51 s | **538** | 14.1 | 13 | [▶️](https://youtube.com/shorts/U4hNn0EnaZ8) |
+| 16/12 07:58 | Il re che fece crollare il prezzo dell'oro | 44 s | **980** | 23.2 | 15 | [▶️](https://youtube.com/shorts/JBIU2mRuScw) |
+| 15/12 20:57 | Napoleone non era basso: colpa di un righello | 59 s | **1.097** | 20.6 | 21 | [▶️](https://youtube.com/shorts/VqvbnF5hc1Y) |
+| 15/12 18:27 | Perché la Russia ha venduto l'Alaska? | 67 s | **1.140** | 20.5 | 15 | [▶️](https://youtube.com/shorts/ayt_Ni1gkQQ) |
+| 15/12 12:39 | Dieci giorni del 1582 non sono mai esistiti | 70 s | **1.753** | 28.5 | 38 | [▶️](https://youtube.com/shorts/0ajUp6TMCpg) |
+| 15/12 08:27 | Perché in Brasile si parla portoghese? | 69 s | **1.060** | 16.1 | 16 | [▶️](https://youtube.com/shorts/ezdZiepTDag) |
+| 15/12 00:25 | Perché la Torre di Pisa pende (e non cade) | 79 s | **1.291** | 17.5 | 16 | [▶️](https://youtube.com/shorts/feEXeNr02bU) |
+| 14/12 23:48 | La Statua della Libertà non era verde | 61 s | **998** | 13.4 | 18 | [▶️](https://youtube.com/shorts/33b_EAGtzF0) |
+| 14/12 23:25 | Il computer di 2000 anni fa uscito dal mare | 46 s | **935** | 12.5 | 18 | [▶️](https://youtube.com/shorts/a8_btGuKmQc) |
+| 14/12 21:00 | I samurai vincevano col fucile, non con la spada | 63 s | **287** | 3.7 | 5 | [▶️](https://youtube.com/shorts/aH4WYyYJhaI) |
+| 14/12 18:30 | Napoleone sconfitto dai conigli | 51 s | **982** | 12.3 | 17 | [▶️](https://youtube.com/shorts/PKrom0iuLeQ) |
+| 14/12 12:30 | Il tuo cuore pesato contro una piuma | 48 s | **480** | 5.6 | 13 | [▶️](https://youtube.com/shorts/jrOA_J9PxSs) |
+| 14/12 09:00 | Il primo bug informatico era una falena vera | 42 s | **317** | 3.6 | 4 | [▶️](https://youtube.com/shorts/MAIxj5-EgS8) |
+| 13/12 22:00 | Il primo selfie della storia è del 1839 | 53 s | **509** | 5.1 | 10 | [▶️](https://youtube.com/shorts/Qbtm-oaLI34) |
+| 13/12 21:00 | Le carote erano viola: chi le ha fatte arancioni? | 48 s | **873** | 8.6 | 15 | [▶️](https://youtube.com/shorts/dO9ZMXMSi90) |
+| 13/12 12:54 | La Torre Eiffel aveva una data di scadenza | 54 s | **691** | 6.3 | 13 | [▶️](https://youtube.com/shorts/y7diY4xOWsA) |
+| 13/12 12:24 | Einstein presidente di Israele? Disse no | 50 s | **1.261** | 11.5 | 19 | [▶️](https://youtube.com/shorts/4Hvl-i8dFVg) |
+| 13/12 12:19 | La guerra più breve della storia: 38 minuti | 53 s | **1.100** | 10.0 | 18 | [▶️](https://youtube.com/shorts/8KeFodzve2k) |
+| 13/12 12:19 | Pipì sui denti? I Romani ridevano… ma la tassavano | 52 s | **1.002** | 9.1 | 13 | [▶️](https://youtube.com/shorts/-PIVrEC0TQU) |
+| 12/12 21:42 | Cento unicorni d'oro in tasca a un inglese | 53 s | **215** | 1.7 | 7 | [▶️](https://youtube.com/shorts/So3tevIDiSc) |
+| 12/12 20:50 | Oxford faceva lezione prima che nascesse Tenochtitlan | 65 s | **482** | 3.8 | 7 | [▶️](https://youtube.com/shorts/yPp9jTOFziU) |
 
 ## Connessioni
 
@@ -64,9 +64,9 @@ _Contatore pubblico di YouTube, letto il 17/12 16:59. (Le statistiche di Analyti
 |---|---|
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
-| Costo medio per video | 0.19 $ |
-| Previsione a fine mese | 12.41 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~483 |
+| Costo medio per video | 0.18 $ |
+| Previsione a fine mese | 12.36 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~493 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -75,20 +75,21 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 14 |
-| Esecuzioni totali | 48 (errori: 5, scartati dal controllo fatti: 0) |
-| Tempo medio per video | 8.7 min |
-| Costo Claude stimato | 9.04 $ totali — 0.19 $ a video |
+| Esecuzioni totali | 49 (errori: 5, scartati dal controllo fatti: 0) |
+| Tempo medio per video | 9.2 min |
+| Costo Claude stimato | 9.04 $ totali — 0.18 $ a video |
 
 **Tempo medio per fase (secondi)**
 
 | copione | voce | sottotitoli | clip | montaggio | upload |
 |---|---|---|---|---|---|
-| 81 | 16 | 16 | 69 | 135 | 26 |
+| 78 | 16 | 17 | 69 | 135 | 26 |
 
 ## Ultimi video
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 18/12 01:49 | Il telefono segreto dei narcos era dell'FBI | storia vera | 125.3 s | generato (non caricato) | — | — |
 | 17/12 23:50 | Il pezzo di Spagna rimasto in Francia per una parola | storia di una scoperta | 40.8 s | in uscita 18/12 17:00 | 18/12 17:00 | — |
 | 17/12 12:09 | Il furto al Louvre durato sette minuti | fatto singolo | 48.1 s | in uscita 18/12 12:00 | 18/12 12:00 | — |
 | 17/12 12:00 | Il boss più temuto d'America, preso per le tasse | caccia al boss | 43.6 s | in uscita 18/12 08:00 | 18/12 08:00 | — |
@@ -108,56 +109,57 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 14/12 23:59 | I vichinghi non avevano le corna: colpa di un'opera | mito da sfatare | 52.2 s | in uscita 15/12 18:30 | 15/12 18:30 | — |
 | 14/12 23:53 | La Statua della Libertà era color rame | fatto singolo | 46.5 s | in uscita 15/12 12:30 | 15/12 12:30 | — |
 | 14/12 23:17 | Il computer di 2000 anni fa uscito dal mare | storia di una scoperta | 45.6 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/a8_btGuKmQc) |
-| 14/12 08:00 | I samurai vincevano col fucile, non con la spada | storia di una scoperta | 62.5 s | caricato | 14/12 21:00 | [▶️ guarda](https://youtube.com/shorts/aH4WYyYJhaI) |
 
 ## Dettaglio dell'ultimo video
 
-**Il pezzo di Spagna rimasto in Francia per una parola**
+**Il telefono segreto dei narcos era dell'FBI**
 
-- Argomento: Llívia: un pezzo di Spagna dentro la Francia per colpa di una parola
-- Voce: edge · Clip: pixabay (12 clip)
-- Tempi: copione 0.0s, voce 9.8s, sottotitoli 12.9s, remotion 212.5s, controllo qualità 2.8s
+- Argomento: Operazione Trojan Shield: l'FBI crea ANOM, il telefono criptato dei narcotrafficanti, e legge 27 milioni di messaggi
+- Voce: edge · Clip: pixabay (16 clip)
+- Tempi: copione 0.0s, voce 18.0s, sottotitoli 34.0s, remotion 1164.1s, controllo qualità 11.3s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 40.8s · 2.31 parole/s · Volume -16.0 LUFS
+- Voto copione: 8/10 · Durata 125.3s · 1.98 parole/s · Volume -15.7 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261217-2250-ll-via-un-pezzo-di-spagna-dentro-la-francia-per-co.jpg)
+![Anteprima scene](data/anteprime/20261218-0049-operazione-trojan-shield-l-fbi-crea-anom-il-telefo.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Questo paese spagnolo è dentro la Francia. Nel 1659 Spagna e Francia firmano la pace. La Spagna deve cedere i villaggi di una valle dei Pirenei. I francesi arrivano contenti a prenderseli. Ma Llívia non è un villaggio come gli altri. Ha il titolo di città. E il trattato parla solo di villaggi. Così Llívia resta spagnola, circondata dalla Francia. Dalla Spagna ci si arriva con una strada di pochi chilometri. Per anni è una strada neutrale, senza dogana. Oggi Llívia ha circa millecinquecento abitanti. Ed è successo tutto per una parola sola: città.
+Il telefono dei narcos era dell'FBI. Per tre anni i trafficanti più pericolosi del mondo lo hanno usato, senza saperlo. I grandi narcotrafficanti non usano telefoni normali. Comprano telefoni criptati: niente chiamate, niente GPS, solo messaggi. Nel 2018 l'FBI chiude Phantom Secure, uno dei servizi più usati dai criminali. Migliaia di trafficanti restano senza telefono. Intanto un uomo sta creando un nuovo telefono criptato, ANOM. Ma è nei guai con la giustizia, e fa un patto con l'FBI. L'accordo è semplice: ogni messaggio inviato da un ANOM arriva, in copia segreta, anche alla polizia. E l'app è nascosta dentro una calcolatrice: per aprirla bisogna digitare un calcolo preciso. Nell'ottobre 2018 i primi cinquanta telefoni arrivano ai trafficanti in Australia. Poi il passaparola fa il resto. Anche un grosso narcotrafficante, senza saperlo, lo consiglia ai suoi soci. In tre anni i telefoni diventano quasi dodicimila, in più di cento paesi. Li usano più di trecento organizzazioni criminali: mafie, cartelli, gang di motociclisti. E siccome si sentono al sicuro, scrivono tutto: prezzi, carichi, nascondigli. Si mandano perfino le foto della droga. La polizia legge tutto. In tre anni raccoglie ventisette milioni di messaggi. Poi, l'8 giugno 2021, la polizia fa scattare il blitz in contemporanea in tutto il mondo. Più di ottocento persone vengono arrestate. La polizia sequestra otto tonnellate di cocaina, ventidue di cannabis, duecentocinquanta armi e cinquantacinque auto di lusso. Il telefono più sicuro del mondo era quello della polizia. Segui il canale per la prossima storia vera.
 
 </details>
 
 <details><summary>🎬 Ricerche clip per scena</summary>
 
-1. old map
-2. old map
-3. old map
-4. old map
-5. old map
-6. old map
-7. old map
-8. old map
-9. old map
-10. old map
-11. old map
-12. old map
+1. city night
+2. city night
+3. city night
+4. city night
+5. city night
+6. city night
+7. city night
+8. city night
+9. city night
+10. city night
+11. city night
+12. city night
+13. city night
+14. city night
+15. city night
+16. city night
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- '33 villaggi' non trovato in Wikipedia: tolto il numero
-- Il titolo di città: non detto chi lo diede (fonte incerta su Carlo V)
-- Strada neutrale e senza dogana prima di Schengen (1995): detto 'per anni'
-- Abitanti 1.562 (2025): detto 'circa millecinquecento'
-- Relax: nessun morto, 5 fumetti buffi, finale col sorriso
+- Hakan Ayik non nominato: detto 'un grosso narcotrafficante'
+- Numeri da Wikipedia/Europol/NPR: 11.800 dispositivi (maggio 2021), 27 milioni di messaggi, 800+ arresti, 8 t cocaina, 22 t cannabis, 250 armi, 55 auto
+- Lo sviluppatore (informatore) non nominato
 
 </details>
 
@@ -216,16 +218,16 @@ _Arriverà dopo i primi 5 video pubblicati._
 
 ## Prossimi argomenti
 
-1. Il giorno in cui morirono i dinosauri: l'asteroide cadde in primavera _( fatto singolo )_
-2. Il T. rex è più vicino a noi che allo Stegosauro _( fatto singolo )_
-3. Mary Anning: a 12 anni trova un mostro marino e la scienza non la fa entrare _( fatto singolo )_
-4. I bitcoin nel barattolo dei popcorn: James Zhong rubò 50.000 bitcoin a Silk Road e li nascose in casa _( fatto singolo )_
-5. La guerra delle ossa: due paleontologi così rivali da dinamitare gli scavi _( fatto singolo )_
-6. Il colpo alla Banca del Bangladesh (2016): un errore di battitura ferma un furto da un miliardo _( fatto singolo )_
-7. Il Sahara era verde: 6.000 anni fa c'erano ippopotami e laghi _( fatto singolo )_
-8. L'attacco ransomware al Colonial Pipeline (2021): mezza America senza benzina per una password _( fatto singolo )_
-9. Doggerland: si poteva andare a piedi dall'Inghilterra all'Olanda _( fatto singolo )_
-10. La coppia di Bitfinex: 120.000 bitcoin rubati nel 2016 e lei faceva la rapper 'Razzlekhan' _( fatto singolo )_
+1. Operazione Trojan Shield: l'FBI crea ANOM, il telefono criptato dei narcotrafficanti, e legge 27 milioni di messaggi _( storia vera )_
+2. Il giorno in cui morirono i dinosauri: l'asteroide cadde in primavera _( fatto singolo )_
+3. Il T. rex è più vicino a noi che allo Stegosauro _( fatto singolo )_
+4. Mary Anning: a 12 anni trova un mostro marino e la scienza non la fa entrare _( fatto singolo )_
+5. I bitcoin nel barattolo dei popcorn: James Zhong rubò 50.000 bitcoin a Silk Road e li nascose in casa _( fatto singolo )_
+6. La guerra delle ossa: due paleontologi così rivali da dinamitare gli scavi _( fatto singolo )_
+7. Il colpo alla Banca del Bangladesh (2016): un errore di battitura ferma un furto da un miliardo _( fatto singolo )_
+8. Il Sahara era verde: 6.000 anni fa c'erano ippopotami e laghi _( fatto singolo )_
+9. L'attacco ransomware al Colonial Pipeline (2021): mezza America senza benzina per una password _( fatto singolo )_
+10. Doggerland: si poteva andare a piedi dall'Inghilterra all'Olanda _( fatto singolo )_
 
 ---
 Per fermare tutto: in `config.yaml` metti `attivo: false`.
