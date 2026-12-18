@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 17/12/2026 21:47_
+_Aggiornata: 18/12/2026 01:02_
 
 ## Stato
 
@@ -7,10 +7,10 @@ _Aggiornata: 17/12/2026 21:47_
 |---|---|
 | Interruttore | 🟢 ACCESO |
 | Modalità | 🚀 pubblicazione automatica |
-| Nicchia | storie vere raccontate con gli omini: curiosità di storia (08:00), crimini e scontri veri (12:00), storie buffe e rilassanti (17:00) |
-| Video al giorno | 3 — orari: 08:00, 12:00, 17:00 |
+| Nicchia | storie vere di crimine raccontate con gli omini: mafie, gang, clan, cartelli, colpi famosi, in tutto il mondo (Gio 18/12) |
+| Video al giorno | 1 — orari: 12:00 |
 | Voce | Edge, a rotazione: Diego, Elsa, Isabella |
-| Argomenti in coda | 55 |
+| Argomenti in coda | 54 |
 
 ## 📈 Views vere
 
@@ -65,8 +65,8 @@ _Contatore pubblico di YouTube, letto il 17/12 16:59. (Le statistiche di Analyti
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
 | Costo medio per video | 0.19 $ |
-| Previsione a fine mese | 18.11 $ ✅ dentro il budget |
-| Video ancora possibili col budget | ~473 |
+| Previsione a fine mese | 12.41 $ ✅ dentro il budget |
+| Video ancora possibili col budget | ~483 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
 
@@ -75,7 +75,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | | |
 |---|---|
 | Video caricati | 14 |
-| Esecuzioni totali | 47 (errori: 5, scartati dal controllo fatti: 0) |
+| Esecuzioni totali | 48 (errori: 5, scartati dal controllo fatti: 0) |
 | Tempo medio per video | 8.7 min |
 | Costo Claude stimato | 9.04 $ totali — 0.19 $ a video |
 
@@ -89,6 +89,7 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 
 | Data | Titolo | Formato | Durata | Esito | Uscita | Link |
 |---|---|---|---|---|---|---|
+| 17/12 23:50 | Il pezzo di Spagna rimasto in Francia per una parola | storia di una scoperta | 40.8 s | in uscita 18/12 17:00 | 18/12 17:00 | — |
 | 17/12 12:09 | Il furto al Louvre durato sette minuti | fatto singolo | 48.1 s | in uscita 18/12 12:00 | 18/12 12:00 | — |
 | 17/12 12:00 | Il boss più temuto d'America, preso per le tasse | caccia al boss | 43.6 s | in uscita 18/12 08:00 | 18/12 08:00 | — |
 | 17/12 02:50 | La videochiamata falsa da 25 milioni di dollari | fatto singolo | 49.0 s | in uscita 17/12 12:00 | 17/12 12:00 | — |
@@ -108,29 +109,28 @@ _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella
 | 14/12 23:53 | La Statua della Libertà era color rame | fatto singolo | 46.5 s | in uscita 15/12 12:30 | 15/12 12:30 | — |
 | 14/12 23:17 | Il computer di 2000 anni fa uscito dal mare | storia di una scoperta | 45.6 s | caricato | subito | [▶️ guarda](https://youtube.com/shorts/a8_btGuKmQc) |
 | 14/12 08:00 | I samurai vincevano col fucile, non con la spada | storia di una scoperta | 62.5 s | caricato | 14/12 21:00 | [▶️ guarda](https://youtube.com/shorts/aH4WYyYJhaI) |
-| 14/12 05:02 | I samurai vincevano col fucile, non con la spada | mito da sfatare | 58.3 s | caricato | 14/12 21:00 | [▶️ guarda](https://youtube.com/shorts/xz8-ugO6Mdw) |
 
 ## Dettaglio dell'ultimo video
 
-**Il furto al Louvre durato sette minuti**
+**Il pezzo di Spagna rimasto in Francia per una parola**
 
-- Argomento: Il furto dei gioielli della corona al Louvre (ottobre 2025): 7 minuti con un montacarichi da trasloco
-- Voce: edge · Clip: pixabay (14 clip)
-- Tempi: copione 0.0s, voce 11.2s, sottotitoli 19.5s, remotion 561.3s, controllo qualità 6.2s
+- Argomento: Llívia: un pezzo di Spagna dentro la Francia per colpa di una parola
+- Voce: edge · Clip: pixabay (12 clip)
+- Tempi: copione 0.0s, voce 9.8s, sottotitoli 12.9s, remotion 212.5s, controllo qualità 2.8s
 - Claude: 0 chiamate, 0 ricerche web, ~0.00 $
 
 ### 🩺 Controllo qualità automatico: **93/100**
 
 - Coerenza immagini: 100/100 (per scena: )
-- Voto copione: 8/10 · Durata 48.1s · 2.23 parole/s · Volume -16.0 LUFS
+- Voto copione: 8/10 · Durata 40.8s · 2.31 parole/s · Volume -16.0 LUFS
 
 - ⚠️ Poca varietà: solo 1 tipi di animazione
 
-![Anteprima scene](data/anteprime/20261217-1109-il-furto-dei-gioielli-della-corona-al-louvre-ottob.jpg)
+![Anteprima scene](data/anteprime/20261217-2250-ll-via-un-pezzo-di-spagna-dentro-la-francia-per-co.jpg)
 
 <details><summary>📝 Copione</summary>
 
-Sette minuti per rubare i gioielli di Napoleone. Parigi, ottobre 2025: il Louvre ha appena aperto. Sotto una finestra arriva un camion con la scala. Due uomini vestiti da operai salgono. Con un flessibile tagliano il vetro della Galleria di Apollo. Aprono due vetrine e prendono otto gioielli. Poi scappano su due scooter. Ma nella fuga cade la corona dell'imperatrice Eugenia. La corona resta per strada, ammaccata. Sullo scooter però resta il DNA di un sospettato. Lo fermano all'aeroporto, mentre sta per partire. Poi vengono accusate altre tre persone. Ma gli altri sette gioielli non si trovano più. Sono bastati sette minuti per far sparire un tesoro.
+Questo paese spagnolo è dentro la Francia. Nel 1659 Spagna e Francia firmano la pace. La Spagna deve cedere i villaggi di una valle dei Pirenei. I francesi arrivano contenti a prenderseli. Ma Llívia non è un villaggio come gli altri. Ha il titolo di città. E il trattato parla solo di villaggi. Così Llívia resta spagnola, circondata dalla Francia. Dalla Spagna ci si arriva con una strada di pochi chilometri. Per anni è una strada neutrale, senza dogana. Oggi Llívia ha circa millecinquecento abitanti. Ed è successo tutto per una parola sola: città.
 
 </details>
 
@@ -148,19 +148,16 @@ Sette minuti per rubare i gioielli di Napoleone. Parigi, ottobre 2025: il Louvre
 10. old map
 11. old map
 12. old map
-13. old map
-14. old map
 
 </details>
 
 <details><summary>🔎 Correzioni del controllo fatti</summary>
 
-- Sospettati solo accusati, non condannati: nessun nome, 'sospettato', 'accusate'
-- Durata: sette minuti in tutto, meno di quattro dentro (ABC, Al Jazeera): detto 'sette minuti'
-- Primo piano europeo = 'second floor' americano: detto solo 'salgono'
-- Valore incerto (88 milioni di euro / 102 milioni di dollari): non detto
-- Gioielli ancora spariti a ottobre 2026 (Tribune): 'non si trovano più'
-- Niente 'come si fa': nessun dettaglio tecnico oltre a ciò che hanno riportato tutti i giornali
+- '33 villaggi' non trovato in Wikipedia: tolto il numero
+- Il titolo di città: non detto chi lo diede (fonte incerta su Carlo V)
+- Strada neutrale e senza dogana prima di Schengen (1995): detto 'per anni'
+- Abitanti 1.562 (2025): detto 'circa millecinquecento'
+- Relax: nessun morto, 5 fumetti buffi, finale col sorriso
 
 </details>
 
