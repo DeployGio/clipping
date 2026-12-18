@@ -156,8 +156,8 @@ def invia_bozza(token: str, video: Path) -> str:
             if u.status_code not in atteso:
                 raise RuntimeError(f"TikTok upload pezzo {i + 1}/{n}: HTTP {u.status_code} {u.text[:200]}")
     # controlla che sia arrivato nella casella
-    for _ in range(20):
-        time.sleep(6)
+    for _ in range(5):  # al massimo ~25 s: lo stato finale lo legge il giro successivo
+        time.sleep(5)
         s = requests.post(f"{API}/post/publish/status/fetch/", headers=h, json={"publish_id": pid}, timeout=30).json()
         st = (s.get("data") or {}).get("status")
         if st in ("SEND_TO_USER_INBOX", "PUBLISH_COMPLETE"):
@@ -226,7 +226,7 @@ def invia_coda() -> int:
                 _gh("release", "delete-asset", TAG, it["file"], "-y")
             fatti += 1
             print(f"TikTok: '{it['titolo']}' è nelle bozze. Didascalia: {it['didascalia']}")
-            time.sleep(12)  # limite: 6 richieste al minuto
+            time.sleep(10)  # limite: 6 richieste al minuto
     _save(items[-60:])
     controlla_stati(token)
     return fatti
