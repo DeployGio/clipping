@@ -10,6 +10,9 @@
 > - **Racconto con un filo, dall'inizio alla fine** (Gio: "il testo deve spiegare la storia, avere un filo, e alla fine deve
 >   sembrare che la storia finisce"): aggancio -> chi sono -> il conflitto -> la svolta -> il colpo di scena -> come va a finire ->
 >   una frase che chiude il cerchio tornando all'aggancio. Niente frasi telegrafiche senza verbo.
+> - **Dialoghi (Gio 18/12): solo se servono e se la storia resta coerente.** Battute brevi nei fumetti degli omini (quello che
+>   i personaggi si dicono in quel momento, verosimile, mai inventare citazioni attribuite a persone vere come se fossero
+>   reali: frasi documentate tra virgolette, il resto come battuta generica del momento). Se non aggiungono niente, niente dialoghi.
 > - **Durata (Gio 18/12): 1:30-2:00 va benissimo** ("per spiegare ci stanno"): 220-300 parole, 18-30 tappe. Spiega TUTTA la storia.
 > - **Tipi di storia che Gio vuole** (18/12): un hacker di oggi che fa un colpo e poi si spiega tutta la storia; le gang di
 >   Marsiglia (chi sono, come è iniziata la guerra, cosa succede oggi); un regolamento di conti finito male (es. una gang che
