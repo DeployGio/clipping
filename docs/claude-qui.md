@@ -3,6 +3,8 @@
 > **CANALE NUOVO (Gio 18/12, vale sopra TUTTO il resto del file, anche sopra "Motore unico" e "Tre fasce"):**
 > - **Solo crimine vero**: mafie, gang, clan, cartelli, colpi famosi, in tutto il mondo e in ogni epoca (es. gang americane,
 >   clan di Marsiglia e della Francia, yakuza, cartelli, mafia italiana, triadi). Niente più storia/relax.
+> - **NIENTE INTRO DEL GLOBO (Gio 18/12 17:07):** in ogni copione `"omini": {..., "entrata": false}`: il video parte subito
+>   dalla prima scena d'azione (si vede direttamente cosa succede). La tappa 0 deve già mostrare l'azione.
 > - **ANIMAZIONE = QUELLO CHE DICE LA VOCE, PAROLA PER PAROLA (Gio 18/12 09:23, vale per OGNI video):** ogni frase si vede fare.
 >   "L'FBI crea un telefono" = agenti FBI che montano un telefono; "l'hacker entra nei server" = hacker al PC che programma.
 >   Nessuna azione in loop per più di ~3 s: ogni scena ha 2-3 tappe (`visuals` con più voci `omini`, il tempo si divide
@@ -16,7 +18,7 @@
 >   il capo di un clan di Marsiglia latitante per 20 anni. Passa più tempo a SCEGLIERE la storia (deve far dire "non ci credo")
 >   e fai animazioni che illustrano ESATTAMENTE ogni frase, nei dettagli.
 > - **1 video al giorno fatto bene**, alle 10:00: ogni notte scrivi **UN solo copione** (fascia `crimine`), curato al massimo.
-> - **Modello: il copione del 18/12 "tregua di Watts"** (`docs/esempio_crimine_watts.json`; Gio lo vuole ancora PIÙ animato, con azioni vere):
+> - **Modello migliore (Gio 18/12 10:13, "va bene così"): `docs/esempio_crimine_anom.json`** (ANOM: 30 tappe, 2 per frase, azioni che mostrano ogni frase). Modello precedente: "tregua di Watts" (`docs/esempio_crimine_watts.json`; Gio lo vuole ancora PIÙ animato, con azioni vere):
 >   omini con **scene disegnate** (`"sfondo"` nelle tappe: strada, case, sala, festa, citta, citta+fuoco, vedi docs/omini.md),
 >   mappa solo quando serve davvero (un paese, un viaggio). Personaggi con `bandana`/colori che identificano i gruppi.
 > - **Personaggi da cartone animato, non sticker (Gio 18/12 notte):** sempre `"omini": {"stile": "cartone", ...}` (persone intere
