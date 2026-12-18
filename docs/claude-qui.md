@@ -7,6 +7,11 @@
 > - **Modello: il copione del 18/12 "tregua di Watts"** (`docs/esempio_crimine_watts.json`; Gio lo vuole ancora PIÙ animato, con azioni vere):
 >   omini con **scene disegnate** (`"sfondo"` nelle tappe: strada, case, sala, festa, citta, citta+fuoco, vedi docs/omini.md),
 >   mappa solo quando serve davvero (un paese, un viaggio). Personaggi con `bandana`/colori che identificano i gruppi.
+> - **Personaggi da cartone animato, non sticker (Gio 18/12 notte):** sempre `"omini": {"stile": "cartone", ...}` (persone intere
+>   con braccia e gambe che si muovono, vedi docs/omini.md "Personaggi da cartone animato") e un'azione in ogni tappa.
+> - **Storie come piacciono a Gio:** es. una gang americana cerca un ragazzo, trova uno che gli somiglia e lo accoltella; lui
+>   corre fino all'ospedale ma muore davanti all'ingresso. Raccontare tutto con i dettagli veri, MA la violenza non si vede
+>   (stacco, barcolla, sirena, ospedale).
 > - **Racconto con un filo, dall'inizio alla fine** (Gio: "il testo deve spiegare la storia, avere un filo, e alla fine deve
 >   sembrare che la storia finisce"): aggancio -> chi sono -> il conflitto -> la svolta -> il colpo di scena -> come va a finire ->
 >   una frase che chiude il cerchio tornando all'aggancio. Niente frasi telegrafiche senza verbo.
