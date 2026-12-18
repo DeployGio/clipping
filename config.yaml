@@ -26,10 +26,10 @@ video:
   durata_secondi: [60, 85]     # Gio 18/12: una storia raccontata bene, con un filo, voce più lenta (prima 40-50 s)
   video_al_giorno: 1           # Gio 18/12: uno al giorno, fatto bene (prima 3)
   # Orari di pubblicazione (ora italiana). Ne usa i primi `video_al_giorno`.
-  orari_pubblicazione: ["12:00"]   # Gio 18/12: un solo video (prima 08:00, 12:00, 17:00)
+  orari_pubblicazione: ["10:00"]   # Gio 18/12: un solo video al giorno, alle 10 (prima 08:00, 12:00, 17:00)
   # Gio 15/12 notte: ogni orario ha il suo tipo di storia (campo "fascia" del copione, vedi docs/claude-qui.md).
   # Se per un orario non c'è un copione della sua fascia si usa il primo pronto, così il video esce comunque.
-  fasce: {"12:00": "crimine"}   # Gio 18/12: solo crimine
+  fasce: {"10:00": "crimine"}   # Gio 18/12: solo crimine
   # "diretta" (Gio 14/12): i video si montano la mattina e escono su YouTube già pubblici all'orario esatto
   # (workflow "Pubblica all'orario"); "programmata": caricati subito e programmati con publishAt.
   pubblicazione: "diretta"

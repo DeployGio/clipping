@@ -3,7 +3,7 @@
 > **CANALE NUOVO (Gio 18/12, vale sopra TUTTO il resto del file, anche sopra "Motore unico" e "Tre fasce"):**
 > - **Solo crimine vero**: mafie, gang, clan, cartelli, colpi famosi, in tutto il mondo e in ogni epoca (es. gang americane,
 >   clan di Marsiglia e della Francia, yakuza, cartelli, mafia italiana, triadi). Niente più storia/relax.
-> - **1 video al giorno fatto bene**, alle 12:00: ogni notte scrivi **UN solo copione** (fascia `crimine`), curato al massimo.
+> - **1 video al giorno fatto bene**, alle 10:00: ogni notte scrivi **UN solo copione** (fascia `crimine`), curato al massimo.
 > - **Modello: il copione del 18/12 "tregua di Watts"** (`data/copioni_pronti/20261218-1200-crimine-gang-watts.json`, poi nello storico):
 >   omini con **scene disegnate** (`"sfondo"` nelle tappe: strada, case, sala, festa, citta, citta+fuoco, vedi docs/omini.md),
 >   mappa solo quando serve davvero (un paese, un viaggio). Personaggi con `bandana`/colori che identificano i gruppi.
@@ -16,7 +16,9 @@
 >   fotogramma (suono di nastro). L'ultima tappa deve somigliare alla prima.
 > - **Copertina** con i protagonisti dell'animazione: `"omini": {..., "copertina_tappa": N}` = la tappa più forte con i
 >   personaggi (mai una tappa sulla mappa).
-> - Il montaggio ora si fa di nuovo in QUESTO repo (non nel motore): il workflow giornaliero monta e mette in uscita alle 12:00.
+> - Il montaggio ora si fa di nuovo in QUESTO repo (non nel motore): il workflow giornaliero monta e mette in uscita alle 10:00.
+>   **Fatti specifici e dati reali** (Gio 18/12): niente racconto generico, ogni tappa = un episodio preciso trovato in rete
+>   (date, luoghi, cifre, nomi di gruppi), e l'animazione lo MOSTRA con un'azione (vedi "azioni" in docs/omini.md).
 >   Regole crimine invariate: 3+ fonti, niente violenza esplicita né glorificazione, niente nomi di vivi non condannati.
 > **MOTORE UNICO (Gio 17/12, vale sopra tutto il resto del file):** i video li monta il repo pubblico DeployGio/motore, non questo repo. Qui NON modificare codice né workflow (cartelle `clipping/`, `video/`, `scripts/`, `.github/`): fai solo copioni, regole e dati in `data/`. Le correzioni al codice che vorresti fare scrivile come idee in `data/prossima_notte.md`, sotto "Per il motore". Dopo il push dei copioni avvia il workflow giornaliero come sempre: il motore li monta da solo agli orari.
 

@@ -7,6 +7,8 @@ name: Pubblica all'orario
 # e una di riserva 15 minuti dopo, nel caso GitHub salti la prima. Se non c'è niente da pubblicare finisce subito.
 on:
   schedule:
+    - cron: "57 8 * * *"    # 10:00 Italia (Gio 18/12: un solo video al giorno, alle 10)
+    - cron: "12 9 * * *"    # riserva
     - cron: "57 6 * * *"    # 08:00 Italia
     - cron: "12 7 * * *"    # riserva
     - cron: "57 10 * * *"   # 12:00 Italia
