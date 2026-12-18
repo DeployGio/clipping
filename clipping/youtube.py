@@ -62,25 +62,38 @@ def free_slots(cfg: dict, horizon_hours: float = 24) -> list[datetime]:
     tz = ZoneInfo(v["fuso_orario"])
     now = datetime.now(tz)
     taken = set()
+    per_day: dict[str, int] = {}  # Gio 18/12: "solo un video al giorno" -> un giorno già pieno non prende altri video
     try:
         for h in json.loads((DATA / "storico.json").read_text(encoding="utf-8")):
-            if h.get("video_id") and h.get("pubblicazione"):
-                taken.add(datetime.fromisoformat(h["pubblicazione"]).astimezone(tz).strftime("%Y-%m-%d %H:%M"))
+            if not h.get("video_id"):
+                continue
+            when_s = h.get("pubblicazione") or h.get("creato")  # pubblicati "subito": conta il momento del caricamento
+            if not when_s:
+                continue
+            w = datetime.fromisoformat(when_s).astimezone(tz)
+            if h.get("pubblicazione"):
+                taken.add(w.strftime("%Y-%m-%d %H:%M"))
+            per_day[w.strftime("%Y-%m-%d")] = per_day.get(w.strftime("%Y-%m-%d"), 0) + 1
     except Exception as e:
         print(f"Storico non leggibile: {e}")
     try:  # video già montati che aspettano il loro orario (pubblicazione diretta)
         from . import uscita
-        taken |= uscita.taken()
+        for x in uscita.taken():
+            taken.add(x)
+            per_day[x[:10]] = per_day.get(x[:10], 0) + 1
     except Exception as e:
         print(f"Video in uscita non leggibili: {e}")
+    max_day = int(v.get("video_al_giorno", 3))
     out = []
     for day in (0, 1):
         for hhmm in v["orari_pubblicazione"]:
             hh, mm = map(int, hhmm.split(":"))
             when = (now + timedelta(days=day)).replace(hour=hh, minute=mm, second=0, microsecond=0)
             if now + timedelta(minutes=20) <= when <= now + timedelta(hours=horizon_hours) \
-                    and when.strftime("%Y-%m-%d %H:%M") not in taken:
+                    and when.strftime("%Y-%m-%d %H:%M") not in taken \
+                    and per_day.get(when.strftime("%Y-%m-%d"), 0) < max_day:
                 out.append(when)
+                per_day[when.strftime("%Y-%m-%d")] = per_day.get(when.strftime("%Y-%m-%d"), 0) + 1
     # orari una tantum (es. "2026-12-13 22:00"), chiesti da Gio
     for x in v.get("orari_extra", []) or []:
         when = datetime.strptime(x, "%Y-%m-%d %H:%M").replace(tzinfo=tz)

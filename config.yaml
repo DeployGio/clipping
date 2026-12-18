@@ -10,26 +10,26 @@ attivo: true
 # Se true genera il video ma NON lo carica su YouTube (utile per i test).
 solo_test: false
 
-# Motore unico (Gio 17/12): i video li monta DeployGio/motore (repo pubblico, minuti gratis) e li mette nella release
-# "in-uscita" di questo repo; la pubblicazione su YouTube e TikTok resta qui. Per tornare a montare qui: togli la riga dove_montare.
-dove_montare: "motore"
+# Gio 18/12: il canale diventa SOLO crimine (mafie, gang, clan...) in stile omini con scene disegnate (sfondi), 1 video al
+# giorno fatto bene. Gli sfondi, il finale riavvolto e la copertina scelta esistono solo in questo repo, quindi i video si
+# montano di nuovo QUI (prima li montava DeployGio/motore con  dove_montare: "motore": rimetterla solo quando il motore li avrà).
 
 canale:
   motore: "omini"             # format del motore: omini (storie con gli omini) / atlante (globo, Mappamondo)
-  nicchia: "storie vere raccontate con gli omini: curiosità di storia (08:00), crimini e scontri veri (12:00), storie buffe e rilassanti (17:00)"
+  nicchia: "storie vere di crimine raccontate con gli omini: mafie, gang, clan, cartelli, colpi famosi, in tutto il mondo (Gio 18/12)"
   lingua: "it"                 # lingua dei copioni e della voce (it / en)
   pubblico: "adulti curiosi, 18-45 anni"
   tono: "meravigliato ma preciso, ritmo veloce, frasi brevi, niente clickbait falso"
   cta_finale: "Seguimi per una curiosità al giorno."
 
 video:
-  durata_secondi: [40, 50]     # Gio 15/12: omini 40-50 s (i migliori 50-53 s, quelli da 66-79 s non vanno meglio)
-  video_al_giorno: 3
+  durata_secondi: [80, 130]    # Gio 18/12: "non farti problema a fare video da 1:30 o 2 minuti per spiegare" (prima 40-50 s)
+  video_al_giorno: 1           # Gio 18/12: uno al giorno, fatto bene (prima 3)
   # Orari di pubblicazione (ora italiana). Ne usa i primi `video_al_giorno`.
-  orari_pubblicazione: ["08:00", "12:00", "17:00"]   # Gio 16/12: "posta prima"
+  orari_pubblicazione: ["10:00"]   # Gio 18/12: un solo video al giorno, alle 10 (prima 08:00, 12:00, 17:00)
   # Gio 15/12 notte: ogni orario ha il suo tipo di storia (campo "fascia" del copione, vedi docs/claude-qui.md).
   # Se per un orario non c'è un copione della sua fascia si usa il primo pronto, così il video esce comunque.
-  fasce: {"08:00": "storia", "12:00": "crimine", "17:00": "relax"}
+  fasce: {"10:00": "crimine"}   # Gio 18/12: solo crimine
   # "diretta" (Gio 14/12): i video si montano la mattina e escono su YouTube già pubblici all'orario esatto
   # (workflow "Pubblica all'orario"); "programmata": caricati subito e programmati con publishAt.
   pubblicazione: "diretta"
@@ -37,7 +37,7 @@ video:
   fuso_orario: "Europe/Rome"
   privacy: "public"            # public / unlisted / private
   categoria_youtube: 27        # 27 = Istruzione, 28 = Scienza e tecnologia
-  tag_base: ["curiosità", "shorts", "storia"]
+  tag_base: ["crimine", "shorts", "storia vera"]
   contenuto_sintetico: false   # dichiarazione "contenuti alterati o sintetici"
 
 budget:
@@ -65,7 +65,7 @@ voce:
   # Gio 14/12 notte: "migliora dizione e cadenza, sennò non si capisce" -> un filo più lente e frase per frase
   # (ogni frase con la sua intonazione e una pausa vera tra una e l'altra, invece di tutto il testo in un colpo)
   continua: false
-  pausa_frasi: 0.18            # Gio 15/12: "parla più veloce" (ritmo da Short, pause corte)
+  pausa_frasi: 0.3             # Gio 18/12: "la voce è troppo rapida" per raccontare una storia (prima 0.18)
   rotazione:                   # Gio 15/12: più veloce · Gio 13/12: si alternano video dopo video (in ordine)
     - {voce: "it-IT-DiegoNeural", velocita: "+10%", tono: "+0Hz"}
     - {voce: "it-IT-ElsaNeural", velocita: "+7%", tono: "-2Hz"}

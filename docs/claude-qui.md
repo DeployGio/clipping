@@ -1,5 +1,39 @@
 # Lavoro quotidiano di "Claude qui" (0 crediti API)
 
+> **CANALE NUOVO (Gio 18/12, vale sopra TUTTO il resto del file, anche sopra "Motore unico" e "Tre fasce"):**
+> - **Solo crimine vero**: mafie, gang, clan, cartelli, colpi famosi, in tutto il mondo e in ogni epoca (es. gang americane,
+>   clan di Marsiglia e della Francia, yakuza, cartelli, mafia italiana, triadi). Niente più storia/relax.
+> - **1 video al giorno fatto bene**, alle 10:00: ogni notte scrivi **UN solo copione** (fascia `crimine`), curato al massimo.
+> - **Modello: il copione del 18/12 "tregua di Watts"** (`docs/esempio_crimine_watts.json`; Gio lo vuole ancora PIÙ animato, con azioni vere):
+>   omini con **scene disegnate** (`"sfondo"` nelle tappe: strada, case, sala, festa, citta, citta+fuoco, vedi docs/omini.md),
+>   mappa solo quando serve davvero (un paese, un viaggio). Personaggi con `bandana`/colori che identificano i gruppi.
+> - **Personaggi da cartone animato, non sticker (Gio 18/12 notte):** sempre `"omini": {"stile": "cartone", ...}` (persone intere
+>   con braccia e gambe che si muovono, vedi docs/omini.md "Personaggi da cartone animato") e un'azione in ogni tappa.
+> - **Storie come piacciono a Gio:** es. una gang americana cerca un ragazzo, trova uno che gli somiglia e lo accoltella; lui
+>   corre fino all'ospedale ma muore davanti all'ingresso. Raccontare tutto con i dettagli veri, MA la violenza non si vede
+>   (stacco, barcolla, sirena, ospedale).
+> - **Racconto con un filo, dall'inizio alla fine** (Gio: "il testo deve spiegare la storia, avere un filo, e alla fine deve
+>   sembrare che la storia finisce"): aggancio -> chi sono -> il conflitto -> la svolta -> il colpo di scena -> come va a finire ->
+>   una frase che chiude il cerchio tornando all'aggancio. Niente frasi telegrafiche senza verbo.
+> - **Dialoghi (Gio 18/12): solo se servono e se la storia resta coerente.** Battute brevi nei fumetti degli omini (quello che
+>   i personaggi si dicono in quel momento, verosimile, mai inventare citazioni attribuite a persone vere come se fossero
+>   reali: frasi documentate tra virgolette, il resto come battuta generica del momento). Se non aggiungono niente, niente dialoghi.
+> - **Durata (Gio 18/12): 1:30-2:00 va benissimo** ("per spiegare ci stanno"): 220-300 parole, 18-30 tappe. Spiega TUTTA la storia.
+> - **Tipi di storia che Gio vuole** (18/12): un hacker di oggi che fa un colpo e poi si spiega tutta la storia; le gang di
+>   Marsiglia (chi sono, come è iniziata la guerra, cosa succede oggi); un regolamento di conti finito male (es. una gang che
+>   colpisce la persona sbagliata: raccontare chi, perché, l'errore e le conseguenze, senza mostrare la violenza esplicita);
+>   come è nato uno dei più grandi boss (gang americane, cartelli, mafie): da ragazzo a capo, fino alla caduta.
+> - **Voce più lenta**: nel copione `"voce": {"voce": "it-IT-DiegoNeural", "velocita": "+5%", "tono": "+0Hz"}` (ignora l'avviso
+>   del validatore che chiede +20%).
+> - **Finale riavvolto**: `"omini": {..., "riavvolgi": true}` = dopo l'ultima frase il video torna indietro fino al primo
+>   fotogramma (suono di nastro). L'ultima tappa deve somigliare alla prima.
+> - **Copertina** con i protagonisti dell'animazione: `"omini": {..., "copertina_tappa": N}` = la tappa più forte con i
+>   personaggi (mai una tappa sulla mappa).
+> - Il montaggio ora si fa di nuovo in QUESTO repo (non nel motore): il workflow giornaliero monta e mette in uscita alle 10:00.
+>   **Fatti specifici e dati reali** (Gio 18/12): niente racconto generico, ogni tappa = un episodio preciso trovato in rete
+>   (date, luoghi, cifre, nomi di gruppi), e l'animazione lo MOSTRA con un'azione (vedi "Azioni degli omini" in docs/omini.md): ogni tappa almeno un omino che FA qualcosa (pugno, corsa, caduta,
+>   arresto...), non omini fermi che parlano.
+>   Regole crimine invariate: 3+ fonti, niente violenza esplicita né glorificazione, niente nomi di vivi non condannati.
 > **MOTORE UNICO (Gio 17/12, vale sopra tutto il resto del file):** i video li monta il repo pubblico DeployGio/motore, non questo repo. Qui NON modificare codice né workflow (cartelle `clipping/`, `video/`, `scripts/`, `.github/`): fai solo copioni, regole e dati in `data/`. Le correzioni al codice che vorresti fare scrivile come idee in `data/prossima_notte.md`, sotto "Per il motore". Dopo il push dei copioni avvia il workflow giornaliero come sempre: il motore li monta da solo agli orari.
 
 
