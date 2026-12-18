@@ -1,0 +1,1268 @@
+{
+ "fascia": "crimine",
+ "argomento": "Operazione Trojan Shield: l'FBI crea ANOM, il telefono criptato dei narcotrafficanti, e legge 27 milioni di messaggi",
+ "angolo": "il telefono più sicuro del mondo era della polizia: app nella calcolatrice, passaparola tra i trafficanti, blitz mondiale dell'8 giugno 2021",
+ "formato": "storia vera",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-18",
+ "copione": {
+  "filo_narrativo": "Dopo la chiusura di Phantom Secure (2018), uno sviluppatore che creava il telefono criptato ANOM, nei guai con la giustizia, lo consegna all'FBI. Ogni messaggio ha una copia segreta per la polizia; l'app è nascosta in una calcolatrice. I primi 50 telefoni vanno in Australia nell'ottobre 2018; col passaparola (anche di un narcotrafficante inconsapevole) diventano circa 11.800 in oltre 100 paesi, usati da più di 300 organizzazioni. I criminali scrivono di carichi e mandano foto della droga. La polizia raccoglie 27 milioni di messaggi. L'8 giugno 2021 blitz mondiale: oltre 800 arresti, 8 tonnellate di cocaina, 22 di cannabis, 250 armi, 55 auto di lusso, oltre 48 milioni di dollari.",
+  "titolo": "Il telefono segreto dei narcos era dell'FBI",
+  "musica": "Mountain-King",
+  "voce": {
+   "voce": "it-IT-DiegoNeural",
+   "velocita": "+5%",
+   "tono": "+0Hz"
+  },
+  "copertina": [
+   "IL TELEFONO",
+   "ERA DELL'FBI"
+  ],
+  "descrizione": "Per tre anni mafie, cartelli e gang hanno usato ANOM, il telefono criptato più sicuro del mondo. Lo aveva creato l'FBI. 27 milioni di messaggi letti e oltre 800 arresti in un giorno. #anom #fbi #narcos #truecrime #shorts",
+  "tag": [
+   "anom",
+   "fbi",
+   "trojan shield",
+   "narcotraffico",
+   "telefono criptato",
+   "mafia",
+   "cartelli",
+   "true crime",
+   "crimine vero",
+   "2021"
+  ],
+  "pronuncia": {
+   "FBI": "èffe bi ài",
+   "ANOM": "Ànom",
+   "GPS": "gi pi èsse",
+   "Phantom Secure": "Fàntom Sechiùr"
+  },
+  "scene": [
+   {
+    "testo": "Il telefono dei narcos era dell'FBI. Per tre anni i trafficanti più pericolosi del mondo lo hanno usato, senza saperlo.",
+    "cosa_si_vede": "scena animata con personaggi da cartone",
+    "ricerca_video": "city night",
+    "ricerche_alternative": [
+     "phone"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "I grandi narcotrafficanti non usano telefoni normali. Comprano telefoni criptati: niente chiamate, niente GPS, solo messaggi.",
+    "cosa_si_vede": "scena animata con personaggi da cartone",
+    "ricerca_video": "city night",
+    "ricerche_alternative": [
+     "phone"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 1,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Nel 2018 l'FBI chiude Phantom Secure, uno dei servizi più usati dai criminali. Migliaia di trafficanti restano senza telefono.",
+    "cosa_si_vede": "scena animata con personaggi da cartone",
+    "ricerca_video": "city night",
+    "ricerche_alternative": [
+     "phone"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 2,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Intanto un uomo sta creando un nuovo telefono criptato, ANOM. Ma è nei guai con la giustizia, e fa un patto con l'FBI.",
+    "cosa_si_vede": "scena animata con personaggi da cartone",
+    "ricerca_video": "city night",
+    "ricerche_alternative": [
+     "phone"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 3,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "L'accordo è semplice: ogni messaggio inviato da un ANOM arriva, in copia segreta, anche alla polizia.",
+    "cosa_si_vede": "scena animata con personaggi da cartone",
+    "ricerca_video": "city night",
+    "ricerche_alternative": [
+     "phone"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 4,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "E l'app è nascosta dentro una calcolatrice: per aprirla bisogna digitare un calcolo preciso.",
+    "cosa_si_vede": "scena animata con personaggi da cartone",
+    "ricerca_video": "city night",
+    "ricerche_alternative": [
+     "phone"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 5,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Nell'ottobre 2018 i primi cinquanta telefoni arrivano ai trafficanti in Australia.",
+    "cosa_si_vede": "scena animata con personaggi da cartone",
+    "ricerca_video": "city night",
+    "ricerche_alternative": [
+     "phone"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 6,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Poi il passaparola fa il resto. Anche un grosso narcotrafficante, senza saperlo, lo consiglia ai suoi soci.",
+    "cosa_si_vede": "scena animata con personaggi da cartone",
+    "ricerca_video": "city night",
+    "ricerche_alternative": [
+     "phone"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 7,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "In tre anni i telefoni diventano quasi dodicimila, in più di cento paesi.",
+    "cosa_si_vede": "scena animata con personaggi da cartone",
+    "ricerca_video": "city night",
+    "ricerche_alternative": [
+     "phone"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 8,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Li usano più di trecento organizzazioni criminali: mafie, cartelli, gang di motociclisti.",
+    "cosa_si_vede": "scena animata con personaggi da cartone",
+    "ricerca_video": "city night",
+    "ricerche_alternative": [
+     "phone"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 9,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "E siccome si sentono al sicuro, scrivono tutto: prezzi, carichi, nascondigli. Si mandano perfino le foto della droga.",
+    "cosa_si_vede": "scena animata con personaggi da cartone",
+    "ricerca_video": "city night",
+    "ricerche_alternative": [
+     "phone"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 10,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "La polizia legge tutto. In tre anni raccoglie ventisette milioni di messaggi.",
+    "cosa_si_vede": "scena animata con personaggi da cartone",
+    "ricerca_video": "city night",
+    "ricerche_alternative": [
+     "phone"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 11,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Poi, l'8 giugno 2021, la polizia fa scattare il blitz in contemporanea in tutto il mondo.",
+    "cosa_si_vede": "scena animata con personaggi da cartone",
+    "ricerca_video": "city night",
+    "ricerche_alternative": [
+     "phone"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 12,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Più di ottocento persone vengono arrestate.",
+    "cosa_si_vede": "scena animata con personaggi da cartone",
+    "ricerca_video": "city night",
+    "ricerche_alternative": [
+     "phone"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 13,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "La polizia sequestra otto tonnellate di cocaina, ventidue di cannabis, duecentocinquanta armi e cinquantacinque auto di lusso.",
+    "cosa_si_vede": "scena animata con personaggi da cartone",
+    "ricerca_video": "city night",
+    "ricerche_alternative": [
+     "phone"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 14,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Il telefono più sicuro del mondo era quello della polizia. Segui il canale per la prossima storia vera.",
+    "cosa_si_vede": "scena animata con personaggi da cartone",
+    "ricerca_video": "city night",
+    "ricerche_alternative": [
+     "phone"
+    ],
+    "visuals": [
+     {
+      "tipo": "omini",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 15,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   }
+  ],
+  "omini": {
+   "stile": "cartone",
+   "personaggi": {
+    "agente": {
+     "tipo": "politico",
+     "colori": [
+      "#1E2A44",
+      "#3D7BE0",
+      "#1A2236"
+     ],
+     "pelle": "#F1C9A5",
+     "capelli": "#3B2412"
+    },
+    "agente2": {
+     "tipo": "poliziotto",
+     "pelle": "#E0B48C",
+     "capelli": "#8A5A2B"
+    },
+    "narco": {
+     "tipo": "generico",
+     "colori": [
+      "#2A2A2E",
+      "#E8C14A",
+      "#1E1E22"
+     ],
+     "pelle": "#C98E62",
+     "capelli": "#1A1A1A",
+     "barba": true
+    },
+    "narco2": {
+     "tipo": "ragazzo",
+     "colori": [
+      "#5E3A8C",
+      "#1A1A1A",
+      "#2F3E5C"
+     ],
+     "pelle": "#E3B48A",
+     "capelli": "#2A1A10"
+    },
+    "biker": {
+     "tipo": "generico",
+     "colori": [
+      "#1A1A1A",
+      "#B3261E",
+      "#2A2A30"
+     ],
+     "pelle": "#F1C9A5",
+     "capelli": "#5B3A1E",
+     "barba": true
+    },
+    "boss": {
+     "tipo": "mafioso",
+     "pelle": "#E8C09A",
+     "capelli": "#2A2A2A",
+     "baffi": true
+    },
+    "informatore": {
+     "tipo": "hacker",
+     "pelle": "#E8C09A"
+    }
+   },
+   "tappe": [
+    {
+     "sfondo": "ufficio",
+     "omini": [
+      {
+       "chi": "agente",
+       "schermo": [
+        800,
+        1120
+       ],
+       "gira": true,
+       "umore": "sly",
+       "azione": "parla"
+      },
+      {
+       "chi": "narco",
+       "schermo": [
+        260,
+        1120
+       ],
+       "umore": "happy",
+       "oggetto": "telefono",
+       "azione": "telefono"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "smartphone",
+       "id": "tel",
+       "schermo": [
+        540,
+        420
+       ],
+       "scala": 0.75,
+       "sopra": "ANOM"
+      }
+     ]
+    },
+    {
+     "sfondo": "strada",
+     "omini": [
+      {
+       "chi": "narco",
+       "schermo": [
+        160,
+        1120
+       ],
+       "verso_schermo": [
+        420,
+        1120
+       ],
+       "azione": "cammina",
+       "umore": "sly",
+       "oggetto": "telefono",
+       "fumetto": "Niente chiamate.\nSolo messaggi.",
+       "ritardo": 1.2
+      },
+      {
+       "chi": "narco2",
+       "schermo": [
+        60,
+        1120
+       ],
+       "verso_schermo": [
+        220,
+        1120
+       ],
+       "azione": "cammina",
+       "umore": "calm",
+       "scala": 0.95
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "smartphone",
+       "id": "tel",
+       "schermo": [
+        800,
+        430
+       ],
+       "scala": 0.6,
+       "sopra": "CRIPTATO"
+      }
+     ]
+    },
+    {
+     "sfondo": "strada",
+     "anno": 2018,
+     "omini": [
+      {
+       "chi": "narco",
+       "schermo": [
+        300,
+        1120
+       ],
+       "umore": "shock",
+       "azione": "barcolla"
+      },
+      {
+       "chi": "agente2",
+       "schermo": [
+        800,
+        1120
+       ],
+       "gira": true,
+       "umore": "angry",
+       "azione": "indica"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "smartphone",
+       "id": "tel",
+       "schermo": [
+        540,
+        440
+       ],
+       "scala": 0.55,
+       "sopra": "PHANTOM SECURE"
+      },
+      {
+       "tipo": "x",
+       "schermo": [
+        540,
+        420
+       ],
+       "ritardo": 1.0
+      }
+     ]
+    },
+    {
+     "sfondo": "ufficio",
+     "anno": 2018,
+     "omini": [
+      {
+       "chi": "informatore",
+       "schermo": [
+        290,
+        1120
+       ],
+       "umore": "sad",
+       "oggetto": "computer",
+       "azione": "conta_soldi"
+      },
+      {
+       "chi": "agente",
+       "schermo": [
+        780,
+        1120
+       ],
+       "gira": true,
+       "umore": "sly",
+       "azione": "parla",
+       "fumetto": "Affare fatto.",
+       "ritardo": 2.4
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "smartphone",
+       "id": "tel",
+       "schermo": [
+        540,
+        420
+       ],
+       "scala": 0.6,
+       "sopra": "ANOM"
+      }
+     ]
+    },
+    {
+     "sfondo": "ufficio",
+     "omini": [
+      {
+       "chi": "agente",
+       "schermo": [
+        800,
+        1120
+       ],
+       "gira": true,
+       "umore": "happy",
+       "azione": "esulta"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "smartphone",
+       "id": "tel",
+       "schermo": [
+        250,
+        560
+       ],
+       "scala": 0.75,
+       "sopra": "MESSAGGIO"
+      },
+      {
+       "tipo": "computer",
+       "schermo": [
+        560,
+        470
+       ],
+       "scala": 1.1,
+       "testo": "COPIA",
+       "colori": [
+        "#3DDC84"
+       ],
+       "ritardo": 0.8
+      }
+     ]
+    },
+    {
+     "sfondo": "ufficio",
+     "omini": [
+      {
+       "chi": "narco2",
+       "schermo": [
+        240,
+        1120
+       ],
+       "umore": "shock",
+       "azione": "telefono",
+       "oggetto": "telefono"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "smartphone",
+       "id": "tel",
+       "schermo": [
+        640,
+        520
+       ],
+       "scala": 1.0,
+       "testo": "calcolatrice",
+       "sopra": "CALCOLATRICE?"
+      }
+     ]
+    },
+    {
+     "camera": [
+      134,
+      -22,
+      50
+     ],
+     "anno": 2018,
+     "paesi": {
+      "Australia": {
+       "colore": "#E8B04A",
+       "faccia": "sly"
+      }
+     },
+     "numeri": [
+      {
+       "id": "tel",
+       "a": 50,
+       "da": 0,
+       "testo": "telefoni",
+       "schermo": [
+        540,
+        380
+       ]
+      }
+     ],
+     "omini": [
+      {
+       "chi": "narco",
+       "schermo": [
+        220,
+        1120
+       ],
+       "umore": "happy",
+       "oggetto": "telefono",
+       "scala": 0.85
+      },
+      {
+       "chi": "narco2",
+       "schermo": [
+        860,
+        1120
+       ],
+       "gira": true,
+       "umore": "happy",
+       "scala": 0.85
+      }
+     ]
+    },
+    {
+     "sfondo": "festa",
+     "omini": [
+      {
+       "chi": "boss",
+       "schermo": [
+        540,
+        1120
+       ],
+       "umore": "happy",
+       "azione": "parla",
+       "fumetto": "È il telefono\npiù sicuro!",
+       "ritardo": 0.6
+      },
+      {
+       "chi": "narco",
+       "schermo": [
+        200,
+        1120
+       ],
+       "umore": "happy",
+       "azione": "esulta",
+       "scala": 0.95
+      },
+      {
+       "chi": "narco2",
+       "schermo": [
+        870,
+        1120
+       ],
+       "gira": true,
+       "umore": "happy",
+       "azione": "esulta",
+       "scala": 0.95
+      }
+     ]
+    },
+    {
+     "camera": [
+      20,
+      25,
+      170
+     ],
+     "anno": 2021,
+     "paesi": {
+      "Australia": "#E8B04A",
+      "Stati Uniti d'America": "#E0352B",
+      "Germania": "#8E5BE8",
+      "Svezia": "#3D7BE0",
+      "Paesi Bassi": "#F28C28",
+      "Spagna": "#E8B04A",
+      "Italia": "#2FB57A",
+      "Nuova Zelanda": "#3D7BE0",
+      "Colombia": "#E0352B",
+      "Turchia": "#8E5BE8",
+      "Brasile": "#2FB57A",
+      "Serbia": "#E8B04A"
+     },
+     "numeri": [
+      {
+       "id": "tel",
+       "a": 11800,
+       "da": 50,
+       "testo": "telefoni",
+       "schermo": [
+        540,
+        1050
+       ]
+      }
+     ]
+    },
+    {
+     "sfondo": "porto",
+     "omini": [
+      {
+       "chi": "boss",
+       "schermo": [
+        200,
+        1120
+       ],
+       "umore": "sly",
+       "scala": 0.95
+      },
+      {
+       "chi": "biker",
+       "schermo": [
+        540,
+        1120
+       ],
+       "umore": "angry",
+       "azione": "minaccia"
+      },
+      {
+       "chi": "narco",
+       "schermo": [
+        880,
+        1120
+       ],
+       "gira": true,
+       "umore": "sly",
+       "oggetto": "telefono"
+      }
+     ],
+     "numeri": [
+      {
+       "id": "org",
+       "a": 300,
+       "da": 0,
+       "testo": "organizzazioni",
+       "schermo": [
+        540,
+        420
+       ]
+      }
+     ]
+    },
+    {
+     "sfondo": "porto",
+     "omini": [
+      {
+       "chi": "narco",
+       "schermo": [
+        260,
+        1120
+       ],
+       "umore": "happy",
+       "azione": "conta_soldi",
+       "oggetto": "soldi",
+       "fumetto": "Carico arrivato.\nFoto?",
+       "ritardo": 0.8
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "cocaina",
+       "schermo": [
+        780,
+        900
+       ],
+       "scala": 1.2,
+       "ritardo": 0.4
+      },
+      {
+       "tipo": "smartphone",
+       "id": "tel",
+       "schermo": [
+        720,
+        470
+       ],
+       "scala": 0.65,
+       "sopra": "📷"
+      }
+     ]
+    },
+    {
+     "sfondo": "ufficio",
+     "omini": [
+      {
+       "chi": "agente",
+       "schermo": [
+        300,
+        1120
+       ],
+       "umore": "happy",
+       "azione": "indica"
+      },
+      {
+       "chi": "agente2",
+       "schermo": [
+        820,
+        1120
+       ],
+       "gira": true,
+       "umore": "shock",
+       "azione": "parla"
+      }
+     ],
+     "numeri": [
+      {
+       "id": "msg",
+       "a": 27,
+       "da": 0,
+       "testo": "milioni di messaggi",
+       "schermo": [
+        540,
+        420
+       ]
+      }
+     ]
+    },
+    {
+     "sfondo": "strada",
+     "anno": 2021,
+     "cartello": {
+      "sopra": "8 GIUGNO 2021",
+      "testo": "BLITZ",
+      "colore": "#B3261E",
+      "schermo": [
+       540,
+       380
+      ]
+     },
+     "omini": [
+      {
+       "chi": "narco2",
+       "schermo": [
+        400,
+        1120
+       ],
+       "verso_schermo": [
+        880,
+        1120
+       ],
+       "azione": "scappa",
+       "umore": "shock"
+      },
+      {
+       "chi": "agente2",
+       "schermo": [
+        100,
+        1120
+       ],
+       "verso_schermo": [
+        560,
+        1120
+       ],
+       "azione": "corre",
+       "umore": "angry"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "sirena",
+       "schermo": [
+        880,
+        560
+       ],
+       "ritardo": 0.2
+      }
+     ]
+    },
+    {
+     "sfondo": "strada",
+     "omini": [
+      {
+       "chi": "narco2",
+       "schermo": [
+        720,
+        1120
+       ],
+       "azione": "ammanettato",
+       "umore": "sad"
+      },
+      {
+       "chi": "agente2",
+       "schermo": [
+        380,
+        1120
+       ],
+       "umore": "angry"
+      },
+      {
+       "chi": "narco",
+       "schermo": [
+        940,
+        1120
+       ],
+       "gira": true,
+       "azione": "braccia_su",
+       "umore": "shock",
+       "scala": 0.9
+      }
+     ],
+     "numeri": [
+      {
+       "id": "arr",
+       "a": 800,
+       "da": 0,
+       "testo": "arresti",
+       "schermo": [
+        540,
+        400
+       ]
+      }
+     ]
+    },
+    {
+     "sfondo": "porto",
+     "omini": [
+      {
+       "chi": "agente2",
+       "schermo": [
+        250,
+        1120
+       ],
+       "umore": "happy",
+       "azione": "indica"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "cocaina",
+       "schermo": [
+        760,
+        900
+       ],
+       "scala": 1.3
+      },
+      {
+       "tipo": "soldi",
+       "schermo": [
+        880,
+        560
+       ],
+       "ritardo": 1.2
+      }
+     ],
+     "numeri": [
+      {
+       "id": "coca",
+       "a": 8,
+       "da": 0,
+       "testo": "tonnellate di cocaina",
+       "schermo": [
+        540,
+        380
+       ],
+       "ritardo": 0.2
+      }
+     ]
+    },
+    {
+     "sfondo": "ufficio",
+     "omini": [
+      {
+       "chi": "agente",
+       "schermo": [
+        800,
+        1120
+       ],
+       "gira": true,
+       "umore": "sly",
+       "azione": "parla"
+      },
+      {
+       "chi": "narco",
+       "schermo": [
+        260,
+        1120
+       ],
+       "umore": "sad",
+       "azione": "ammanettato"
+      }
+     ],
+     "oggetti": [
+      {
+       "tipo": "smartphone",
+       "id": "tel",
+       "schermo": [
+        540,
+        420
+       ],
+       "scala": 0.75,
+       "sopra": "ANOM"
+      }
+     ]
+    }
+   ],
+   "riavvolgi": true,
+   "copertina_tappa": 13
+  },
+  "voto_revisione": 8,
+  "problemi_corretti": [
+   "Hakan Ayik non nominato: detto 'un grosso narcotrafficante'",
+   "Numeri da Wikipedia/Europol/NPR: 11.800 dispositivi (maggio 2021), 27 milioni di messaggi, 800+ arresti, 8 t cocaina, 22 t cannabis, 250 armi, 55 auto",
+   "Lo sviluppatore (informatore) non nominato"
+  ],
+  "ricerca": {
+   "persone_vive": [
+    "nessuna"
+   ],
+   "fatti": [
+    "Phantom Secure chiuso dall'FBI nel 2018",
+    "Un informatore che sviluppava ANOM collabora con l'FBI per uno sconto di pena",
+    "Copia di ogni messaggio a un server della polizia",
+    "App aperta digitando un calcolo nella calcolatrice",
+    "Ottobre 2018: circa 50 dispositivi in Australia",
+    "Maggio 2021: 11.800 dispositivi, oltre 100 paesi, oltre 300 organizzazioni",
+    "27 milioni di messaggi",
+    "8 giugno 2021: blitz, oltre 800 arresti; sequestri: 8 t cocaina, 22 t cannabis, 250 armi, 55 auto di lusso, 48 milioni di dollari"
+   ],
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Operation_Trojan_Shield",
+    "https://www.npr.org/2021/06/08/1004332551/drug-rings-platform-operation-trojan-shield-anom-operation-greenlight",
+    "https://www.occrp.org/en/daily/14605-fbi-run-messaging-platform-dupes-criminals-leads-to-800-arrests",
+    "https://www.malwarebytes.com/blog/reports/2021/06/800-arrested-after-police-dupe-criminals-with-backdoored-message-service-an0m/"
+   ]
+  }
+ }
+}

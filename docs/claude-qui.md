@@ -3,6 +3,11 @@
 > **CANALE NUOVO (Gio 18/12, vale sopra TUTTO il resto del file, anche sopra "Motore unico" e "Tre fasce"):**
 > - **Solo crimine vero**: mafie, gang, clan, cartelli, colpi famosi, in tutto il mondo e in ogni epoca (es. gang americane,
 >   clan di Marsiglia e della Francia, yakuza, cartelli, mafia italiana, triadi). Niente più storia/relax.
+> - **SOLO STORIE MODERNE (Gio 18/12 01:41, vale sopra la riga qui sopra):** fatti dagli anni 2000 a oggi (al massimo fine anni '90).
+>   NIENTE colpi del '900 (Nizza 1976, French Connection, Bonnot, Al Capone...). Storie "fighe" tipo "lo sapevi?": droga e spaccio,
+>   gang che si scontrano, hacker, narcos, latitanti. Esempi di Gio: come un hacker ha bucato GTA, un hacker entrato nell'FBI,
+>   il capo di un clan di Marsiglia latitante per 20 anni. Passa più tempo a SCEGLIERE la storia (deve far dire "non ci credo")
+>   e fai animazioni che illustrano ESATTAMENTE ogni frase, nei dettagli.
 > - **1 video al giorno fatto bene**, alle 10:00: ogni notte scrivi **UN solo copione** (fascia `crimine`), curato al massimo.
 > - **Modello: il copione del 18/12 "tregua di Watts"** (`docs/esempio_crimine_watts.json`; Gio lo vuole ancora PIÙ animato, con azioni vere):
 >   omini con **scene disegnate** (`"sfondo"` nelle tappe: strada, case, sala, festa, citta, citta+fuoco, vedi docs/omini.md),
