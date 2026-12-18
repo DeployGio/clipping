@@ -20,6 +20,10 @@
 > - **Racconto con un filo, dall'inizio alla fine** (Gio: "il testo deve spiegare la storia, avere un filo, e alla fine deve
 >   sembrare che la storia finisce"): aggancio -> chi sono -> il conflitto -> la svolta -> il colpo di scena -> come va a finire ->
 >   una frase che chiude il cerchio tornando all'aggancio. Niente frasi telegrafiche senza verbo.
+> - **Regia del testo (Gio 18/12, prima di scrivere OGNI copione):** segui `docs/regia-testo.md` del motore.
+>   `CANALE_DIR=$PWD python3 <motore>/scripts/regia_testo.py dossier --idea "<argomento>"`: usa la ricetta pronta
+>   `data/regia/crimine-moderno.md` (niente ricerca); ricerca breve solo per un tipo di storia nuovo, salvata in
+>   `data/regia/<tipo>.md`. Metti il campo `"regia"` nel copione e alla fine lancia `regia_testo.py controlla` (solo avvisi).
 > - **Dialoghi (Gio 18/12): solo se servono e se la storia resta coerente.** Battute brevi nei fumetti degli omini (quello che
 >   i personaggi si dicono in quel momento, verosimile, mai inventare citazioni attribuite a persone vere come se fossero
 >   reali: frasi documentate tra virgolette, il resto come battuta generica del momento). Se non aggiungono niente, niente dialoghi.

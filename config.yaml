@@ -92,3 +92,4 @@ montaggio:
 coda_argomenti:
   minimo_in_coda: 10           # sotto questa soglia Claude ne genera altri
   nuovi_per_volta: 20
+regia_testo: "su_misura"   # Gio 18/12: regia del testo del motore (docs/regia-testo.md); ricette in data/regia/
