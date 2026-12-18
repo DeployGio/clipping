@@ -11,8 +11,9 @@ attivo: true
 solo_test: false
 
 # Gio 18/12: il canale diventa SOLO crimine (mafie, gang, clan...) in stile omini con scene disegnate (sfondi), 1 video al
-# giorno fatto bene. Gli sfondi, il finale riavvolto e la copertina scelta esistono solo in questo repo, quindi i video si
-# montano di nuovo QUI (prima li montava DeployGio/motore con  dove_montare: "motore": rimetterla solo quando il motore li avrà).
+# giorno fatto bene. Motore unico: i video li monta DeployGio/motore (scene disegnate, personaggi, riavvolgi e
+# copertina_tappa ci sono anche lì dal 18/12). Per tornare a montare qui: togli la riga dove_montare.
+dove_montare: "motore"
 
 canale:
   motore: "omini"             # format del motore: omini (storie con gli omini) / atlante (globo, Mappamondo)
@@ -25,6 +26,7 @@ canale:
 video:
   durata_secondi: [80, 130]    # Gio 18/12: "non farti problema a fare video da 1:30 o 2 minuti per spiegare" (prima 40-50 s)
   video_al_giorno: 1           # Gio 18/12: uno al giorno, fatto bene (prima 3)
+  tetto_giornaliero: true      # motore: un giorno con già video_al_giorno video non ne prende altri
   # Orari di pubblicazione (ora italiana). Ne usa i primi `video_al_giorno`.
   orari_pubblicazione: ["10:00"]   # Gio 18/12: un solo video al giorno, alle 10 (prima 08:00, 12:00, 17:00)
   # Gio 15/12 notte: ogni orario ha il suo tipo di storia (campo "fascia" del copione, vedi docs/claude-qui.md).

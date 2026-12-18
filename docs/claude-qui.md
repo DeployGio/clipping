@@ -34,12 +34,12 @@
 >   fotogramma (suono di nastro). L'ultima tappa deve somigliare alla prima.
 > - **Copertina** con i protagonisti dell'animazione: `"omini": {..., "copertina_tappa": N}` = la tappa più forte con i
 >   personaggi (mai una tappa sulla mappa).
-> - Il montaggio ora si fa di nuovo in QUESTO repo (non nel motore): il workflow giornaliero monta e mette in uscita alle 10:00.
+> - Il montaggio lo fa il motore (vedi "Motore unico" sotto: scene disegnate, personaggi da cartone, riavvolgi e copertina_tappa ci sono anche lì).
 >   **Fatti specifici e dati reali** (Gio 18/12): niente racconto generico, ogni tappa = un episodio preciso trovato in rete
 >   (date, luoghi, cifre, nomi di gruppi), e l'animazione lo MOSTRA con un'azione (vedi "Azioni degli omini" in docs/omini.md): ogni tappa almeno un omino che FA qualcosa (pugno, corsa, caduta,
 >   arresto...), non omini fermi che parlano.
 >   Regole crimine invariate: 3+ fonti, niente violenza esplicita né glorificazione, niente nomi di vivi non condannati.
-> **MOTORE UNICO (Gio 17/12, vale sopra tutto il resto del file):** i video li monta il repo pubblico DeployGio/motore, non questo repo. Qui NON modificare codice né workflow (cartelle `clipping/`, `video/`, `scripts/`, `.github/`): fai solo copioni, regole e dati in `data/`. Le correzioni al codice che vorresti fare scrivile come idee in `data/prossima_notte.md`, sotto "Per il motore". Dopo il push dei copioni avvia il workflow giornaliero come sempre: il motore li monta da solo agli orari.
+> **MOTORE UNICO (Gio 17/12 e 18/12, vale sopra tutto il resto del file):** i video li monta il repo pubblico DeployGio/motore. Qui stanno solo regole, copioni, config e dati (`data/`): cosa esce e quando. **Animazioni, scene, personaggi, effetti e ogni capacità nuova di montaggio si scrivono direttamente nel motore** (aggiungi DeployGio/motore alla sessione), come attrezzo con un interruttore, seguendo `docs/regole-motore.md` del motore: solo aggiunte, mai cambiare quello che c'è, prova di ogni canale prima di andare su main, poi accendi l'interruttore qui nel copione o nel config. Qui NON modificare `clipping/`, `video/`, `scripts/`, `.github/`. Dopo il push dei copioni avvia il workflow giornaliero come sempre.
 
 
 Questa sessione gira ogni giorno con l'abbonamento di Gio, **non con l'API**. Fa tutto il lavoro
