@@ -2009,7 +2009,8 @@
     }
    ],
    "riavvolgi": true,
-   "copertina_tappa": 0
+   "copertina_tappa": 0,
+   "entrata": false
   },
   "voto_revisione": 8,
   "problemi_corretti": [

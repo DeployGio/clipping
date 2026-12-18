@@ -3,6 +3,8 @@
 > **CANALE NUOVO (Gio 18/12, vale sopra TUTTO il resto del file, anche sopra "Motore unico" e "Tre fasce"):**
 > - **Solo crimine vero**: mafie, gang, clan, cartelli, colpi famosi, in tutto il mondo e in ogni epoca (es. gang americane,
 >   clan di Marsiglia e della Francia, yakuza, cartelli, mafia italiana, triadi). Niente più storia/relax.
+> - **NIENTE INTRO DEL GLOBO (Gio 18/12 17:07):** in ogni copione `"omini": {..., "entrata": false}`: il video parte subito
+>   dalla prima scena d'azione (si vede direttamente cosa succede). La tappa 0 deve già mostrare l'azione.
 > - **ANIMAZIONE = QUELLO CHE DICE LA VOCE, PAROLA PER PAROLA (Gio 18/12 09:23, vale per OGNI video):** ogni frase si vede fare.
 >   "L'FBI crea un telefono" = agenti FBI che montano un telefono; "l'hacker entra nei server" = hacker al PC che programma.
 >   Nessuna azione in loop per più di ~3 s: ogni scena ha 2-3 tappe (`visuals` con più voci `omini`, il tempo si divide
