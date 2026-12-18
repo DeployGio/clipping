@@ -12,7 +12,7 @@
   4) la guerra della DZ Mafia e dei Yoda a Marsiglia; 5) la fuga di Mohamed Amra (2024) e la cattura in Romania;
   6) Sky ECC / EncroChat (dopo ANOM, che è la prova del 18/12); 7) il tunnel di El Chapo 2015; 8) Bangladesh Bank 2016;
   9) Ross Ulbricht e Silk Road; 10) narcosottomarini in Galizia (2019);
-  11) il ladro di Anversa? NO ('900) -> invece: il colpo ai diamanti di Anversa 2003 solo se Gio accetta 2003; 12) la fuga di Rédoine Faïd in elicottero (2018);
+  11) il colpo ai diamanti di Anversa (2003, al limite della regola 'moderne'); 12) la fuga di Rédoine Faïd in elicottero (2018);
   13) il 'Lupin' dei Rolex di Parigi / furti di gioielli al Louvre ottobre 2025 (verificare condanne); 14) i ragazzini di Lapsus che hanno bucato Uber (2022) -> NO, troppo simile a GTA, almeno tra 2 settimane.
 - **17/12 notte: scorta piena fino al 19/12 (6 copioni, 2 per fascia). Stanotte scrivi i 3 copioni per il 20/12 (uno per fascia).** Prossimi dalla coda: storia = epoca diversa da dinosauri (19/12) e anni '30 (18/12), es. Grande Incendio di Londra o antichità; crimine = Banca del Bangladesh 2016, Colonial Pipeline, Bitfinex; relax = epidemia di ballo 1518 (attenzione: ci furono forse morti, verificare), guerra del secchio, imperatore Norton.
 - Difetto da correggere nel codice (autocontrollo 17/12): secondi vuoti ai cambi tappa quando gli omini della tappa nuova entrano camminando da fuori o con ritardo (sec 26 e 41 del deepfake); e tappe di 4 s con una sola azione (dare 2 azioni alle tappe con frasi lunghe).
