@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 19/12/2026 11:42_
+_Aggiornata: 19/12/2026 11:49_
 
 ## Stato
 
@@ -14,18 +14,19 @@ _Aggiornata: 19/12/2026 11:42_
 
 ## 📈 Views vere
 
-_Contatore pubblico di YouTube, letto il 19/12 11:42. (Le statistiche di Analytics arrivano con 2-3 giorni di ritardo: non usate qui.)_
+_Contatore pubblico di YouTube, letto il 19/12 11:49. (Le statistiche di Analytics arrivano con 2-3 giorni di ritardo: non usate qui.)_
 
-**22.590 views** su 27 video · media 836 a video · migliori: Dieci giorni del 1582 non sono mai  (1.816), Perché la Torre di Pisa pende (e no (1.291), Einstein presidente di Israele? Dis (1.261)
+**22.597 views** su 28 video · media 807 a video · migliori: Dieci giorni del 1582 non sono mai  (1.816), Perché la Torre di Pisa pende (e no (1.291), Einstein presidente di Israele? Dis (1.261)
 
 | Uscito | Titolo | Durata | Views | Views/ora | Like | Link |
 |---|---|---|---|---|---|---|
-| 19/12 02:50 | Si mise il limone in faccia per essere invisibile | 121 s | **283** | 31.9 | 8 | [▶️](https://youtube.com/shorts/4FwpmshYtmo) |
-| 19/12 01:56 | Il colpo da 100 milioni tradito da un panino | 128 s | **123** | 12.6 | 2 | [▶️](https://youtube.com/shorts/bnJLZAADczg) |
+| 19/12 11:47 | Un miliardo fermato dal nome di una via | 115 s | **0** | — | 0 | [▶️](https://youtube.com/shorts/Y14urX-bNcQ) |
+| 19/12 02:50 | Si mise il limone in faccia per essere invisibile | 121 s | **287** | 32.0 | 8 | [▶️](https://youtube.com/shorts/4FwpmshYtmo) |
+| 19/12 01:56 | Il colpo da 100 milioni tradito da un panino | 128 s | **126** | 12.8 | 3 | [▶️](https://youtube.com/shorts/bnJLZAADczg) |
 | 17/12 16:57 | L'isola che cambia paese ogni sei mesi | 46 s | **1.023** | 23.9 | 12 | [▶️](https://youtube.com/shorts/1t_idGifotQ) |
-| 17/12 11:57 | La videochiamata falsa da 25 milioni di dollari | 50 s | **924** | 19.4 | 41 | [▶️](https://youtube.com/shorts/YMQhiuIJWWc) |
+| 17/12 11:57 | La videochiamata falsa da 25 milioni di dollari | 50 s | **924** | 19.3 | 41 | [▶️](https://youtube.com/shorts/YMQhiuIJWWc) |
 | 17/12 07:58 | Lo zar che faceva pagare la barba | 47 s | **1.057** | 20.4 | 29 | [▶️](https://youtube.com/shorts/U6Tx7t0cUBo) |
-| 16/12 16:58 | Il maiale che quasi scatenò una guerra | 51 s | **1.006** | 15.1 | 24 | [▶️](https://youtube.com/shorts/4YiS0JMm-bU) |
+| 16/12 16:58 | Il maiale che quasi scatenò una guerra | 51 s | **1.006** | 15.0 | 24 | [▶️](https://youtube.com/shorts/4YiS0JMm-bU) |
 | 16/12 11:57 | Il truffatore che vendette la Torre Eiffel | 51 s | **595** | 8.3 | 14 | [▶️](https://youtube.com/shorts/U4hNn0EnaZ8) |
 | 16/12 07:58 | Il re che fece crollare il prezzo dell'oro | 44 s | **1.028** | 13.6 | 15 | [▶️](https://youtube.com/shorts/JBIU2mRuScw) |
 | 15/12 20:57 | Napoleone non era basso: colpa di un righello | 59 s | **1.100** | 12.7 | 21 | [▶️](https://youtube.com/shorts/VqvbnF5hc1Y) |
@@ -52,8 +53,8 @@ _Contatore pubblico di YouTube, letto il 19/12 11:42. (Le statistiche di Analyti
 
 | Servizio | A cosa serve | Stato |
 |---|---|---|
-| Claude (Anthropic) | copioni, controllo fatti, analisi | ✅ |
-| Pixabay | clip video gratuite | ✅ |
+| Claude (Anthropic) | copioni, controllo fatti, analisi | ❌ |
+| Pixabay | clip video gratuite | ❌ |
 | Voce Edge | narrazione (gratis) | ✅ |
 | YouTube | upload + statistiche | ✅ |
 | GitHub Actions | esecuzione giornaliera e settimanale | ✅ |
