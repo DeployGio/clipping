@@ -18,22 +18,21 @@ Come:
    -> compare la bomboletta e spruzza). Niente mappe se la storia non è un viaggio. Niente scene ferme: in ogni
    secondo qualcosa si muove e ha un senso.
 4. **Disegna l'animazione** in `video_su_misura/<nome>.tsx` (React/SVG, Remotion), libera: stile, colori, camera,
-   personaggi scegli tu per QUESTA storia. Aiuti in `video/src/su_misura/kit.tsx` del motore (tempi delle parole,
-   molle, testo che si scrive); puoi riusare i personaggi e gli oggetti del motore se servono, non sei obbligato.
-   Esempio completo: `prove/anversa.tsx` + `prove/20261220-1000-crimine-anversa-panino.json` nel motore (DeployGio/motore).
-   **Grafica curata (Gio 19/12: "aggiungi dettagli, migliora la grafica"):** il livello è quello di un bel cartone
-   animato, non di uno schema. Ogni scena ha: luce e ombre (sfumature `linearGradient`/`radialGradient`, ombra sotto
-   persone e oggetti, riflessi sul metallo e sul vetro), materiali riconoscibili (venature del legno, mattoni,
-   moquette, cemento, foglie), sfondo pieno su più piani (lontano sfocato o più chiaro, vicino più scuro e nitido),
-   piccoli dettagli che raccontano il posto (prese, cartelli, cavi, crepe, polvere nella luce), contorni morbidi e
-   colori armonici per ogni scena. Niente rettangoli piatti vuoti. Movimento continuo anche nello sfondo (luci che
-   tremolano, polvere, foglie, camera che respira).
+   personaggi scegli tu per QUESTA storia, ma sempre in **stile anime** (Gio 19/12: "molto meglio, andiamo così"; basta
+   omini tondi tipo Paint). Personaggi: `AnimeBusto` di `video/src/su_misura/anime.tsx` del motore (proporzioni vere,
+   ombre a zone, capelli a ciocche, occhi dettagliati, espressioni e pose che cambiano con la voce). Ambienti dipinti
+   con prospettiva, luce che entra da una finestra o una lampada, tanti oggetti del posto. Attrezzi: `kit.tsx` (tempi
+   delle parole) e `scena.tsx` (camera, piani, luci, materiali, particelle, ciglia, bocca che parla). Esempio da
+   seguire per il livello: `prove/bangladesh-anime.tsx` nel motore. Se un personaggio o un oggetto che ti serve non
+   c'è, disegnalo allo stesso livello e, se è riusabile, aggiungilo in `anime.tsx`.
+   Formato del copione: `prove/20261220-1000-crimine-anversa-panino.json` nel motore.
 5. **Nel copione**: `"su_misura": {"file": "video_su_misura/<nome>.tsx", "suoni": [{"frase": 9, "parola": "lacca", "suono": "riser"}], "copertina_secondo": 40}`
    e `"voce": {"voce": "it-IT-DiegoNeural", "velocita": "+8%", "controllo_pronuncia": true}` (la voce si riascolta
    e corregge da sola le parole dette male; nomi stranieri difficili mettili anche in `"pronuncia"`).
 6. **Guarda la prova prima di consegnare**: in DeployGio/motore lancia "Monta i video" con
    `canale=storia` e `prova=data/copioni_pronti/<file>.json`, scarica il video dalla release `anteprime`, guardalo
-   (1 fotogramma al secondo con Read). Se in qualche secondo non si capisce cosa succede, correggi e rimonta.
+   (1 fotogramma al secondo con Read) e leggi `motore-prova-<nome>-controllo.txt` nella stessa release (scene
+   ferme, parti vuote, buio). Se in qualche secondo non si capisce cosa succede o sembra un disegno povero, correggi e rimonta.
 
 Se all'animazione serve una capacità nuova del motore (non un disegno), aggiungila nel motore come attrezzo con un
 interruttore (docs/regole-motore.md del motore), senza cambiare quello che c'è.
