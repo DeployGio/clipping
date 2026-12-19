@@ -21,6 +21,13 @@ Come:
    personaggi scegli tu per QUESTA storia. Aiuti in `video/src/su_misura/kit.tsx` del motore (tempi delle parole,
    molle, testo che si scrive); puoi riusare i personaggi e gli oggetti del motore se servono, non sei obbligato.
    Esempio completo: `prove/anversa.tsx` + `prove/20261220-1000-crimine-anversa-panino.json` nel motore (DeployGio/motore).
+   **Grafica curata (Gio 19/12: "aggiungi dettagli, migliora la grafica"):** il livello è quello di un bel cartone
+   animato, non di uno schema. Ogni scena ha: luce e ombre (sfumature `linearGradient`/`radialGradient`, ombra sotto
+   persone e oggetti, riflessi sul metallo e sul vetro), materiali riconoscibili (venature del legno, mattoni,
+   moquette, cemento, foglie), sfondo pieno su più piani (lontano sfocato o più chiaro, vicino più scuro e nitido),
+   piccoli dettagli che raccontano il posto (prese, cartelli, cavi, crepe, polvere nella luce), contorni morbidi e
+   colori armonici per ogni scena. Niente rettangoli piatti vuoti. Movimento continuo anche nello sfondo (luci che
+   tremolano, polvere, foglie, camera che respira).
 5. **Nel copione**: `"su_misura": {"file": "video_su_misura/<nome>.tsx", "suoni": [{"frase": 9, "parola": "lacca", "suono": "riser"}], "copertina_secondo": 40}`
    e `"voce": {"voce": "it-IT-DiegoNeural", "velocita": "+8%", "controllo_pronuncia": true}` (la voce si riascolta
    e corregge da sola le parole dette male; nomi stranieri difficili mettili anche in `"pronuncia"`).
