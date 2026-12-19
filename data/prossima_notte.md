@@ -1,4 +1,5 @@
 # Lavoro per la prossima notte
+- **19/12 notte:** scritto Bangladesh (20/12 10:00, animazione `video_su_misura/bangladesh.tsx`). Il validatore del motore dà errori 'vecchi omini' sui copioni su_misura (parole, visual, aggancio): ignorarli finché il motore non ha il controllo su_misura. Prossime storie dalla coda: fuga di Rédoine Faïd in elicottero (2018), narcosottomarini in Galizia (2019), tunnel di El Chapo (2015). Giro fatto il 19/12, prossimo il 22/12.
 - **18/12 notte:** scritto il copione del 19/12 (hacker GTA 6, 255 parole, 25 tappe, tutte su scene disegnate tranne 2 mappe). Oggetti in scene disegnate: la scala 1 è piccola, servono 1.5-2 (palazzo, sbarre, soldi, sirena, tribunale). Manca uno sfondo 'stanza d'albergo/cameretta' (TV, letto): da aggiungere nel motore.
 - **Gio 18/12: CANALE NUOVO, leggi il riquadro in cima a docs/claude-qui.md.** Stanotte UN solo copione `crimine` per OGGI 18/12 alle 10:00
   (il video di Watts non è uscito: Gio l'ha scartato, è solo un esempio in docs/esempio_crimine_watts.json), in stile "tregua di Watts" (scene disegnate, racconto con un filo, voce +5%, riavvolgi, copertina_tappa).
