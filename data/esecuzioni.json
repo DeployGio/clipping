@@ -4836,5 +4836,92 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-19T01:41:14.073119+00:00",
+  "argomento": "Il rapinatore che si spalmò il limone in faccia per essere invisibile",
+  "formato": "storia vera",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 31.6,
+   "sottotitoli": 68.5,
+   "remotion": 237.3,
+   "controllo qualità": 6.1
+  },
+  "esito": "in uscita 19/12 03:10",
+  "fonte_copione": "claude_qui",
+  "titolo": "Si mise il limone in faccia per essere invisibile",
+  "descrizione": "Pittsburgh, 1995: rapinò due banche a volto scoperto, convinto che il succo di limone lo rendesse invisibile. E dal suo errore è nato l'effetto Dunning-Kruger. #shorts #storiavera #crimine",
+  "tag": [
+   "storia vera",
+   "crimine",
+   "dunning kruger",
+   "psicologia",
+   "shorts"
+  ],
+  "testo": "Si è spalmato il succo di limone in faccia, convinto di diventare invisibile. Siamo a Pittsburgh, negli Stati Uniti, nel gennaio del 1995. McArthur Wheeler ha un amico, Clifton Johnson, che gli spiega un trucco. Il succo di limone si usa come inchiostro invisibile: scrivi, e il foglio resta bianco. Quindi, pensa Wheeler, se lo metto in faccia le telecamere non mi vedono. Per provarlo si spalma il limone e si fa una foto con una Polaroid. La foto esce, e la sua faccia non c'è. Forse ha puntato la macchina dalla parte sbagliata. Ma lui è sicuro: funziona. Il sei gennaio entra in una banca senza maschera. Ha la faccia piena di succo di limone, e gli bruciano gli occhi. Si fa dare i soldi e guarda dritto nelle telecamere. Poi va in una seconda banca e rifà tutto uguale. Le telecamere lo riprendono benissimo. Il diciannove aprile la sua foto va al telegiornale delle undici di sera. Qualcuno lo riconosce e chiama la polizia. Meno di un'ora dopo, a mezzanotte e dieci, lo arrestano. I poliziotti gli mostrano le foto delle telecamere. E lui, sconvolto, dice: ma io mi ero messo il succo di limone! Prende ventiquattro anni e mezzo di carcere. Ma la storia non finisce qui. Uno psicologo, David Dunning, la legge sul giornale e si fa una domanda. Come fa una persona a sbagliare così tanto, ed essere così sicura? Con Justin Kruger fa degli esperimenti, e nel 1999 pubblica la risposta. Chi sa poco di una cosa, spesso non sa nemmeno di saperne poco. Oggi si chiama effetto Dunning-Kruger. Ed è nato da un succo di limone in faccia.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 120.3,
+  "tema": "giada",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "su_misura"
+  ],
+  "stile_adesivi": "",
+  "anteprima": "data/anteprime/20261219-0141-il-rapinatore-che-si-spalm-il-limone-in-faccia-per.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.8,
+   "durata_s": 120.3,
+   "parole_al_secondo": 2.29,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [],
+  "pubblicazione": "2026-12-19T03:10:00+01:00",
+  "durata_totale_s": 347.6,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
