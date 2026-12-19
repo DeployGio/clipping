@@ -1,5 +1,7 @@
 # Clipping
 
+> **19/12:** i video li monta DeployGio/motore. Qui restano regole, copioni, dati, musiche e pubblicazione (YouTube, TikTok, statistiche). Le parti di questo file sul montaggio descrivono il codice che ora sta nel motore.
+
 Canale YouTube Shorts "faceless" automatico: curiosità di storia raccontate in stile "story time",
 con animazioni fatte apposta e immagini d'epoca. 3 video al giorno: 08:00 storia, 12:00 crimine vero, 17:00 storia buffa.
 
