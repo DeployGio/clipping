@@ -1,21 +1,53 @@
 [
  {
-  "canale": "Netflix India",
-  "url": "https://www.youtube.com/channel/UCZSNzBgFub_WWil6TOTYwAg",
-  "short_trovati": 2,
-  "views_totali": 17237110,
+  "canale": "The man of the era Al Capone",
+  "url": "https://www.youtube.com/channel/UClRjfLJIBl72CUkvZMJ7bKw",
+  "short_trovati": 1,
+  "views_totali": 11720560,
   "migliori": [
    {
-    "titolo": "Bella Ciao: One Last Time | Money Heist Part 5 Vol. 2 | Netflix India",
-    "views": 13169765,
-    "durata_s": 76,
-    "link": "https://www.youtube.com/shorts/juIcenNQWLs"
-   },
+    "titolo": "Al Capone Real Voice on Tape",
+    "views": 11720560,
+    "durata_s": 23,
+    "link": "https://www.youtube.com/shorts/u1hgHTuNvdY"
+   }
+  ]
+ },
+ {
+  "canale": "Netflix",
+  "url": "https://www.youtube.com/channel/UCWOA1ZGywLbqmigxE4Qlvuw",
+  "short_trovati": 5,
+  "views_totali": 6267860,
+  "migliori": [
    {
     "titolo": "The world of 'Money Heist' continues | Official Announcement | Netflix",
-    "views": 4067345,
+    "views": 3098189,
     "durata_s": 65,
-    "link": "https://www.youtube.com/shorts/LZKVeYRT7Dk"
+    "link": "https://www.youtube.com/shorts/HNMP1UdjOsE"
+   },
+   {
+    "titolo": "Narcos Season 3 | Only on Netflix 2017 | Netflix",
+    "views": 1905836,
+    "durata_s": 35,
+    "link": "https://www.youtube.com/shorts/1mgXpnfw6Wk"
+   },
+   {
+    "titolo": "Stolen: Heist of the Century | Official Trailer | Netflix",
+    "views": 720984,
+    "durata_s": 78,
+    "link": "https://www.youtube.com/shorts/CJ_kYC14TTM"
+   },
+   {
+    "titolo": "Biggest Heist Ever | Official Trailer | Netflix",
+    "views": 288195,
+    "durata_s": 82,
+    "link": "https://www.youtube.com/shorts/4yzcg2rtMnI"
+   },
+   {
+    "titolo": "Narcos | Teaser [HD] | Netflix",
+    "views": 254656,
+    "durata_s": 16,
+    "link": "https://www.youtube.com/shorts/tFkjxHqg6zc"
    }
   ]
  },
@@ -23,11 +55,11 @@
   "canale": "Key & Peele",
   "url": "https://www.youtube.com/channel/UCdN4aXTrHAtfgbVG9HjBmxQ",
   "short_trovati": 1,
-  "views_totali": 6145226,
+  "views_totali": 6146450,
   "migliori": [
    {
     "titolo": "Planning a Heist - Key & Peele",
-    "views": 6145226,
+    "views": 6146450,
     "durata_s": 62,
     "link": "https://www.youtube.com/shorts/jgYYOUC10aM"
    }
@@ -37,45 +69,13 @@
   "canale": "Ufficio Stampa Basilicata",
   "url": "https://www.youtube.com/channel/UCm1bEEXtAVAO9Zca2e49Sfw",
   "short_trovati": 1,
-  "views_totali": 5632269,
+  "views_totali": 5632376,
   "migliori": [
    {
     "titolo": "La giornalista della Rai si emoziona in diretta",
-    "views": 5632269,
+    "views": 5632376,
     "durata_s": 36,
     "link": "https://www.youtube.com/shorts/ZC_CPD317GE"
-   }
-  ]
- },
- {
-  "canale": "Netflix",
-  "url": "https://www.youtube.com/channel/UCWOA1ZGywLbqmigxE4Qlvuw",
-  "short_trovati": 4,
-  "views_totali": 5546348,
-  "migliori": [
-   {
-    "titolo": "The world of 'Money Heist' continues | Official Announcement | Netflix",
-    "views": 3097683,
-    "durata_s": 65,
-    "link": "https://www.youtube.com/shorts/HNMP1UdjOsE"
-   },
-   {
-    "titolo": "Narcos Season 3 | Only on Netflix 2017 | Netflix",
-    "views": 1905831,
-    "durata_s": 35,
-    "link": "https://www.youtube.com/shorts/1mgXpnfw6Wk"
-   },
-   {
-    "titolo": "Biggest Heist Ever | Official Trailer | Netflix",
-    "views": 288189,
-    "durata_s": 82,
-    "link": "https://www.youtube.com/shorts/4yzcg2rtMnI"
-   },
-   {
-    "titolo": "Narcos | Teaser [HD] | Netflix",
-    "views": 254645,
-    "durata_s": 16,
-    "link": "https://www.youtube.com/shorts/tFkjxHqg6zc"
    }
   ]
  },
@@ -83,27 +83,13 @@
   "canale": "12 News",
   "url": "https://www.youtube.com/channel/UCu7G08TrwPx_0WH4M7OxjIQ",
   "short_trovati": 1,
-  "views_totali": 3117154,
+  "views_totali": 3117193,
   "migliori": [
    {
     "titolo": "Marine stops gas station armed robbery in Yuma by disarming suspect",
-    "views": 3117154,
+    "views": 3117193,
     "durata_s": 36,
     "link": "https://www.youtube.com/shorts/fhKdpKrF3xM"
-   }
-  ]
- },
- {
-  "canale": "Dunkin'",
-  "url": "https://www.youtube.com/channel/UC6p8ND29iGJGr-Etl3-3PJA",
-  "short_trovati": 1,
-  "views_totali": 1466652,
-  "migliori": [
-   {
-    "titolo": "‘Another Failed Heist’ starring Matt Damon & Casey Affleck",
-    "views": 1466652,
-    "durata_s": 48,
-    "link": "https://www.youtube.com/shorts/ED0-xqCVjJs"
    }
   ]
  },
@@ -111,11 +97,11 @@
   "canale": "Dream Shorts",
   "url": "https://www.youtube.com/channel/UCZWBGXa6kiaWo9-pE8CX6Dg",
   "short_trovati": 1,
-  "views_totali": 1089892,
+  "views_totali": 1089897,
   "migliori": [
    {
     "titolo": "Bank Robbery",
-    "views": 1089892,
+    "views": 1089897,
     "durata_s": 57,
     "link": "https://www.youtube.com/shorts/oCubTIqqh8k"
    }
@@ -124,46 +110,66 @@
  {
   "canale": "MaFiosos !",
   "url": "https://www.youtube.com/channel/UC_Dc-CeMZf6GDOOFnAAlBYA",
-  "short_trovati": 4,
-  "views_totali": 662772,
+  "short_trovati": 5,
+  "views_totali": 824183,
   "migliori": [
    {
     "titolo": "Pablo Escobar 👑 Edit || Narcos  Status [ Rasputin ]",
-    "views": 610377,
+    "views": 610419,
     "durata_s": 35,
     "link": "https://www.youtube.com/shorts/izqf8WtjV7g"
    },
    {
+    "titolo": "Real Pablo Escobar Edit - La Câlin || NARCOS || Status King👑 Of the Kings",
+    "views": 161360,
+    "durata_s": 44,
+    "link": "https://www.youtube.com/shorts/cJJBAqw6eEI"
+   },
+   {
     "titolo": "Real Pablo Escobar 👑 Edit || Narcos status|| [Play Date]",
-    "views": 30966,
+    "views": 30972,
     "durata_s": 28,
     "link": "https://www.youtube.com/shorts/rZvR1nRU7Xc"
    },
    {
     "titolo": "Never Forget About This Man👑 - Pablo Escobar 😈|| Real King ||",
-    "views": 15015,
+    "views": 15017,
     "durata_s": 38,
     "link": "https://www.youtube.com/shorts/_Vj60hdvzLE"
    },
    {
     "titolo": "Pablo Escobar 👑 Edit - Heat Waves",
-    "views": 6414,
+    "views": 6415,
     "durata_s": 35,
     "link": "https://www.youtube.com/shorts/Pjsq5AeR7Jo"
    }
   ]
  },
  {
-  "canale": "CBS Miami",
-  "url": "https://www.youtube.com/channel/UCXJryYh6xcW5iEeJGzK191A",
+  "canale": "Giorgio Orlando",
+  "url": "https://www.youtube.com/channel/UCbsURfYI2gM9mjMbvXRiCxw",
   "short_trovati": 1,
-  "views_totali": 618242,
+  "views_totali": 678639,
   "migliori": [
    {
-    "titolo": "Valero Gas Station Clerk Shoots, Killed Robbery Suspect",
-    "views": 618242,
-    "durata_s": 30,
-    "link": "https://www.youtube.com/shorts/j5xgMAdHrC4"
+    "titolo": "Totò Riina nega di conoscere Cosa Nostra",
+    "views": 678639,
+    "durata_s": 39,
+    "link": "https://www.youtube.com/shorts/UI2i_MjJ8nY"
+   }
+  ]
+ },
+ {
+  "canale": "PilOT",
+  "url": "https://www.youtube.com/channel/UC4Kj9KnLrheRUZkVfrkmSQA",
+  "short_trovati": 1,
+  "views_totali": 469243,
+  "migliori": [
+   {
+    "titolo": "Narcos Best Scene Of Pablo Escobar ☮️",
+    "views": 469243,
+    "durata_s": 28,
+    "link": "https://www.youtube.com/shorts/rpnmzpC2EAY"
    }
   ]
  },
@@ -171,11 +177,11 @@
   "canale": "Acx08",
   "url": "https://www.youtube.com/channel/UC12xzBOE14FtYN2k4GihdEQ",
   "short_trovati": 1,
-  "views_totali": 337472,
+  "views_totali": 337524,
   "migliori": [
    {
     "titolo": "Narcos | Pablo Escobar | GTA IV theme Edit",
-    "views": 337472,
+    "views": 337524,
     "durata_s": 25,
     "link": "https://www.youtube.com/shorts/xzuHWKdrBzg"
    }
@@ -196,28 +202,14 @@
   ]
  },
  {
-  "canale": "Pablo Escobar",
-  "url": "https://www.youtube.com/channel/UC449dmw7Fv5PQbmOX7DukQg",
-  "short_trovati": 1,
-  "views_totali": 190300,
-  "migliori": [
-   {
-    "titolo": "Real voice of Pablo Escobar (at time of death)",
-    "views": 190300,
-    "durata_s": 17,
-    "link": "https://www.youtube.com/shorts/krCcvrLgLq0"
-   }
-  ]
- },
- {
   "canale": "𝙉𝙚𝙪𝙩𝙧𝙖𝙡𝙞𝙯𝙚𝙍",
   "url": "https://www.youtube.com/channel/UCPwlSwSnmeJ8BMo87A1-3kw",
   "short_trovati": 1,
-  "views_totali": 176674,
+  "views_totali": 176697,
   "migliori": [
    {
     "titolo": "Pablo Escobar edits | Colombian drug lord | Medellín cartel | #whatsappstatus #shorts #past 🤏🏻🔥",
-    "views": 176674,
+    "views": 176697,
     "durata_s": 30,
     "link": "https://www.youtube.com/shorts/w1SxQTdSJtI"
    }
@@ -238,30 +230,30 @@
   ]
  },
  {
-  "canale": "Black DeSaad",
-  "url": "https://www.youtube.com/channel/UC3qh96sG6DBEcp_aOigdJKg",
+  "canale": "SopranosRU",
+  "url": "https://www.youtube.com/channel/UCgN7Jj1l8dUgjfWOXey8gcw",
   "short_trovati": 1,
-  "views_totali": 166650,
+  "views_totali": 172954,
   "migliori": [
    {
-    "titolo": "Pablo Escobar killing 💀",
-    "views": 166650,
-    "durata_s": 31,
-    "link": "https://www.youtube.com/shorts/nUg7hJL6CVg"
+    "titolo": "Как работает Cosa Nostra . Sopranos The",
+    "views": 172954,
+    "durata_s": 61,
+    "link": "https://www.youtube.com/shorts/3RI5EGNOVL8"
    }
   ]
  },
  {
-  "canale": "MENTY",
-  "url": "https://www.youtube.com/channel/UCUl4uSpsZBKx1ZBu30zaLNg",
+  "canale": "Black DeSaad",
+  "url": "https://www.youtube.com/channel/UC3qh96sG6DBEcp_aOigdJKg",
   "short_trovati": 1,
-  "views_totali": 158747,
+  "views_totali": 166652,
   "migliori": [
    {
-    "titolo": "Narcos | Pablo Escobar | Auditorium | 4K EDIT",
-    "views": 158747,
-    "durata_s": 28,
-    "link": "https://www.youtube.com/shorts/5PwSfqP1iMo"
+    "titolo": "Pablo Escobar killing 💀",
+    "views": 166652,
+    "durata_s": 31,
+    "link": "https://www.youtube.com/shorts/nUg7hJL6CVg"
    }
   ]
  },
@@ -269,11 +261,11 @@
   "canale": "KTLA 5",
   "url": "https://www.youtube.com/channel/UCinjnmQEwCddOudyCC1v7qA",
   "short_trovati": 1,
-  "views_totali": 143840,
+  "views_totali": 143841,
   "migliori": [
    {
     "titolo": "Easter Sunday heist in Southern California nets thieves $30 million",
-    "views": 143840,
+    "views": 143841,
     "durata_s": 67,
     "link": "https://www.youtube.com/shorts/B0JBhgT8E0A"
    }
@@ -283,27 +275,13 @@
   "canale": "meme templates",
   "url": "https://www.youtube.com/channel/UCqSwUx0rDK82earCN2KSnEA",
   "short_trovati": 1,
-  "views_totali": 117101,
+  "views_totali": 117141,
   "migliori": [
    {
     "titolo": "Pablo Escobar smoking happily meme template",
-    "views": 117101,
+    "views": 117141,
     "durata_s": 21,
     "link": "https://www.youtube.com/shorts/bd-lTe3mjTs"
-   }
-  ]
- },
- {
-  "canale": "Telesardegna",
-  "url": "https://www.youtube.com/channel/UCEn-ouHROhbgMtrWoi_1k3A",
-  "short_trovati": 1,
-  "views_totali": 116551,
-  "migliori": [
-   {
-    "titolo": "Sassari. Assault on the Mondialpol vault. Massive loot 06/28/24",
-    "views": 116551,
-    "durata_s": 62,
-    "link": "https://www.youtube.com/shorts/OcYm32jY_VY"
    }
   ]
  },
@@ -322,14 +300,34 @@
   ]
  },
  {
+  "canale": "Edit By MYA",
+  "url": "https://www.youtube.com/channel/UCHCuN1us4hWqoh292qGVO8A",
+  "short_trovati": 2,
+  "views_totali": 78855,
+  "migliori": [
+   {
+    "titolo": "Pablo Escobar shootout Edit",
+    "views": 40739,
+    "durata_s": 45,
+    "link": "https://www.youtube.com/shorts/zO53ETktxbQ"
+   },
+   {
+    "titolo": "Pablo Escobar The remedy for a broken heart",
+    "views": 38116,
+    "durata_s": 80,
+    "link": "https://www.youtube.com/shorts/50JKsNprZ9g"
+   }
+  ]
+ },
+ {
   "canale": "Tushar Edits",
   "url": "https://www.youtube.com/channel/UCNKHAGLvojkHbEhl-01MUCw",
   "short_trovati": 1,
-  "views_totali": 76908,
+  "views_totali": 76965,
   "migliori": [
    {
     "titolo": "Pablo Escobar x GTA IV Edit | The Boss of bosses.",
-    "views": 76908,
+    "views": 76965,
     "durata_s": 41,
     "link": "https://www.youtube.com/shorts/UDCxeMcblKQ"
    }
@@ -339,11 +337,11 @@
   "canale": "Valuetainment Short Clips",
   "url": "https://www.youtube.com/channel/UCK2ldvZZeaDZpV1ti_ibabw",
   "short_trovati": 1,
-  "views_totali": 71088,
+  "views_totali": 71089,
   "migliori": [
    {
     "titolo": "Sammy \"The Bull\" Breaks Down What \"La Cosa Nostra\" Is",
-    "views": 71088,
+    "views": 71089,
     "durata_s": 88,
     "link": "https://www.youtube.com/shorts/zcAY5uFcNCA"
    }
@@ -353,41 +351,13 @@
   "canale": "Mafia Tube",
   "url": "https://www.youtube.com/channel/UCja8NvUgsJNM5HZsHM2qQyw",
   "short_trovati": 1,
-  "views_totali": 48717,
+  "views_totali": 48723,
   "migliori": [
    {
     "titolo": "Pablo Escobar - Immortal (Narcos & Real İmages Edit)",
-    "views": 48717,
+    "views": 48723,
     "durata_s": 82,
     "link": "https://www.youtube.com/shorts/a8nd08XAK_4"
-   }
-  ]
- },
- {
-  "canale": "PublicDomainFootage",
-  "url": "https://www.youtube.com/channel/UCTGhVqu5npJr7FtpRRglsvA",
-  "short_trovati": 1,
-  "views_totali": 45344,
-  "migliori": [
-   {
-    "titolo": "Cosa Nostra Mafia Hearings RFK and Joseph Valachi Newsreel www.PublicDomainFootage.com",
-    "views": 45344,
-    "durata_s": 55,
-    "link": "https://www.youtube.com/shorts/VFnF6AtNGKI"
-   }
-  ]
- },
- {
-  "canale": "Edit By MYA",
-  "url": "https://www.youtube.com/channel/UCHCuN1us4hWqoh292qGVO8A",
-  "short_trovati": 1,
-  "views_totali": 40729,
-  "migliori": [
-   {
-    "titolo": "Pablo Escobar shootout Edit",
-    "views": 40729,
-    "durata_s": 45,
-    "link": "https://www.youtube.com/shorts/zO53ETktxbQ"
    }
   ]
  },
@@ -395,11 +365,11 @@
   "canale": "SHALWE HD",
   "url": "https://www.youtube.com/channel/UCgf-brWkdVwnYzL2PyugzwQ",
   "short_trovati": 1,
-  "views_totali": 29404,
+  "views_totali": 29413,
   "migliori": [
    {
     "titolo": "I'm Pablo Emilio Escobar Gaviria.",
-    "views": 29404,
+    "views": 29413,
     "durata_s": 71,
     "link": "https://www.youtube.com/shorts/DKIEDg5XLhc"
    }
@@ -409,11 +379,11 @@
   "canale": "PadrinoEdits",
   "url": "https://www.youtube.com/channel/UCl6Lu8NPHtpzPNCJdyF-dXg",
   "short_trovati": 2,
-  "views_totali": 29094,
+  "views_totali": 29101,
   "migliori": [
    {
     "titolo": "Pablo Escobar - Metamorphosis",
-    "views": 24413,
+    "views": 24420,
     "durata_s": 35,
     "link": "https://www.youtube.com/shorts/B9wyCaV6Ts8"
    },
@@ -429,11 +399,11 @@
   "canale": "Jesus Chuy Rosales",
   "url": "https://www.youtube.com/channel/UCp1g40upAAHD6RZHI-gkSRA",
   "short_trovati": 1,
-  "views_totali": 28308,
+  "views_totali": 28312,
   "migliori": [
    {
     "titolo": "Narcos S2   La Quica",
-    "views": 28308,
+    "views": 28312,
     "durata_s": 61,
     "link": "https://www.youtube.com/shorts/C9MUWR6mUqY"
    }
@@ -443,41 +413,27 @@
   "canale": "Dark_Shot",
   "url": "https://www.youtube.com/channel/UCVh3KCdz1i-VR6nuWFUhywg",
   "short_trovati": 1,
-  "views_totali": 24749,
+  "views_totali": 24761,
   "migliori": [
    {
     "titolo": "Pablo Emilio Escobar Gaviria [Edit - Narcotraficante//Write This Down]+(Slowed)",
-    "views": 24749,
+    "views": 24761,
     "durata_s": 32,
     "link": "https://www.youtube.com/shorts/3Eo4cTTkOII"
    }
   ]
  },
  {
-  "canale": "TIME",
-  "url": "https://www.youtube.com/channel/UC8Su5vZCXWRag13H53zWVwA",
+  "canale": "TrmWeb Sicilia",
+  "url": "https://www.youtube.com/channel/UCOOGcqcJvqNbIGHSD2aW7vQ",
   "short_trovati": 1,
-  "views_totali": 24215,
+  "views_totali": 18868,
   "migliori": [
    {
-    "titolo": "Sicilian Mafia Boss Arrested In Raid Authorities Say 'Dismantled' Cosa Nostra Leadership | TIME",
-    "views": 24215,
-    "durata_s": 41,
-    "link": "https://www.youtube.com/shorts/piNv4T-Q2Ig"
-   }
-  ]
- },
- {
-  "canale": "Quem Diria!?",
-  "url": "https://www.youtube.com/channel/UCzEYYLSlSgqqOTxIEIMdrUg",
-  "short_trovati": 1,
-  "views_totali": 19966,
-  "migliori": [
-   {
-    "titolo": "A HISTÓRIA DE PABLO ESCOBAR! ⚡ #shorts",
-    "views": 19966,
-    "durata_s": 61,
-    "link": "https://www.youtube.com/shorts/JjDvtD6xK54"
+    "titolo": "Partanna (Tp) - Rapina in banca con ostaggi e bottino da 67 mila euro: due arresti",
+    "views": 18868,
+    "durata_s": 66,
+    "link": "https://www.youtube.com/shorts/P1Q3dG3V-OE"
    }
   ]
  },
@@ -485,13 +441,41 @@
   "canale": "alanews",
   "url": "https://www.youtube.com/channel/UCA97hGD0SHQNIvXK8aEpxrw",
   "short_trovati": 1,
-  "views_totali": 16232,
+  "views_totali": 16235,
   "migliori": [
    {
     "titolo": "Napoli, rapina in un pub: punta una pistola in faccia a titolare e dipendente",
-    "views": 16232,
+    "views": 16235,
     "durata_s": 41,
     "link": "https://www.youtube.com/shorts/eBT5QLXwIfs"
+   }
+  ]
+ },
+ {
+  "canale": "WELT Nachrichtensender",
+  "url": "https://www.youtube.com/channel/UCZMsvbAhhRblVGXmEXW8TSA",
+  "short_trovati": 1,
+  "views_totali": 13363,
+  "migliori": [
+   {
+    "titolo": "SIZILIEN: Neuer Clan-Boss der Cosa Nostra festgenommen",
+    "views": 13363,
+    "durata_s": 47,
+    "link": "https://www.youtube.com/shorts/gv86SbSc54Y"
+   }
+  ]
+ },
+ {
+  "canale": "islay",
+  "url": "https://www.youtube.com/channel/UC4aZdr9qbTtzab3q9wJ_eDA",
+  "short_trovati": 1,
+  "views_totali": 11679,
+  "migliori": [
+   {
+    "titolo": "Liquid metal gold mask robbery?",
+    "views": 11679,
+    "durata_s": 75,
+    "link": "https://www.youtube.com/shorts/XT9sgKm6zIA"
    }
   ]
  },
@@ -510,28 +494,14 @@
   ]
  },
  {
-  "canale": "Noticias Telemundo",
-  "url": "https://www.youtube.com/channel/UCRwA1NUcUnwsly35ikGhp0A",
-  "short_trovati": 1,
-  "views_totali": 5874,
-  "migliori": [
-   {
-    "titolo": "Italia atrapó al mafioso más buscado de la Cosa Nostra | Noticias Telemundo",
-    "views": 5874,
-    "durata_s": 51,
-    "link": "https://www.youtube.com/shorts/DSsYxIKevbA"
-   }
-  ]
- },
- {
   "canale": "Johnny_",
   "url": "https://www.youtube.com/channel/UCNQkJcaDtfm17kjW9aktZsA",
   "short_trovati": 1,
-  "views_totali": 5689,
+  "views_totali": 5699,
   "migliori": [
    {
     "titolo": "L A . C O S A . N O S T R A",
-    "views": 5689,
+    "views": 5699,
     "durata_s": 73,
     "link": "https://www.youtube.com/shorts/h57ZjtrlysE"
    }
@@ -541,27 +511,27 @@
   "canale": "La Repubblica",
   "url": "https://www.youtube.com/channel/UC9ePmjVRHLL8x8vq5fOKflg",
   "short_trovati": 1,
-  "views_totali": 5502,
+  "views_totali": 5507,
   "migliori": [
    {
     "titolo": "Paris, gunmen with Kalashnikovs raid De Beers jewelry store: one million euro heist",
-    "views": 5502,
+    "views": 5507,
     "durata_s": 24,
     "link": "https://www.youtube.com/shorts/PFQ7qpGSEqM"
    }
   ]
  },
  {
-  "canale": "American Pronunciation Guide",
-  "url": "https://www.youtube.com/channel/UCM-DM3FXN520SaDa9RTK_Mw",
+  "canale": "euronews (in Italiano)",
+  "url": "https://www.youtube.com/channel/UC1mX9vuLOYf8fhaXS_KcDRg",
   "short_trovati": 1,
-  "views_totali": 4721,
+  "views_totali": 5125,
   "migliori": [
    {
-    "titolo": "How to Pronounce Cosa Nostra (Real Life Examples!)",
-    "views": 4721,
-    "durata_s": 39,
-    "link": "https://www.youtube.com/shorts/UdrfAb6HLI4"
+    "titolo": "A Parigi rapina da film",
+    "views": 5125,
+    "durata_s": 21,
+    "link": "https://www.youtube.com/shorts/pLK8fYsXa7A"
    }
   ]
  },
@@ -583,27 +553,69 @@
   "canale": "IlNotiziario Settimanale",
   "url": "https://www.youtube.com/channel/UC5EQAqzoXIYD4FZ4gxuowUw",
   "short_trovati": 1,
-  "views_totali": 4380,
+  "views_totali": 4384,
   "migliori": [
    {
     "titolo": "Milano, rapina al supermercato in quartiere Comasina",
-    "views": 4380,
+    "views": 4384,
     "durata_s": 28,
     "link": "https://www.youtube.com/shorts/xmP1VuI87DU"
    }
   ]
  },
  {
-  "canale": "Albeathor - Topic",
-  "url": "https://www.youtube.com/channel/UCEO_crQjE9tuLogeW0xl8dg",
+  "canale": "VSVHokaHey",
+  "url": "https://www.youtube.com/channel/UC-gn1BaiNkySwElkDFZMArg",
   "short_trovati": 1,
-  "views_totali": 3761,
+  "views_totali": 2555,
   "migliori": [
    {
-    "titolo": "Elisa True Crime",
-    "views": 3761,
-    "durata_s": 90,
-    "link": "https://www.youtube.com/shorts/SEtX7u7-MnU"
+    "titolo": "Gotti - Cosa Nostra",
+    "views": 2555,
+    "durata_s": 68,
+    "link": "https://www.youtube.com/shorts/kzYYLeisdW8"
+   }
+  ]
+ },
+ {
+  "canale": "ArtMajeur ",
+  "url": "https://www.youtube.com/channel/UC-HHNcbZz_lcn_SEHvChBSQ",
+  "short_trovati": 1,
+  "views_totali": 1762,
+  "migliori": [
+   {
+    "titolo": "\"Several million euros\" worth of Celtic gold coins were stolen from a German museum",
+    "views": 1762,
+    "durata_s": 60,
+    "link": "https://www.youtube.com/shorts/-8qFM_9JewU"
+   }
+  ]
+ },
+ {
+  "canale": "Eagle Pictures",
+  "url": "https://www.youtube.com/channel/UCPqpcV7Nup2R10KOKdf25hA",
+  "short_trovati": 1,
+  "views_totali": 1415,
+  "migliori": [
+   {
+    "titolo": "Gold - La grande truffa (Matthew McConaughey, Edgar Ramirez) - Spot 30\"",
+    "views": 1415,
+    "durata_s": 31,
+    "link": "https://www.youtube.com/shorts/rvCMUyHrND8"
+   }
+  ]
+ },
+ {
+  "canale": "OttoChannel",
+  "url": "https://www.youtube.com/channel/UCt8o716Ib-rMJhcI6FnBHHQ",
+  "short_trovati": 1,
+  "views_totali": 1316,
+  "migliori": [
+   {
+    "titolo": "Scampia, oltre duemila dosi nel vano scale: due arresti",
+    "views": 1316,
+    "durata_s": 68,
+    "link": "https://www.youtube.com/shorts/PWAe2tlewM0"
    }
   ]
  }
