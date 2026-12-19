@@ -4923,5 +4923,92 @@
    "chiamate": 0,
    "costo_usd": 0.0
   }
+ },
+ {
+  "inizio": "2026-12-19T09:26:40.346767+00:00",
+  "argomento": "Il colpo da un miliardo alla banca centrale del Bangladesh, fermato dal nome di una via",
+  "formato": "storia vera",
+  "voce": "edge",
+  "fonte_clip": "pixabay",
+  "tempi_s": {
+   "copione": 0.0,
+   "voce": 16.7,
+   "sottotitoli": 46.5,
+   "remotion": 202.7,
+   "controllo qualità": 4.6
+  },
+  "esito": "in uscita 20/12 10:00",
+  "fonte_copione": "claude_qui",
+  "titolo": "Un miliardo fermato dal nome di una via",
+  "descrizione": "Bangladesh, 2016: hacker provano a rubare quasi un miliardo di dollari alla banca centrale. Li ferma il nome di una via di Manila. #shorts #crimine #storiavera",
+  "tag": [
+   "crimine",
+   "storia vera",
+   "hacker",
+   "bangladesh",
+   "rapina",
+   "banca",
+   "corea del nord",
+   "truffa",
+   "shorts"
+  ],
+  "testo": "Un miliardo di dollari, fermato dal nome di una via. Siamo a Dacca, in Bangladesh, nel febbraio del 2016. Questa è la banca centrale del paese, e i suoi dollari sono custoditi a New York. Ma da un anno, nei suoi computer, si nascondono degli hacker. Sono entrati con una mail finta: un curriculum da scaricare. Giovedì sera la banca chiude, e gli hacker si mettono al lavoro. Mandano a New York trentacinque ordini di pagamento, per quasi un miliardo di dollari. Ogni ordine la banca lo stampa su carta, ma gli hacker hanno bloccato la stampante. Venerdì mattina un impiegato la trova ferma, pensa a un guasto e lascia stare. Quando la fanno ripartire, sabato, a New York è weekend, e nessuno risponde. Intanto a New York sono passati cinque ordini: centouno milioni. Venti milioni vanno a una fondazione in Sri Lanka. Ma gli hacker sbagliano a scrivere: Fandation, con la A. Una banca nota l'errore, e quei soldi si fermano. Gli altri ottantuno milioni arrivano a Manila, nelle Filippine, in una banca di via Jupiter, cioè via Giove. Ed ecco la sorpresa: Jupiter è anche il nome di una nave nella lista nera degli Stati Uniti. I computer di New York vedono quella parola, e bloccano gli altri trenta ordini. Ottocentocinquanta milioni salvati da un nome. Ma gli ottantuno milioni ormai sono passati: gran parte finisce nei casinò di Manila, cambiata in fiches, e sparisce. Ne ritrovano solo quindici. Per l'FBI, dietro il colpo ci sono hacker della Corea del Nord. Un miliardo quasi rubato, e a salvarlo è stata una via chiamata Giove.",
+  "ricerche_clip": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "correzioni_fatti": [],
+  "voce_edge": "it-IT-DiegoNeural",
+  "durata_video_s": 113.9,
+  "tema": "imperiale",
+  "motore": "remotion",
+  "numero_clip": 1,
+  "tipi_visual": [
+   "su_misura"
+  ],
+  "stile_adesivi": "",
+  "anteprima": "data/anteprime/20261219-0926-il-colpo-da-un-miliardo-alla-banca-centrale-del-ba.jpg",
+  "qualita": {
+   "problemi": [
+    "Poca varietà: solo 1 tipi di animazione"
+   ],
+   "coerenza_scene": [],
+   "coerenza_media": 100,
+   "tipi_diversi": 1,
+   "volume_lufs": -15.7,
+   "durata_s": 113.9,
+   "parole_al_secondo": 2.34,
+   "voto_copione": null,
+   "voto_qualita": 100
+  },
+  "crediti": [],
+  "pubblicazione": "2026-12-20T10:00:00+01:00",
+  "durata_totale_s": 276.7,
+  "claude": {
+   "input": 0,
+   "output": 0,
+   "ricerche_web": 0,
+   "chiamate": 0,
+   "costo_usd": 0.0
+  }
  }
 ]
