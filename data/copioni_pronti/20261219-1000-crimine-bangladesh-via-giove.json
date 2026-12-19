@@ -1,0 +1,865 @@
+{
+ "fascia": "crimine",
+ "argomento": "Il colpo da un miliardo alla banca centrale del Bangladesh, fermato dal nome di una via",
+ "angolo": "2016: hacker nascosti da un anno mandano 35 ordini a New York; la stampante bloccata, il weekend, l'errore 'Fandation' e la via Jupiter che fa scattare l'allarme salvano 850 milioni; 81 spariscono nei casinò di Manila",
+ "formato": "storia vera",
+ "scritto_da": "claude_qui",
+ "data": "2026-12-19",
+ "copione": {
+  "titolo": "Un miliardo fermato dal nome di una via",
+  "copertina": [
+   "1 MILIARDO",
+   "E UNA VIA"
+  ],
+  "musica": "Mountain-King",
+  "voce": {
+   "voce": "it-IT-DiegoNeural",
+   "velocita": "+8%",
+   "tono": "+0Hz",
+   "controllo_pronuncia": true
+  },
+  "descrizione": "Bangladesh, 2016: hacker provano a rubare quasi un miliardo di dollari alla banca centrale. Li ferma il nome di una via di Manila. #shorts #crimine #storiavera",
+  "tag": [
+   "crimine",
+   "storia vera",
+   "hacker",
+   "bangladesh",
+   "rapina",
+   "banca",
+   "corea del nord",
+   "truffa",
+   "shorts"
+  ],
+  "pronuncia": {
+   "Dacca": "Dàcca",
+   "Jupiter": "Giùpiter",
+   "Fandation": "Fandèscion",
+   "fiches": "fisc",
+   "hacker": "àcher",
+   "weekend": "uichènd"
+  },
+  "scene": [
+   {
+    "testo": "Un miliardo di dollari, fermato dal nome di una via.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Siamo a Dacca, in Bangladesh, nel febbraio del 2016.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Questa è la banca centrale del paese, e i suoi dollari sono custoditi a New York.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ma da un anno, nei suoi computer, si nascondono degli hacker.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Sono entrati con una mail finta: un curriculum da scaricare.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Giovedì sera la banca chiude, e gli hacker si mettono al lavoro.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Mandano a New York trentacinque ordini di pagamento, per quasi un miliardo di dollari.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ogni ordine la banca lo stampa su carta, ma gli hacker hanno bloccato la stampante.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Venerdì mattina un impiegato la trova ferma, pensa a un guasto e lascia stare.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Quando la fanno ripartire, sabato, a New York è weekend, e nessuno risponde.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Intanto a New York sono passati cinque ordini: centouno milioni.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Venti milioni vanno a una fondazione in Sri Lanka. Ma gli hacker sbagliano a scrivere: Fandation, con la A.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Una banca nota l'errore, e quei soldi si fermano.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Gli altri ottantuno milioni arrivano a Manila, nelle Filippine, in una banca di via Jupiter, cioè via Giove.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ed ecco la sorpresa: Jupiter è anche il nome di una nave nella lista nera degli Stati Uniti.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "I computer di New York vedono quella parola, e bloccano gli altri trenta ordini.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ottocentocinquanta milioni salvati da un nome.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ma gli ottantuno milioni ormai sono passati: gran parte finisce nei casinò di Manila, cambiata in fiches, e sparisce.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Ne ritrovano solo quindici.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Per l'FBI, dietro il colpo ci sono hacker della Corea del Nord.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   },
+   {
+    "testo": "Un miliardo quasi rubato, e a salvarlo è stata una via chiamata Giove.",
+    "cosa_si_vede": "animazione su misura",
+    "ricerca_video": "",
+    "ricerche_alternative": [],
+    "visuals": [
+     {
+      "tipo": "titolo",
+      "righe": [],
+      "sotto": "",
+      "cerca": "",
+      "didascalia": "",
+      "valore": 0,
+      "luogo1": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "luogo2": {
+       "nome": "",
+       "lon": 0,
+       "lat": 0
+      },
+      "ora_da": "",
+      "ora_a": ""
+     }
+    ]
+   }
+  ],
+  "su_misura": {
+   "file": "video_su_misura/bangladesh.tsx",
+   "suoni": [
+    {
+     "frase": 0,
+     "suono": "chime",
+     "volume": 0.35,
+     "parola": "dollari"
+    },
+    {
+     "frase": 0,
+     "suono": "thud",
+     "volume": 0.6,
+     "parola": "via"
+    },
+    {
+     "frase": 2,
+     "suono": "whoosh",
+     "volume": 0.3,
+     "parola": "york"
+    },
+    {
+     "frase": 4,
+     "suono": "pop",
+     "volume": 0.4,
+     "parola": "mail"
+    },
+    {
+     "frase": 4,
+     "suono": "tick",
+     "volume": 0.5,
+     "parola": "curriculum"
+    },
+    {
+     "frase": 4,
+     "suono": "riser",
+     "volume": 0.25,
+     "parola": "scaricare"
+    },
+    {
+     "frase": 5,
+     "suono": "clang",
+     "volume": 0.35,
+     "parola": "chiude"
+    },
+    {
+     "frase": 6,
+     "suono": "whoosh",
+     "volume": 0.18,
+     "parola": "mandano"
+    },
+    {
+     "frase": 6,
+     "suono": "whoosh",
+     "volume": 0.18,
+     "parola": "mandano",
+     "ritardo": 0.35
+    },
+    {
+     "frase": 6,
+     "suono": "whoosh",
+     "volume": 0.18,
+     "parola": "mandano",
+     "ritardo": 0.7
+    },
+    {
+     "frase": 6,
+     "suono": "whoosh",
+     "volume": 0.18,
+     "parola": "mandano",
+     "ritardo": 1.0499999999999998
+    },
+    {
+     "frase": 6,
+     "suono": "whoosh",
+     "volume": 0.18,
+     "parola": "mandano",
+     "ritardo": 1.4
+    },
+    {
+     "frase": 6,
+     "suono": "whoosh",
+     "volume": 0.18,
+     "parola": "mandano",
+     "ritardo": 1.75
+    },
+    {
+     "frase": 7,
+     "suono": "clang",
+     "volume": 0.4,
+     "parola": "bloccato"
+    },
+    {
+     "frase": 8,
+     "suono": "pop",
+     "volume": 0.35,
+     "parola": "guasto"
+    },
+    {
+     "frase": 9,
+     "suono": "tick",
+     "volume": 0.4,
+     "parola": "weekend"
+    },
+    {
+     "frase": 10,
+     "suono": "pop",
+     "volume": 0.35,
+     "parola": "cinque"
+    },
+    {
+     "frase": 10,
+     "suono": "chime",
+     "volume": 0.4,
+     "parola": "centouno"
+    },
+    {
+     "frase": 11,
+     "suono": "thud",
+     "volume": 0.5,
+     "parola": "fandation"
+    },
+    {
+     "frase": 12,
+     "suono": "punch",
+     "volume": 0.4,
+     "parola": "fermano"
+    },
+    {
+     "frase": 13,
+     "suono": "whoosh",
+     "volume": 0.3,
+     "parola": "manila"
+    },
+    {
+     "frase": 13,
+     "suono": "thud",
+     "volume": 0.55,
+     "parola": "jupiter"
+    },
+    {
+     "frase": 13,
+     "suono": "pop",
+     "volume": 0.4,
+     "parola": "giove"
+    },
+    {
+     "frase": 14,
+     "suono": "boom",
+     "volume": 0.35,
+     "parola": "nave"
+    },
+    {
+     "frase": 14,
+     "suono": "siren",
+     "volume": 0.18,
+     "parola": "nera"
+    },
+    {
+     "frase": 15,
+     "suono": "clang",
+     "volume": 0.4,
+     "parola": "bloccano"
+    },
+    {
+     "frase": 16,
+     "suono": "chime",
+     "volume": 0.45,
+     "parola": "salvati"
+    },
+    {
+     "frase": 17,
+     "suono": "pop",
+     "volume": 0.3,
+     "parola": "casinò"
+    },
+    {
+     "frase": 17,
+     "suono": "pop",
+     "volume": 0.3,
+     "parola": "fiches"
+    },
+    {
+     "frase": 17,
+     "suono": "whoosh",
+     "volume": 0.35,
+     "parola": "sparisce"
+    },
+    {
+     "frase": 18,
+     "suono": "thud",
+     "volume": 0.5,
+     "parola": "quindici"
+    },
+    {
+     "frase": 19,
+     "suono": "boom",
+     "volume": 0.4,
+     "parola": "corea"
+    },
+    {
+     "frase": 20,
+     "suono": "thud",
+     "volume": 0.6,
+     "parola": "giove"
+    }
+   ],
+   "copertina_secondo": 50
+  },
+  "ricerca": {
+   "fonti": [
+    "https://en.wikipedia.org/wiki/Bangladesh_Bank_robbery",
+    "https://www.dhakatribune.com/amp/world/250266/the-lazarus-heist-how-north-korea-almost-stole-1",
+    "https://www.occrp.org/en/daily/5038-bangladesh-typo-triggers-alarm-prevents-billion-dollar-bank-heist",
+    "https://fortune.com/2016/03/10/typo-bangladesh-bank-heist/",
+    "https://www.securityweek.com/faulty-printer-implicated-81-million-bangladesh-bank-heist/"
+   ],
+   "persone_vive": [
+    "Nessun nome di persona nel testo. Attribuzione alla Corea del Nord: è dell'FBI (accuse, detto 'per l'FBI')."
+   ],
+   "storia_vera": "4-5 febbraio 2016: dal sistema SWIFT della Bangladesh Bank (Dacca) partono 35 ordini per 951 milioni di dollari verso il conto della banca alla Federal Reserve di New York. Gli hacker erano entrati nel gennaio 2015 con una mail di un finto candidato con un curriculum da scaricare. La stampante delle conferme SWIFT era stata manomessa: venerdì 5 febbraio la trovano ferma e pensano a un guasto comune. Venerdì e sabato sono weekend in Bangladesh; quando sabato se ne accorgono, New York è nel weekend. Passano 5 ordini per 101 milioni: 20 per la 'Shalika Foundation' in Sri Lanka, scritta 'Fandation' -> Deutsche Bank chiede chiarimenti e i soldi vengono bloccati/recuperati; 81 milioni arrivano a 4 conti della RCBC, filiale di Jupiter Street a Manila. 'Jupiter' era anche il nome di una nave/compagnia sotto sanzioni USA (Iran): il filtro della Fed blocca gli altri 30 ordini (~850 milioni). Gli 81 milioni vengono riciclati soprattutto nei casinò di Manila (Solaire, Midas); recuperati circa 15 milioni. FBI e USA attribuiscono il colpo a hacker nordcoreani (gruppo Lazarus).",
+   "fatti": [
+    "35 ordini per 951 milioni di dollari",
+    "5 passati per 101 milioni",
+    "20 milioni allo Sri Lanka bloccati per 'Fandation'",
+    "81 milioni a via Jupiter, Manila (RCBC)",
+    "Jupiter = nome sotto sanzioni USA, 30 ordini (~850 milioni) bloccati",
+    "stampante delle conferme manomessa, trovata ferma venerdì 5 febbraio",
+    "recuperati circa 15 milioni degli 81",
+    "FBI: Corea del Nord"
+   ]
+  },
+  "filo_narrativo": "Un miliardo che vola verso New York e si ferma per il nome di una via: Jupiter, Giove. Gli ordini di pagamento sono il filo visivo dall'inizio alla fine."
+ }
+}
