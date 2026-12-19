@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 19/12/2026 01:55_
+_Aggiornata: 19/12/2026 01:58_
 
 ## Stato
 
@@ -14,17 +14,18 @@ _Aggiornata: 19/12/2026 01:55_
 
 ## 📈 Views vere
 
-_Contatore pubblico di YouTube, letto il 19/12 01:55. (Le statistiche di Analytics arrivano con 2-3 giorni di ritardo: non usate qui.)_
+_Contatore pubblico di YouTube, letto il 19/12 01:58. (Le statistiche di Analytics arrivano con 2-3 giorni di ritardo: non usate qui.)_
 
-**22.479 views** su 26 video · media 864 a video · migliori: Dieci giorni del 1582 non sono mai  (1.806), Perché la Torre di Pisa pende (e no (1.291), Einstein presidente di Israele? Dis (1.261)
+**22.479 views** su 27 video · media 832 a video · migliori: Dieci giorni del 1582 non sono mai  (1.806), Perché la Torre di Pisa pende (e no (1.291), Einstein presidente di Israele? Dis (1.261)
 
 | Uscito | Titolo | Durata | Views | Views/ora | Like | Link |
 |---|---|---|---|---|---|---|
-| 18/12 12:43 | Il telefono segreto dei narcos era dell'FBI | 128 s | **344** | 26.1 | 10 | [▶️](https://youtube.com/shorts/m0KBkHfPYtA) |
+| 19/12 01:56 | Il colpo da 100 milioni tradito da un panino | 128 s | **0** | — | 0 | [▶️](https://youtube.com/shorts/bnJLZAADczg) |
+| 18/12 12:43 | Il telefono segreto dei narcos era dell'FBI | 128 s | **344** | 26.0 | 10 | [▶️](https://youtube.com/shorts/m0KBkHfPYtA) |
 | 17/12 16:57 | L'isola che cambia paese ogni sei mesi | 46 s | **1.023** | 31.0 | 12 | [▶️](https://youtube.com/shorts/1t_idGifotQ) |
-| 17/12 11:57 | La videochiamata falsa da 25 milioni di dollari | 50 s | **891** | 23.5 | 39 | [▶️](https://youtube.com/shorts/YMQhiuIJWWc) |
-| 17/12 07:58 | Lo zar che faceva pagare la barba | 47 s | **1.056** | 25.2 | 29 | [▶️](https://youtube.com/shorts/U6Tx7t0cUBo) |
-| 16/12 16:58 | Il maiale che quasi scatenò una guerra | 51 s | **1.006** | 17.7 | 24 | [▶️](https://youtube.com/shorts/4YiS0JMm-bU) |
+| 17/12 11:57 | La videochiamata falsa da 25 milioni di dollari | 50 s | **891** | 23.4 | 39 | [▶️](https://youtube.com/shorts/YMQhiuIJWWc) |
+| 17/12 07:58 | Lo zar che faceva pagare la barba | 47 s | **1.056** | 25.1 | 29 | [▶️](https://youtube.com/shorts/U6Tx7t0cUBo) |
+| 16/12 16:58 | Il maiale che quasi scatenò una guerra | 51 s | **1.006** | 17.6 | 24 | [▶️](https://youtube.com/shorts/4YiS0JMm-bU) |
 | 16/12 11:57 | Il truffatore che vendette la Torre Eiffel | 51 s | **595** | 9.6 | 14 | [▶️](https://youtube.com/shorts/U4hNn0EnaZ8) |
 | 16/12 07:58 | Il re che fece crollare il prezzo dell'oro | 44 s | **1.028** | 15.6 | 15 | [▶️](https://youtube.com/shorts/JBIU2mRuScw) |
 | 15/12 20:57 | Napoleone non era basso: colpa di un righello | 59 s | **1.099** | 14.3 | 21 | [▶️](https://youtube.com/shorts/VqvbnF5hc1Y) |
@@ -51,8 +52,8 @@ _Contatore pubblico di YouTube, letto il 19/12 01:55. (Le statistiche di Analyti
 
 | Servizio | A cosa serve | Stato |
 |---|---|---|
-| Claude (Anthropic) | copioni, controllo fatti, analisi | ✅ |
-| Pixabay | clip video gratuite | ✅ |
+| Claude (Anthropic) | copioni, controllo fatti, analisi | ❌ |
+| Pixabay | clip video gratuite | ❌ |
 | Voce Edge | narrazione (gratis) | ✅ |
 | YouTube | upload + statistiche | ✅ |
 | GitHub Actions | esecuzione giornaliera e settimanale | ✅ |
