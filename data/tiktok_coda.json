@@ -64,7 +64,7 @@
   "tentativi": 0,
   "publish_id": "v_inbox_file~v2.7720826632357169155",
   "inviato": "2026-12-19T01:52:35.249878+00:00",
-  "stato": "PROCESSING_UPLOAD"
+  "stato": "SEND_TO_USER_INBOX"
  },
  {
   "file": "tt-20261219-104858-20261219-0926-il-colpo-da-un-miliardo-alla-banca-centrale-del-ba.mp4",
@@ -72,6 +72,9 @@
   "didascalia": "Un miliardo fermato dal nome di una via #crimine #storiavera #hacker #bangladesh #rapina",
   "youtube": "Y14urX-bNcQ",
   "quando": "2026-12-19T10:49:01.471525+00:00",
-  "tentativi": 0
+  "tentativi": 0,
+  "publish_id": "v_inbox_file~v2.7720965146063046658",
+  "inviato": "2026-12-19T10:49:58.509035+00:00",
+  "stato": "PROCESSING_UPLOAD"
  }
 ]
