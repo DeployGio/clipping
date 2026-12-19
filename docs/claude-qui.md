@@ -18,8 +18,10 @@ Come:
    -> compare la bomboletta e spruzza). Niente mappe se la storia non è un viaggio. Niente scene ferme: in ogni
    secondo qualcosa si muove e ha un senso.
 4. **Disegna l'animazione** in `video_su_misura/<nome>.tsx` (React/SVG, Remotion), libera: stile, colori, camera,
-   personaggi scegli tu per QUESTA storia. Aiuti in `video/src/su_misura/kit.tsx` del motore (tempi delle parole,
-   molle, testo che si scrive); puoi riusare i personaggi e gli oggetti del motore se servono, non sei obbligato.
+   personaggi scegli tu per QUESTA storia. **Prima leggi `docs/grafica.md`** (regole di grafica e animazione, Gio
+   19/12) e usale tutte. Aiuti in `video/src/su_misura/kit.tsx` del motore (tempi delle parole, molle, testo che si
+   scrive) e in `video/src/su_misura/scena.tsx` (camera, piani di profondità, luci, ombre, materiali, particelle,
+   personaggi che sbattono le palpebre e parlano, transizioni); puoi riusare i personaggi e gli oggetti del motore se servono, non sei obbligato.
    Esempio completo: `prove/anversa.tsx` + `prove/20261220-1000-crimine-anversa-panino.json` nel motore (DeployGio/motore).
    **Grafica curata (Gio 19/12: "aggiungi dettagli, migliora la grafica"):** il livello è quello di un bel cartone
    animato, non di uno schema. Ogni scena ha: luce e ombre (sfumature `linearGradient`/`radialGradient`, ombra sotto
@@ -33,7 +35,9 @@ Come:
    e corregge da sola le parole dette male; nomi stranieri difficili mettili anche in `"pronuncia"`).
 6. **Guarda la prova prima di consegnare**: in DeployGio/motore lancia "Monta i video" con
    `canale=storia` e `prova=data/copioni_pronti/<file>.json`, scarica il video dalla release `anteprime`, guardalo
-   (1 fotogramma al secondo con Read). Se in qualche secondo non si capisce cosa succede, correggi e rimonta.
+   (1 fotogramma al secondo con Read) e leggi `motore-prova-<nome>-controllo.txt` nella stessa release (controllo
+   automatico della grafica). Se in qualche secondo non si capisce cosa succede o il controllo segnala problemi,
+   correggi e rimonta.
 
 Se all'animazione serve una capacità nuova del motore (non un disegno), aggiungila nel motore come attrezzo con un
 interruttore (docs/regole-motore.md del motore), senza cambiare quello che c'è.
