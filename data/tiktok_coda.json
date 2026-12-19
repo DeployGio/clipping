@@ -53,7 +53,7 @@
   "tentativi": 0,
   "publish_id": "v_inbox_file~v2.7720812818349426710",
   "inviato": "2026-12-19T00:59:24.921715+00:00",
-  "stato": "PROCESSING_UPLOAD"
+  "stato": "PUBLISH_COMPLETE"
  },
  {
   "file": "tt-20261219-015134-20261219-0141-il-rapinatore-che-si-spalm-il-limone-in-faccia-per.mp4",
@@ -61,6 +61,9 @@
   "didascalia": "Si mise il limone in faccia per essere invisibile #storiavera #crimine #dunningkruger #psicologia #shorts",
   "youtube": "4FwpmshYtmo",
   "quando": "2026-12-19T01:51:38.506199+00:00",
-  "tentativi": 0
+  "tentativi": 0,
+  "publish_id": "v_inbox_file~v2.7720826632357169155",
+  "inviato": "2026-12-19T01:52:35.249878+00:00",
+  "stato": "PROCESSING_UPLOAD"
  }
 ]
