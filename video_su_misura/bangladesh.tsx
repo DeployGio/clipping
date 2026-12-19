@@ -323,7 +323,7 @@ export const Attuale: React.FC<SuMisuraProps> = ({parole, frasi}) => {
               <path d="M-70,-50 Q0,-110 70,-50 V10 H-70 Z" fill={k ? '#E0352B' : '#2F6EB5'} stroke={INK} strokeWidth={5} />
             </g>
           ))}
-          <g opacity={tra(t, tB - 0.4, tB)}><BancaDacca x={540 - 290 * largo} y={1220} s={0.95 - 0.3 * largo} t={t} /></g>
+          <g opacity={0.35 + 0.65 * tra(t, tB - 0.4, tB)} transform={`translate(0 ${(1 - tra(t, F(1).s, F(1).s + 1.2)) * 500})`}><BancaDacca x={540 - 290 * largo} y={1220} s={0.95 - 0.3 * largo} t={t} /></g>
         </g>
         {largo > 0 ? (
           <g transform={`translate(${(1 - largo) * 600} 0)`}>
@@ -700,11 +700,11 @@ export const Attuale: React.FC<SuMisuraProps> = ({parole, frasi}) => {
             {[0, 1, 2].map((j) => <rect key={j} x={-50} y={-190 + j * 24} width={30 + ((t * 120 + k * 37 + j * 13) % 70)} height={8} fill="#39FF88" opacity={0.8} />)}
           </g>
         ))}
-        <g opacity={tra(t, tC - 0.3, tC)}>
-          <BandieraNK x={600} y={300} s={1.25} t={t} />
-          {Hacker(300, 1180, 0.85, 'programma', tC)}
-          {Hacker(780, 1180, 0.85, 'programma', tC + 0.2, true)}
+        <g opacity={0.25 + 0.75 * tra(t, tC - 0.3, tC)}>
+          {Hacker(300, 1180, 0.85, 'programma', F(19).s)}
+          {Hacker(780, 1180, 0.85, 'programma', F(19).s + 0.2, true)}
         </g>
+        <g opacity={tra(t, tC - 0.3, tC)} transform={`translate(0 ${(1 - molla(t, tC - 0.3)) * -500})`}><BandieraNK x={600} y={300} s={1.25} t={t} /></g>
         <g transform={`translate(${lin(t, F(19).s, tF, -400, 300)} 520) rotate(-6)`} opacity={1 - tra(t, tC - 0.3, tC) * 0.4}>
           <rect x={-200} y={-140} width={400} height={280} rx={10} fill="#D9B56A" stroke={INK} strokeWidth={6} filter="url(#ombra)" />
           <rect x={-200} y={-170} width={160} height={40} rx={8} fill="#D9B56A" stroke={INK} strokeWidth={6} />
