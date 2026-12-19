@@ -9,7 +9,6 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 MUSIC = ROOT / "music"
-FONTS = ROOT / "fonts"
 OUTPUT = ROOT / "output"
 
 

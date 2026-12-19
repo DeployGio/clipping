@@ -12,7 +12,9 @@ solo_test: false
 
 # Gio 18/12: il canale diventa SOLO crimine (mafie, gang, clan...) in stile omini con scene disegnate (sfondi), 1 video al
 # giorno fatto bene. Motore unico: i video li monta DeployGio/motore (scene disegnate, personaggi, riavvolgi e
-# copertina_tappa ci sono anche lì dal 18/12). Per tornare a montare qui: togli la riga dove_montare.
+# copertina_tappa ci sono anche lì dal 18/12).
+# Pulizia 19/12: il vecchio codice di montaggio di questo repo è stato tolto (è tutto nel motore). Non togliere dove_montare:
+# per tornare a montare qui bisognerebbe prima annullare la PR "Pulizia: tolto il vecchio montaggio".
 dove_montare: "motore"
 
 canale:
