@@ -5,7 +5,11 @@
 
 # INTERRUTTORE GENERALE: metti false per fermare tutto
 # (nessun video generato, nessun upload). Le Actions girano ma escono subito.
-attivo: true
+# Gio 19/12 sera: canale IN PAUSA. Niente video automatici, niente idee, niente pubblicazioni finché Gio non chiede
+# un video (le idee si lavorano a mano finché escono bene). Il canale resta collegato (token, workflow, YouTube).
+# Per un video chiesto da Gio: prova con monta.yml del motore (input prova) e, solo se Gio dice di pubblicarlo,
+# rimettere true il tempo di pubblicarlo. Per riaccendere tutto: true.
+attivo: false
 
 # Se true genera il video ma NON lo carica su YouTube (utile per i test).
 solo_test: false
@@ -28,7 +32,7 @@ canale:
 video:
   durata_secondi: [80, 130]    # Gio 18/12: "non farti problema a fare video da 1:30 o 2 minuti per spiegare" (prima 40-50 s)
   video_al_giorno: 1           # Gio 18/12: uno al giorno, fatto bene (prima 3)
-  tetto_giornaliero: true      # motore: un giorno con già video_al_giorno video non ne prende altri
+  tetto_giornaliero: false     # Gio 19/12: tolta la regola di un video al giorno (prima true)
   # Orari di pubblicazione (ora italiana). Ne usa i primi `video_al_giorno`.
   orari_pubblicazione: ["10:00"]   # Gio 18/12: un solo video al giorno, alle 10 (prima 08:00, 12:00, 17:00)
   # Gio 15/12 notte: ogni orario ha il suo tipo di storia (campo "fascia" del copione, vedi docs/claude-qui.md).

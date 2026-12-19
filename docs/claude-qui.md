@@ -1,5 +1,9 @@
 # Lavoro di notte di "Claude qui" (canale Storia: crimine vero)
 
+> **CANALE IN PAUSA (Gio 19/12 sera).** Non scrivere copioni, idee o video in automatico, non pubblicare niente.
+> La notte unica salta questo canale (`"notte": false` in `canali.json` del motore) e `attivo: false` nel config ferma
+> montaggio e pubblicazione. Si lavora solo quando Gio chiede un video. Le regole qui sotto restano per allora.
+
 > **Ripartenza da zero (Gio 19/12).** Le vecchie regole, ricette ed esempi sono in `docs/archivio/` e
 > `data/archivio/`: NON valgono più. Siamo in **fase di esplorazione**: ogni video si pensa da zero.
 
