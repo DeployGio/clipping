@@ -10,7 +10,7 @@ secondo, esattamente quello che dice la voce.
 
 Come:
 1. **Scegli la storia** (anche 20 minuti): deve far dire "non ci credo" e avere oggetti e azioni che si possono
-   disegnare (una porta, un trucco, un errore). Fonti: almeno 3, nel campo `"ricerca"`.
+   disegnare (una porta, un trucco, un errore). Fonti: almeno 3, nel campo `"ricerca": {"fonti": [...], "persone_vive": [...], "storia_vera": "...", "fatti": [...]}` (è un oggetto, non una lista).
 2. **Scrivi il testo** come lo racconteresti a un amico: frasi semplici e complete, una cosa per frase, un filo
    dall'inizio alla fine, il colpo di scena dopo metà, l'ultima frase che riprende la prima. Leggilo ad alta voce:
    se una frase non si capisce senza vedere il video, riscrivila.
