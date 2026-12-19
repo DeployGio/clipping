@@ -1,5 +1,5 @@
 # 📺 Dashboard Clipping
-_Aggiornata: 18/12/2026 21:46_
+_Aggiornata: 19/12/2026 01:55_
 
 ## Stato
 
@@ -14,38 +14,38 @@ _Aggiornata: 18/12/2026 21:46_
 
 ## 📈 Views vere
 
-_Contatore pubblico di YouTube, letto il 18/12 21:46. (Le statistiche di Analytics arrivano con 2-3 giorni di ritardo: non usate qui.)_
+_Contatore pubblico di YouTube, letto il 19/12 01:55. (Le statistiche di Analytics arrivano con 2-3 giorni di ritardo: non usate qui.)_
 
-**22.284 views** su 26 video · media 857 a video · migliori: Dieci giorni del 1582 non sono mai  (1.794), Perché la Torre di Pisa pende (e no (1.291), Einstein presidente di Israele? Dis (1.261)
+**22.479 views** su 26 video · media 864 a video · migliori: Dieci giorni del 1582 non sono mai  (1.806), Perché la Torre di Pisa pende (e no (1.291), Einstein presidente di Israele? Dis (1.261)
 
 | Uscito | Titolo | Durata | Views | Views/ora | Like | Link |
 |---|---|---|---|---|---|---|
-| 18/12 12:43 | Il telefono segreto dei narcos era dell'FBI | 128 s | **299** | 33.0 | 8 | [▶️](https://youtube.com/shorts/m0KBkHfPYtA) |
-| 17/12 16:57 | L'isola che cambia paese ogni sei mesi | 46 s | **1.023** | 35.5 | 12 | [▶️](https://youtube.com/shorts/1t_idGifotQ) |
-| 17/12 11:57 | La videochiamata falsa da 25 milioni di dollari | 50 s | **787** | 23.3 | 38 | [▶️](https://youtube.com/shorts/YMQhiuIJWWc) |
-| 17/12 07:58 | Lo zar che faceva pagare la barba | 47 s | **1.028** | 27.2 | 29 | [▶️](https://youtube.com/shorts/U6Tx7t0cUBo) |
-| 16/12 16:58 | Il maiale che quasi scatenò una guerra | 51 s | **1.006** | 19.0 | 24 | [▶️](https://youtube.com/shorts/4YiS0JMm-bU) |
-| 16/12 11:57 | Il truffatore che vendette la Torre Eiffel | 51 s | **595** | 10.3 | 14 | [▶️](https://youtube.com/shorts/U4hNn0EnaZ8) |
-| 16/12 07:58 | Il re che fece crollare il prezzo dell'oro | 44 s | **1.028** | 16.6 | 15 | [▶️](https://youtube.com/shorts/JBIU2mRuScw) |
-| 15/12 20:57 | Napoleone non era basso: colpa di un righello | 59 s | **1.097** | 15.1 | 21 | [▶️](https://youtube.com/shorts/VqvbnF5hc1Y) |
-| 15/12 18:27 | Perché la Russia ha venduto l'Alaska? | 67 s | **1.141** | 15.1 | 15 | [▶️](https://youtube.com/shorts/ayt_Ni1gkQQ) |
-| 15/12 12:39 | Dieci giorni del 1582 non sono mai esistiti | 70 s | **1.794** | 22.1 | 38 | [▶️](https://youtube.com/shorts/0ajUp6TMCpg) |
-| 15/12 08:27 | Perché in Brasile si parla portoghese? | 69 s | **1.063** | 12.5 | 16 | [▶️](https://youtube.com/shorts/ezdZiepTDag) |
-| 15/12 00:25 | Perché la Torre di Pisa pende (e non cade) | 79 s | **1.291** | 13.8 | 16 | [▶️](https://youtube.com/shorts/feEXeNr02bU) |
-| 14/12 23:48 | La Statua della Libertà non era verde | 61 s | **998** | 10.6 | 18 | [▶️](https://youtube.com/shorts/33b_EAGtzF0) |
-| 14/12 23:25 | Il computer di 2000 anni fa uscito dal mare | 46 s | **935** | 9.9 | 18 | [▶️](https://youtube.com/shorts/a8_btGuKmQc) |
-| 14/12 21:00 | I samurai vincevano col fucile, non con la spada | 63 s | **287** | 3.0 | 5 | [▶️](https://youtube.com/shorts/aH4WYyYJhaI) |
-| 14/12 18:30 | Napoleone sconfitto dai conigli | 51 s | **982** | 9.9 | 17 | [▶️](https://youtube.com/shorts/PKrom0iuLeQ) |
-| 14/12 12:30 | Il tuo cuore pesato contro una piuma | 48 s | **480** | 4.6 | 13 | [▶️](https://youtube.com/shorts/jrOA_J9PxSs) |
-| 14/12 09:00 | Il primo bug informatico era una falena vera | 42 s | **317** | 2.9 | 4 | [▶️](https://youtube.com/shorts/MAIxj5-EgS8) |
-| 13/12 22:00 | Il primo selfie della storia è del 1839 | 53 s | **509** | 4.2 | 10 | [▶️](https://youtube.com/shorts/Qbtm-oaLI34) |
-| 13/12 21:00 | Le carote erano viola: chi le ha fatte arancioni? | 48 s | **873** | 7.2 | 15 | [▶️](https://youtube.com/shorts/dO9ZMXMSi90) |
-| 13/12 12:54 | La Torre Eiffel aveva una data di scadenza | 54 s | **691** | 5.4 | 13 | [▶️](https://youtube.com/shorts/y7diY4xOWsA) |
-| 13/12 12:24 | Einstein presidente di Israele? Disse no | 50 s | **1.261** | 9.7 | 19 | [▶️](https://youtube.com/shorts/4Hvl-i8dFVg) |
-| 13/12 12:19 | La guerra più breve della storia: 38 minuti | 53 s | **1.100** | 8.5 | 18 | [▶️](https://youtube.com/shorts/8KeFodzve2k) |
-| 13/12 12:19 | Pipì sui denti? I Romani ridevano… ma la tassavano | 52 s | **1.002** | 7.7 | 13 | [▶️](https://youtube.com/shorts/-PIVrEC0TQU) |
+| 18/12 12:43 | Il telefono segreto dei narcos era dell'FBI | 128 s | **344** | 26.1 | 10 | [▶️](https://youtube.com/shorts/m0KBkHfPYtA) |
+| 17/12 16:57 | L'isola che cambia paese ogni sei mesi | 46 s | **1.023** | 31.0 | 12 | [▶️](https://youtube.com/shorts/1t_idGifotQ) |
+| 17/12 11:57 | La videochiamata falsa da 25 milioni di dollari | 50 s | **891** | 23.5 | 39 | [▶️](https://youtube.com/shorts/YMQhiuIJWWc) |
+| 17/12 07:58 | Lo zar che faceva pagare la barba | 47 s | **1.056** | 25.2 | 29 | [▶️](https://youtube.com/shorts/U6Tx7t0cUBo) |
+| 16/12 16:58 | Il maiale che quasi scatenò una guerra | 51 s | **1.006** | 17.7 | 24 | [▶️](https://youtube.com/shorts/4YiS0JMm-bU) |
+| 16/12 11:57 | Il truffatore che vendette la Torre Eiffel | 51 s | **595** | 9.6 | 14 | [▶️](https://youtube.com/shorts/U4hNn0EnaZ8) |
+| 16/12 07:58 | Il re che fece crollare il prezzo dell'oro | 44 s | **1.028** | 15.6 | 15 | [▶️](https://youtube.com/shorts/JBIU2mRuScw) |
+| 15/12 20:57 | Napoleone non era basso: colpa di un righello | 59 s | **1.099** | 14.3 | 21 | [▶️](https://youtube.com/shorts/VqvbnF5hc1Y) |
+| 15/12 18:27 | Perché la Russia ha venduto l'Alaska? | 67 s | **1.143** | 14.4 | 15 | [▶️](https://youtube.com/shorts/ayt_Ni1gkQQ) |
+| 15/12 12:39 | Dieci giorni del 1582 non sono mai esistiti | 70 s | **1.806** | 21.2 | 38 | [▶️](https://youtube.com/shorts/0ajUp6TMCpg) |
+| 15/12 08:27 | Perché in Brasile si parla portoghese? | 69 s | **1.065** | 11.9 | 16 | [▶️](https://youtube.com/shorts/ezdZiepTDag) |
+| 15/12 00:25 | Perché la Torre di Pisa pende (e non cade) | 79 s | **1.291** | 13.2 | 16 | [▶️](https://youtube.com/shorts/feEXeNr02bU) |
+| 14/12 23:48 | La Statua della Libertà non era verde | 61 s | **998** | 10.2 | 18 | [▶️](https://youtube.com/shorts/33b_EAGtzF0) |
+| 14/12 23:25 | Il computer di 2000 anni fa uscito dal mare | 46 s | **935** | 9.5 | 18 | [▶️](https://youtube.com/shorts/a8_btGuKmQc) |
+| 14/12 21:00 | I samurai vincevano col fucile, non con la spada | 63 s | **287** | 2.8 | 5 | [▶️](https://youtube.com/shorts/aH4WYyYJhaI) |
+| 14/12 18:30 | Napoleone sconfitto dai conigli | 51 s | **982** | 9.5 | 17 | [▶️](https://youtube.com/shorts/PKrom0iuLeQ) |
+| 14/12 12:30 | Il tuo cuore pesato contro una piuma | 48 s | **480** | 4.4 | 13 | [▶️](https://youtube.com/shorts/jrOA_J9PxSs) |
+| 14/12 09:00 | Il primo bug informatico era una falena vera | 42 s | **317** | 2.8 | 4 | [▶️](https://youtube.com/shorts/MAIxj5-EgS8) |
+| 13/12 22:00 | Il primo selfie della storia è del 1839 | 53 s | **509** | 4.1 | 10 | [▶️](https://youtube.com/shorts/Qbtm-oaLI34) |
+| 13/12 21:00 | Le carote erano viola: chi le ha fatte arancioni? | 48 s | **873** | 7.0 | 15 | [▶️](https://youtube.com/shorts/dO9ZMXMSi90) |
+| 13/12 12:54 | La Torre Eiffel aveva una data di scadenza | 54 s | **691** | 5.2 | 13 | [▶️](https://youtube.com/shorts/y7diY4xOWsA) |
+| 13/12 12:24 | Einstein presidente di Israele? Disse no | 50 s | **1.261** | 9.4 | 19 | [▶️](https://youtube.com/shorts/4Hvl-i8dFVg) |
+| 13/12 12:19 | La guerra più breve della storia: 38 minuti | 53 s | **1.100** | 8.2 | 18 | [▶️](https://youtube.com/shorts/8KeFodzve2k) |
+| 13/12 12:19 | Pipì sui denti? I Romani ridevano… ma la tassavano | 52 s | **1.002** | 7.5 | 13 | [▶️](https://youtube.com/shorts/-PIVrEC0TQU) |
 | 12/12 21:42 | Cento unicorni d'oro in tasca a un inglese | 53 s | **215** | 1.5 | 7 | [▶️](https://youtube.com/shorts/So3tevIDiSc) |
-| 12/12 20:50 | Oxford faceva lezione prima che nascesse Tenochtitlan | 65 s | **482** | 3.3 | 7 | [▶️](https://youtube.com/shorts/yPp9jTOFziU) |
+| 12/12 20:50 | Oxford faceva lezione prima che nascesse Tenochtitlan | 65 s | **482** | 3.2 | 7 | [▶️](https://youtube.com/shorts/yPp9jTOFziU) |
 
 ## Connessioni
 
@@ -66,7 +66,7 @@ _Contatore pubblico di YouTube, letto il 18/12 21:46. (Le statistiche di Analyti
 | Speso questo mese | **9.04 $** (video 9.04 $ + analisi 0.00 $) |
 | Rimane dei 100 $ | **90.96 $** |
 | Costo medio per video | 0.18 $ |
-| Previsione a fine mese | 12.27 $ ✅ dentro il budget |
+| Previsione a fine mese | 12.02 $ ✅ dentro il budget |
 | Video ancora possibili col budget | ~513 |
 
 _Stima calcolata dai token usati (prezzi di listino). Il dato ufficiale è nella Console Anthropic → Usage._
@@ -180,49 +180,9 @@ Ha rubato GTA 6 da un hotel. Arion Kurtaj ha diciassette anni e vive a Oxford. F
 ### Regole di stile attuali
 (usate per ogni copione; le riscrive ogni lunedì in base alle statistiche)
 
-# Regole di stile del canale
-(Questo file viene aggiornato ogni settimana dall'agente che legge le statistiche.)
-
-- L'aggancio mostra subito la cosa più strana: un numero, un paradosso o un'immagine mentale forte.
-- Una sola idea per video, spiegata bene. Niente elenchi di 5 fatti.
-- Frasi brevi (max 15 parole), parole semplici, verbi al presente.
-- Ogni 2-3 frasi un piccolo "ma" o "e non è tutto" per tenere l'attenzione.
-- Confronti concreti con oggi ("come se...", prezzi, distanze, età) per rendere vivo il passato.
-- Date e nomi solo se servono; meglio una scena vivida che tre date.
-- Per le clip stock cerca luoghi, oggetti, paesaggi e ricostruzioni (rovine, pergamene, mappe, candele), mai persone moderne riconoscibili come se fossero personaggi storici.
-- Chiusura che fa pensare o rimanda all'inizio, poi la CTA.
-- Stile "story time": il narratore racconta come a un amico un segreto incredibile, con enfasi, domande e pause.
-- Alterna i formati e i sotto-temi: mai due video consecutivi sullo stesso sotto-tema.
-- Primi 2 secondi decisivi (è lì che si decide "guardato" o "scorso via"): la prima frase e il primo visual dicono SUBITO di cosa parla il video e promettono la risposta. Niente introduzioni.
-- Il payoff non va rimandato troppo: la svolta arriva entro i due terzi del video, poi si chiude in fretta.
-- Lo schermo cambia ogni 2-3 secondi (due visual per scena) e ogni visual mostra proprio ciò che la voce dice in quel momento.
-- Durata: 40-50 secondi (90-110 parole con voce +20%). I migliori del canale durano 50-53 s; quelli da 66-79 s non vanno meglio.
-- L'ultima frase prima della CTA riprende le parole dell'aggancio, così chi riguarda il video sente un cerchio che si chiude.
-- Tre fasce fisse (Gio 15/12 notte): 08:00 curiosità di storia, 12:00 crimine e scontri veri (anche recenti, senza violenza esplicita), 17:00 storia buffa e rilassante. Ogni fascia ha sempre lo stesso tipo di storia, così l'algoritmo trova le persone giuste per ognuna.
-- Mai lo stesso video due volte: sulla stessa persona o entità si torna solo con una storia diversa (altro episodio, altro colpo di scena).
-
-## Lezioni dalle anteprime
-- Numeri sullo schermo = numeri detti dalla voce: se la voce dice "quattrocento chilometri" il contatore mostra 400, non 397; "trentotto minuti" -> 38, non 30. Se il numero preciso non si dice, non mostrarlo.
-- Mappa solo sul luogo che la frase nomina in quel momento (Madrid mostrata su "messaggi tedeschi" confonde): se la voce non dice il posto, usa un'immagine o un'animazione del soggetto.
-- I "dipinto" non trovati diventano clip a caso fuori tema (parabola moderna su "Eiffel ha un'idea", trono fantasy su "gli inglesi", pianoforte su "muore il sultano"): `cerca` corta e famosa (nome + parola chiave, es. "Gustave Eiffel", "Anubis papyrus"), e `righe` di riserva che ripetono la parola chiave della frase.
-- "video" stock solo per atmosfere senza tempo (pioggia, fuoco, mare, candele, cielo, rovine): mai per un oggetto di cui conta il colore, l'epoca o la forma. Nelle carote "purple carrots" ha mostrato carote arancioni proprio mentre la voce diceva "erano viola", e "contadini al lavoro" una macchina agricola moderna nel Cinquecento. Per questi casi usa "dipinto", "mappa_immagine" o un'animazione.
-- Il primo visual (aggancio) non è mai una clip stock: deve essere un'immagine d'epoca o un'animazione che dice subito il fatto.
-- Niente clip stock per veicoli, edifici o folle di un'epoca (carrozza 1807 -> cavalli di una parata moderna davanti a villette): usa "dipinto" o "titolo". Non usare "dipinto" per persone poco famose (ritratto di Thiébault sbagliato): meglio un "titolo" col nome. "mappa" solo su una città o un paese, mai su "Europa" (zooma sulla Germania).
-- Per un anno non usare "contatore" (veniva "1.947" con gli omini): usa "titolo" o "linea_tempo". Niente stock per oggetti tecnici d'epoca (una ciabatta elettrica moderna per il calcolatore Mark II) né per musei precisi (vasi a caso per lo Smithsonian): usa "dipinto"/foto d'epoca o "titolo".
-- Coerenza visiva (modello di Gio, Short "ancêtres"): ogni video ha UN filo visivo che torna in almeno metà delle scene e un'animazione a tappe che costruisce la spiegazione insieme alla voce; il copione risponde a un "perché" in 3-4 passaggi e chiude con un'idea da ricordare.
-- Scrittura: il modello "ancêtres" è una cassetta degli attrezzi, NON uno stampo (Gio: applicarlo a ogni idea la rovinerebbe). La forma la decide la storia: usa solo gli attrezzi che le stanno bene (il "tu", la promessa, i gradini, la domanda di svolta, il nome finale, il loop) e mai la stessa struttura in due video di fila.
-- Il secondo visual aggiunge sempre un'informazione nuova: niente "titolo" o etichetta che ripete il nome già scritto dall'animazione accanto (titolo "IL MARK II" e subito il pannello "MARK II"; mappa "NAGASHINO" e battaglia intitolata "NAGASHINO"). Al posto del nome: un numero detto, una conseguenza, un dettaglio.
-- Un ritratto compare solo quando la voce dice quel nome (Edison mostrato su "perché i guasti", prima di essere nominato): se il nome arriva a fine frase, il ritratto è il secondo visual della scena.
-- Loop visivo: il finale riusa il disegno dell'aggancio (falena e lampadina all'inizio e alla fine del bug). Con un'animazione a tappe, l'ultimo visual è la stessa animazione in una tappa che richiama la prima.
-- Aggancio chiaro (Gio 14/12, samurai rifatto): la prima frase dice esattamente il contrasto, in modo affermativo ("Quando pensi ai samurai, pensi alle spade. Ma a cambiare la loro storia sono stati i fucili."). Niente domande vaghe tipo "Pensi alla spada?": chi ascolta una volta sola non capisce dove vuoi arrivare.
-- Scrivere per la voce sintetica: frasi complete con il verbo, niente frasi che sono solo un numero o una data ("1543:"), niente due punti né puntini di sospensione, niente elenchi telegrafici ("Il signore dell'isola, quindici anni,"). La voce le legge con l'intonazione sbagliata.
-- La storia deve filare: ogni scena nasce dalla precedente (quindi, così, poi) e il colpo di scena ha il suo perché detto a voce ("ricaricare è lento, così sparano a ondate"). Per restare nei 50 s taglia i passaggi secondari, non i "perché".
-- (14/12) Persone vissute prima del 1839: mai fotografie, solo dipinti, stampe o rotoli d'epoca (samurai v2 mostrava una foto ottocentesca come "Oda Nobunaga").
-- Ritratti d'epoca credibili: per persone morte prima della fotografia (prima del 1840) mai un'immagine che sembra una foto. Con "cerca" nomina l'opera o l'autore d'epoca ("Oda Nobunaga Kano Motohide", "Julius Caesar Tusculum bust"); se non sei sicuro, usa l'animazione della storia invece del ritratto. Nel samurai "Oda Nobunaga portrait" ha preso un'immagine che sembrava una foto dell'Ottocento.
-- (15/12, Ada) Le frasi su un concetto astratto ("la madre la cresce lontano dalla poesia") non hanno un'atmosfera che le mostri: la candela stock non diceva niente. In quei casi usa l'animazione principale in una tappa con un cartellino che nomina il concetto, mai una clip.
-- (15/12, Torre di Pisa) Nelle animazioni continue funziona un pannello fisso in basso (anno + misura che cambia con la voce): lo spettatore vede la storia avanzare. Ogni animazione continua nuova ne ha uno (Emù: EMÙ · data · SOLDATI).
-- (15/12, Ada) L'ultimo visual non deve essere un pop-up con didascalia in basso: la frase finale dei sottotitoli lo copre (vetrina "Science Museum" coperta da "curiosità al giorno"). Chiudi con l'animazione principale.
-- (16/12, views) Gli omini rendono molto di più: 60-226 views/ora nelle prime ore (Napoleone basso, Alaska, calendario) contro 10-45 dello stile vecchio a pari età. Anche a 59-70 s: la storia e il movimento contano più dei secondi.
+# Regole del canale (ripartite da zero il 19/12)
+Qui si scrivono SOLO lezioni dimostrate dai numeri (views/ora, ritenzione) o chieste da Gio, con la data.
+Le vecchie regole sono in data/archivio/: non si seguono, si possono leggere per idee.
 
 ### Ultima analisi settimanale
 
