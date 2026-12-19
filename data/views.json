@@ -1,31 +1,31 @@
 {
- "letto_il": "2026-12-19T00:58+00:00",
+ "letto_il": "2026-12-19T01:51+00:00",
  "fonte": "YouTube Data API videos.list (contatore pubblico, aggiornato)",
- "totale_views": 22479,
+ "totale_views": 22156,
  "video": [
   {
-   "id": "bnJLZAADczg",
+   "id": "4FwpmshYtmo",
    "views": 0,
+   "like": 0,
+   "commenti": 0,
+   "durata_s": 121,
+   "titolo": "Si mise il limone in faccia per essere invisibile",
+   "uscito": "2026-12-19T01:50:13Z",
+   "privacy": "public",
+   "ore_online": 0.1,
+   "views_ora": 0.0
+  },
+  {
+   "id": "bnJLZAADczg",
+   "views": 6,
    "like": 0,
    "commenti": 0,
    "durata_s": 128,
    "titolo": "Il colpo da 100 milioni tradito da un panino",
    "uscito": "2026-12-19T00:56:55Z",
    "privacy": "public",
-   "ore_online": 0.1,
-   "views_ora": 0.0
-  },
-  {
-   "id": "m0KBkHfPYtA",
-   "views": 344,
-   "like": 10,
-   "commenti": 0,
-   "durata_s": 128,
-   "titolo": "Il telefono segreto dei narcos era dell'FBI",
-   "uscito": "2026-12-18T11:43:14Z",
-   "privacy": "public",
-   "ore_online": 13.3,
-   "views_ora": 26.0
+   "ore_online": 0.9,
+   "views_ora": 6.6
   },
   {
    "id": "1t_idGifotQ",
@@ -36,32 +36,32 @@
    "titolo": "L'isola che cambia paese ogni sei mesi",
    "uscito": "2026-12-17T15:57:48Z",
    "privacy": "public",
-   "ore_online": 33.0,
-   "views_ora": 31.0
+   "ore_online": 33.9,
+   "views_ora": 30.2
   },
   {
    "id": "YMQhiuIJWWc",
-   "views": 891,
-   "like": 39,
+   "views": 905,
+   "like": 40,
    "commenti": 0,
    "durata_s": 50,
    "titolo": "La videochiamata falsa da 25 milioni di dollari",
    "uscito": "2026-12-17T10:57:46Z",
    "privacy": "public",
-   "ore_online": 38.0,
-   "views_ora": 23.4
+   "ore_online": 38.9,
+   "views_ora": 23.3
   },
   {
    "id": "U6Tx7t0cUBo",
-   "views": 1056,
+   "views": 1057,
    "like": 29,
    "commenti": 0,
    "durata_s": 47,
    "titolo": "Lo zar che faceva pagare la barba",
    "uscito": "2026-12-17T06:58:29Z",
    "privacy": "public",
-   "ore_online": 42.0,
-   "views_ora": 25.1
+   "ore_online": 42.9,
+   "views_ora": 24.6
   },
   {
    "id": "4YiS0JMm-bU",
@@ -72,8 +72,8 @@
    "titolo": "Il maiale che quasi scatenò una guerra",
    "uscito": "2026-12-16T15:58:00Z",
    "privacy": "public",
-   "ore_online": 57.0,
-   "views_ora": 17.6
+   "ore_online": 57.9,
+   "views_ora": 17.4
   },
   {
    "id": "U4hNn0EnaZ8",
@@ -84,8 +84,8 @@
    "titolo": "Il truffatore che vendette la Torre Eiffel",
    "uscito": "2026-12-16T10:57:53Z",
    "privacy": "public",
-   "ore_online": 62.0,
-   "views_ora": 9.6
+   "ore_online": 62.9,
+   "views_ora": 9.5
   },
   {
    "id": "JBIU2mRuScw",
@@ -96,8 +96,8 @@
    "titolo": "Il re che fece crollare il prezzo dell'oro",
    "uscito": "2026-12-16T06:58:04Z",
    "privacy": "public",
-   "ore_online": 66.0,
-   "views_ora": 15.6
+   "ore_online": 66.9,
+   "views_ora": 15.4
   },
   {
    "id": "VqvbnF5hc1Y",
@@ -108,8 +108,8 @@
    "titolo": "Napoleone non era basso: colpa di un righello",
    "uscito": "2026-12-15T19:57:25Z",
    "privacy": "public",
-   "ore_online": 77.0,
-   "views_ora": 14.3
+   "ore_online": 77.9,
+   "views_ora": 14.1
   },
   {
    "id": "ayt_Ni1gkQQ",
@@ -120,8 +120,8 @@
    "titolo": "Perché la Russia ha venduto l'Alaska?",
    "uscito": "2026-12-15T17:27:47Z",
    "privacy": "public",
-   "ore_online": 79.5,
-   "views_ora": 14.4
+   "ore_online": 80.4,
+   "views_ora": 14.2
   },
   {
    "id": "0ajUp6TMCpg",
@@ -132,8 +132,8 @@
    "titolo": "Dieci giorni del 1582 non sono mai esistiti",
    "uscito": "2026-12-15T11:39:24Z",
    "privacy": "public",
-   "ore_online": 85.3,
-   "views_ora": 21.2
+   "ore_online": 86.2,
+   "views_ora": 21.0
   },
   {
    "id": "ezdZiepTDag",
@@ -144,8 +144,8 @@
    "titolo": "Perché in Brasile si parla portoghese?",
    "uscito": "2026-12-15T07:27:29Z",
    "privacy": "public",
-   "ore_online": 89.5,
-   "views_ora": 11.9
+   "ore_online": 90.4,
+   "views_ora": 11.8
   },
   {
    "id": "feEXeNr02bU",
@@ -156,8 +156,8 @@
    "titolo": "Perché la Torre di Pisa pende (e non cade)",
    "uscito": "2026-12-14T23:25:29Z",
    "privacy": "private",
-   "ore_online": 97.5,
-   "views_ora": 13.2
+   "ore_online": 98.4,
+   "views_ora": 13.1
   },
   {
    "id": "33b_EAGtzF0",
@@ -168,8 +168,8 @@
    "titolo": "La Statua della Libertà non era verde",
    "uscito": "2026-12-14T22:48:00Z",
    "privacy": "private",
-   "ore_online": 98.2,
-   "views_ora": 10.2
+   "ore_online": 99.1,
+   "views_ora": 10.1
   },
   {
    "id": "a8_btGuKmQc",
@@ -180,8 +180,8 @@
    "titolo": "Il computer di 2000 anni fa uscito dal mare",
    "uscito": "2026-12-14T22:25:53Z",
    "privacy": "private",
-   "ore_online": 98.5,
-   "views_ora": 9.5
+   "ore_online": 99.4,
+   "views_ora": 9.4
   },
   {
    "id": "aH4WYyYJhaI",
@@ -192,7 +192,7 @@
    "titolo": "I samurai vincevano col fucile, non con la spada",
    "uscito": "2026-12-14T20:00:20Z",
    "privacy": "private",
-   "ore_online": 101.0,
+   "ore_online": 101.9,
    "views_ora": 2.8
   },
   {
@@ -204,8 +204,8 @@
    "titolo": "Napoleone sconfitto dai conigli",
    "uscito": "2026-12-14T17:30:35Z",
    "privacy": "private",
-   "ore_online": 103.5,
-   "views_ora": 9.5
+   "ore_online": 104.4,
+   "views_ora": 9.4
   },
   {
    "id": "jrOA_J9PxSs",
@@ -216,8 +216,8 @@
    "titolo": "Il tuo cuore pesato contro una piuma",
    "uscito": "2026-12-14T11:30:13Z",
    "privacy": "private",
-   "ore_online": 109.5,
-   "views_ora": 4.4
+   "ore_online": 110.4,
+   "views_ora": 4.3
   },
   {
    "id": "MAIxj5-EgS8",
@@ -228,7 +228,7 @@
    "titolo": "Il primo bug informatico era una falena vera",
    "uscito": "2026-12-14T08:00:06Z",
    "privacy": "private",
-   "ore_online": 113.0,
+   "ore_online": 113.9,
    "views_ora": 2.8
   },
   {
@@ -240,7 +240,7 @@
    "titolo": "Il primo selfie della storia è del 1839",
    "uscito": "2026-12-13T21:00:29Z",
    "privacy": "private",
-   "ore_online": 124.0,
+   "ore_online": 124.9,
    "views_ora": 4.1
   },
   {
@@ -252,8 +252,8 @@
    "titolo": "Le carote erano viola: chi le ha fatte arancioni?",
    "uscito": "2026-12-13T20:00:23Z",
    "privacy": "private",
-   "ore_online": 125.0,
-   "views_ora": 7.0
+   "ore_online": 125.9,
+   "views_ora": 6.9
   },
   {
    "id": "y7diY4xOWsA",
@@ -264,7 +264,7 @@
    "titolo": "La Torre Eiffel aveva una data di scadenza",
    "uscito": "2026-12-13T11:54:05Z",
    "privacy": "private",
-   "ore_online": 133.1,
+   "ore_online": 134.0,
    "views_ora": 5.2
   },
   {
@@ -276,7 +276,7 @@
    "titolo": "Einstein presidente di Israele? Disse no",
    "uscito": "2026-12-13T11:24:35Z",
    "privacy": "private",
-   "ore_online": 133.6,
+   "ore_online": 134.5,
    "views_ora": 9.4
   },
   {
@@ -288,7 +288,7 @@
    "titolo": "La guerra più breve della storia: 38 minuti",
    "uscito": "2026-12-13T11:19:15Z",
    "privacy": "private",
-   "ore_online": 133.6,
+   "ore_online": 134.5,
    "views_ora": 8.2
   },
   {
@@ -300,8 +300,8 @@
    "titolo": "Pipì sui denti? I Romani ridevano… ma la tassavano",
    "uscito": "2026-12-13T11:19:04Z",
    "privacy": "private",
-   "ore_online": 133.7,
-   "views_ora": 7.5
+   "ore_online": 134.5,
+   "views_ora": 7.4
   },
   {
    "id": "So3tevIDiSc",
@@ -312,8 +312,8 @@
    "titolo": "Cento unicorni d'oro in tasca a un inglese",
    "uscito": "2026-12-12T20:42:46Z",
    "privacy": "private",
-   "ore_online": 148.3,
-   "views_ora": 1.5
+   "ore_online": 149.1,
+   "views_ora": 1.4
   },
   {
    "id": "yPp9jTOFziU",
@@ -324,7 +324,7 @@
    "titolo": "Oxford faceva lezione prima che nascesse Tenochtitlan",
    "uscito": "2026-12-12T19:50:21Z",
    "privacy": "private",
-   "ore_online": 149.1,
+   "ore_online": 150.0,
    "views_ora": 3.2
   }
  ],
@@ -999,6 +999,38 @@
     "1t_idGifotQ": 1023,
     "YMQhiuIJWWc": 891,
     "U6Tx7t0cUBo": 1056,
+    "4YiS0JMm-bU": 1006,
+    "U4hNn0EnaZ8": 595,
+    "JBIU2mRuScw": 1028,
+    "VqvbnF5hc1Y": 1099,
+    "ayt_Ni1gkQQ": 1143,
+    "0ajUp6TMCpg": 1806,
+    "ezdZiepTDag": 1065,
+    "feEXeNr02bU": 1291,
+    "33b_EAGtzF0": 998,
+    "a8_btGuKmQc": 935,
+    "aH4WYyYJhaI": 287,
+    "PKrom0iuLeQ": 982,
+    "jrOA_J9PxSs": 480,
+    "MAIxj5-EgS8": 317,
+    "Qbtm-oaLI34": 509,
+    "dO9ZMXMSi90": 873,
+    "y7diY4xOWsA": 691,
+    "4Hvl-i8dFVg": 1261,
+    "8KeFodzve2k": 1100,
+    "-PIVrEC0TQU": 1002,
+    "So3tevIDiSc": 215,
+    "yPp9jTOFziU": 482
+   }
+  },
+  {
+   "il": "2026-12-19T01:51+00:00",
+   "views": {
+    "4FwpmshYtmo": 0,
+    "bnJLZAADczg": 6,
+    "1t_idGifotQ": 1023,
+    "YMQhiuIJWWc": 905,
+    "U6Tx7t0cUBo": 1057,
     "4YiS0JMm-bU": 1006,
     "U4hNn0EnaZ8": 595,
     "JBIU2mRuScw": 1028,
