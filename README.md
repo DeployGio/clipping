@@ -24,4 +24,4 @@ Con `run` = ID di un render già fatto in blox-serie salta il render e pubblica 
 - `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` (oppure `data/yt_token.enc`).
 - `collega-youtube.yml` + `scripts/`: per ricollegare il canale se il token scade.
 
-Il codice vecchio (Storia automatico, TikTok, statistiche) è nella storia git.
+Il codice vecchio (Storia automatico, statistiche) è nella storia git.

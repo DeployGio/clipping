@@ -1,11 +1,9 @@
 """TikTok via Buffer (Gio 20/12): ogni video di blox che esce su YouTube esce anche su TikTok, in automatico.
 
 TikTok non approva app "per uso personale", quindi si passa da Buffer (piano gratis: 3 canali, API inclusa).
-- "Chiedi un video a blox", dopo YouTube, chiama `python -m clipping.tiktok --file ... --titolo ...`: il video va su
+- la lista e "Chiedi un video a blox", dopo YouTube, chiamano `python -m clipping.tiktok --file ... --titolo ...`: il video va su
   Buffer e viene pubblicato sul canale TikTok scritto in config.yaml (`tiktok_buffer_canale`), subito oppure
   alla stessa ora di YouTube se c'è --ora;
-- `python -m clipping.tiktok controlla` (workflow "TikTok via Buffer") scrive in data/buffer_canali.json i canali
-  collegati a Buffer.
 Serve il secret BUFFER_API_KEY. Se TikTok non va, YouTube non ne risente (il passo non blocca il workflow).
 """
 from __future__ import annotations
@@ -20,11 +18,10 @@ from zoneinfo import ZoneInfo
 
 import requests
 
-from .config import DATA, load_config
+from .config import load_config
 
 API = "https://api.buffer.com"
 UPLOAD = "https://uploads.buffer.com/uploads"
-CANALI = DATA / "buffer_canali.json"
 
 
 def canale_scelto(cfg: dict) -> str:
@@ -68,7 +65,7 @@ def trova_canale(org: str, voluto: str) -> str:
         nomi = (c["id"].lower(), (c.get("name") or "").lower(), (c.get("displayName") or "").lower())
         if (c.get("service") or "").lower() == "tiktok" and v in nomi:
             return c["id"]
-    raise RuntimeError(f"canale TikTok '{voluto}' non trovato su Buffer (lancia 'TikTok via Buffer' con controlla)")
+    raise RuntimeError(f"canale TikTok '{voluto}' non trovato su Buffer (controlla il nome in config.yaml)")
 
 
 def carica_video(org: str, video: Path) -> str:
@@ -106,30 +103,18 @@ def pubblica(canale: str, asset: str, testo: str, quando: str | None = None) -> 
     return d["post"]["id"]
 
 
-def controlla() -> None:
-    cfg = load_config()
-    cs = canali(organizzazione())
-    CANALI.write_text(json.dumps(cs, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print("Canali su Buffer:", ", ".join(f"{c.get('service')}: {c.get('name')} ({c['id']})" for c in cs))
-    print("Canale scelto in config.yaml:", canale_scelto(cfg) or "(nessuno: TikTok spento)")
-
-
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("azione", nargs="?", default="")
     ap.add_argument("--file", default="")
     ap.add_argument("--titolo", default="")
     ap.add_argument("--tag", default="")
     ap.add_argument("--ora", default="")
     a = ap.parse_args()
-    if a.azione == "controlla":
-        controlla()
-        return
     video = Path(a.file)
     if not video.is_file():
         raise SystemExit(f"Video non trovato: {a.file}")
     cfg = load_config()
-    from .carica import _quando  # qui dentro: "controlla" non ha le librerie di YouTube
+    from .carica import _quando
     when = _quando(a.ora, ZoneInfo(cfg["video"].get("fuso_orario", "Europe/Zurich"))) if a.ora.strip() else None
     manda(video, a.titolo, a.tag, when)
 
