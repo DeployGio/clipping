@@ -58,6 +58,8 @@ def aggiungi(a: argparse.Namespace) -> None:
     voce = {"composizione": a.composizione, "progetto": a.progetto, "episodio": a.episodio, "ramo": a.ramo,
             "titolo": a.titolo, "descrizione": a.descrizione, "tag": a.tag, "copertina": a.copertina,
             "ora": ora, "stato": "da_renderizzare", "aggiunto": adesso.strftime(FMT)}
+    if a.run.strip():  # render già fatto (es. quello mandato a Gio): niente secondo render
+        voce["render"], voce["stato"] = int(a.run), "in_render"
     lista.append(voce)
     salva(lista)
     print(f"In lista: {a.titolo} -> esce {ora}")
@@ -118,6 +120,7 @@ def main() -> None:
     ag.add_argument("--tag", default="")
     ag.add_argument("--copertina", default="", help="percorso della copertina in blox-serie")
     ag.add_argument("--ora", default="")
+    ag.add_argument("--run", default="", help="ID di un render già fatto in blox-serie")
     sub.add_parser("giro")
     a = ap.parse_args()
     aggiungi(a) if a.cmd == "aggiungi" else giro()
