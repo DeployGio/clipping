@@ -125,25 +125,29 @@ def main() -> None:
     if a.azione == "controlla":
         controlla()
         return
+    video = Path(a.file)
+    if not video.is_file():
+        raise SystemExit(f"Video non trovato: {a.file}")
     cfg = load_config()
-    voluto = canale_scelto(cfg)
+    from .carica import _quando  # qui dentro: "controlla" non ha le librerie di YouTube
+    when = _quando(a.ora, ZoneInfo(cfg["video"].get("fuso_orario", "Europe/Zurich"))) if a.ora.strip() else None
+    manda(video, a.titolo, a.tag, when)
+
+
+def manda(video: Path, titolo: str, tag: str = "", when=None) -> None:
+    """Manda il video al canale TikTok su Buffer, subito o all'ora `when` (stessa di YouTube)."""
+    voluto = canale_scelto(load_config())
     if not voluto:
         print("TikTok spento: manca tiktok_buffer_canale in config.yaml.")
         return
     if not os.environ.get("BUFFER_API_KEY"):
         print("TikTok spento: manca il secret BUFFER_API_KEY.")
         return
-    video = Path(a.file)
-    if not video.is_file():
-        raise SystemExit(f"Video non trovato: {a.file}")
-    from .carica import _quando  # qui dentro: "controlla" non ha le librerie di YouTube
-    when = _quando(a.ora, ZoneInfo(cfg["video"].get("fuso_orario", "Europe/Zurich"))) if a.ora.strip() else None
-    tag = [t.strip() for t in a.tag.split(",") if t.strip()]
+    tags = [t.strip() for t in tag.split(",") if t.strip()]
     org = organizzazione()
-    post = pubblica(trova_canale(org, voluto), carica_video(org, video), didascalia(a.titolo.strip(), tag),
+    post = pubblica(trova_canale(org, voluto), carica_video(org, video), didascalia(titolo.strip(), tags),
                     when.isoformat() if when else None)
-    print(f"TikTok: '{a.titolo}' mandato a Buffer (post {post}), " + (f"esce {when.isoformat()}" if when else "esce subito"))
-
+    print(f"TikTok: '{titolo}' mandato a Buffer (post {post}), " + (f"esce {when.isoformat()}" if when else "esce subito"))
 
 if __name__ == "__main__":
     main()

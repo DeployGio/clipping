@@ -39,33 +39,44 @@ def _ok(r: requests.Response) -> requests.Response:
     return r
 
 
-def chiedi(progetto: str, composizione: str, episodio: str, nome: str, attesa_min: int) -> int:
+def lancia_render(progetto: str, composizione: str, episodio: str, nome: str, ramo: str = "main") -> int:
+    """Lancia "Render video" sul PC (dove=pc) e ritorna l'ID dell'esecuzione. Se il PC è spento il render
+    resta in coda su GitHub e parte appena il PC si accende."""
     prima = datetime.now(timezone.utc) - timedelta(seconds=10)
     _ok(requests.post(f"{API}/actions/workflows/render.yml/dispatches", headers=_h(), timeout=30, json={
-        "ref": "main", "inputs": {"dove": "pc", "progetto": progetto, "composizione": composizione,
-                                  "episodio": episodio, "nome": nome}}))
-    print(f"Chiesto a blox-serie: {progetto}/{composizione}" + (f" episodio {episodio}" if episodio else ""))
-    fine = time.time() + attesa_min * 60
-    run = None
-    while time.time() < fine:
-        time.sleep(20)
+        "ref": ramo or "main", "inputs": {"dove": "pc", "progetto": progetto, "composizione": composizione,
+                                          "episodio": episodio, "nome": nome}}))
+    print(f"Chiesto a blox-serie: {progetto}/{composizione}" + (f" episodio {episodio}" if episodio else "")
+          + (f" (ramo {ramo})" if ramo and ramo != "main" else ""))
+    for _ in range(12):
+        time.sleep(5)
         runs = _ok(requests.get(f"{API}/actions/workflows/render.yml/runs", headers=_h(), timeout=30,
                                 params={"event": "workflow_dispatch", "per_page": 10})).json()["workflow_runs"]
         nuovi = [r for r in runs if datetime.fromisoformat(r["created_at"].replace("Z", "+00:00")) >= prima]
-        if not nuovi:
-            continue
-        run = min(nuovi, key=lambda r: r["created_at"])
+        if nuovi:
+            run = min(nuovi, key=lambda r: r["created_at"])
+            print(f"Render: {run['html_url']}")
+            return run["id"]
+    raise SystemExit("Il render in blox-serie non è partito")
+
+
+def stato_render(run_id: int) -> dict:
+    return _ok(requests.get(f"{API}/actions/runs/{run_id}", headers=_h(), timeout=30)).json()
+
+
+def chiedi(progetto: str, composizione: str, episodio: str, nome: str, attesa_min: int) -> int:
+    run_id = lancia_render(progetto, composizione, episodio, nome)
+    fine = time.time() + attesa_min * 60
+    while time.time() < fine:
+        run = stato_render(run_id)
         if run["status"] == "completed":
-            break
-        print(f"Render: {run['status']} ({run['html_url']})")
-    if not run:
-        raise SystemExit("Il render in blox-serie non è partito")
-    if run["status"] != "completed":
-        raise SystemExit(f"Il render non ha finito in {attesa_min} minuti (il PC è acceso?): {run['html_url']}")
-    if run["conclusion"] != "success":
-        raise SystemExit(f"Render non riuscito ({run['conclusion']}): {run['html_url']}")
-    print(f"Render finito: {run['html_url']}")
-    return run["id"]
+            if run["conclusion"] != "success":
+                raise SystemExit(f"Render non riuscito ({run['conclusion']}): {run['html_url']}")
+            print(f"Render finito: {run['html_url']}")
+            return run_id
+        print(f"Render: {run['status']}")
+        time.sleep(30)
+    raise SystemExit(f"Il render non ha finito in {attesa_min} minuti (il PC è acceso?)")
 
 
 def scarica_video(run_id: int, nome: str) -> Path:
@@ -90,8 +101,8 @@ def scarica_video(run_id: int, nome: str) -> Path:
     return p
 
 
-def scarica_file(percorso: str) -> Path:
-    r = _ok(requests.get(f"{API}/contents/{percorso}", timeout=60,
+def scarica_file(percorso: str, ramo: str = "main") -> Path:
+    r = _ok(requests.get(f"{API}/contents/{percorso}", timeout=60, params={"ref": ramo or "main"},
                          headers={**_h(), "Accept": "application/vnd.github.raw"}))
     OUT.mkdir(exist_ok=True)
     p = OUT / Path(percorso).name

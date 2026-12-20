@@ -55,15 +55,20 @@ def main() -> None:
         raise SystemExit(f"privacy non valida: {a.privacy}")
     privacy = "public" if when else a.privacy  # con un orario: privato fino all'ora, poi pubblico
 
-    video = Path(a.file)
+    pubblica(Path(a.file), a.titolo, a.descrizione, a.tag, when, privacy, Path(a.copertina) if a.copertina else None)
+
+
+def pubblica(video: Path, titolo: str, descrizione: str = "", tag: str = "", when: datetime | None = None,
+             privacy: str = "", cover: Path | None = None) -> str:
+    """Carica il video su YouTube (subito o all'ora `when`), lo segna nello storico e ritorna l'ID."""
     if not video.is_file():
-        raise SystemExit(f"Video non trovato: {a.file}")
-    cover = Path(a.copertina) if a.copertina else None
-    script = {"titolo": a.titolo.strip(), "descrizione": (a.descrizione or a.titolo).strip(),
-              "tag": [t.strip() for t in a.tag.split(",") if t.strip()]}
-    vid = youtube.upload(cfg, video, script, when, cover, privacy=privacy)
+        raise SystemExit(f"Video non trovato: {video}")
+    script = {"titolo": titolo.strip(), "descrizione": (descrizione or titolo).strip(),
+              "tag": [t.strip() for t in tag.split(",") if t.strip()]}
+    vid = youtube.upload(load_config(), video, script, when, cover, privacy=privacy)
     print(f"Caricato: https://youtube.com/shorts/{vid}" + (f" (esce {when.isoformat()})" if when else ""))
-    _storico(a.titolo.strip(), vid, when)
+    _storico(titolo.strip(), vid, when)
+    return vid
 
 
 if __name__ == "__main__":
