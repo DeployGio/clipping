@@ -80,8 +80,12 @@ Se c'è già (per esempio un video di Gio), **non farne un altro**.
    (PC spento): annullalo (`gh api -X POST repos/DeployGio/blox-serie/actions/runs/<ID>/cancel`) e rilancia lo stesso
    comando con `inputs[dove]=cloud` (server GitHub a pezzi, più lento, consuma minuti Actions). Il nome del file e
    l'artefatto sono uguali, quindi il resto non cambia. Anche la lista lo fa da sola (`PC_ATTESA_MIN` in lista.py).
-2. Quando ha finito: `condividi.yml` (dispatch su main) carica l'ultimo video del PC nella release "anteprime";
-   scaricalo con `gh api -H "Accept: application/octet-stream" repos/DeployGio/blox-serie/releases/assets/<id>`,
+2. Quando ha finito: se è un render del PC, `condividi.yml` di blox-serie (dispatch su main) carica l'ultimo video
+   del PC nella release "anteprime" di blox-serie; scaricalo con
+   `gh api -H "Accept: application/octet-stream" repos/DeployGio/blox-serie/releases/assets/<id>`.
+   Se è un render **cloud** (gli artefatti non si scaricano dalla sessione): workflow `anteprima.yml` di clipping
+   (a mano con `inputs[run]=<ID>`, oppure push di `anteprima/run.txt` con l'ID in un ramo) lo mette nella release
+   "anteprime" di clipping; scaricalo da lì allo stesso modo (`repos/DeployGio/clipping/releases/assets/<id>`).
    copialo in `/mnt/project-files/blox-prove/` e **mandalo a Gio nella discussione "Clipping"** con la copertina.
 3. Mettilo in lista per le 12 (con `inputs[run]=<ID del render>` non ne rifà un altro):
    `gh api -X POST repos/DeployGio/clipping/actions/workflows/lista.yml/dispatches -f ref=main -f inputs[azione]=aggiungi -f inputs[composizione]=<Nome>01 -f inputs[titolo]=... -f inputs[descrizione]=... -f inputs[tag]=... -f inputs[ramo]=<ramo> -f inputs[copertina]=progetti/serie/copertine/<nome>01.jpg -f inputs[run]=<ID render>`
