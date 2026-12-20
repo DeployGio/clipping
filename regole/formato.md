@@ -1,7 +1,7 @@
 # Formato del canale: "In questa città..."
 
 Modello: **Pallone01** ("la testa a palloncino", il video andato virale). Codice: blox-serie
-`progetti/serie/src/pallone/` + `story/pallone01.txt`. Secondo esempio dello stesso formato: Cappello01.
+`progetti/serie/src/pallone/` + `story/pallone01.txt`. Altri esempi dello stesso formato: Ritardo01 (il secondo uscito), Nuvola01 (prova 20/12), Cappello01.
 Ogni video nuovo deve uscire come Pallone01: stessa grafica, stesso ritmo, stessa struttura. Cambia solo l'idea.
 
 ## Struttura della storia (~50 s, 15-18 frasi corte)
@@ -23,8 +23,9 @@ Ogni video nuovo deve uscire come Pallone01: stessa grafica, stesso ritmo, stess
 - Camera: passaggi morbidi tra chiavi, ogni inquadratura si avvicina piano, scossoni sugli impatti; un flash bianco
   sul momento clou. Una scena = 1-2 inquadrature.
 - Sottotitoli: 3 parole alla volta, maiuscolo, bianco con bordo nero spesso, parola detta in giallo `#ffd21f`, y=1330.
-- Audio: voce italiana (tts del progetto), effetti sonori sintetizzati per ogni impatto, musichetta leggera; fade nero
-  finale di 0.5 s. 1080x1920, 30 fps.
+- Audio: voce italiana (Kokoro, `scripts/tts_citta.py`), effetti sonori per ogni impatto, musica di sottofondo SEMPRE
+  `audio/in_this_town.mp3` ("In this town", scelta di Gio 20/12) abbassata sotto la voce (`scripts/sfx_citta.py`);
+  fade nero finale. 1080x1920, 30 fps.
 
 ## Idee: cosa funziona
 - Regola della città semplice da capire in 1 frase, legata a qualcosa che tutti fanno ogni giorno (dire no, mentire,
