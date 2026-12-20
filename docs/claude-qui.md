@@ -1,8 +1,10 @@
 # Lavoro di notte di "Claude qui" (canale Storia: crimine vero)
 
-> **CANALE IN PAUSA (Gio 19/12 sera).** Non scrivere copioni, idee o video in automatico, non pubblicare niente.
-> La notte unica salta questo canale (`"notte": false` in `canali.json` del motore) e `attivo: false` nel config ferma
-> montaggio e pubblicazione. Si lavora solo quando Gio chiede un video. Le regole qui sotto restano per allora.
+> **CANALE STACCATO DAL MOTORE (Gio 20/12).** Non scrivere copioni, idee o video, non montare niente. Gio manda i
+> video già fatti: si caricano con il workflow **Carica un video di Gio** (`carica-video.yml`). Passi: metti il .mp4
+> (e la copertina .jpg se c'è) come asset nella release `da-gio`, poi lancia il workflow con file, titolo, descrizione
+> e `ora` (vuoto = pubblico subito, oppure `AAAA-MM-GG HH:MM` ora di Zurigo). Il motore non ha più questo canale in
+> `canali.json` e `attivo: false` tiene fermi giornaliero e pubblica. Le regole qui sotto restano solo come archivio.
 
 > **Ripartenza da zero (Gio 19/12).** Le vecchie regole, ricette ed esempi sono in `docs/archivio/` e
 > `data/archivio/`: NON valgono più. Siamo in **fase di esplorazione**: ogni video si pensa da zero.
