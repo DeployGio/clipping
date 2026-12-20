@@ -11,3 +11,6 @@ video:
   categoria_youtube: 27        # 27 = Istruzione
   tag_base: ["shorts"]
   contenuto_sintetico: false   # dichiarazione "contenuti alterati o sintetici"
+
+# TikTok via Buffer (Gio 20/12): nome del canale TikTok come appare su Buffer. Vuoto = TikTok spento.
+tiktok_buffer_canale: ""
