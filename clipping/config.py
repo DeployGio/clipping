@@ -1,4 +1,4 @@
-"""Caricamento della configurazione e percorsi comuni."""
+"""Configurazione e percorsi."""
 from __future__ import annotations
 
 import os
@@ -8,8 +8,6 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-MUSIC = ROOT / "music"
-OUTPUT = ROOT / "output"
 
 
 def load_config() -> dict:
@@ -22,9 +20,3 @@ def env(name: str, required: bool = True) -> str | None:
     if required and not value:
         raise RuntimeError(f"Variabile d'ambiente mancante: {name}")
     return value
-
-
-def read_rules() -> str:
-    """Regole di stile aggiornate dall'agente settimanale."""
-    path = DATA / "regole.md"
-    return path.read_text(encoding="utf-8") if path.exists() else ""

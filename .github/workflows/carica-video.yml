@@ -1,14 +1,13 @@
-name: Carica un video di Gio
+name: Carica un video
 
-# Gio 20/12: Storia è staccato dal motore. Gio manda i video già fatti; questo workflow li carica su YouTube.
-# Il file .mp4 (e se vuoi la copertina .jpg) sta in un ramo (input "ramo", di solito quello di lavoro di Claude, mai main)
-# oppure come asset nella release "da-gio". Dopo il caricamento il file viene tolto dal ramo.
-# Non dipende dall'interruttore `attivo` del config: parte solo quando lo lanci tu.
+# Pubblica sul canale un video già fatto. Di solito lo lancia da solo il workflow "Pubblica su YouTube"
+# di blox-serie (canale "clipping"), dopo aver messo il .mp4 nella release "da-gio" di questo repo.
+# Si può lanciare anche a mano: il file può stare nella release "da-gio" oppure in un ramo (input "ramo").
 on:
   workflow_dispatch:
     inputs:
       file:
-        description: "File .mp4: percorso nel ramo (o nome nella release da-gio)"
+        description: "File .mp4: nome nella release da-gio (o percorso nel ramo)"
         required: true
       titolo:
         description: "Titolo del video su YouTube"
@@ -16,15 +15,21 @@ on:
       descrizione:
         description: "Descrizione (vuoto = uguale al titolo)"
         default: ""
+      tag:
+        description: "Tag separati da virgola"
+        default: ""
       ora:
-        description: "Quando esce, AAAA-MM-GG HH:MM ora di Zurigo (vuoto = pubblico subito)"
+        description: "Quando esce: AAAA-MM-GG HH:MM ora di Zurigo, o ISO con fuso. Vuoto = subito"
+        default: ""
+      privacy:
+        description: "public / unlisted / private (vuoto = public). Con un orario resta public"
         default: ""
       copertina:
-        description: "Copertina .jpg, come sopra (facoltativa)"
+        description: "Copertina .jpg, come per il file (facoltativa)"
         default: ""
       ramo:
-        description: "Ramo dove sta il video (Claude usa il suo ramo di lavoro)"
-        default: "video-da-caricare"
+        description: "Ramo dove sta il video, se non è nella release"
+        default: ""
 
 permissions:
   contents: write
@@ -42,8 +47,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install anthropic pyyaml requests google-api-python-client google-auth google-auth-oauthlib cryptography
+      - run: pip install -r requirements.txt
       - name: Prendi il video dal ramo
+        if: inputs.ramo != ''
         env:
           FILE: ${{ inputs.file }}
           COPERTINA: ${{ inputs.copertina }}
@@ -66,29 +72,33 @@ jobs:
           FILE: ${{ inputs.file }}
           TITOLO: ${{ inputs.titolo }}
           DESCRIZIONE: ${{ inputs.descrizione }}
+          TAG: ${{ inputs.tag }}
           ORA: ${{ inputs.ora }}
+          PRIVACY: ${{ inputs.privacy }}
           COPERTINA: ${{ inputs.copertina }}
-        run: python -m clipping.carica --file "$FILE" --titolo "$TITOLO" --descrizione "$DESCRIZIONE" --ora "$ORA" --copertina "$COPERTINA"
+        run: >-
+          python -m clipping.carica --file "$FILE" --titolo "$TITOLO" --descrizione "$DESCRIZIONE"
+          --tag "$TAG" --ora "$ORA" --privacy "$PRIVACY" --copertina "$COPERTINA"
       - name: Salva storico
-        if: always()
+        if: success()
         run: |
           git config user.name "clipping-bot"
           git config user.email "clipping-bot@users.noreply.github.com"
-          git add data/
-          git diff --cached --quiet || git commit -m "Caricato video di Gio"
+          git add data/storico.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Caricato video"
           for i in 1 2 3 4; do
-            git pull --rebase -X theirs -q && git push && exit 0
+            git pull --rebase -X theirs -q && git push -q && exit 0
             git rebase --abort 2>/dev/null; sleep $((i*5))
           done
           exit 1
       - name: Togli il video dal ramo
-        if: success()
+        if: success() && inputs.ramo != '' && inputs.ramo != 'main'
         env:
           FILE: ${{ inputs.file }}
           COPERTINA: ${{ inputs.copertina }}
           RAMO: ${{ inputs.ramo }}
         run: |
-          [ "$RAMO" = "main" ] && exit 0
           git fetch -q --depth=1 origin "$RAMO" || exit 0
           git checkout -q -B "$RAMO" FETCH_HEAD
           for f in "$FILE" "$COPERTINA"; do [ -n "$f" ] && git rm -q --ignore-unmatch "$f"; done

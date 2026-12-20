@@ -1,17 +1,18 @@
 # Clipping
 
-Da Gio 20/12 questo repo serve solo come **connessione al canale YouTube** (token e workflow per caricare).
-Nessuna regola, nessun copione, nessun video automatico: non è più collegato al motore.
+Da Gio 20/12 questo repo è **solo il collegamento al canale YouTube**. I video li fa `DeployGio/blox-serie`.
+Nessuna regola, nessun copione, nessun video automatico.
 
-## Caricare un video
-Gio manda il video nella discussione di Claude. Claude:
-1. mette il .mp4 (e la copertina .jpg se c'è) nel suo ramo di lavoro, mai su main;
-2. lancia **Carica un video di Gio** (`carica-video.yml`) con `file`, `titolo`, `descrizione`, `ora`
-   (vuoto = pubblico subito, oppure `AAAA-MM-GG HH:MM` ora di Zurigo) e `ramo`.
+## Come arriva un video
+1. In blox-serie: Actions > **Pubblica su YouTube** > canale `clipping`.
+2. Quel workflow mette il .mp4 (e la copertina) nella release `da-gio` di questo repo e lancia qui
+   **Carica un video** (`carica-video.yml`).
+3. Qui il video va su YouTube, finisce in `data/storico.json` e il file viene tolto dalla release.
 
-Il workflow carica su YouTube, segna il video in `data/storico.json` e toglie il file dal ramo.
+`carica-video.yml` si può lanciare anche a mano (file nella release `da-gio` o in un ramo).
 
-## Cosa c'è ancora
-- `clipping/`: caricamento YouTube (`youtube.py`, `carica.py`), storico (`topics.py`), views, TikTok.
-- `data/yt_token.enc`, `data/tiktok_token.enc`: token cifrati. `collega-youtube.yml` per ricollegare il canale.
-- Le vecchie regole e il codice tolto sono nella storia git.
+## Cosa c'è
+- `clipping/carica.py`, `clipping/youtube.py`: caricamento e copertina.
+- Secrets: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` (oppure `data/yt_token.enc`).
+- `collega-youtube.yml` + `scripts/`: per ricollegare il canale se il token scade.
+- Il codice vecchio (Storia automatico, TikTok, statistiche) è nella storia git.
