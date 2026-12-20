@@ -7,7 +7,7 @@ description: Fa un video roblox 3D "In questa città..." per il canale Story tim
 
 Il canale pubblica **1 video al giorno alle 12:00** (Zurigo, `config.yaml` → `video.orari`).
 Il task del mattino parte **alle 8:30** (Gio accende il PC alle 8 prima di andare al lavoro): fa il video, lo
-renderizza sul PC, **lo manda nella discussione "Clipping"** perché Gio lo guarda in pausa, e lo mette in lista per le 12.
+renderizza (sul PC se è acceso, se no su GitHub), **lo manda nella discussione "Clipping"** perché Gio lo guarda in pausa, e lo mette in lista per le 12.
 Il codice 3D sta in `DeployGio/blox-serie` (`progetti/serie`). Questo repo tiene skill, lista e pubblicazione
 (YouTube + TikTok via Buffer). **Non toccare il sistema di blox-serie** (workflow): aggiungi solo i file dei video.
 
@@ -71,6 +71,10 @@ Se c'è già (per esempio un video di Gio), **non farne un altro**.
 
 ## 6. Render, invio a Gio, uscita
 1. Render sul PC: `gh api -X POST repos/DeployGio/blox-serie/actions/workflows/render.yml/dispatches -f ref=<ramo> -f inputs[dove]=pc -f inputs[progetto]=serie -f inputs[composizione]=<Nome>01 -f inputs[nome]=<nome>01`.
+   **Il PC non è obbligatorio, serve solo ad andare più veloce.** Se dopo 10 minuti il render è ancora `queued`
+   (PC spento): annullalo (`gh api -X POST repos/DeployGio/blox-serie/actions/runs/<ID>/cancel`) e rilancia lo stesso
+   comando con `inputs[dove]=cloud` (server GitHub a pezzi, più lento, consuma minuti Actions). Il nome del file e
+   l'artefatto sono uguali, quindi il resto non cambia. Anche la lista lo fa da sola (`PC_ATTESA_MIN` in lista.py).
 2. Quando ha finito: `condividi.yml` (dispatch su main) carica l'ultimo video del PC nella release "anteprime";
    scaricalo con `gh api -H "Accept: application/octet-stream" repos/DeployGio/blox-serie/releases/assets/<id>`,
    copialo in `/mnt/project-files/blox-prove/` e **mandalo a Gio nella discussione "Clipping"** con la copertina.

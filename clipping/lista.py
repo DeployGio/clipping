@@ -12,7 +12,7 @@ from __future__ import annotations
 
 import argparse
 import json
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from . import blox
@@ -21,6 +21,7 @@ from .config import DATA, load_config
 
 LISTA = DATA / "lista.json"
 FMT = "%Y-%m-%d %H:%M"
+PC_ATTESA_MIN = 10  # render in coda da più di così = PC spento -> lo fa il cloud GitHub
 
 
 def carica_lista() -> list[dict]:
@@ -78,7 +79,19 @@ def giro() -> None:
         elif v["stato"] == "in_render":
             run = blox.stato_render(v["render"])
             if run["status"] != "completed":
-                print(f"{v['titolo']}: render {run['status']} (PC acceso?) {run['html_url']}")
+                creato = datetime.fromisoformat(run["created_at"].replace("Z", "+00:00"))
+                fermo = datetime.now(timezone.utc) - creato > timedelta(minutes=PC_ATTESA_MIN)
+                if run["status"] in ("queued", "waiting", "pending") and fermo and v.get("dove") != "cloud":
+                    # PC spento: il render resta in coda -> lo fa GitHub (cloud, consuma minuti Actions)
+                    print(f"{v['titolo']}: PC spento da {PC_ATTESA_MIN} minuti, render spostato sul cloud GitHub")
+                    blox.ferma_render(v["render"])
+                    nome = v["composizione"].lower() + (f"-ep{v['episodio']}" if v.get("episodio") else "")
+                    v["render"] = blox.lancia_render(v.get("progetto") or "serie", v["composizione"],
+                                                     v.get("episodio", ""), nome, v.get("ramo") or "main", "cloud")
+                    v["dove"] = "cloud"
+                    salva(lista)
+                    continue
+                print(f"{v['titolo']}: render {run['status']} ({v.get('dove', 'pc')}) {run['html_url']}")
                 continue
             if run["conclusion"] != "success":
                 v["stato"], v["nota"] = "errore", f"render {run['conclusion']}: {run['html_url']}"

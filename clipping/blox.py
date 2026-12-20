@@ -39,15 +39,16 @@ def _ok(r: requests.Response) -> requests.Response:
     return r
 
 
-def lancia_render(progetto: str, composizione: str, episodio: str, nome: str, ramo: str = "main") -> int:
-    """Lancia "Render video" sul PC (dove=pc) e ritorna l'ID dell'esecuzione. Se il PC è spento il render
-    resta in coda su GitHub e parte appena il PC si accende."""
+def lancia_render(progetto: str, composizione: str, episodio: str, nome: str, ramo: str = "main",
+                  dove: str = "pc") -> int:
+    """Lancia "Render video" (dove=pc: PC di Gio; dove=cloud: server GitHub, consuma minuti Actions) e ritorna
+    l'ID dell'esecuzione. Se il PC è spento il render pc resta in coda: lista.py dopo un po' lo sposta sul cloud."""
     prima = datetime.now(timezone.utc) - timedelta(seconds=10)
     _ok(requests.post(f"{API}/actions/workflows/render.yml/dispatches", headers=_h(), timeout=30, json={
-        "ref": ramo or "main", "inputs": {"dove": "pc", "progetto": progetto, "composizione": composizione,
+        "ref": ramo or "main", "inputs": {"dove": dove, "progetto": progetto, "composizione": composizione,
                                           "episodio": episodio, "nome": nome}}))
     print(f"Chiesto a blox-serie: {progetto}/{composizione}" + (f" episodio {episodio}" if episodio else "")
-          + (f" (ramo {ramo})" if ramo and ramo != "main" else ""))
+          + (f" (ramo {ramo})" if ramo and ramo != "main" else "") + f" [{dove}]")
     for _ in range(12):
         time.sleep(5)
         runs = _ok(requests.get(f"{API}/actions/workflows/render.yml/runs", headers=_h(), timeout=30,
@@ -62,6 +63,13 @@ def lancia_render(progetto: str, composizione: str, episodio: str, nome: str, ra
 
 def stato_render(run_id: int) -> dict:
     return _ok(requests.get(f"{API}/actions/runs/{run_id}", headers=_h(), timeout=30)).json()
+
+
+def ferma_render(run_id: int) -> None:
+    """Annulla un render (es. quello in coda per il PC spento)."""
+    r = requests.post(f"{API}/actions/runs/{run_id}/cancel", headers=_h(), timeout=30)
+    if r.status_code not in (202, 409):  # 409 = già finito
+        _ok(r)
 
 
 def chiedi(progetto: str, composizione: str, episodio: str, nome: str, attesa_min: int) -> int:
