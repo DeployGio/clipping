@@ -15,37 +15,42 @@ Il codice 3D sta in `DeployGio/blox-serie` (`progetti/serie`). Questo repo tiene
 Guarda `data/lista.json` (voce con `ora` = oggi 12:00, non in `errore`) e `data/storico.json` (`pubblicazione` di oggi).
 Se c'è già (per esempio un video di Gio), **non farne un altro**.
 
-## 1. Cosa vuole Gio (20/12, regole fisse)
+## 1. Cosa vuole Gio (20-21/12, regole fisse)
+- **OGNI VIDEO DIVERSO** (sennò non si può automatizzare): regola, zona, personaggi e FINALE nuovi ogni volta.
+  Prima di scrivere leggi **`progetti/serie/lore/LORE.md`** in blox-serie (personaggi, luoghi, registro dei video);
+  dopo il video AGGIORNALO (personaggi nuovi, zona nuova, riga nel registro). Mai un finale già usato di recente
+  (la nonna che vola è vietata per un po': Gio 21/12 "c'è sempre la nonna che vola, non va bene").
+- **Il mondo cresce**: ogni storia aggiunge una zona (es. la città dell'amico Leo sul mare, un luna park, la montagna...)
+  o un pretesto nuovo ("nella città del mio amico...", "a casa di mio cugino..."). I personaggi possono tornare.
 - **Musica** di sottofondo SEMPRE `audio/in_this_town.mp3` ("In this town").
 - **Voce del primo video (Pallone01)**: Edge TTS, `scripts/tts_pilota.py`, narratore `N` (it-IT-DiegoNeural +28% +12Hz),
-  nonna `A`, compagno `Q`, prof `Y`, sindaco `S`. Verificato: stessi tempi del Pallone. Mai Kokoro.
-- **Copioni e scene fatti bene** sono la cosa più importante: idee divertenti e strane, ogni storia diversa.
+  nonna `A`, compagno `Q`, prof `Y`, sindaco `S`, uomo `U`. Verificato: stessi tempi del Pallone. Mai Kokoro.
+- **Copioni e scene fatti bene** sono la cosa più importante: idee divertenti e strane.
 - **Inquadrature perfette**: si vede tutto, personaggi interi, niente muri o oggetti davanti, niente sotto i sottotitoli.
-- **Grafica**: stessi modelli e stesso mondo (stile a blocchi), ma "renderizzati meglio" (`src/resa/resa.ts`).
-  Adatta modelli e mondo a quello che chiede il copione (oggetti nuovi, posti nuovi, accessori).
+- **Fisica**: i personaggi non entrano negli oggetti (mani sul volante, piedi sui gradini, niente braccia nei muri).
+  Si muovono bene: camminano, corrono, gesticolano, reagiscono (sobbalzo, faccia sorpresa).
+- **Grafica**: "via di mezzo" tra Pallone01 e Risata01 = materiali toon del Palloncino + `<Resa toon bloom={0.12}
+  exposure={1.0} aoMix={0.6} />` (spigoli arrotondati, ombre di contatto). Adatta modelli e mondo al copione.
 - **Copertina seria**: un fotogramma bello del video + titolo grande (vedi punto 7).
 
 ## 2. Modello da copiare
-- **Pallone01** è il virale: struttura e ritmo da copiare. Copione: `story/pallone01.txt`.
-- Esempio più recente e completo: **Risata01** (`src/risata`, ramo `claude/project-thread-nhsnj8` finché non è unito):
-  usa `resa.ts` (grafica), `inquadra.ts` (camera automatica) e `controllo.mjs` (controllo fotogrammi). Copia quello.
-- Altri: `src/ritardo` (città e aula), `src/nuvola` (cambi scena sul beat).
+- **Pallone01** è il virale: ritmo da copiare. Copione: `story/pallone01.txt`.
+- Esempio più recente e completo: **Starnuto01** (`src/mare`, ramo `claude/project-thread-nhsnj8` finché non è unito):
+  mondo nuovo (`world3.ts`), oggetti (`props.ts`), regia (`story.ts`) con starnuto/scambio, `inquadra.ts` (camera
+  automatica) e `controllo.mjs` (controllo fotogrammi). Copia quello. Altri: `src/risata`, `src/ritardo`, `src/nuvola`.
 
 ## 3. L'idea
-- Una regola della città capibile in 1 frase, legata a una cosa che tutti fanno ogni giorno (dire no, lamentarsi,
-  ridere, arrivare tardi...). L'effetto deve essere **fisico, visibile e buffo** (testa che si gonfia, nuvola che piove,
-  piedi che si staccano da terra).
-- Mai ripetere una regola già usata: guarda `data/storico.json`, `data/lista.json` e le cartelle `src/` di blox-serie.
-- Personaggi ricorrenti: bambino narratore (Nico), nonna Ada, sindaco, vicino, prof, barista.
+- Una regola capibile in 1 frase, legata a una cosa che tutti fanno ogni giorno. L'effetto deve essere **fisico,
+  visibile e buffo**. Controlla il registro in `lore/LORE.md` e `data/storico.json`: mai ripetere.
 
-## 4. Struttura della storia (~55 s, 17 frasi corte, come Pallone01)
-1. **Gancio (0-4 s)**: "In questa città, ogni volta che [azione normale], [effetto fisico]." L'effetto si vede subito.
-2. **Escalation in 3 esempi**: piccolo ("Una risatina? Dieci centimetri.") → medio (il vicino) → enorme (il sindaco).
-3. **Conseguenza**: "Per questo, qui, nessuno..." + 2-3 scene veloci con la stessa battuta che ritorna ("Serissimi.").
-4. **L'eccezione**: "Tranne mia nonna": l'unica che lo fa, e mostra il lato bello.
-5. **Frase saggia** della nonna, breve e citabile.
-6. **Svolta**: il bambino lo fa anche lui (pausa 0.9 s prima), con conseguenza esagerata e buffa.
-7. **Chiusura**: frase calda/buffa + domanda allo spettatore ("E tu, quanto in alto saresti oggi?").
+## 4. Struttura della storia (~55 s, 17 frasi corte)
+1. **Gancio (0-4 s)**: la regola + l'effetto che si vede subito.
+2. **Escalation in 3 esempi** (piccolo → medio → enorme, spesso il sindaco/la sindaca).
+3. **Conseguenza**: "Per questo, qui/lì, nessuno..." + 2 scene veloci.
+4. **Svolta**: il narratore (o un personaggio della lore) finisce dentro la regola, in un posto nuovo. VARIA ogni volta
+   (non sempre nonna + scuola): stadio, festa, gita, matrimonio, gara, ecc.
+5. **Colpo di scena finale** buffo e nuovo.
+6. **Chiusura**: domanda allo spettatore.
 
 ## 5. Come si fa, in blox-serie (`progetti/serie`), su un tuo ramo `claude/...`
 1. Copione `story/<nome>01.txt` (`SC|sN` / `N#id|testo` / `PAUSE|s`).
