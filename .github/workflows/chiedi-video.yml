@@ -1,0 +1,93 @@
+name: Chiedi un video a blox
+
+# Clipping chiede il video a blox-serie (il motore 3D): blox lo renderizza sul PC di Gio,
+# clipping lo scarica e lo pubblica su YouTube. Serve il secret BLOX_TOKEN.
+on:
+  workflow_dispatch:
+    inputs:
+      composizione:
+        description: "Composizione Remotion in blox-serie (es. Serie, Cappello01)"
+        required: true
+      episodio:
+        description: "Numero episodio (vuoto = tutta la composizione)"
+        default: ""
+      progetto:
+        description: "Cartella in progetti/ di blox-serie"
+        default: serie
+      titolo:
+        description: "Titolo del video su YouTube"
+        required: true
+      descrizione:
+        description: "Descrizione (vuoto = uguale al titolo)"
+        default: ""
+      tag:
+        description: "Tag separati da virgola"
+        default: ""
+      ora:
+        description: "Quando esce: AAAA-MM-GG HH:MM ora di Zurigo. Vuoto = subito"
+        default: ""
+      privacy:
+        description: "public / unlisted / private (vuoto = public). Con un orario resta public"
+        default: ""
+      copertina:
+        description: "Copertina nel repo blox-serie (es. progetti/serie/copertine/ep01.jpg). Facoltativa"
+        default: ""
+      run:
+        description: "Facoltativo: ID di un render già fatto in blox-serie (non ne chiede uno nuovo)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pubblica
+  cancel-in-progress: false
+
+jobs:
+  chiedi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Chiedi il video a blox-serie
+        id: blox
+        env:
+          BLOX_TOKEN: ${{ secrets.BLOX_TOKEN }}
+          COMP: ${{ inputs.composizione }}
+          EP: ${{ inputs.episodio }}
+          PROG: ${{ inputs.progetto }}
+          COP: ${{ inputs.copertina }}
+          RUN: ${{ inputs.run }}
+        run: python -m clipping.blox --composizione "$COMP" --episodio "$EP" --progetto "$PROG" --copertina "$COP" --run "$RUN"
+      - name: Carica su YouTube
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          FILE: ${{ steps.blox.outputs.video }}
+          COPERTINA: ${{ steps.blox.outputs.copertina }}
+          TITOLO: ${{ inputs.titolo }}
+          DESCRIZIONE: ${{ inputs.descrizione }}
+          TAG: ${{ inputs.tag }}
+          ORA: ${{ inputs.ora }}
+          PRIVACY: ${{ inputs.privacy }}
+        run: >-
+          python -m clipping.carica --file "$FILE" --titolo "$TITOLO" --descrizione "$DESCRIZIONE"
+          --tag "$TAG" --ora "$ORA" --privacy "$PRIVACY" --copertina "$COPERTINA"
+      - name: Salva storico
+        if: success()
+        run: |
+          git config user.name "clipping-bot"
+          git config user.email "clipping-bot@users.noreply.github.com"
+          git add data/storico.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Pubblicato video di blox"
+          for i in 1 2 3 4; do
+            git pull --rebase -X theirs -q && git push -q && exit 0
+            git rebase --abort 2>/dev/null; sleep $((i*5))
+          done
+          exit 1

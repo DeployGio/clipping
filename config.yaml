@@ -1,6 +1,6 @@
 # CLIPPING - solo collegamento al canale YouTube (Gio 20/12).
-# I video li fa blox-serie: il suo workflow "Pubblica su YouTube" (canale "clipping") li manda qui
-# e "Carica un video" (carica-video.yml) li pubblica. Niente regole, copioni o video automatici.
+# I video li fa blox-serie (render sul PC di Gio): "Chiedi un video a blox" (chiedi-video.yml)
+# li chiede, li scarica e li pubblica. Niente regole, copioni o video automatici.
 
 canale:
   lingua: "it"
