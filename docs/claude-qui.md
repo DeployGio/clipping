@@ -2,7 +2,7 @@
 
 > **CANALE STACCATO DAL MOTORE (Gio 20/12).** Non scrivere copioni, idee o video, non montare niente. Gio manda i
 > video già fatti: si caricano con il workflow **Carica un video di Gio** (`carica-video.yml`). Passi: metti il .mp4
-> (e la copertina .jpg se c'è) come asset nella release `da-gio`, poi lancia il workflow con file, titolo, descrizione
+> (e la copertina .jpg se c'è) nel ramo `video-da-caricare` (mai su main; oppure Gio lo mette come asset nella release `da-gio`, che va creata dal sito), poi lancia il workflow con file, titolo, descrizione
 > e `ora` (vuoto = pubblico subito, oppure `AAAA-MM-GG HH:MM` ora di Zurigo). Il motore non ha più questo canale in
 > `canali.json` e `attivo: false` tiene fermi giornaliero e pubblica. Le regole qui sotto restano solo come archivio.
 
