@@ -11,11 +11,12 @@ regole, lista e pubblicazione. Non toccare i workflow né il sistema di blox-ser
   (Nuvola01 è il più recente e il più facile da copiare: usa la città e l'aula di Ritardo01 + oggetti suoi in `props.ts`).
 
 ## 2. Per ogni video, in blox-serie (`progetti/serie`), sul tuo ramo `claude/...`
-1. Copione `story/<nome>01.txt` nel formato `SC|sN` / `N#id|testo` / `PAUSE|s` (N narratore, A nonna, Y adulta, Q bambino).
+1. Copione `story/<nome>01.txt` nel formato `SC|sN` / `N#id|testo` / `PAUSE|s`.
    15-17 frasi, ~55 s.
-2. Voce: modelli Kokoro da `https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/`
-   (`kokoro-v1.0.onnx`, `voices-v1.0.bin`), `pip install kokoro-onnx soundfile scipy`, poi
-   `KOKORO_DIR=<cartella> python3 -I scripts/tts_citta.py story/<nome>01.txt public/<nome>01/voice.wav src/<nome>/<nome>01.json`.
+2. Voce: la stessa del Palloncino (Edge TTS, narratore it-IT-DiegoNeural +28% +12Hz, nonna, prof...):
+   `pip install edge-tts certifi`, poi
+   `EDGE_CA=$HOME/.ccr/ca-bundle.crt python3 -I scripts/tts_pilota.py story/<nome>01.txt public/<nome>01/voice.wav src/<nome>/<nome>01.json`
+   (lettere dei personaggi in `VO` dentro tts_pilota.py: N narratore, A nonna, Y prof, Q compagno, S sindaco...).
 3. Scene: cartella `src/<nome>/` (Componente .tsx, `story.ts` con SHOTS agganciati alle parole, `props.ts` per gli oggetti
    nuovi, `index.ts`), composizione `<Nome>01` in `src/Root.tsx`. Mondo e personaggi su misura per l'idea.
 4. Audio: `src/<nome>/effetti.json` (pop, pioggia, boing, whoosh, plop) e

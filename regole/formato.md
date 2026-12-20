@@ -23,7 +23,7 @@ Ogni video nuovo deve uscire come Pallone01: stessa grafica, stesso ritmo, stess
 - Camera: passaggi morbidi tra chiavi, ogni inquadratura si avvicina piano, scossoni sugli impatti; un flash bianco
   sul momento clou. Una scena = 1-2 inquadrature.
 - Sottotitoli: 3 parole alla volta, maiuscolo, bianco con bordo nero spesso, parola detta in giallo `#ffd21f`, y=1330.
-- Audio: voce italiana (Kokoro, `scripts/tts_citta.py`), effetti sonori per ogni impatto, musica di sottofondo SEMPRE
+- Audio: voce del Palloncino (Edge TTS, `scripts/tts_pilota.py`, narratore DiegoNeural veloce), effetti sonori per ogni impatto, musica di sottofondo SEMPRE
   `audio/in_this_town.mp3` ("In this town", scelta di Gio 20/12) abbassata sotto la voce (`scripts/sfx_citta.py`);
   fade nero finale. 1080x1920, 30 fps.
 
