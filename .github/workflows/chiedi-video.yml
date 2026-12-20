@@ -78,6 +78,16 @@ jobs:
         run: >-
           python -m clipping.carica --file "$FILE" --titolo "$TITOLO" --descrizione "$DESCRIZIONE"
           --tag "$TAG" --ora "$ORA" --privacy "$PRIVACY" --copertina "$COPERTINA"
+      - name: Manda anche a TikTok (Buffer)
+        # Gio 20/12: stesso video su TikTok tramite Buffer. Se non va, YouTube resta com'è.
+        continue-on-error: true
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          FILE: ${{ steps.blox.outputs.video }}
+          TITOLO: ${{ inputs.titolo }}
+          TAG: ${{ inputs.tag }}
+          ORA: ${{ inputs.ora }}
+        run: python -m clipping.tiktok --file "$FILE" --titolo "$TITOLO" --tag "$TAG" --ora "$ORA"
       - name: Salva storico
         if: success()
         run: |

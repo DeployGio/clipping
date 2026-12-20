@@ -1,0 +1,35 @@
+name: TikTok via Buffer
+
+# Scrive in data/buffer_canali.json i canali collegati a Buffer, per scegliere quale TikTok usa clipping
+# (config.yaml: tiktok_buffer_canale). La pubblicazione vera la fa "Chiedi un video a blox".
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  controlla:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pyyaml requests
+      - name: Elenca i canali Buffer
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python -m clipping.tiktok controlla
+      - name: Salva
+        run: |
+          git config user.name "clipping-bot"
+          git config user.email "clipping-bot@users.noreply.github.com"
+          git add data/buffer_canali.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Canali Buffer"
+          for i in 1 2 3 4; do
+            git pull --rebase -X theirs -q && git push -q && exit 0
+            git rebase --abort 2>/dev/null; sleep $((i*5))
+          done
+          exit 1
