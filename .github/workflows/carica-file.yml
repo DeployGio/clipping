@@ -1,0 +1,57 @@
+name: Carica un file dal ramo
+
+# Video già pronto (mp4 nel ramo, cartella da-caricare/): lo carica su YouTube con la copertina.
+# Si lancia scegliendo il ramo che contiene il file.
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "Percorso del video nel ramo (es. da-caricare/ritardo01.mp4)"
+        required: true
+      copertina:
+        description: "Percorso della copertina nel ramo (facoltativa)"
+        default: ""
+      titolo:
+        description: "Titolo su YouTube"
+        required: true
+      descrizione:
+        description: "Descrizione (vuoto = uguale al titolo)"
+        default: ""
+      tag:
+        description: "Tag separati da virgola"
+        default: ""
+      ora:
+        description: "Quando esce: AAAA-MM-GG HH:MM ora di Zurigo. Vuoto = subito"
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pubblica
+  cancel-in-progress: false
+
+jobs:
+  carica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Carica su YouTube
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          FILE: ${{ inputs.file }}
+          COPERTINA: ${{ inputs.copertina }}
+          TITOLO: ${{ inputs.titolo }}
+          DESCRIZIONE: ${{ inputs.descrizione }}
+          TAG: ${{ inputs.tag }}
+          ORA: ${{ inputs.ora }}
+        run: >-
+          python -m clipping.carica --file "$FILE" --titolo "$TITOLO" --descrizione "$DESCRIZIONE"
+          --tag "$TAG" --ora "$ORA" --copertina "$COPERTINA"
