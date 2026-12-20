@@ -1,23 +1,13 @@
-# ============================================================
-#  CLIPPING - solo connessione per pubblicare su YouTube (Gio 20/12)
-#  Niente regole, niente copioni, niente video automatici: Gio manda i video già fatti nella discussione
-#  di Claude e Claude li carica con il workflow "Carica un video di Gio" (carica-video.yml).
-#  Le vecchie regole sono nella storia git (prima della PR "Pulizia: solo connessione per postare").
-# ============================================================
-
-# Interruttore dei workflow automatici (Pubblica all'orario). Resta false: si carica solo a mano.
-attivo: false
+# CLIPPING - solo collegamento al canale YouTube (Gio 20/12).
+# I video li fa blox-serie (render sul PC di Gio): "Chiedi un video a blox" (chiedi-video.yml)
+# li chiede, li scarica e li pubblica. Niente regole, copioni o video automatici.
 
 canale:
   lingua: "it"
 
 video:
-  video_al_giorno: 1
-  orari_pubblicazione: []
-  pubblicazione: "diretta"
-  orari_extra: []
   fuso_orario: "Europe/Zurich"
-  privacy: "public"            # public / unlisted / private
+  privacy: "public"            # predefinita se non viene detta: public / unlisted / private
   categoria_youtube: 27        # 27 = Istruzione
   tag_base: ["shorts"]
   contenuto_sintetico: false   # dichiarazione "contenuti alterati o sintetici"
