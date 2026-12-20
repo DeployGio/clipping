@@ -64,7 +64,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python -m clipping.uscita
 
-      - name: Views vere e dashboard (contatore pubblico, 0 crediti)
+      - name: Views vere (contatore pubblico, 0 crediti)
         if: always() && steps.due.outputs.go == 'true'
         continue-on-error: true
         env:
@@ -73,14 +73,13 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           python -m clipping.views
-          python -m clipping.dashboard
 
       - name: Salva storico
         if: always() && steps.due.outputs.go == 'true'
         run: |
           git config user.name "clipping-bot"
           git config user.email "clipping-bot@users.noreply.github.com"
-          git add data/ DASHBOARD.md
+          git add data/
           git diff --cached --quiet || git commit -m "Video pubblicato all'orario"
           for i in 1 2 3 4; do
             git pull --rebase -X theirs -q && git push && exit 0
