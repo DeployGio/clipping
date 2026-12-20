@@ -1,8 +1,11 @@
 name: Carica un file dal ramo
 
 # Video già pronto (mp4 nel ramo, cartella da-caricare/): lo carica su YouTube con la copertina.
-# Si lancia scegliendo il ramo che contiene il file.
+# Si lancia scegliendo il ramo che contiene il file, oppure con un push di da-caricare/carica.json
+# ({"file","copertina","titolo","descrizione","tag","ora"}) nel ramo (i workflow fuori da main non si lanciano a mano).
 on:
+  push:
+    paths: ["da-caricare/carica.json"]
   workflow_dispatch:
     inputs:
       file:
@@ -52,6 +55,11 @@ jobs:
           DESCRIZIONE: ${{ inputs.descrizione }}
           TAG: ${{ inputs.tag }}
           ORA: ${{ inputs.ora }}
-        run: >-
-          python -m clipping.carica --file "$FILE" --titolo "$TITOLO" --descrizione "$DESCRIZIONE"
-          --tag "$TAG" --ora "$ORA" --copertina "$COPERTINA"
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            j=da-caricare/carica.json
+            FILE=$(jq -r '.file' $j); COPERTINA=$(jq -r '.copertina // ""' $j); TITOLO=$(jq -r '.titolo' $j)
+            DESCRIZIONE=$(jq -r '.descrizione // ""' $j); TAG=$(jq -r '.tag // ""' $j); ORA=$(jq -r '.ora // ""' $j)
+          fi
+          python -m clipping.carica --file "$FILE" --titolo "$TITOLO" --descrizione "$DESCRIZIONE" \
+            --tag "$TAG" --ora "$ORA" --copertina "$COPERTINA"
