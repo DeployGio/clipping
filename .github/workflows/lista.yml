@@ -1,0 +1,83 @@
+name: Lista video roblox
+
+# Giro automatico della lista (data/lista.json): lancia i render in blox-serie (il PC li fa appena è acceso)
+# e carica su YouTube quelli finiti, con uscita all'orario. "aggiungi" mette un video nuovo in lista.
+on:
+  schedule:
+    - cron: "*/20 6-21 * * *"
+  workflow_dispatch:
+    inputs:
+      azione:
+        type: choice
+        options: [giro, aggiungi]
+        default: giro
+      composizione:
+        description: "Solo per aggiungi: composizione in blox-serie (es. Pallone02)"
+        default: ""
+      titolo:
+        description: "Solo per aggiungi: titolo su YouTube"
+        default: ""
+      descrizione:
+        default: ""
+      tag:
+        default: ""
+      copertina:
+        description: "Copertina nel repo blox-serie (facoltativa)"
+        default: ""
+      ramo:
+        description: "Ramo di blox-serie dove sta il video"
+        default: "main"
+      ora:
+        description: "AAAA-MM-GG HH:MM (vuoto = primo orario libero)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pubblica
+  cancel-in-progress: false
+
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Aggiungi
+        if: inputs.azione == 'aggiungi'
+        env:
+          COMP: ${{ inputs.composizione }}
+          TITOLO: ${{ inputs.titolo }}
+          DESCR: ${{ inputs.descrizione }}
+          TAG: ${{ inputs.tag }}
+          COP: ${{ inputs.copertina }}
+          RAMO: ${{ inputs.ramo }}
+          ORA: ${{ inputs.ora }}
+        run: >-
+          python -m clipping.lista aggiungi --composizione "$COMP" --titolo "$TITOLO" --descrizione "$DESCR"
+          --tag "$TAG" --copertina "$COP" --ramo "$RAMO" --ora "$ORA"
+      - name: Giro
+        env:
+          BLOX_TOKEN: ${{ secrets.BLOX_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python -m clipping.lista giro
+      - name: Salva lista e storico
+        if: always()
+        run: |
+          git config user.name "clipping-bot"
+          git config user.email "clipping-bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet && exit 0
+          git commit -qm "Lista video aggiornata"
+          for i in 1 2 3 4; do
+            git pull --rebase -X theirs -q && git push -q && exit 0
+            git rebase --abort 2>/dev/null; sleep $((i*5))
+          done
+          exit 1

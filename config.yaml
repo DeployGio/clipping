@@ -7,6 +7,7 @@ canale:
 
 video:
   fuso_orario: "Europe/Zurich"
+  orari: ["12:00", "18:00"]     # 2 video roblox al giorno (ora di Zurigo)
   privacy: "public"            # predefinita se non viene detta: public / unlisted / private
   categoria_youtube: 27        # 27 = Istruzione
   tag_base: ["shorts"]
