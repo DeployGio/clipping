@@ -1,0 +1,82 @@
+name: Carica un file dal ramo
+
+# Video già pronto (mp4 nel ramo, cartella da-caricare/): lo carica su YouTube con la copertina.
+# Si lancia scegliendo il ramo che contiene il file, oppure con un push di da-caricare/carica.json
+# ({"file","copertina","titolo","descrizione","tag","ora"}) nel ramo (i workflow fuori da main non si lanciano a mano).
+on:
+  push:
+    paths: ["da-caricare/carica.json"]
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "Percorso del video nel ramo (es. da-caricare/ritardo01.mp4)"
+        required: true
+      copertina:
+        description: "Percorso della copertina nel ramo (facoltativa)"
+        default: ""
+      titolo:
+        description: "Titolo su YouTube"
+        required: true
+      descrizione:
+        description: "Descrizione (vuoto = uguale al titolo)"
+        default: ""
+      tag:
+        description: "Tag separati da virgola"
+        default: ""
+      ora:
+        description: "Quando esce: AAAA-MM-GG HH:MM ora di Zurigo. Vuoto = subito"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pubblica
+  cancel-in-progress: false
+
+jobs:
+  carica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Carica su YouTube
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          FILE: ${{ inputs.file }}
+          COPERTINA: ${{ inputs.copertina }}
+          TITOLO: ${{ inputs.titolo }}
+          DESCRIZIONE: ${{ inputs.descrizione }}
+          TAG: ${{ inputs.tag }}
+          ORA: ${{ inputs.ora }}
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            j=da-caricare/carica.json
+            FILE=$(jq -r '.file' $j); COPERTINA=$(jq -r '.copertina // ""' $j); TITOLO=$(jq -r '.titolo' $j)
+            DESCRIZIONE=$(jq -r '.descrizione // ""' $j); TAG=$(jq -r '.tag // ""' $j); ORA=$(jq -r '.ora // ""' $j)
+          fi
+          python -m clipping.carica --file "$FILE" --titolo "$TITOLO" --descrizione "$DESCRIZIONE" \
+            --tag "$TAG" --ora "$ORA" --copertina "$COPERTINA"
+          # stesso video anche su TikTok (Buffer); se non va, YouTube resta com'è
+          python -m clipping.tiktok --file "$FILE" --titolo "$TITOLO" --tag "$TAG" --ora "$ORA" || echo "TikTok non riuscito"
+      - name: Salva storico
+        # cosi' il video del mattino vede che per quel giorno c'e' gia' un video (1 al giorno)
+        if: success()
+        run: |
+          git config user.name "clipping-bot"
+          git config user.email "clipping-bot@users.noreply.github.com"
+          git add data/storico.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Caricato video dal ramo"
+          for i in 1 2 3 4; do
+            git pull --rebase -X theirs -q && git push -q && exit 0
+            git rebase --abort 2>/dev/null; sleep $((i*5))
+          done
+          exit 1

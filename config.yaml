@@ -1,12 +1,13 @@
-# CLIPPING - solo collegamento al canale YouTube (Gio 20/12).
-# I video li fa blox-serie (render sul PC di Gio): "Chiedi un video a blox" (chiedi-video.yml)
-# li chiede, li scarica e li pubblica. Niente regole, copioni o video automatici.
+# CLIPPING = canale Story time (Gio 20/12): pubblica e contiene la skill per fare i video del canale.
+# I video li fa blox-serie (render sul PC di Gio). La lista (data/lista.json, workflow "Lista video roblox")
+# pubblica 1 video al giorno alle 12:00. Skill: .claude/skills/video-in-questa-citta/SKILL.md
 
 canale:
   lingua: "it"
 
 video:
   fuso_orario: "Europe/Zurich"
+  orari: ["12:00"]              # Gio 20/12: UN video al giorno, a mezzogiorno (ora di Zurigo)
   privacy: "public"            # predefinita se non viene detta: public / unlisted / private
   categoria_youtube: 27        # 27 = Istruzione
   tag_base: ["shorts"]
