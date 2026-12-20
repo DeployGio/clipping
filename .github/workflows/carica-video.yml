@@ -1,14 +1,14 @@
 name: Carica un video di Gio
 
 # Gio 20/12: Storia è staccato dal motore. Gio manda i video già fatti; questo workflow li carica su YouTube.
-# Il file .mp4 (e se vuoi la copertina .jpg) sta nel ramo "video-da-caricare" (lo pusha Claude, mai su main)
+# Il file .mp4 (e se vuoi la copertina .jpg) sta in un ramo (input "ramo", di solito quello di lavoro di Claude, mai main)
 # oppure come asset nella release "da-gio". Dopo il caricamento il file viene tolto dal ramo.
 # Non dipende dall'interruttore `attivo` del config: parte solo quando lo lanci tu.
 on:
   workflow_dispatch:
     inputs:
       file:
-        description: "File .mp4: percorso nel ramo video-da-caricare (o nome nella release da-gio)"
+        description: "File .mp4: percorso nel ramo (o nome nella release da-gio)"
         required: true
       titolo:
         description: "Titolo del video su YouTube"
@@ -22,6 +22,9 @@ on:
       copertina:
         description: "Copertina .jpg, come sopra (facoltativa)"
         default: ""
+      ramo:
+        description: "Ramo dove sta il video (Claude usa il suo ramo di lavoro)"
+        default: "video-da-caricare"
 
 permissions:
   contents: write
@@ -40,12 +43,13 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install anthropic pyyaml requests google-api-python-client google-auth google-auth-oauthlib cryptography
-      - name: Prendi il video dal ramo video-da-caricare
+      - name: Prendi il video dal ramo
         env:
           FILE: ${{ inputs.file }}
           COPERTINA: ${{ inputs.copertina }}
+          RAMO: ${{ inputs.ramo }}
         run: |
-          if git fetch -q --depth=1 origin video-da-caricare; then
+          if git fetch -q --depth=1 origin "$RAMO"; then
             for f in "$FILE" "$COPERTINA"; do
               [ -n "$f" ] || continue
               if git cat-file -e "FETCH_HEAD:$f" 2>/dev/null; then
@@ -77,13 +81,15 @@ jobs:
             git rebase --abort 2>/dev/null; sleep $((i*5))
           done
           exit 1
-      - name: Togli il video dal ramo video-da-caricare
+      - name: Togli il video dal ramo
         if: success()
         env:
           FILE: ${{ inputs.file }}
           COPERTINA: ${{ inputs.copertina }}
+          RAMO: ${{ inputs.ramo }}
         run: |
-          git fetch -q --depth=1 origin video-da-caricare || exit 0
-          git checkout -q -B video-da-caricare FETCH_HEAD
+          [ "$RAMO" = "main" ] && exit 0
+          git fetch -q --depth=1 origin "$RAMO" || exit 0
+          git checkout -q -B "$RAMO" FETCH_HEAD
           for f in "$FILE" "$COPERTINA"; do [ -n "$f" ] && git rm -q --ignore-unmatch "$f"; done
-          git diff --cached --quiet || { git commit -qm "Tolto video caricato"; git push -q origin video-da-caricare; }
+          git diff --cached --quiet || { git commit -qm "Tolto video caricato"; git push -q origin "$RAMO"; }

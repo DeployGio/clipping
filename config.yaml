@@ -1,101 +1,23 @@
 # ============================================================
-#  CLIPPING - configurazione del canale
-#  Modifica solo questo file per cambiare il comportamento.
+#  CLIPPING - solo connessione per pubblicare su YouTube (Gio 20/12)
+#  Niente regole, niente copioni, niente video automatici: Gio manda i video già fatti nella discussione
+#  di Claude e Claude li carica con il workflow "Carica un video di Gio" (carica-video.yml).
+#  Le vecchie regole sono nella storia git (prima della PR "Pulizia: solo connessione per postare").
 # ============================================================
 
-# INTERRUTTORE GENERALE: metti false per fermare tutto
-# (nessun video generato, nessun upload). Le Actions girano ma escono subito.
-# Gio 19/12 sera: canale IN PAUSA. Niente video automatici, niente idee, niente pubblicazioni finché Gio non chiede
-# un video (le idee si lavorano a mano finché escono bene). Il canale resta collegato (token, workflow, YouTube).
-# Per un video chiesto da Gio: prova con monta.yml del motore (input prova) e, solo se Gio dice di pubblicarlo,
-# rimettere true il tempo di pubblicarlo. Per riaccendere tutto: true.
+# Interruttore dei workflow automatici (Pubblica all'orario). Resta false: si carica solo a mano.
 attivo: false
 
-# Se true genera il video ma NON lo carica su YouTube (utile per i test).
-solo_test: false
-
-# Gio 18/12: il canale diventa SOLO crimine (mafie, gang, clan...) in stile omini con scene disegnate (sfondi), 1 video al
-# giorno fatto bene. Motore unico: i video li monta DeployGio/motore (scene disegnate, personaggi, riavvolgi e
-# copertina_tappa ci sono anche lì dal 18/12).
-# Pulizia 19/12: il vecchio codice di montaggio di questo repo è stato tolto (è tutto nel motore). Non togliere dove_montare:
-# per tornare a montare qui bisognerebbe prima annullare la PR "Pulizia: tolto il vecchio montaggio".
-dove_montare: "motore"
-
 canale:
-  motore: "omini"             # format del motore: omini (storie con gli omini) / atlante (globo, Mappamondo)
-  nicchia: "storie vere di crimine raccontate con gli omini: mafie, gang, clan, cartelli, colpi famosi, in tutto il mondo (Gio 18/12)"
-  lingua: "it"                 # lingua dei copioni e della voce (it / en)
-  pubblico: "adulti curiosi, 18-45 anni"
-  tono: "meravigliato ma preciso, ritmo veloce, frasi brevi, niente clickbait falso"
-  cta_finale: "Seguimi per una curiosità al giorno."
+  lingua: "it"
 
 video:
-  durata_secondi: [80, 130]    # Gio 18/12: "non farti problema a fare video da 1:30 o 2 minuti per spiegare" (prima 40-50 s)
-  video_al_giorno: 1           # Gio 18/12: uno al giorno, fatto bene (prima 3)
-  tetto_giornaliero: false     # Gio 19/12: tolta la regola di un video al giorno (prima true)
-  # Orari di pubblicazione (ora italiana). Ne usa i primi `video_al_giorno`.
-  orari_pubblicazione: ["10:00"]   # Gio 18/12: un solo video al giorno, alle 10 (prima 08:00, 12:00, 17:00)
-  # Gio 15/12 notte: ogni orario ha il suo tipo di storia (campo "fascia" del copione, vedi docs/claude-qui.md).
-  # Se per un orario non c'è un copione della sua fascia si usa il primo pronto, così il video esce comunque.
-  fasce: {"10:00": "crimine"}   # Gio 18/12: solo crimine
-  # "diretta" (Gio 14/12): i video si montano la mattina e escono su YouTube già pubblici all'orario esatto
-  # (workflow "Pubblica all'orario"); "programmata": caricati subito e programmati con publishAt.
+  video_al_giorno: 1
+  orari_pubblicazione: []
   pubblicazione: "diretta"
   orari_extra: []
-  fuso_orario: "Europe/Rome"
+  fuso_orario: "Europe/Zurich"
   privacy: "public"            # public / unlisted / private
-  categoria_youtube: 27        # 27 = Istruzione, 28 = Scienza e tecnologia
-  tag_base: ["crimine", "shorts", "storia vera"]
+  categoria_youtube: 27        # 27 = Istruzione
+  tag_base: ["shorts"]
   contenuto_sintetico: false   # dichiarazione "contenuti alterati o sintetici"
-
-budget:
-  mensile_usd: 100             # credito API incluso nell'abbonamento Max
-  avviso_percentuale: 80       # oltre questa soglia la dashboard mostra un avviso
-
-# Claude "qui" = le sessioni Claude dell'abbonamento (nessun credito API). L'API resta solo come riserva.
-claude_qui:
-  copioni: true          # usa i copioni già scritti da Claude qui (data/copioni_pronti/)
-  api_se_mancano: false  # Gio 15/12: solo storie con gli omini scritte da Claude qui; niente copioni API nel vecchio stile
-  solo_omini: true       # Gio 15/12: si montano SOLO copioni con il blocco "omini" (docs/omini.md); gli altri restano da parte
-  argomenti: true        # nuove idee le aggiunge Claude qui; l'API solo se in coda ne restano meno di 3
-  statistiche: true      # l'analisi delle statistiche la fa Claude qui; il workflow salva solo i numeri
-
-copione:
-  modello: "claude-opus-5-5"
-  controllo_fatti: true        # seconda passata con ricerca web
-  max_tentativi: 2
-
-voce:
-  motore: "edge"               # voci neurali Edge, gratis
-  edge_voce: "it-IT-DiegoNeural"   # altre: it-IT-GiuseppeMultilingualNeural, it-IT-IsabellaNeural, it-IT-ElsaNeural
-  edge_velocita: "+5%"
-  edge_tono: "+0Hz"
-  # Gio 14/12 notte: "migliora dizione e cadenza, sennò non si capisce" -> un filo più lente e frase per frase
-  # (ogni frase con la sua intonazione e una pausa vera tra una e l'altra, invece di tutto il testo in un colpo)
-  continua: false
-  pausa_frasi: 0.3             # Gio 18/12: "la voce è troppo rapida" per raccontare una storia (prima 0.18)
-  rotazione:                   # Gio 15/12: più veloce · Gio 13/12: si alternano video dopo video (in ordine)
-    - {voce: "it-IT-DiegoNeural", velocita: "+10%", tono: "+0Hz"}
-    - {voce: "it-IT-ElsaNeural", velocita: "+7%", tono: "-2Hz"}
-    - {voce: "it-IT-IsabellaNeural", velocita: "+7%", tono: "-2Hz"}
-
-clip:
-  fonte: "pixabay"             # clip d'atmosfera (chiave PIXABAY_API_KEY), scelte dal modello gratuito CLIP
-
-montaggio:
-  motore: "remotion"           # remotion = animazioni React fluide (gratis, video/) · python = vecchio montaggio ffmpeg
-  larghezza: 1080
-  altezza: 1920
-  fps: 30
-  font: "Montserrat ExtraBold"
-  dimensione_font: 92
-  parole_per_riga: 3
-  colore_testo: "&H00FFFFFF"    # formato ASS (BGR): bianco
-  colore_evidenziato: "&H0000E5FF"  # giallo
-  volume_musica: 0.18          # volume della musica quando la voce tace (si abbassa da sola sotto la voce)
-  zoom_lento: true
-
-coda_argomenti:
-  minimo_in_coda: 10           # sotto questa soglia Claude ne genera altri
-  nuovi_per_volta: 20
-# regia_testo spento il 19/12 (ripartenza da zero: le vecchie ricette sono in data/archivio/regia-fino-18-12/)
