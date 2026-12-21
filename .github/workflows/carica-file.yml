@@ -68,7 +68,7 @@ jobs:
           python -m clipping.carica --file "$FILE" --titolo "$TITOLO" --descrizione "$DESCRIZIONE" \
             --tag "$TAG" --ora "$ORA" --copertina "$COPERTINA"
           # stesso video anche su TikTok (Buffer); se non va, YouTube resta com'è
-          python -m clipping.tiktok --file "$FILE" --titolo "$TITOLO" --tag "$TAG" --ora "$ORA" || echo "TikTok non riuscito"
+          python -m clipping.tiktok --file "$FILE" --titolo "$TITOLO" --tag "$TAG" --ora "$ORA" --copertina "$COPERTINA" || echo "TikTok non riuscito"
       - name: Salva storico
         # cosi' il video del mattino vede che per quel giorno c'e' gia' un video (1 al giorno)
         if: success()

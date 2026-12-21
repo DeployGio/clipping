@@ -12,6 +12,11 @@ import argparse
 import base64
 import json
 import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
 import time
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -92,11 +97,54 @@ def carica_video(org: str, video: Path) -> str:
     return asset
 
 
-def pubblica(canale: str, asset: str, testo: str, quando: str | None = None) -> str:
+
+def _ffmpeg() -> str:
+    """ffmpeg di sistema; se il runner non lo ha usa imageio-ffmpeg (come in Mappamondo)."""
+    if shutil.which("ffmpeg"):
+        return "ffmpeg"
+    try:
+        import imageio_ffmpeg  # type: ignore
+    except ImportError:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "imageio-ffmpeg"], check=True, timeout=300)
+        import imageio_ffmpeg  # type: ignore
+    return imageio_ffmpeg.get_ffmpeg_exe()
+
+
+def con_copertina(video: Path, cover: Path | None, out: Path) -> int | None:
+    """Gio 22/12: Buffer non accetta un'immagine come copertina TikTok, solo un fotogramma (thumbnailOffset).
+    Aggiunge la copertina in fondo al video per 0,6 s e restituisce il millisecondo da usare come copertina."""
+    try:
+        if not cover or not cover.is_file():
+            return None
+        ff = _ffmpeg()
+        info = subprocess.run([ff, "-hide_banner", "-i", str(video)], capture_output=True, text=True, timeout=60).stderr
+        hh, mm, ss = re.search(r"Duration: (\d+):(\d+):([\d.]+)", info).groups()
+        dur = int(hh) * 3600 + int(mm) * 60 + float(ss)
+        mv = re.search(r"Video:.*?, (\d{2,5})x(\d{2,5})", info)
+        w, h = mv.group(1), mv.group(2)
+        mf = re.search(r"([\d.]+) fps", info)
+        fr = mf.group(1) if mf else "30"
+        f = (f"[1:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},setsar=1,fps={fr},format=yuv420p[c];"
+             f"[0:v]setsar=1,format=yuv420p[v];[v][0:a][c][2:a]concat=n=2:v=1:a=1[ov][oa]")
+        r = subprocess.run([ff, "-y", "-loglevel", "error", "-i", str(video), "-loop", "1", "-t", "0.6", "-i", str(cover),
+                            "-f", "lavfi", "-t", "0.6", "-i", "anullsrc=r=48000:cl=stereo", "-filter_complex", f,
+                            "-map", "[ov]", "-map", "[oa]", "-c:v", "libx264", "-preset", "fast", "-crf", "18", "-c:a", "aac",
+                            "-ar", "48000", "-movflags", "+faststart", str(out)], capture_output=True, text=True, timeout=900)
+        if r.returncode != 0 or not out.exists():
+            print(f"TikTok: copertina non aggiunta ({r.stderr[-200:]})")
+            return None
+        return int(dur * 1000) + 250
+    except Exception as e:  # noqa: BLE001
+        print(f"TikTok: copertina non aggiunta ({e})")
+        return None
+
+
+def pubblica(canale: str, asset: str, testo: str, quando: str | None = None, copertina_ms: int = 1500) -> str:
     modo = f"mode: customScheduled, dueAt: {json.dumps(quando)}" if quando else "mode: shareNow"
     m = ("mutation { createPost(input: {text: %s, channelId: %s, schedulingType: automatic, %s, "
-         "assets: [{video: {id: %s, metadata: {thumbnailOffset: 1500}}}]}) { ... on PostActionSuccess { post { id } } "
-         "... on MutationError { message } } }") % (json.dumps(testo), json.dumps(canale), modo, json.dumps(asset))
+         "assets: [{video: {id: %s, metadata: {thumbnailOffset: %d}}}]}) { ... on PostActionSuccess { post { id } } "
+         "... on MutationError { message } } }") % (json.dumps(testo), json.dumps(canale), modo, json.dumps(asset),
+                                                  int(copertina_ms))
     d = _gql(m)["createPost"]
     if d.get("message"):
         raise RuntimeError(f"Buffer createPost: {d['message']}")
@@ -109,6 +157,7 @@ def main() -> None:
     ap.add_argument("--titolo", default="")
     ap.add_argument("--tag", default="")
     ap.add_argument("--ora", default="")
+    ap.add_argument("--copertina", default="")
     a = ap.parse_args()
     video = Path(a.file)
     if not video.is_file():
@@ -116,10 +165,10 @@ def main() -> None:
     cfg = load_config()
     from .carica import _quando
     when = _quando(a.ora, ZoneInfo(cfg["video"].get("fuso_orario", "Europe/Zurich"))) if a.ora.strip() else None
-    manda(video, a.titolo, a.tag, when)
+    manda(video, a.titolo, a.tag, when, Path(a.copertina) if a.copertina else None)
 
 
-def manda(video: Path, titolo: str, tag: str = "", when=None) -> None:
+def manda(video: Path, titolo: str, tag: str = "", when=None, copertina: Path | None = None) -> None:
     """Manda il video al canale TikTok su Buffer, subito o all'ora `when` (stessa di YouTube)."""
     voluto = canale_scelto(load_config())
     if not voluto:
@@ -130,8 +179,15 @@ def manda(video: Path, titolo: str, tag: str = "", when=None) -> None:
         return
     tags = [t.strip() for t in tag.split(",") if t.strip()]
     org = organizzazione()
-    post = pubblica(trova_canale(org, voluto), carica_video(org, video), didascalia(titolo.strip(), tags),
-                    when.isoformat() if when else None)
+    ms = None
+    with tempfile.TemporaryDirectory() as tmp:
+        copia = Path(tmp) / "tiktok.mp4"
+        ms = con_copertina(video, copertina, copia)
+        da_mandare = copia if ms else video
+        post = pubblica(trova_canale(org, voluto), carica_video(org, da_mandare), didascalia(titolo.strip(), tags),
+                        when.isoformat() if when else None, ms or 1500)
+    if ms:
+        print(f"TikTok: copertina messa in fondo al video ({ms} ms)")
     print(f"TikTok: '{titolo}' mandato a Buffer (post {post}), " + (f"esce {when.isoformat()}" if when else "esce subito"))
 
 if __name__ == "__main__":
