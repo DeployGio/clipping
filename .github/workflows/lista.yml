@@ -30,6 +30,9 @@ on:
       ora:
         description: "AAAA-MM-GG HH:MM (vuoto = primo orario libero)"
         default: ""
+      run:
+        description: "ID di un render già fatto in blox-serie (vuoto = lo chiede la lista)"
+        default: ""
 
 permissions:
   contents: write
@@ -58,9 +61,10 @@ jobs:
           COP: ${{ inputs.copertina }}
           RAMO: ${{ inputs.ramo }}
           ORA: ${{ inputs.ora }}
+          RUN: ${{ inputs.run }}
         run: >-
           python -m clipping.lista aggiungi --composizione "$COMP" --titolo "$TITOLO" --descrizione "$DESCR"
-          --tag "$TAG" --copertina "$COP" --ramo "$RAMO" --ora "$ORA"
+          --tag "$TAG" --copertina "$COP" --ramo "$RAMO" --ora "$ORA" --run "$RUN"
       - name: Giro
         env:
           BLOX_TOKEN: ${{ secrets.BLOX_TOKEN }}

@@ -1,0 +1,45 @@
+name: Anteprima di un render
+
+# Prende il video di un render di blox-serie (anche fatto sul cloud GitHub, quando il PC è spento) e lo mette
+# nella release privata "anteprime" di clipping, così la sessione Claude lo scarica e lo manda a Gio.
+# Si lancia a mano (run = ID del render) oppure con un push di anteprima/run.txt (contiene l'ID) in un ramo.
+on:
+  push:
+    paths: ["anteprima/run.txt"]
+  workflow_dispatch:
+    inputs:
+      run:
+        description: "ID dell'esecuzione di Render video in blox-serie"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  anteprima:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q requests pyyaml
+      - name: Scarica il video del render e caricalo in "anteprime"
+        env:
+          BLOX_TOKEN: ${{ secrets.BLOX_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          RUN_IN: ${{ inputs.run }}
+        run: |
+          RUN="${RUN_IN:-$(tr -dc '0-9' < anteprima/run.txt)}"
+          python - "$RUN" <<'PY'
+          import sys
+          from clipping import blox
+          run = int(sys.argv[1]); arts = blox.requests.get(f"{blox.API}/actions/runs/{run}/artifacts", headers=blox._h(), timeout=30).json()["artifacts"]
+          nome = next(a["name"] for a in arts if not a["name"].startswith(("part_", "audio")))
+          p = blox.scarica_video(run, nome); print("VIDEO", p)
+          open("video.txt", "w").write(str(p))
+          PY
+          f="$(cat video.txt)"; dest="render-$RUN-$(basename "$f")"; cp "$f" "$dest"
+          gh release view anteprime >/dev/null 2>&1 || gh release create anteprime --prerelease --title "Anteprime" --notes "Video da guardare prima di pubblicare"
+          gh release upload anteprime "$dest" --clobber
+          echo "Caricato $dest"
