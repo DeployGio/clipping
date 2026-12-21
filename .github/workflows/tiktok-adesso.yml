@@ -11,6 +11,8 @@ permissions:
 
 jobs:
   adesso:
+    # un ramo NUOVO che contiene già il file non deve rilanciare il vecchio invio (21/12: MrBeast ripubblicato su TikTok)
+    if: github.event_name != 'push' || github.event.created == false
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
