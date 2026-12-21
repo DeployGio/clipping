@@ -103,6 +103,11 @@ Fai il video solo se Gio l'ha chiesto. Non metterlo in lista e non pubblicarlo s
 **Titolo**: corto, con la regola ("In questa città se ridi voli"). **Descrizione**: 1-2 frasi + la domanda finale.
 **Tag**: shorts, roblox, in questa città, animazione.
 
+## Pubblicare (solo col sì di Gio)
+- Video mp4 nel proprio ramo `claude/...` (in `da-caricare/`, max 100 MB: ricomprimi con crf 21), poi un commit con `da-caricare/carica.json`.
+- Appena caricato, CANCELLA `carica.json` e l'mp4 nel commit dopo. Su main non devono mai arrivare file di invio
+  (21/12: un vecchio `tiktok-adesso.json` ha ripubblicato MrBeast su TikTok due volte). Vedi README.
+
 ## Video fatti da Gio
 - Già renderizzato in blox-serie: lista `aggiungi` come sopra (prende le 12:00 se libero, se no il giorno dopo).
 - File mp4 pronto: workflow "Carica un file dal ramo" (`carica-file.yml`) con `ora` = `AAAA-MM-GG 12:00`.

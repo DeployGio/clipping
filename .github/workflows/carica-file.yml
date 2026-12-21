@@ -47,6 +47,7 @@ jobs:
           python-version: "3.11"
       - run: pip install -r requirements.txt
       - name: Carica su YouTube
+        if: github.event_name != 'push' || hashFiles('da-caricare/carica.json') != ''
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}

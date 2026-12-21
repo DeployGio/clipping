@@ -17,6 +17,7 @@ permissions:
 
 jobs:
   anteprima:
+    if: github.event_name != 'push' || github.event.created == false
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -25,6 +26,7 @@ jobs:
         with: { python-version: "3.11" }
       - run: pip install -q requests pyyaml
       - name: Scarica il video del render e caricalo in "anteprime"
+        if: github.event_name != 'push' || hashFiles('anteprima/run.txt') != ''
         env:
           BLOX_TOKEN: ${{ secrets.BLOX_TOKEN }}
           GH_TOKEN: ${{ github.token }}
