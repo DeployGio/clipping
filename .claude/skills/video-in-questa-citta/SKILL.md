@@ -9,7 +9,7 @@ description: Fa un video roblox 3D "In questa città..." per il canale Story tim
 Il canale lo gestisce Gio a mano: i video si fanno SOLO quando li chiede lui nella discussione "Clipping",
 sono PROVE, e si pubblicano solo se lo dice lui (all'ora che dice lui). Si automatizzerà solo quando i video
 verranno belli da soli.
-Il codice 3D sta in `DeployGio/blox-serie` (`progetti/serie`). Questo repo tiene skill, lista e pubblicazione
+Il codice 3D sta in `DeployGio/Motore-3D` (`progetti/serie`). Questo repo tiene skill, lista e pubblicazione
 (YouTube + TikTok via Buffer). **Non toccare il sistema di blox-serie** (workflow): aggiungi solo i file dei video.
 
 ## 0. Solo su richiesta di Gio
@@ -84,14 +84,14 @@ Fai il video solo se Gio l'ha chiesto. Non metterlo in lista e non pubblicarlo s
 8. `npx tsc --noEmit -p .` senza errori nei file nuovi. Commit e push del ramo.
 
 ## 6. Render, invio a Gio, uscita
-1. Render sul PC: `gh api -X POST repos/DeployGio/blox-serie/actions/workflows/render.yml/dispatches -f ref=<ramo> -f inputs[dove]=pc -f inputs[progetto]=serie -f inputs[composizione]=<Nome>01 -f inputs[nome]=<nome>01`.
+1. Render sul PC: `gh api -X POST repos/DeployGio/Motore-3D/actions/workflows/render.yml/dispatches -f ref=<ramo> -f inputs[dove]=pc -f inputs[progetto]=serie -f inputs[composizione]=<Nome>01 -f inputs[nome]=<nome>01`.
    **Il PC non è obbligatorio, serve solo ad andare più veloce.** Se dopo 10 minuti il render è ancora `queued`
-   (PC spento): annullalo (`gh api -X POST repos/DeployGio/blox-serie/actions/runs/<ID>/cancel`) e rilancia lo stesso
+   (PC spento): annullalo (`gh api -X POST repos/DeployGio/Motore-3D/actions/runs/<ID>/cancel`) e rilancia lo stesso
    comando con `inputs[dove]=cloud` (server GitHub a pezzi, più lento, consuma minuti Actions). Il nome del file e
    l'artefatto sono uguali, quindi il resto non cambia. Anche la lista lo fa da sola (`PC_ATTESA_MIN` in lista.py).
 2. Quando ha finito: se è un render del PC, `condividi.yml` di blox-serie (dispatch su main) carica l'ultimo video
    del PC nella release "anteprime" di blox-serie; scaricalo con
-   `gh api -H "Accept: application/octet-stream" repos/DeployGio/blox-serie/releases/assets/<id>`.
+   `gh api -H "Accept: application/octet-stream" repos/DeployGio/Motore-3D/releases/assets/<id>`.
    Se è un render **cloud** (gli artefatti non si scaricano dalla sessione): workflow `anteprima.yml` di clipping
    (a mano con `inputs[run]=<ID>`, oppure push di `anteprima/run.txt` con l'ID in un ramo) lo mette nella release
    "anteprime" di clipping; scaricalo da lì allo stesso modo (`repos/DeployGio/clipping/releases/assets/<id>`).
