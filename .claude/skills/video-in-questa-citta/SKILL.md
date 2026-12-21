@@ -29,13 +29,22 @@ Se c'è già (per esempio un video di Gio), **non farne un altro**.
 - **Inquadrature perfette**: si vede tutto, personaggi interi, niente muri o oggetti davanti, niente sotto i sottotitoli.
 - **Fisica**: i personaggi non entrano negli oggetti (mani sul volante, piedi sui gradini, niente braccia nei muri).
   Si muovono bene: camminano, corrono, gesticolano, reagiscono (sobbalzo, faccia sorpresa).
-- **Grafica**: "via di mezzo" tra Pallone01 e Risata01 = materiali toon del Palloncino + `<Resa toon bloom={0.12}
-  exposure={1.0} aoMix={0.6} />` (spigoli arrotondati, ombre di contatto). Adatta modelli e mondo al copione.
+  Il controllo (`controllo.mjs`) scrive `<nome> DENTRO ...` quando petto, pancia o testa di un personaggio finiscono
+  dentro un oggetto solido (metodo `collisioni()` in `src/mare/story.ts`, copialo): deve uscire ZERO collisioni.
+  Una persona seduta ha SEMPRE la sedia/panca sotto.
+- **Grafica = QUELLA DEL PRIMO VIDEO (Pallone01)**, Gio 21/12: "ritorna alla grafica del palloncino". Materiali toon del
+  Palloncino, `gl.toneMapping = NeutralToneMapping`, NIENTE `<Resa>`, niente sfocature/zoom sui tagli, niente vignetta.
+  La resa nuova (Risata01/Starnuto v1) faceva scene confuse e piene di bug: non usarla. Si migliora AGGIUNGENDO mondo e
+  modelli nuovi nello stesso stile, non cambiando la resa.
+- **Scene chiare** (Gio 21/12: "le scene sono fatte male, non si capisce"): pochi personaggi per inquadratura (folla
+  solo lontana, posti liberi intorno al protagonista), camera un po' dall'alto (mai rasoterra), personaggi GRANDI
+  appena sopra i sottotitoli (`riempi()` dopo `fitSafe`), comparse e giocatori fuori dalle inquadrature strette, oggetti
+  di altre scene nascosti (es. il podio). Il cartello/oggetto di cui parla la voce deve vedersi.
 - **Copertina seria**: un fotogramma bello del video + titolo grande (vedi punto 7).
 
 ## 2. Modello da copiare
 - **Pallone01** è il virale: ritmo da copiare. Copione: `story/pallone01.txt`.
-- Esempio più recente e completo: **Starnuto01** (`src/mare`, ramo `claude/project-thread-nhsnj8` finché non è unito):
+- Esempio più recente e completo: **Starnuto01 v2** (grafica Pallone) (`src/mare`, ramo `claude/project-thread-nhsnj8` finché non è unito):
   mondo nuovo (`world3.ts`), oggetti (`props.ts`), regia (`story.ts`) con starnuto/scambio, `inquadra.ts` (camera
   automatica) e `controllo.mjs` (controllo fotogrammi). Copia quello. Altri: `src/risata`, `src/ritardo`, `src/nuvola`.
 
