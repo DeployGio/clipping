@@ -2,9 +2,8 @@ name: Lista video roblox
 
 # Giro automatico della lista (data/lista.json): lancia i render in blox-serie (il PC li fa appena è acceso)
 # e carica su YouTube quelli finiti, con uscita all'orario. "aggiungi" mette un video nuovo in lista.
+# Gio 21/12: niente giro automatico (cron tolto). Parte SOLO a mano, quando Gio decide di pubblicare un video.
 on:
-  schedule:
-    - cron: "*/20 6-21 * * *"
   workflow_dispatch:
     inputs:
       azione:

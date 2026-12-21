@@ -1,0 +1,41 @@
+name: Annulla un'uscita programmata
+
+# Mette PRIVATO (senza orario) un video già caricato su YouTube e toglie il post programmato da Buffer (TikTok).
+# Il video NON viene cancellato. Si lancia a mano o cambiando annulla/richiesta.json.
+on:
+  push:
+    paths: ["annulla/richiesta.json"]
+  workflow_dispatch:
+    inputs:
+      video_id:
+        default: ""
+      titolo:
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  annulla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Annulla
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          VID: ${{ inputs.video_id }}
+          TIT: ${{ inputs.titolo }}
+        run: |
+          if [ -z "$VID" ]; then
+            VID=$(python -c "import json;print(json.load(open('annulla/richiesta.json'))['video_id'])")
+            TIT=$(python -c "import json;print(json.load(open('annulla/richiesta.json'))['titolo'])")
+          fi
+          python -m clipping.annulla --video-id "$VID" --titolo "$TIT"

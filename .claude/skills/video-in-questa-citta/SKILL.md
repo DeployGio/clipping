@@ -1,19 +1,19 @@
 ---
 name: video-in-questa-citta
-description: Fa un video roblox 3D "In questa città..." per il canale Story time (stile Pallone01), lo manda a Gio e lo mette in uscita alle 12:00. Usala per il video del giorno o quando Gio chiede un video nuovo del canale.
+description: Fa un video roblox 3D "In questa città..." per il canale Story time (stile Pallone01) e lo manda a Gio. Usala quando Gio chiede un video nuovo del canale (niente video automatici).
 ---
 
 # Video "In questa città..." (canale Story time)
 
-Il canale pubblica **1 video al giorno alle 12:00** (Zurigo, `config.yaml` → `video.orari`).
-Il task del mattino parte **alle 8:30** (Gio accende il PC alle 8 prima di andare al lavoro): fa il video, lo
-renderizza (sul PC se è acceso, se no su GitHub), **lo manda nella discussione "Clipping"** perché Gio lo guarda in pausa, e lo mette in lista per le 12.
+**Gio 21/12: NIENTE AUTOMATICO.** Nessun video del giorno, nessun task del mattino, nessuna uscita fissa alle 12.
+Il canale lo gestisce Gio a mano: i video si fanno SOLO quando li chiede lui nella discussione "Clipping",
+sono PROVE, e si pubblicano solo se lo dice lui (all'ora che dice lui). Si automatizzerà solo quando i video
+verranno belli da soli.
 Il codice 3D sta in `DeployGio/blox-serie` (`progetti/serie`). Questo repo tiene skill, lista e pubblicazione
 (YouTube + TikTok via Buffer). **Non toccare il sistema di blox-serie** (workflow): aggiungi solo i file dei video.
 
-## 0. C'è già un video per oggi?
-Guarda `data/lista.json` (voce con `ora` = oggi 12:00, non in `errore`) e `data/storico.json` (`pubblicazione` di oggi).
-Se c'è già (per esempio un video di Gio), **non farne un altro**.
+## 0. Solo su richiesta di Gio
+Fai il video solo se Gio l'ha chiesto. Non metterlo in lista e non pubblicarlo senza il suo sì.
 
 ## 1. Cosa vuole Gio (20-21/12, regole fisse)
 - **OGNI VIDEO DIVERSO** (sennò non si può automatizzare): regola, zona, personaggi e FINALE nuovi ogni volta.
@@ -29,13 +29,22 @@ Se c'è già (per esempio un video di Gio), **non farne un altro**.
 - **Inquadrature perfette**: si vede tutto, personaggi interi, niente muri o oggetti davanti, niente sotto i sottotitoli.
 - **Fisica**: i personaggi non entrano negli oggetti (mani sul volante, piedi sui gradini, niente braccia nei muri).
   Si muovono bene: camminano, corrono, gesticolano, reagiscono (sobbalzo, faccia sorpresa).
-- **Grafica**: "via di mezzo" tra Pallone01 e Risata01 = materiali toon del Palloncino + `<Resa toon bloom={0.12}
-  exposure={1.0} aoMix={0.6} />` (spigoli arrotondati, ombre di contatto). Adatta modelli e mondo al copione.
+  Il controllo (`controllo.mjs`) scrive `<nome> DENTRO ...` quando petto, pancia o testa di un personaggio finiscono
+  dentro un oggetto solido (metodo `collisioni()` in `src/mare/story.ts`, copialo): deve uscire ZERO collisioni.
+  Una persona seduta ha SEMPRE la sedia/panca sotto.
+- **Grafica = QUELLA DEL PRIMO VIDEO (Pallone01)**, Gio 21/12: "ritorna alla grafica del palloncino". Materiali toon del
+  Palloncino, `gl.toneMapping = NeutralToneMapping`, NIENTE `<Resa>`, niente sfocature/zoom sui tagli, niente vignetta.
+  La resa nuova (Risata01/Starnuto v1) faceva scene confuse e piene di bug: non usarla. Si migliora AGGIUNGENDO mondo e
+  modelli nuovi nello stesso stile, non cambiando la resa.
+- **Scene chiare** (Gio 21/12: "le scene sono fatte male, non si capisce"): pochi personaggi per inquadratura (folla
+  solo lontana, posti liberi intorno al protagonista), camera un po' dall'alto (mai rasoterra), personaggi GRANDI
+  appena sopra i sottotitoli (`riempi()` dopo `fitSafe`), comparse e giocatori fuori dalle inquadrature strette, oggetti
+  di altre scene nascosti (es. il podio). Il cartello/oggetto di cui parla la voce deve vedersi.
 - **Copertina seria**: un fotogramma bello del video + titolo grande (vedi punto 7).
 
 ## 2. Modello da copiare
 - **Pallone01** è il virale: ritmo da copiare. Copione: `story/pallone01.txt`.
-- Esempio più recente e completo: **Starnuto01** (`src/mare`, ramo `claude/project-thread-nhsnj8` finché non è unito):
+- Esempio più recente e completo: **Starnuto01 v2** (grafica Pallone) (`src/mare`, ramo `claude/project-thread-nhsnj8` finché non è unito):
   mondo nuovo (`world3.ts`), oggetti (`props.ts`), regia (`story.ts`) con starnuto/scambio, `inquadra.ts` (camera
   automatica) e `controllo.mjs` (controllo fotogrammi). Copia quello. Altri: `src/risata`, `src/ritardo`, `src/nuvola`.
 
@@ -87,9 +96,9 @@ Se c'è già (per esempio un video di Gio), **non farne un altro**.
    (a mano con `inputs[run]=<ID>`, oppure push di `anteprima/run.txt` con l'ID in un ramo) lo mette nella release
    "anteprime" di clipping; scaricalo da lì allo stesso modo (`repos/DeployGio/clipping/releases/assets/<id>`).
    copialo in `/mnt/project-files/blox-prove/` e **mandalo a Gio nella discussione "Clipping"** con la copertina.
-3. Mettilo in lista per le 12 (con `inputs[run]=<ID del render>` non ne rifà un altro):
+3. SOLO se Gio dice di pubblicarlo: mettilo in lista all'ora che dice lui (`inputs[ora]`; con `inputs[run]=<ID del render>` non ne rifà un altro):
    `gh api -X POST repos/DeployGio/clipping/actions/workflows/lista.yml/dispatches -f ref=main -f inputs[azione]=aggiungi -f inputs[composizione]=<Nome>01 -f inputs[titolo]=... -f inputs[descrizione]=... -f inputs[tag]=... -f inputs[ramo]=<ramo> -f inputs[copertina]=progetti/serie/copertine/<nome>01.jpg -f inputs[run]=<ID render>`
-   Il giro della lista (ogni 20 minuti) fa il resto: YouTube alle 12:00 + TikTok.
+   Poi lancia a mano il giro (`inputs[azione]=giro`): non c'è più il giro automatico. Fa YouTube all'ora + TikTok.
 
 **Titolo**: corto, con la regola ("In questa città se ridi voli"). **Descrizione**: 1-2 frasi + la domanda finale.
 **Tag**: shorts, roblox, in questa città, animazione.
