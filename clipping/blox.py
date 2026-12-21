@@ -21,7 +21,7 @@ import requests
 
 from .config import ROOT
 
-REPO = os.environ.get("BLOX_REPO", "DeployGio/blox-serie")
+REPO = os.environ.get("BLOX_REPO", "DeployGio/Motore-3D")  # ex blox-serie (rinominato da Gio il 21/12)
 API = f"https://api.github.com/repos/{REPO}"
 OUT = ROOT / "output"
 
