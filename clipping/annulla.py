@@ -45,8 +45,12 @@ def main() -> None:
     ap.add_argument("--video-id", required=True)
     ap.add_argument("--titolo", default="")
     a = ap.parse_args()
-    youtube_privato(a.video_id)
     fallito = False
+    try:
+        youtube_privato(a.video_id)
+    except Exception as e:  # noqa: BLE001  (il token di solo caricamento non basta: va fatto da YouTube Studio)
+        print("YouTube: non riuscito:", str(e)[:300])
+        fallito = True
     if a.titolo:
         try:
             tiktok_togli(a.titolo)
