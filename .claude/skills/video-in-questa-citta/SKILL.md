@@ -1,19 +1,19 @@
 ---
 name: video-in-questa-citta
-description: Fa un video roblox 3D "In questa città..." per il canale Story time (stile Pallone01), lo manda a Gio e lo mette in uscita alle 12:00. Usala per il video del giorno o quando Gio chiede un video nuovo del canale.
+description: Fa un video roblox 3D "In questa città..." per il canale Story time (stile Pallone01) e lo manda a Gio. Usala quando Gio chiede un video nuovo del canale (niente video automatici).
 ---
 
 # Video "In questa città..." (canale Story time)
 
-Il canale pubblica **1 video al giorno alle 12:00** (Zurigo, `config.yaml` → `video.orari`).
-Il task del mattino parte **alle 8:30** (Gio accende il PC alle 8 prima di andare al lavoro): fa il video, lo
-renderizza (sul PC se è acceso, se no su GitHub), **lo manda nella discussione "Clipping"** perché Gio lo guarda in pausa, e lo mette in lista per le 12.
+**Gio 21/12: NIENTE AUTOMATICO.** Nessun video del giorno, nessun task del mattino, nessuna uscita fissa alle 12.
+Il canale lo gestisce Gio a mano: i video si fanno SOLO quando li chiede lui nella discussione "Clipping",
+sono PROVE, e si pubblicano solo se lo dice lui (all'ora che dice lui). Si automatizzerà solo quando i video
+verranno belli da soli.
 Il codice 3D sta in `DeployGio/blox-serie` (`progetti/serie`). Questo repo tiene skill, lista e pubblicazione
 (YouTube + TikTok via Buffer). **Non toccare il sistema di blox-serie** (workflow): aggiungi solo i file dei video.
 
-## 0. C'è già un video per oggi?
-Guarda `data/lista.json` (voce con `ora` = oggi 12:00, non in `errore`) e `data/storico.json` (`pubblicazione` di oggi).
-Se c'è già (per esempio un video di Gio), **non farne un altro**.
+## 0. Solo su richiesta di Gio
+Fai il video solo se Gio l'ha chiesto. Non metterlo in lista e non pubblicarlo senza il suo sì.
 
 ## 1. Cosa vuole Gio (20-21/12, regole fisse)
 - **OGNI VIDEO DIVERSO** (sennò non si può automatizzare): regola, zona, personaggi e FINALE nuovi ogni volta.
@@ -96,9 +96,9 @@ Se c'è già (per esempio un video di Gio), **non farne un altro**.
    (a mano con `inputs[run]=<ID>`, oppure push di `anteprima/run.txt` con l'ID in un ramo) lo mette nella release
    "anteprime" di clipping; scaricalo da lì allo stesso modo (`repos/DeployGio/clipping/releases/assets/<id>`).
    copialo in `/mnt/project-files/blox-prove/` e **mandalo a Gio nella discussione "Clipping"** con la copertina.
-3. Mettilo in lista per le 12 (con `inputs[run]=<ID del render>` non ne rifà un altro):
+3. SOLO se Gio dice di pubblicarlo: mettilo in lista all'ora che dice lui (`inputs[ora]`; con `inputs[run]=<ID del render>` non ne rifà un altro):
    `gh api -X POST repos/DeployGio/clipping/actions/workflows/lista.yml/dispatches -f ref=main -f inputs[azione]=aggiungi -f inputs[composizione]=<Nome>01 -f inputs[titolo]=... -f inputs[descrizione]=... -f inputs[tag]=... -f inputs[ramo]=<ramo> -f inputs[copertina]=progetti/serie/copertine/<nome>01.jpg -f inputs[run]=<ID render>`
-   Il giro della lista (ogni 20 minuti) fa il resto: YouTube alle 12:00 + TikTok.
+   Poi lancia a mano il giro (`inputs[azione]=giro`): non c'è più il giro automatico. Fa YouTube all'ora + TikTok.
 
 **Titolo**: corto, con la regola ("In questa città se ridi voli"). **Descrizione**: 1-2 frasi + la domanda finale.
 **Tag**: shorts, roblox, in questa città, animazione.
