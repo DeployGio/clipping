@@ -1,7 +1,7 @@
 # Clipping
 
 Da Gio 20/12 questo repo è il **canale Story time**: pubblica e contiene la skill per fare i video del canale.
-I video roblox 3D "In questa città..." li renderizza `DeployGio/blox-serie` sul PC di Gio; clipping li prende e li
+I video roblox 3D "In questa città..." li renderizza `DeployGio/Motore-3D` (ex blox-serie) sul PC di Gio; clipping li prende e li
 pubblica su YouTube e TikTok (Buffer).
 
 ## Niente automatico (Gio 21/12)
