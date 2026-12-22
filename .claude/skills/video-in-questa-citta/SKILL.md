@@ -42,6 +42,21 @@ Fai il video solo se Gio l'ha chiesto. Non metterlo in lista e non pubblicarlo s
   di altre scene nascosti (es. il podio). Il cartello/oggetto di cui parla la voce deve vedersi.
 - **Copertina seria**: un fotogramma bello del video + titolo grande (vedi punto 7).
 
+## 1b. Regia: skill migliori e scene che si vedono bene (Gio 23/12, regola fissa)
+- **Usa SEMPRE le skill migliori che abbiamo**: `regia-video` e `suoni-video` di Motore-3D (inquadrature, movimenti,
+  effetti, suoni), `retention-playbook` (gancio, ritmo, zone sicure dei sottotitoli), `remotion-markup` (animazioni).
+  Se per una scena serve qualcosa che queste non coprono, **cercalo** (skill disponibili, esempi su GitHub) e
+  **aggiungilo** alla skill giusta, così il video dopo lo trova già.
+- **Ogni scena si deve VEDERE bene, non basta "mostrarla"**. Prima del codice, per ogni frase la scheda di regia dice
+  cosa deve capire chi guarda (chi, cosa fa, l'oggetto chiave) e con quante inquadrature.
+- **Scene complicate = 2-3 inquadrature**: prima dove/chi (campo largo), poi l'azione da vicino (la mano che taglia,
+  l'oggetto che cade), poi la reazione (faccia). Causa ed effetto sempre tutti e due in camera.
+- Il soggetto deve **staccare dallo sfondo**: niente scuro su scuro (di notte: controluce con luna, faro, finestra
+  accesa dietro), niente personaggi piccoli o tagliati, faccia visibile, niente davanti.
+- Oggetti o figure piatte (ombre, cartelli) sempre **girati verso la camera**, mai di profilo.
+- Controllo: foglio con 3 fotogrammi per inquadratura (inizio, metà, fine) + foglio di tutto il video; se una frase
+  non si capisce senza audio, la scena va rifatta prima del render.
+
 ## 2. Modello da copiare
 - **Pallone01** è il virale: ritmo da copiare. Copione: `story/pallone01.txt`.
 - Esempio più recente e completo: **Starnuto01 v2** (grafica Pallone) (`src/mare`, ramo `claude/project-thread-nhsnj8` finché non è unito):
