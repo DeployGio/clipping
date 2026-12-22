@@ -36,6 +36,8 @@ concurrency:
 
 jobs:
   carica:
+    # un ramo NUOVO che contiene già il file non deve rilanciare il vecchio invio (21/12: MrBeast ripubblicato su TikTok)
+    if: github.event_name != 'push' || github.event.created == false
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -45,6 +47,7 @@ jobs:
           python-version: "3.11"
       - run: pip install -r requirements.txt
       - name: Carica su YouTube
+        if: github.event_name != 'push' || hashFiles('da-caricare/carica.json') != ''
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -65,7 +68,7 @@ jobs:
           python -m clipping.carica --file "$FILE" --titolo "$TITOLO" --descrizione "$DESCRIZIONE" \
             --tag "$TAG" --ora "$ORA" --copertina "$COPERTINA"
           # stesso video anche su TikTok (Buffer); se non va, YouTube resta com'è
-          python -m clipping.tiktok --file "$FILE" --titolo "$TITOLO" --tag "$TAG" --ora "$ORA" || echo "TikTok non riuscito"
+          python -m clipping.tiktok --file "$FILE" --titolo "$TITOLO" --tag "$TAG" --ora "$ORA" --copertina "$COPERTINA" || echo "TikTok non riuscito"
       - name: Salva storico
         # cosi' il video del mattino vede che per quel giorno c'e' gia' un video (1 al giorno)
         if: success()

@@ -27,3 +27,9 @@ Con `run` = ID di un render già fatto in blox-serie salta il render e pubblica 
 - `collega-youtube.yml` + `scripts/`: per ricollegare il canale se il token scade.
 
 Il codice vecchio (Storia automatico, statistiche) è nella storia git.
+
+## File che fanno partire un invio (regola 21/12, dopo i doppioni su TikTok)
+`da-caricare/carica.json` (carica su YouTube + TikTok), `tiktok-adesso.json`, `annulla/richiesta.json`, `anteprima/run.txt`.
+- Partono solo quando il file viene AGGIUNTO o CAMBIATO in un ramo che esiste già; un ramo nuovo non fa partire niente.
+- Se il file manca non succede niente (anche cancellarlo è sicuro).
+- Dopo ogni invio il file va CANCELLATO nel commit successivo, e non deve mai arrivare su main: su main non ci sono file di invio.

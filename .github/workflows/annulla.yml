@@ -17,6 +17,8 @@ permissions:
 
 jobs:
   annulla:
+    # un ramo NUOVO che contiene già il file non deve rilanciare il vecchio invio (21/12: MrBeast ripubblicato su TikTok)
+    if: github.event_name != 'push' || github.event.created == false
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -26,6 +28,7 @@ jobs:
           python-version: "3.11"
       - run: pip install -r requirements.txt
       - name: Annulla
+        if: github.event_name != 'push' || hashFiles('annulla/richiesta.json') != ''
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
