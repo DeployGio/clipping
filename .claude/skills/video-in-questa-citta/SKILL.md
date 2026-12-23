@@ -117,6 +117,7 @@ Fai il video solo se Gio l'ha chiesto. Non metterlo in lista e non pubblicarlo s
 
 **Titolo**: corto, con la regola ("In questa città se ridi voli"). **Descrizione**: 1-2 frasi + la domanda finale.
 **Tag**: shorts, roblox, in questa città, animazione.
+**TikTok (Gio 23/12): MASSIMO 5 hashtag per video.** La didascalia TikTok = titolo + 5 hashtag presi dal campo `tag` (i primi 3 fissi del canale + gli ultimi 2 a tema): lo fa da solo `clipping/tiktok.py` (`didascalia`, `MAX_HASHTAG`). Metti quindi i 2 tag a tema IN FONDO al campo `tag`. La descrizione YouTube resta con tutti gli hashtag.
 
 ## Pubblicare (solo col sì di Gio)
 - Video mp4 nel proprio ramo `claude/...` (in `da-caricare/`, max 100 MB: ricomprimi con crf 21), poi un commit con `da-caricare/carica.json`.
