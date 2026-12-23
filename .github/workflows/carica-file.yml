@@ -65,6 +65,10 @@ jobs:
             FILE=$(jq -r '.file' $j); COPERTINA=$(jq -r '.copertina // ""' $j); TITOLO=$(jq -r '.titolo' $j)
             DESCRIZIONE=$(jq -r '.descrizione // ""' $j); TAG=$(jq -r '.tag // ""' $j); ORA=$(jq -r '.ora // ""' $j)
           fi
+          # mai lo stesso video due volte: se il titolo è già nello storico, non carica né su YouTube né su TikTok
+          if [ -f data/storico.json ] && jq -e --arg t "$TITOLO" 'map(.titolo) | index($t) != null' data/storico.json >/dev/null; then
+            echo "GIÀ CARICATO: '$TITOLO' è già nello storico, non lo carico di nuovo"; exit 0
+          fi
           python -m clipping.carica --file "$FILE" --titolo "$TITOLO" --descrizione "$DESCRIZIONE" \
             --tag "$TAG" --ora "$ORA" --copertina "$COPERTINA"
           # stesso video anche su TikTok (Buffer); se non va, YouTube resta com'è
