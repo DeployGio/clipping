@@ -1,6 +1,6 @@
 """Chiede un video a blox-serie (il motore dei video 3D, render sul PC di Gio) e lo scarica.
 
-1. lancia "Render video" (render.yml) di DeployGio/blox-serie con dove=pc;
+1. lancia "Render video" (render.yml) di DeployGio/Motore-3D con dove=pc;
 2. aspetta che il PC finisca;
 3. scarica il .mp4 (artefatto del render) e, se c'è, la copertina dal repo blox-serie;
 poi il workflow "Chiedi un video a blox" lo passa a clipping.carica, che lo mette su YouTube.
@@ -21,7 +21,7 @@ import requests
 
 from .config import ROOT
 
-REPO = os.environ.get("BLOX_REPO", "DeployGio/blox-serie")
+REPO = os.environ.get("BLOX_REPO", "DeployGio/Motore-3D")  # ex blox-serie (rinominato da Gio il 21/12)
 API = f"https://api.github.com/repos/{REPO}"
 OUT = ROOT / "output"
 
