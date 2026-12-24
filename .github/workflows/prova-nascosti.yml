@@ -1,0 +1,24 @@
+name: Prova video nascosti
+on:
+  push:
+    branches: ["claude/project-thread-bx202m-prova"]
+permissions:
+  contents: read
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q requests pyyaml
+      - env:
+          BLOX_TOKEN: ${{ secrets.BLOX_TOKEN }}
+        run: |
+          set -e
+          FILE=$(python -m clipping.prendi "3d:claude/project-thread-bx202m:da-pubblicare/finto.mp4")
+          echo "$FILE"; echo "a28c77908168ef97d62e565c1d619cd0c8545dac7238b8bd23902363394e753e  $FILE" | sha256sum -c
+          [ "$(python -m clipping.prendi da-caricare/x.mp4)" = da-caricare/x.mp4 ] && echo "percorso normale ok"
+          [ -z "$(python -m clipping.prendi '')" ] && echo "vuoto ok"
+          if F=$(python -m clipping.prendi "3d:claude/project-thread-bx202m:da-pubblicare/manca.mp4"); then echo "ERRORE: doveva fermarsi"; exit 1; else echo "file mancante: si ferma, ok"; fi
