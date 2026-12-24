@@ -109,7 +109,8 @@ Fai il video solo se Gio l'ha chiesto. Non metterlo in lista e non pubblicarlo s
    `gh api -H "Accept: application/octet-stream" repos/DeployGio/Motore-3D/releases/assets/<id>`.
    Se è un render **cloud** (gli artefatti non si scaricano dalla sessione): workflow `anteprima.yml` di clipping
    (a mano con `inputs[run]=<ID>`, oppure push di `anteprima/run.txt` con l'ID in un ramo) lo mette nella release
-   "anteprime" di clipping; scaricalo da lì allo stesso modo (`repos/DeployGio/clipping/releases/assets/<id>`).
+   in bozza "anteprime-nascoste" di clipping (nascosta: cercala nell'elenco `repos/DeployGio/clipping/releases`, non con `releases/tags`);
+   scaricalo da lì allo stesso modo (`repos/DeployGio/clipping/releases/assets/<id>`).
    copialo in `/mnt/project-files/blox-prove/` e **mandalo a Gio nella discussione "Clipping"** con la copertina.
 3. SOLO se Gio dice di pubblicarlo: mettilo in lista all'ora che dice lui (`inputs[ora]`; con `inputs[run]=<ID del render>` non ne rifà un altro):
    `gh api -X POST repos/DeployGio/clipping/actions/workflows/lista.yml/dispatches -f ref=main -f inputs[azione]=aggiungi -f inputs[composizione]=<Nome>01 -f inputs[titolo]=... -f inputs[descrizione]=... -f inputs[tag]=... -f inputs[ramo]=<ramo> -f inputs[copertina]=progetti/serie/copertine/<nome>01.jpg -f inputs[run]=<ID render>`
@@ -120,8 +121,10 @@ Fai il video solo se Gio l'ha chiesto. Non metterlo in lista e non pubblicarlo s
 **TikTok (Gio 23/12): MASSIMO 5 hashtag per video.** La didascalia TikTok = titolo + 5 hashtag presi dal campo `tag` (i primi 3 fissi del canale + gli ultimi 2 a tema): lo fa da solo `clipping/tiktok.py` (`didascalia`, `MAX_HASHTAG`). Metti quindi i 2 tag a tema IN FONDO al campo `tag`. La descrizione YouTube resta con tutti gli hashtag.
 
 ## Pubblicare (solo col sì di Gio)
-- Video mp4 nel proprio ramo `claude/...` (in `da-caricare/`, max 100 MB: ricomprimi con crf 21), poi un commit con `da-caricare/carica.json`.
-- Appena caricato, CANCELLA `carica.json` e l'mp4 nel commit dopo. Su main non devono mai arrivare file di invio
+- Video mp4 e copertina in un ramo di **Motore-3D** (privato), cartella `da-pubblicare/` (max 100 MB: ricomprimi con crf 21), MAI in questo repo
+  che è pubblico (Gio 24/12: nessuno deve vedere i video prima). Poi, nel proprio ramo di clipping, un commit con `da-caricare/carica.json`
+  dove `"file"` è `"3d:<ramo di Motore-3D>:da-pubblicare/<nome>.mp4"` e `"copertina"` è `"3d:<ramo>:da-pubblicare/<nome>.jpg"`.
+- Appena caricato, CANCELLA `carica.json` nel commit dopo (e l'mp4 dal ramo di Motore-3D). Su main non devono mai arrivare file di invio
   (21/12: un vecchio `tiktok-adesso.json` ha ripubblicato MrBeast su TikTok due volte). Vedi README.
 
 ## Video fatti da Gio

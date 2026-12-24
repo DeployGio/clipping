@@ -32,4 +32,7 @@ Il codice vecchio (Storia automatico, statistiche) è nella storia git.
 `da-caricare/carica.json` (carica su YouTube + TikTok), `tiktok-adesso.json`, `annulla/richiesta.json`, `anteprima/run.txt`.
 - Partono solo quando il file viene AGGIUNTO o CAMBIATO in un ramo che esiste già; un ramo nuovo non fa partire niente.
 - Se il file manca non succede niente (anche cancellarlo è sicuro).
+- **Il video NON si mette in questo repo** (Gio 24/12: è pubblico, lo vedrebbero tutti prima dell'uscita). mp4 e copertina vanno in un ramo
+  di `DeployGio/Motore-3D` (privato), cartella `da-pubblicare/`, e in `carica.json` / `tiktok-adesso.json` si scrive
+  `"file": "3d:<ramo di Motore-3D>:da-pubblicare/<nome>.mp4"` (uguale per `copertina`). Lo scarica `clipping/prendi.py`.
 - Dopo ogni invio il file va CANCELLATO nel commit successivo, e non deve mai arrivare su main: su main non ci sono file di invio.

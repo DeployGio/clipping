@@ -1,7 +1,7 @@
 name: Anteprima di un render
 
 # Prende il video di un render di blox-serie (anche fatto sul cloud GitHub, quando il PC è spento) e lo mette
-# nella release privata "anteprime" di clipping, così la sessione Claude lo scarica e lo manda a Gio.
+# nella release in bozza "anteprime-nascoste" di questo repo (la vede solo chi può scriverci), così la sessione Claude lo scarica e lo manda a Gio.
 # Si lancia a mano (run = ID del render) oppure con un push di anteprima/run.txt (contiene l'ID) in un ramo.
 on:
   push:
@@ -42,6 +42,6 @@ jobs:
           open("video.txt", "w").write(str(p))
           PY
           f="$(cat video.txt)"; dest="render-$RUN-$(basename "$f")"; cp "$f" "$dest"
-          gh release view anteprime >/dev/null 2>&1 || gh release create anteprime --prerelease --title "Anteprime" --notes "Video da guardare prima di pubblicare"
-          gh release upload anteprime "$dest" --clobber
+          gh release view anteprime-nascoste >/dev/null 2>&1 || gh release create anteprime-nascoste --draft --title "Anteprime" --notes "Video da guardare prima di pubblicare"
+          gh release upload anteprime-nascoste "$dest" --clobber
           echo "Caricato $dest"
