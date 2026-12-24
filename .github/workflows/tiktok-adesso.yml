@@ -28,6 +28,6 @@ jobs:
           BLOX_TOKEN: ${{ secrets.BLOX_TOKEN }}
         run: |
           FILE=$(jq -r '.file' tiktok-adesso.json); TITOLO=$(jq -r '.titolo' tiktok-adesso.json); TAG=$(jq -r '.tag // ""' tiktok-adesso.json)
-          python -c "import sys; from clipping.annulla import tiktok_togli; tiktok_togli(sys.argv[1])" "$TITOLO"
           FILE=$(python -m clipping.prendi "$FILE")
+          python -c "import sys; from clipping.annulla import tiktok_togli; tiktok_togli(sys.argv[1])" "$TITOLO"
           python -m clipping.tiktok --file "$FILE" --titolo "$TITOLO" --tag "$TAG" --ora ""
