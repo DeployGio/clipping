@@ -98,6 +98,15 @@ Fai il video solo se Gio l'ha chiesto. Non metterlo in lista e non pubblicarlo s
    `#ffd21f` con bordo nero spesso (DejaVu Sans Bold), senza coprire facce. Salvala in `copertine/<nome>01.jpg`.
 8. `npx tsc --noEmit -p .` senza errori nei file nuovi. Commit e push del ramo.
 
+## 5b. Piedi e pavimento (Gio 25/12: "i personaggi sembra che entrano nel pavimento")
+- Errore di Palla01: un disco della base sporgeva 1,5 sopra la neve e copriva i piedi di tutti in tutto il video.
+  Il controllo lo segnalava (`DENTRO oggetto` all'altezza dei piedi) ma era stato preso per un falso allarme.
+- Ogni pavimento, base, piazza, tappeto o disco nuovo deve avere la cima a y <= 0 (dove poggiano i piedi).
+- Un `DENTRO oggetto` NON si scarta mai senza guardare: rendi quel fotogramma a figura intera e controlla che
+  le SCARPE si vedano appoggiate sopra. Se più personaggi finiscono "dentro" lo stesso oggetto basso, è il pavimento.
+- Prima del render: almeno 3 fotogrammi a figura intera in posti diversi, guardando solo i piedi.
+- Colore del terreno nelle foto = quello voluto? (qui la neve bianca era sparita sotto il disco dorato).
+
 ## 6. Render, invio a Gio, uscita
 1. Render sul PC: `gh api -X POST repos/DeployGio/Motore-3D/actions/workflows/render.yml/dispatches -f ref=<ramo> -f inputs[dove]=pc -f inputs[progetto]=serie -f inputs[composizione]=<Nome>01 -f inputs[nome]=<nome>01`.
    **Il PC non è obbligatorio, serve solo ad andare più veloce.** Se dopo 10 minuti il render è ancora `queued`
